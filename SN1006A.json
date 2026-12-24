@@ -22,6 +22,10 @@
         "url":"http://adsabs.harvard.edu/abs/2003ApJ...585..324W",
         "bibcode":"2003ApJ...585..324W",
         "alias":"3"
+      },
+      {
+        "bibcode":"1977hisu.book.....C",
+        "alias":"4"
       }
     ],
     "discoverdate":[
@@ -38,6 +42,52 @@
       }
     ],
     "photometry":[
+      {
+        "u_time":"JD",
+        "time":"2088605.5",
+        "e_time":"2",
+        "band":"V",
+        "magnitude":"-4",
+        "e_magnitude":"1",
+        "observer":"Yemeni observers",
+        "instrument":"By eye",
+        "description":"Uncertain. Record says as large as Venus; magnitude is that of Venus. Rough: the error is a guess.",
+        "source":"1,3"
+      },
+      {
+        "u_time":"JD",
+        "time":"2088619.5",
+        "band":"V",
+        "magnitude":"-2",
+        "e_magnitude":"1",
+        "observer":"Japanese astronomers",
+        "instrument":"By eye",
+        "description":"Uncertain. Record says like Mars, which may refer to color; magnitude is that of Mars. Rough: the error is a guess.",
+        "source":"4"
+      },
+      {
+        "u_time":"JD",
+        "time":"2088620.5",
+        "band":"V",
+        "magnitude":"-4",
+        "e_magnitude":"1",
+        "observer":"Iraqi observers",
+        "instrument":"By eye",
+        "description":"Uncertain. Record says like Venus in size and brightness; magnitude is that of Venus. Rough: the error is a guess.",
+        "source":"4"
+      },
+      {
+        "u_time":"JD",
+        "time":"2088633.5",
+        "e_time":"14",
+        "band":"V",
+        "magnitude":"-7.5",
+        "e_magnitude":"2",
+        "observer":"Ali ibn Ridwan",
+        "instrument":"By eye",
+        "description":"Very uncertain. Record says 2.5 to 3 times Venus and a little over a quarter of the Moon; published readings run from about -6 to -10. The record does not date the comparison. Rough: the error is a guess.",
+        "source":"3"
+      },
       {
         "u_time":"JD",
         "time":"2088723.5",

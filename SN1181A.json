@@ -13,6 +13,10 @@
 			{
 				"bibcode":"1977hisu.book.....C",
 				"alias":"3"
+			},
+			{
+				"bibcode":"2023MNRAS.523.3885S",
+				"alias":"4"
 			}
 		],
 		"alias":[
@@ -36,6 +40,30 @@
 				"value":"0",
 				"lowerlimit":true,
 				"source":"3"
+			}
+		],
+		"photometry":[
+			{
+				"u_time":"JD",
+				"time":"2152636.5",
+				"band":"V",
+				"magnitude":"0.4",
+				"e_magnitude":"1",
+				"observer":"Japanese observers",
+				"instrument":"By eye",
+				"description":"Uncertain. Record says like Saturn, which may refer to color; magnitude is that of Saturn. Rough: the error is a guess.",
+				"source":"4"
+			},
+			{
+				"u_time":"JD",
+				"time":"2152819.5",
+				"band":"V",
+				"magnitude":"4.35",
+				"e_magnitude":"1.15",
+				"observer":"Chinese astronomers",
+				"instrument":"By eye",
+				"description":"Uncertain. Date on which the star was lost from sight; the range 3.2 to 5.5 is the limit at which observers would have given up.",
+				"source":"4"
 			}
 		]
 	}
