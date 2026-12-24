@@ -60,7 +60,7 @@
 		"photometry":[
 			{
 				"u_time":"JD",
-				"time":"2106232.5",
+				"time":"2106238.5",
 				"magnitude":"-4",
 				"instrument":"By eye",
 				"observer":"Chinese astronomers",
@@ -68,7 +68,7 @@
 			},
 			{
 				"u_time":"JD",
-				"time":"2106861.5",
+				"time":"2106857.5",
 				"magnitude":"5",
 				"instrument":"By eye",
 				"observer":"Chinese astronomers",

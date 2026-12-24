@@ -8,7 +8,7 @@
     "sources":[
       {
         "name":"Discorso, nel quale si dimostra, che la nuova stella apparita l'Ottobre 1604 non e cometa, ne stella... creata di nuovo... ma una di quelle, che furono da principio nel cielo.",
-        "url":"https://books.google.com/books?value=ocdZAAAAcAAJ&ots=AtS1q4sGaV&dq=Discorso%20di%20Lodovico%20Delle%20Colombe%20nel%20quale%20si%20dimostra%20che%20la%20nuova%20Stella%20apparita%20l%E2%80%99Ottobre%20passato%201604%20nel%20Sagittario%20non%20%C3%A8%20Cometa%2C%20ne%20stella%20generata%2C%20%C3%B2%20creata%20di%20nuovo%2C%20ne%20apparente%3A%20ma%20una%20di%20quelle%20che%20furono%20da%20principio%20nel%20cielo%3B%20e%20ci%C3%B2%20es&lr&pg=PT4#v=onepage&q&f=false",
+        "url":"https://books.google.com/books?id=ocdZAAAAcAAJ&ots=AtS1q4sGaV&dq=Discorso%20di%20Lodovico%20Delle%20Colombe%20nel%20quale%20si%20dimostra%20che%20la%20nuova%20Stella%20apparita%20l%E2%80%99Ottobre%20passato%201604%20nel%20Sagittario%20non%20%C3%A8%20Cometa%2C%20ne%20stella%20generata%2C%20%C3%B2%20creata%20di%20nuovo%2C%20ne%20apparente%3A%20ma%20una%20di%20quelle%20che%20furono%20da%20principio%20nel%20cielo%3B%20e%20ci%C3%B2%20es&lr&pg=PT4#v=onepage&q&f=false",
         "alias":"1"
       },
       {
@@ -33,8 +33,8 @@
     "lumdist":[
       {
         "value":"0.0051",
-        "e_lower_value":"0.7",
-        "e_upper_value":"0.8",
+        "e_lower_value":"0.0007",
+        "e_upper_value":"0.0008",
         "source":"3"
       }
     ],
@@ -121,7 +121,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307277.5",
+        "time":"2307286.5",
         "band":"V",
         "magnitude":"0.0",
         "e_magnitude":"0.25",
@@ -131,19 +131,9 @@
       },
       {
         "u_time":"JD",
-        "time":"2307285.5",
+        "time":"2307294.5",
         "band":"V",
         "magnitude":"1.55",
-        "e_magnitude":"0.25",
-        "observer":"European astronomers",
-        "instrument":"By eye",
-        "source":"2"
-      },
-      {
-        "u_time":"JD",
-        "time":"2307285.5",
-        "band":"V",
-        "magnitude":"0.5",
         "e_magnitude":"0.25",
         "observer":"European astronomers",
         "instrument":"By eye",
@@ -171,7 +161,17 @@
       },
       {
         "u_time":"JD",
-        "time":"2307353.5",
+        "time":"2307352.5",
+        "band":"V",
+        "magnitude":"2.25",
+        "e_magnitude":"0.25",
+        "observer":"European astronomers",
+        "instrument":"By eye",
+        "source":"2"
+      },
+      {
+        "u_time":"JD",
+        "time":"2307359.5",
         "band":"V",
         "magnitude":"2.25",
         "e_magnitude":"0.25",
@@ -191,17 +191,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307361.5",
-        "band":"V",
-        "magnitude":"2.25",
-        "e_magnitude":"0.25",
-        "observer":"European astronomers",
-        "instrument":"By eye",
-        "source":"2"
-      },
-      {
-        "u_time":"JD",
-        "time":"2307376.5",
+        "time":"2307375.5",
         "band":"V",
         "magnitude":"2.40",
         "e_magnitude":"0.25",
@@ -211,7 +201,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307385.5",
+        "time":"2307384.5",
         "band":"V",
         "magnitude":"2.45",
         "e_magnitude":"0.25",
@@ -231,7 +221,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307515.5",
+        "time":"2307514.5",
         "band":"V",
         "magnitude":"4.45",
         "e_magnitude":"0.25",
@@ -241,7 +231,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307530.5",
+        "time":"2307529.5",
         "band":"V",
         "magnitude":"4.95",
         "e_magnitude":"0.25",
@@ -251,7 +241,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307545.5",
+        "time":"2307554.5",
         "band":"V",
         "magnitude":"4.7",
         "e_magnitude":"0.25",
@@ -391,7 +381,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307387.5",
+        "time":"2307386.5",
         "band":"V",
         "magnitude":"2.9",
         "e_magnitude":"0.25",

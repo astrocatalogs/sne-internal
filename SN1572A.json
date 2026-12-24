@@ -19,6 +19,10 @@
 			{
 				"bibcode":"2011ApJ...729L..15T",
 				"alias":"2"
+			},
+			{
+				"bibcode":"1996ApJ...459..438S",
+				"alias":"3"
 			}
 		],
 		"discoverdate":[
@@ -72,7 +76,7 @@
 				"band":"V",
 				"magnitude":"-4.0",
 				"e_magnitude":"0.3",
-				"observer":"Tycho Brahe",
+				"observer":"Caspar Peucer, Johannes Prätorius, Michael Mästlin",
 				"instrument":"By eye",
 				"source":"1"
 			},
@@ -157,7 +161,7 @@
 				"band":"B",
 				"magnitude":"-0.04",
 				"e_magnitude":"0.45",
-				"observer":"Johannes Prātorius",
+				"observer":"Johannes Prätorius",
 				"instrument":"By eye",
 				"source":"1"
 			},
@@ -264,6 +268,26 @@
 				"instrument":"By eye",
 				"observer":"Tycho Brahe",
 				"source":"1"
+			},
+			{
+				"u_time":"JD",
+				"time":"2295543.5",
+				"band":"V",
+				"magnitude":"-4.3",
+				"e_magnitude":"0.3",
+				"observer":"Cornelius Gemma",
+				"instrument":"By eye",
+				"source":"3"
+			},
+			{
+				"u_time":"JD",
+				"time":"2295544.5",
+				"band":"V",
+				"magnitude":"-4.3",
+				"e_magnitude":"0.3",
+				"observer":"Philipp Apian",
+				"instrument":"By eye",
+				"source":"3"
 			}
 		]
 	}
