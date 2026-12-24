@@ -121,7 +121,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307277.5",
+        "time":"2307286.5",
         "band":"V",
         "magnitude":"0.0",
         "e_magnitude":"0.25",
@@ -131,19 +131,9 @@
       },
       {
         "u_time":"JD",
-        "time":"2307285.5",
+        "time":"2307294.5",
         "band":"V",
         "magnitude":"1.55",
-        "e_magnitude":"0.25",
-        "observer":"European astronomers",
-        "instrument":"By eye",
-        "source":"2"
-      },
-      {
-        "u_time":"JD",
-        "time":"2307285.5",
-        "band":"V",
-        "magnitude":"0.5",
         "e_magnitude":"0.25",
         "observer":"European astronomers",
         "instrument":"By eye",
@@ -171,7 +161,17 @@
       },
       {
         "u_time":"JD",
-        "time":"2307353.5",
+        "time":"2307352.5",
+        "band":"V",
+        "magnitude":"2.25",
+        "e_magnitude":"0.25",
+        "observer":"European astronomers",
+        "instrument":"By eye",
+        "source":"2"
+      },
+      {
+        "u_time":"JD",
+        "time":"2307359.5",
         "band":"V",
         "magnitude":"2.25",
         "e_magnitude":"0.25",
@@ -191,17 +191,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307361.5",
-        "band":"V",
-        "magnitude":"2.25",
-        "e_magnitude":"0.25",
-        "observer":"European astronomers",
-        "instrument":"By eye",
-        "source":"2"
-      },
-      {
-        "u_time":"JD",
-        "time":"2307376.5",
+        "time":"2307375.5",
         "band":"V",
         "magnitude":"2.40",
         "e_magnitude":"0.25",
@@ -211,7 +201,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307385.5",
+        "time":"2307384.5",
         "band":"V",
         "magnitude":"2.45",
         "e_magnitude":"0.25",
@@ -231,7 +221,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307515.5",
+        "time":"2307514.5",
         "band":"V",
         "magnitude":"4.45",
         "e_magnitude":"0.25",
@@ -241,7 +231,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307530.5",
+        "time":"2307529.5",
         "band":"V",
         "magnitude":"4.95",
         "e_magnitude":"0.25",
@@ -251,7 +241,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307545.5",
+        "time":"2307554.5",
         "band":"V",
         "magnitude":"4.7",
         "e_magnitude":"0.25",
@@ -391,7 +381,7 @@
       },
       {
         "u_time":"JD",
-        "time":"2307387.5",
+        "time":"2307386.5",
         "band":"V",
         "magnitude":"2.9",
         "e_magnitude":"0.25",
