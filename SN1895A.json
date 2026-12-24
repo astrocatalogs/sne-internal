@@ -13,19 +13,19 @@
 		],
 		"photometry":[
 			{
-				"time":"13271",
+				"time":"13270",
 				"u_time":"MJD",
 				"magnitude":"12.5",
 				"band":"pg"
 			},
 			{
-				"time":"13299",
+				"time":"13298",
 				"u_time":"MJD",
 				"magnitude":"12.9",
 				"band":"pg"
 			},
 			{
-				"time":"13300",
+				"time":"13299",
 				"u_time":"MJD",
 				"magnitude":"12.9",
 				"band":"pg"

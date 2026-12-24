@@ -40,7 +40,7 @@
     "photometry":[
       {
         "u_time":"JD",
-        "time":"2088713.5",
+        "time":"2088723.5",
         "e_time":"5",
         "band":"V",
         "magnitude":"0.5",
