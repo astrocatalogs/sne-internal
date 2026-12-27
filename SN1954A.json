@@ -1,0 +1,31 @@
+{
+	"SN1954A":{
+		"name":"SN1954A",
+		"sources":[
+			{"name":"Guillochon (2026), measurements of DASCH DR7 plates with corrected times","url":"https://skydex.org/harvard-plate-dates-and-times","alias":"1"},
+			{"bibcode":"2012IAUS..285...29G","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34813.49","band":"B","system":"Vega","magnitude":"12.85","upperlimit":true,"telescope":"Harvard AI series","instrument":"Photographic plate ai44287","source":"1,2"},
+			{"u_time":"MJD","time":"34834.357","band":"B","system":"Vega","magnitude":"11.99","e_magnitude":"0.26","telescope":"Harvard FA series","instrument":"Photographic plate fa13492","source":"1,2"},
+			{"u_time":"MJD","time":"34838.315","band":"B","system":"Vega","magnitude":"10.79","e_magnitude":"0.13","telescope":"Harvard FA series","instrument":"Photographic plate fa13506","source":"1,2"},
+			{"u_time":"MJD","time":"34841.440","band":"B","system":"Vega","magnitude":"11.01","e_magnitude":"0.18","telescope":"Harvard FA series","instrument":"Photographic plate fa13517","source":"1,2"},
+			{"u_time":"MJD","time":"34844.461","band":"B","system":"Vega","magnitude":"10.58","e_magnitude":"0.31","telescope":"Harvard FA series","instrument":"Photographic plate fa13522","source":"1,2"},
+			{"u_time":"MJD","time":"34860.360","band":"B","system":"Vega","magnitude":"10.51","e_magnitude":"0.12","telescope":"Harvard AI series","instrument":"Photographic plate ai44337","source":"1,2"},
+			{"u_time":"MJD","time":"34862.234","band":"B","system":"Vega","magnitude":"10.86","e_magnitude":"0.19","telescope":"Harvard AI series","instrument":"Photographic plate ai44347","source":"1,2"},
+			{"u_time":"MJD","time":"34862.273","band":"B","system":"Vega","magnitude":"11.06","e_magnitude":"0.10","telescope":"Harvard FA series","instrument":"Photographic plate fa13545","source":"1,2"},
+			{"u_time":"MJD","time":"34862.357","band":"B","system":"Vega","magnitude":"11.32","e_magnitude":"0.12","telescope":"Harvard FA series","instrument":"Photographic plate fa13547","source":"1,2"},
+			{"u_time":"MJD","time":"34863.398","band":"B","system":"Vega","magnitude":"11.04","e_magnitude":"0.16","telescope":"Harvard FA series","instrument":"Photographic plate fa13552","source":"1,2"},
+			{"u_time":"MJD","time":"34865.273","band":"B","system":"Vega","magnitude":"10.85","e_magnitude":"0.13","telescope":"Harvard FA series","instrument":"Photographic plate fa13556","source":"1,2"},
+			{"u_time":"MJD","time":"34865.276","band":"B","system":"Vega","magnitude":"11.15","e_magnitude":"0.13","telescope":"Harvard AI series","instrument":"Photographic plate ai44356","source":"1,2"},
+			{"u_time":"MJD","time":"34865.315","band":"B","system":"Vega","magnitude":"11.54","e_magnitude":"0.17","telescope":"Harvard FA series","instrument":"Photographic plate fa13557","source":"1,2"},
+			{"u_time":"MJD","time":"34866.273","band":"B","system":"Vega","magnitude":"11.64","e_magnitude":"0.18","telescope":"Harvard FA series","instrument":"Photographic plate fa13564","source":"1,2"},
+			{"u_time":"MJD","time":"34866.315","band":"B","system":"Vega","magnitude":"11.61","e_magnitude":"0.20","telescope":"Harvard FA series","instrument":"Photographic plate fa13565","source":"1,2"},
+			{"u_time":"MJD","time":"34867.314","band":"B","system":"Vega","magnitude":"11.76","e_magnitude":"0.17","telescope":"Harvard AI series","instrument":"Photographic plate ai44371","source":"1,2"},
+			{"u_time":"MJD","time":"34867.315","band":"B","system":"Vega","magnitude":"11.82","e_magnitude":"0.16","telescope":"Harvard FA series","instrument":"Photographic plate fa13571","source":"1,2"},
+			{"u_time":"MJD","time":"34868.273","band":"B","system":"Vega","magnitude":"11.95","e_magnitude":"0.19","telescope":"Harvard AI series","instrument":"Photographic plate ai44377","source":"1,2"},
+			{"u_time":"MJD","time":"34868.317","band":"B","system":"Vega","magnitude":"11.82","e_magnitude":"0.13","telescope":"Harvard AI series","instrument":"Photographic plate ai44378","source":"1,2"},
+			{"u_time":"MJD","time":"34889.252","band":"B","system":"Vega","magnitude":"12.26","e_magnitude":"0.12","telescope":"Harvard FA series","instrument":"Photographic plate fa13600","source":"1,2"}
+		]
+	}
+}
