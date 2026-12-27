@@ -1,0 +1,15 @@
+{
+	"SN1986N":{
+		"name":"SN1986N",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1986IAUC.4287....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04287.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46746.5","e_time":"0.5","magnitude":"17.5","upperlimit":true,"observer":"C. Pennypacker et al.","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"46775.5","e_time":"0.5","magnitude":"15","observer":"C. Pennypacker et al.","description":"band not stated","source":"1"}
+		]
+	}
+}

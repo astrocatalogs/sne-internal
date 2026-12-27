@@ -4,7 +4,10 @@
 		"sources":[
 			{
 				"bibcode":"1983ApJ...268..718E"
-			}
+			},
+			{"bibcode":"1981IAUC.3583....1C","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03583.html","alias":"2"},
+			{"bibcode":"1981IAUC.3586....2S","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03586.html","alias":"3"},
+			{"bibcode":"1981IAUC.3589....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03589.html","alias":"4"}
 		],
 		"alias":[
 			{
@@ -29,7 +32,14 @@
 				"band":"H",
 				"telescope":"CTIO 4m",
 				"observatory":"Cerro Tololo"
-			}
+			},
+			{"u_time":"MJD","time":"44672.479","band":"visual","magnitude":"12.7","observer":"R. Evans","source":"2"},
+			{"u_time":"MJD","time":"44683.979","band":"J","system":"Vega","magnitude":"13.64","e_magnitude":"0.05","observer":"P. Salinari and A. F. M. Moorwood","source":"3"},
+			{"u_time":"MJD","time":"44683.979","band":"H","system":"Vega","magnitude":"13.52","e_magnitude":"0.05","observer":"P. Salinari and A. F. M. Moorwood","source":"3"},
+			{"u_time":"MJD","time":"44683.979","band":"K","system":"Vega","magnitude":"13.35","e_magnitude":"0.1","observer":"P. Salinari and A. F. M. Moorwood","source":"3"},
+			{"u_time":"MJD","time":"44687.52","e_time":"0.52","band":"J","system":"Vega","magnitude":"14.5","e_magnitude":"0.1","observer":"E. G. Tanzi and M. Tarenghi","description":"mean of Mar. 24.00 and 25.03","source":"4"},
+			{"u_time":"MJD","time":"44687.52","e_time":"0.52","band":"H","system":"Vega","magnitude":"13.8","e_magnitude":"0.1","observer":"E. G. Tanzi and M. Tarenghi","description":"mean of Mar. 24.00 and 25.03","source":"4"},
+			{"u_time":"MJD","time":"44687.52","e_time":"0.52","band":"K","system":"Vega","magnitude":"13.6","e_magnitude":"0.1","observer":"E. G. Tanzi and M. Tarenghi","description":"mean of Mar. 24.00 and 25.03","source":"4"}
 		]
 	}
 }

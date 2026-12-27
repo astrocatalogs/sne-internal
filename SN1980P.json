@@ -1,0 +1,14 @@
+{
+	"SN1980P":{
+		"name":"SN1980P",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1980IAUC.3462....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03400/03462.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44318.5","e_time":"0.5","magnitude":"15.0","observer":"S. Faber","description":"band not stated; approximate; reported Mar. 20","source":"1"}
+		]
+	}
+}

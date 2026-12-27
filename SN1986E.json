@@ -1,0 +1,14 @@
+{
+	"SN1986E":{
+		"name":"SN1986E",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1986IAUC.4202....1R","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04202.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46533.885","band":"pg","magnitude":"14.5","observer":"G. Candeo","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"SN1989D":{
+		"name":"SN1989D",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4730....1W","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04730.html","alias":"1"},
+			{"bibcode":"1989IAUC.4761....2G","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04761.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47560.5","e_time":"0.5","band":"pg","magnitude":"16","observer":"P. Wild","source":"1"},
+			{"u_time":"MJD","time":"47598.5","band":"V","system":"Vega","magnitude":"18.05","e_magnitude":"0.07","observer":"C. M. Gaskell and A. P. Koratkar","source":"2"}
+		]
+	}
+}

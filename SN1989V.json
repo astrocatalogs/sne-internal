@@ -1,0 +1,14 @@
+{
+	"SN1989V":{
+		"name":"SN1989V",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990IAUC.4937....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04900/04937.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47888.80","magnitude":"18.5","observer":"C. Pollas","description":"band not stated; approximate","source":"1"}
+		]
+	}
+}

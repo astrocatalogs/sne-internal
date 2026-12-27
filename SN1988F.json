@@ -1,0 +1,14 @@
+{
+	"SN1988F":{
+		"name":"SN1988F",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4554....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04554.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47211.5","e_time":"0.5","magnitude":"16","observer":"J. Mueller","description":"band not stated; approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"SN1988S":{
+		"name":"SN1988S",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4651....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04651.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47397.06","band":"pg","magnitude":"19","observer":"C. Pollas","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"47411.04","band":"pg","magnitude":"20","observer":"C. Pollas","description":"approximate","source":"1"}
+		]
+	}
+}

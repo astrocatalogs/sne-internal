@@ -1,0 +1,14 @@
+{
+	"SN1978C":{
+		"name":"SN1978C",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1978IAUC.3254....1B","url":"http://www.cbat.eps.harvard.edu/iauc/03200/03254.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43734.4","band":"B","system":"Vega","magnitude":"18.5","e_magnitude":"1.0","observer":"F. Schweizer and M. Phillips","source":"1"}
+		]
+	}
+}

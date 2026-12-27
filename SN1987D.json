@@ -1,9 +1,28 @@
 {
 	"SN1987D":{
 		"name":"SN1987D",
-		"aliases":[
-			"SN1987D",
-			"SN1987G"
+		"alias":[
+			{"value":"SN1987D"},
+			{"value":"SN1987G"}
+		],
+		"sources":[
+			{"bibcode":"1987IAUC.4370....1C","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04370.html","alias":"1"},
+			{"bibcode":"1987IAUC.4375....2K","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04375.html","alias":"2"},
+			{"bibcode":"1987IAUC.4376....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04376.html","alias":"3"},
+			{"bibcode":"1987IAUC.4412....4V","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04412.html","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46887.5","e_time":"0.5","band":"pg","magnitude":"17","upperlimit":true,"observer":"N. Metlova","source":"1"},
+			{"u_time":"MJD","time":"46905.85","band":"pg","magnitude":"14.0","observer":"N. Metlova","source":"1"},
+			{"u_time":"MJD","time":"46907.89","band":"visual","magnitude":"13.2","observer":"G. M. Hurst","source":"3"},
+			{"u_time":"MJD","time":"46907.92","band":"pv","magnitude":"13.3","observer":"A. Young","source":"3"},
+			{"u_time":"MJD","time":"46908.87","band":"visual","magnitude":"13.5","observer":"G. M. Hurst","source":"3"},
+			{"u_time":"MJD","time":"46908.88","band":"pv","magnitude":"13.4","observer":"A. Young","source":"3"},
+			{"u_time":"MJD","time":"46910.25","magnitude":"15","observer":"J. Mould and R. Day","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"46910.87","band":"visual","magnitude":"13.4","observer":"G. M. Hurst","source":"3"},
+			{"u_time":"MJD","time":"46915.85","band":"visual","magnitude":"13.3","observer":"M. Verdenet","source":"4"},
+			{"u_time":"MJD","time":"46916.86","band":"visual","magnitude":"13.4","observer":"M. Verdenet","source":"4"},
+			{"u_time":"MJD","time":"46931.89","band":"visual","magnitude":"14.5","observer":"M. Verdenet","source":"4"}
 		]
 	}
 }

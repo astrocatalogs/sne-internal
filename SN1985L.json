@@ -1,0 +1,26 @@
+{
+	"SN1985L":{
+		"name":"SN1985L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1985IAUC.4077....2A","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04077.html","alias":"1"},
+			{"bibcode":"1985IAUC.4080....1F","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04080.html","alias":"2"},
+			{"bibcode":"1985IAUC.4084....2S","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04084.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46227.12","band":"pg","magnitude":"12.3","observer":"C.-Y. Shao","source":"2"},
+			{"u_time":"MJD","time":"46229.90","band":"pg","magnitude":"12.5","observer":"N. Metlova","source":"1"},
+			{"u_time":"MJD","time":"46235.17","band":"pg","magnitude":"13.0","observer":"C.-Y. Shao","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"46238.09","band":"pg","magnitude":"12.5","observer":"C.-Y. Shao","source":"2"},
+			{"u_time":"MJD","time":"46244.5","e_time":"0.5","band":"V","telescope":"IUE","instrument":"FES","magnitude":"13.3","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"2"},
+			{"u_time":"MJD","time":"46245.5","e_time":"0.5","band":"visual","magnitude":"13.2","e_magnitude":"0.2","observer":"G. Kriss","source":"2"},
+			{"u_time":"MJD","time":"46247.5","e_time":"0.5","band":"visual","magnitude":"12.8","observer":"M. Verdenet","source":"3"},
+			{"u_time":"MJD","time":"46248.5","e_time":"0.5","band":"visual","magnitude":"13.2","observer":"M. Verdenet","source":"3"},
+			{"u_time":"MJD","time":"46252.5","e_time":"0.5","band":"visual","magnitude":"13.2","observer":"M. Verdenet","source":"3"},
+			{"u_time":"MJD","time":"46253.5","e_time":"0.5","band":"visual","magnitude":"13.3","observer":"M. Verdenet","source":"3"},
+			{"u_time":"MJD","time":"46254.5","e_time":"0.5","band":"visual","magnitude":"13.3","observer":"M. Verdenet","source":"3"}
+		]
+	}
+}

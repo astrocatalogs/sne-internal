@@ -1,0 +1,21 @@
+{
+	"SN1987B":{
+		"name":"SN1987B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1987IAUC.4321....1E","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04321.html","alias":"1"},
+			{"bibcode":"1987IAUC.4322....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04322.html","alias":"2"},
+			{"bibcode":"1987IAUC.4370....3M","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04370.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46850.7","band":"visual","magnitude":"15","observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"46853.70","band":"visual","magnitude":"14.4","observer":"T. Cragg","description":"uncertain","source":"2"},
+			{"u_time":"MJD","time":"46862.34","band":"visual","magnitude":"14.5","observer":"J. Griese","source":"3"},
+			{"u_time":"MJD","time":"46865.36","band":"visual","magnitude":"14.5","observer":"J. Griese","source":"3"},
+			{"u_time":"MJD","time":"46879.34","band":"visual","magnitude":"14.4","observer":"J. Griese","description":"uncertain","source":"3"},
+			{"u_time":"MJD","time":"46887.33","band":"visual","magnitude":"15.5","observer":"R. Royer","source":"3"}
+		]
+	}
+}

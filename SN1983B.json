@@ -1,0 +1,14 @@
+{
+	"SN1983B":{
+		"name":"SN1983B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3770....2T","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03770.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45369.5","e_time":"0.5","magnitude":"17","observer":"M. Turatto","description":"band not stated","source":"1"}
+		]
+	}
+}

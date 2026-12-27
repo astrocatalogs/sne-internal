@@ -1,0 +1,14 @@
+{
+	"SN1978B":{
+		"name":"SN1978B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1978IAUC.3242....1K","url":"http://www.cbat.eps.harvard.edu/iauc/03200/03242.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43692.2493","band":"pg","magnitude":"14","observer":"P. J. Young and D. Ritchie","source":"1"}
+		]
+	}
+}

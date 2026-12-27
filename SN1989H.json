@@ -1,0 +1,17 @@
+{
+	"SN1989H":{
+		"name":"SN1989H",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4774....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04774.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47564.16","band":"B","system":"Vega","magnitude":"20","observer":"C. Pollas","source":"1"},
+			{"u_time":"MJD","time":"47565.20","band":"R","system":"Vega","magnitude":"19.5","observer":"C. Pollas","source":"1"},
+			{"u_time":"MJD","time":"47566.15","band":"R","system":"Vega","magnitude":"19.5","observer":"C. Pollas","source":"1"},
+			{"u_time":"MJD","time":"47596.09","band":"B","system":"Vega","magnitude":"21","upperlimit":true,"observer":"C. Pollas","source":"1"}
+		]
+	}
+}

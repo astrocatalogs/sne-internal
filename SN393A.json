@@ -1,8 +1,8 @@
 {
 	"SN393A":{
 		"name":"SN393A",
-		"aliases":[
-			"SN393A"
+		"alias":[
+			{"value":"SN393A"}
 		],
 		"sources":[
 			{

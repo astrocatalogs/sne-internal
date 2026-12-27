@@ -1,0 +1,12 @@
+{
+	"SN1983I":{
+		"name":"SN1983I",
+		"sources":[
+			{"bibcode":"1983IAUC.3813....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03813.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45465.5","e_time":"0.5","band":"pg","magnitude":"13.5","observer":"J. Kielkopf et al.","source":"1"},
+			{"u_time":"MJD","time":"45466.00","band":"pg","magnitude":"15.0","source":"1"}
+		]
+	}
+}

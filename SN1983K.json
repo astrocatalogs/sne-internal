@@ -7,6 +7,13 @@
 				"kind":"bibcode",
 				"extra":"dec"
 			}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3827....2M","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03827.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45491.12","band":"pg","magnitude":"17","source":"1"},
+			{"u_time":"MJD","time":"45495.12","band":"pg","magnitude":"14","source":"1"}
 		]
 	}
 }

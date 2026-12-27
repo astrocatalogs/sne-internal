@@ -1,0 +1,11 @@
+{
+	"SN1985H":{
+		"name":"SN1985H",
+		"sources":[
+			{"bibcode":"1985IAUC.4053....2W","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04053.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46167.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.4","observer":"C. Opal and E. Bozyan","source":"1"}
+		]
+	}
+}

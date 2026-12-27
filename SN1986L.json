@@ -1,0 +1,37 @@
+{
+	"SN1986L":{
+		"name":"SN1986L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1986IAUC.4260....1E","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04260.html","alias":"1"},
+			{"bibcode":"1986IAUC.4261....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04261.html","alias":"2"},
+			{"bibcode":"1986IAUC.4262....2L","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04262.html","alias":"3"},
+			{"bibcode":"1986IAUC.4270....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04270.html","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46705.5","e_time":"0.5","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"46710.6","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"46710.62","band":"visual","magnitude":"13.7","observer":"R. H. McNaught","source":"2"},
+			{"u_time":"MJD","time":"46710.64","band":"visual","magnitude":"13.6","observer":"R. H. McNaught","source":"2"},
+			{"u_time":"MJD","time":"46710.72","band":"visual","magnitude":"13.8","observer":"R. H. McNaught","source":"2"},
+			{"u_time":"MJD","time":"46712.8","band":"visual","magnitude":"13.7","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"46713.5","band":"visual","magnitude":"13.4","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"46714.56","band":"visual","magnitude":"13.3","observer":"R. H. McNaught","source":"3"},
+			{"u_time":"MJD","time":"46715.5","band":"visual","magnitude":"13.3","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"46715.53","band":"visual","magnitude":"13.3","observer":"R. H. McNaught","source":"3"},
+			{"u_time":"MJD","time":"46721.025","band":"V","system":"Vega","magnitude":"13.67","observer":"I. M. Coulson","source":"4"},
+			{"u_time":"MJD","time":"46721.025","band":"B","system":"Vega","magnitude":"13.80","observer":"I. M. Coulson","description":"from the color B-V","source":"4"},
+			{"u_time":"MJD","time":"46721.025","band":"U","system":"Vega","magnitude":"13.02","observer":"I. M. Coulson","description":"from the color U-B","source":"4"},
+			{"u_time":"MJD","time":"46721.025","band":"R","system":"Vega","magnitude":"13.52","observer":"I. M. Coulson","description":"from the color V-R","source":"4"},
+			{"u_time":"MJD","time":"46721.025","band":"I","system":"Vega","magnitude":"13.40","observer":"I. M. Coulson","description":"from the color V-I","source":"4"},
+			{"u_time":"MJD","time":"46724.5","band":"visual","magnitude":"13.5","observer":"T. Cragg","source":"4"},
+			{"u_time":"MJD","time":"46726.5","band":"visual","magnitude":"13.6","observer":"T. Cragg","source":"4"},
+			{"u_time":"MJD","time":"46728.5","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"4"},
+			{"u_time":"MJD","time":"46730.5","band":"visual","magnitude":"13.7","observer":"R. H. McNaught","source":"4"},
+			{"u_time":"MJD","time":"46731.6","band":"visual","magnitude":"13.7","observer":"R. H. McNaught","source":"4"},
+			{"u_time":"MJD","time":"46733.5","band":"visual","magnitude":"13.6","observer":"R. Evans","source":"4"}
+		]
+	}
+}

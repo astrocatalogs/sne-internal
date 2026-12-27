@@ -1,0 +1,11 @@
+{
+	"SN1993V":{
+		"name":"SN1993V",
+		"sources":[
+			{"bibcode":"1993IAUC.5829....1F","url":"http://www.cbat.eps.harvard.edu/iauc/05800/05829.html","alias":"1"}
+		],
+		"claimedtype":[
+			{"value":"QSO","source":"1"}
+		]
+	}
+}

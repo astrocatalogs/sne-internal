@@ -1,8 +1,8 @@
 {
 	"SN1968J":{
 		"name":"SN1968J",
-		"aliases":[
-			"SN1968J"
+		"alias":[
+			{"value":"SN1968J"}
 		],
 		"sources":[
 			{

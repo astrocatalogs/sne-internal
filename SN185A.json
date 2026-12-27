@@ -1,10 +1,10 @@
 {
 	"SN185A":{
 		"name":"SN185A",
-		"aliases":[
-			"SN185A",
-			"RCW 86",
-			"G315.4-02.3"
+		"alias":[
+			{"value":"SN185A"},
+			{"value":"RCW 86"},
+			{"value":"G315.4-02.3"}
 		],
 		"sources":[
 			{

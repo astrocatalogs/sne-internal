@@ -1,0 +1,11 @@
+{
+	"SN1975B":{
+		"name":"SN1975B",
+		"sources":[
+			{"bibcode":"1975IAUC.2755....1L","url":"http://www.cbat.eps.harvard.edu/iauc/02700/02755.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42472.5","e_time":"0.5","band":"pg","magnitude":"15.5","observer":"M. Lovas","source":"1"}
+		]
+	}
+}

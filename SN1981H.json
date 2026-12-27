@@ -1,0 +1,14 @@
+{
+	"SN1981H":{
+		"name":"SN1981H",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1981IAUC.3614....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03614.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44759.261","band":"pg","magnitude":"18.5","observer":"L. E. Gonzalez","source":"1"}
+		]
+	}
+}

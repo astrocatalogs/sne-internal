@@ -1,0 +1,14 @@
+{
+	"SN1986B":{
+		"name":"SN1986B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1986IAUC.4177....1L","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04177.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46474.3","band":"B","system":"Vega","magnitude":"17","observer":"B. Leibundgut and L. Cameron","description":"approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"SN1988aa":{
+		"name":"SN1988aa",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4724....2C","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04724.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47510.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"19.65","observer":"G. Comte","description":"Dec. 14-15","source":"1"},
+			{"u_time":"MJD","time":"47510.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17.40","observer":"G. Comte","description":"Dec. 14-15","source":"1"},
+			{"u_time":"MJD","time":"47510.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"16.40","observer":"G. Comte","description":"Dec. 14-15","source":"1"}
+		]
+	}
+}

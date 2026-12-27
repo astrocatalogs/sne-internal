@@ -1,0 +1,16 @@
+{
+	"SN1984I":{
+		"name":"SN1984I",
+		"sources":[
+			{"bibcode":"1984IAUC.3944....1B","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03944.html","alias":"1"},
+			{"bibcode":"1984IAUC.3946....3P","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03946.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45816.1","magnitude":"18","upperlimit":true,"description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"45830.1","magnitude":"16.8","description":"band not stated; approximate","source":"1"},
+			{"u_time":"MJD","time":"45842.1","magnitude":"15.5","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"45843.25","band":"V","system":"Vega","magnitude":"15.7","observer":"M. M. Phillips and J. A. Graham","source":"2"},
+			{"u_time":"MJD","time":"45843.25","band":"B","system":"Vega","magnitude":"16.3","observer":"M. M. Phillips and J. A. Graham","description":"from the color B-V","source":"2"}
+		]
+	}
+}

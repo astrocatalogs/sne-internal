@@ -1,0 +1,11 @@
+{
+	"SN1976L":{
+		"name":"SN1976L",
+		"sources":[
+			{"bibcode":"1977IAUC.3091....3S","url":"http://www.cbat.eps.harvard.edu/iauc/03000/03091.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43335.5","e_time":"0.5","magnitude":"17","observer":"M. Hartley","description":"band not stated; approximate; very approximate","source":"1"}
+		]
+	}
+}

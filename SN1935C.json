@@ -1,0 +1,14 @@
+{
+	"SN1935C":{
+		"name":"SN1935C",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4647....2V","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04647.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"28064.5","e_time":"0.5","band":"pg","magnitude":"12.5","observer":"E. H. Boyce","description":"observed maximum, Harvard plate","source":"1"}
+		]
+	}
+}

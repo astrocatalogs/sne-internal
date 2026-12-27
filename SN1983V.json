@@ -1,16 +1,23 @@
 {
 	"SN1983V":{
 		"name":"SN1983V",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
-		  {"bibcode":"1993IAUC.5829....1F"}
+		  {"bibcode":"1983IAUC.3895....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03895.html","alias":"1"},
+			{"bibcode":"1983IAUC.3897....1L","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03897.html","alias":"2"},
+			{"bibcode":"1983IAUC.3898....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03898.html","alias":"3"}
 		],
-		"alias":[
-			{
-				"value":"SN1983V"
-			}
-		],
-		"claimedtype":[
-		  {"value":"QSO"}
+		"photometry":[
+			{"u_time":"MJD","time":"45663.5","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"45665.17","band":"V","system":"Vega","magnitude":"13.8","observer":"P. O. Lindblad and P. Grosbol","source":"2"},
+			{"u_time":"MJD","time":"45665.17","band":"B","system":"Vega","magnitude":"14.7","observer":"P. O. Lindblad and P. Grosbol","description":"from the color B-V","source":"2"},
+			{"u_time":"MJD","time":"45665.8","band":"J","system":"Vega","magnitude":"14.22","observer":"P. Whitelock","source":"3"},
+			{"u_time":"MJD","time":"45665.8","band":"H","system":"Vega","magnitude":"14.39","observer":"P. Whitelock","source":"3"},
+			{"u_time":"MJD","time":"45665.8","band":"K","system":"Vega","magnitude":"14.3","observer":"P. Whitelock","source":"3"},
+			{"u_time":"MJD","time":"45665.9","band":"R","system":"Vega","magnitude":"14.10","observer":"P. Mack","description":"from the color V-R","source":"3"},
+			{"u_time":"MJD","time":"45665.9","band":"I","system":"Vega","magnitude":"13.97","observer":"P. Mack","description":"from the color V-I","source":"3"}
 		]
 	}
 }

@@ -1,0 +1,13 @@
+{
+	"SN1983R":{
+		"name":"SN1983R",
+		"sources":[
+			{"bibcode":"1983IAUC.3875....2W","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03875.html","alias":"1"},
+			{"bibcode":"1983IAUC.3884....3A","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03884.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45594.99","band":"pg","magnitude":"14.0","observer":"N. Metlova","source":"2"},
+			{"u_time":"MJD","time":"45608.5","e_time":"0.5","band":"pg","magnitude":"14","observer":"P. Wild","source":"1"}
+		]
+	}
+}

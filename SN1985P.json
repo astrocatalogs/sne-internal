@@ -1,0 +1,15 @@
+{
+	"SN1985P":{
+		"name":"SN1985P",
+		"sources":[
+			{"bibcode":"1985IAUC.4119....2E","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04119.html","alias":"1"},
+			{"bibcode":"1985IAUC.4124....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04124.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46348.67","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"46352.54","band":"visual","magnitude":"13.7","observer":"R. H. McNaught","source":"2"},
+			{"u_time":"MJD","time":"46354.78","band":"visual","magnitude":"13.4","observer":"R. H. McNaught","source":"2"},
+			{"u_time":"MJD","time":"46358.76","band":"visual","magnitude":"13.5","observer":"R. H. McNaught","source":"2"}
+		]
+	}
+}

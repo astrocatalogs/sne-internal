@@ -2,15 +2,10 @@
 	"SN1983U":{
 		"name":"SN1983U",
 		"sources":[
-		  {"bibcode":"1993IAUC.5829....1F"}
+		  {"bibcode":"1984IAUC.3915....3V","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03915.html","alias":"1"}
 		],
-		"alias":[
-			{
-				"value":"SN1983U"
-			}
-		],
-		"claimedtype":[
-		  {"value":"QSO"}
+		"photometry":[
+			{"u_time":"MJD","time":"45671.2","band":"visual","magnitude":"13.8","observer":"M. Verdenet","source":"1"}
 		]
 	}
 }

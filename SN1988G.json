@@ -1,0 +1,14 @@
+{
+	"SN1988G":{
+		"name":"SN1988G",
+		"sources":[
+			{"bibcode":"1988IAUC.4559....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04559.html","alias":"1"},
+			{"bibcode":"1988IAUC.4566....2C","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04566.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47225.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"15.8","observer":"J. R. Mould","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"47225.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"15.8","observer":"J. R. Mould","description":"approximate; from the color B-V","source":"1"},
+			{"u_time":"MJD","time":"47236.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.0","observer":"E. Cappellaro and M. Turatto","source":"2"}
+		]
+	}
+}

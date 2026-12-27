@@ -1,0 +1,25 @@
+{
+	"SN1982R":{
+		"name":"SN1982R",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1982IAUC.3739....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03739.html","alias":"1"},
+			{"bibcode":"1982IAUC.3740....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03740.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45266.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"14.4","observer":"B. Westerlund","source":"1"},
+			{"u_time":"MJD","time":"45266.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"14.8","observer":"B. Westerlund","description":"approximate; from the color B-V","source":"1"},
+			{"u_time":"MJD","time":"45266.5","e_time":"0.5","band":"U","system":"Vega","magnitude":"15.05","observer":"B. Westerlund","description":"approximate; from the color U-B","source":"1"},
+			{"u_time":"MJD","time":"45267.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"14.37","observer":"B. Westerlund","description":"measured against the sky close to the supernova","source":"2"},
+			{"u_time":"MJD","time":"45267.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"14.95","observer":"B. Westerlund","description":"from the color B-V; measured against the sky close to the supernova","source":"2"},
+			{"u_time":"MJD","time":"45267.5","e_time":"0.5","band":"U","system":"Vega","magnitude":"14.52","observer":"B. Westerlund","description":"from the color U-B; measured against the sky close to the supernova","source":"2"},
+			{"u_time":"MJD","time":"45267.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"14.21","observer":"B. Westerlund","description":"from the color V-R; measured against the sky close to the supernova","source":"2"},
+			{"u_time":"MJD","time":"45267.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"14.16","observer":"B. Westerlund","description":"from the color V-I; measured against the sky close to the supernova","source":"2"},
+			{"u_time":"MJD","time":"45269.12","band":"J","system":"Vega","magnitude":"14.0","observer":"J. Koornneef","source":"2"},
+			{"u_time":"MJD","time":"45269.12","band":"H","system":"Vega","magnitude":"14.2","observer":"J. Koornneef","source":"2"},
+			{"u_time":"MJD","time":"45269.12","band":"K","system":"Vega","magnitude":"13.9","observer":"J. Koornneef","source":"2"}
+		]
+	}
+}

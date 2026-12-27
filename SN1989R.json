@@ -1,0 +1,23 @@
+{
+	"SN1989R":{
+		"name":"SN1989R",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4871....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04871.html","alias":"1"},
+			{"bibcode":"1989IAUC.4873....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04873.html","alias":"2"},
+			{"bibcode":"1989IAUC.4888....2T","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04888.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47803.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"15","observer":"J. Mueller and C. Brewer","description":"estimated red magnitude; IAUC 4873 gives g = 17.8 on Oct. 5","source":"1"},
+			{"u_time":"MJD","time":"47804.5","e_time":"0.5","band":"g","magnitude":"17.8","observer":"J. Mould and J. Nemec","source":"2"},
+			{"u_time":"MJD","time":"47826.10","band":"B","system":"Vega","magnitude":"18.96","observer":"M. Turatto et al.","source":"3"},
+			{"u_time":"MJD","time":"47826.11","band":"V","system":"Vega","magnitude":"17.86","observer":"M. Turatto et al.","source":"3"},
+			{"u_time":"MJD","time":"47826.12","band":"R","system":"Vega","magnitude":"17.33","observer":"M. Turatto et al.","source":"3"},
+			{"u_time":"MJD","time":"47827.08","band":"B","system":"Vega","magnitude":"18.97","observer":"M. Turatto et al.","source":"3"},
+			{"u_time":"MJD","time":"47827.10","band":"V","system":"Vega","magnitude":"17.92","observer":"M. Turatto et al.","source":"3"},
+			{"u_time":"MJD","time":"47827.12","band":"R","system":"Vega","magnitude":"17.37","observer":"M. Turatto et al.","source":"3"}
+		]
+	}
+}

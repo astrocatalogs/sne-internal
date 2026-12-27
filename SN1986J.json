@@ -4,7 +4,16 @@
 		"sources":[
 			{
 				"bibcode":"2008ApJ...684.1170M"
-			}
+			},
+			{"bibcode":"1986IAUC.4258....1G","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04258.html","alias":"2"},
+			{"bibcode":"1986IAUC.4262....3C","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04262.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45703.5","e_time":"0.5","band":"r","magnitude":"18.3","observer":"J. Gunn","source":"2"},
+			{"u_time":"MJD","time":"46443.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18.0","upperlimit":true,"observer":"E. Cappellaro and M. Turatto","description":"last of 34 plates since 1977 Jan. 13","source":"3"},
+			{"u_time":"MJD","time":"46679.5","e_time":"0.5","band":"r","magnitude":"19.4","observer":"J. Gunn","source":"2"},
+			{"u_time":"MJD","time":"46679.5","e_time":"0.5","band":"i","magnitude":"20.6","observer":"J. Gunn","source":"2"},
+			{"u_time":"MJD","time":"46679.5","e_time":"0.5","band":"g","magnitude":"20.5","upperlimit":true,"observer":"J. Gunn","source":"2"}
 		],
 		"claimedtype":[
 			{

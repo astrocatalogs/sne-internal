@@ -1,0 +1,14 @@
+{
+	"SN1979E":{
+		"name":"SN1979E",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1979IAUC.3395....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03300/03395.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44104.020","band":"pg","magnitude":"16","source":"1"}
+		]
+	}
+}

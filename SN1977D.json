@@ -1,0 +1,17 @@
+{
+	"SN1977D":{
+		"name":"SN1977D",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1977IAUC.3140....2B","url":"http://www.cbat.eps.harvard.edu/iauc/03100/03140.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43427.5","e_time":"0.5","band":"visual","magnitude":"16.5","description":"approximate; about 16.5 or slightly brighter","source":"1"},
+			{"u_time":"MJD","time":"43434.5","e_time":"1","band":"visual","magnitude":"16.5","description":"approximate; Oct. 18-19; about 16.5 or slightly brighter","source":"1"},
+			{"u_time":"MJD","time":"43459.5","e_time":"0.5","band":"visual","magnitude":"17.8","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"43462.5","e_time":"0.5","band":"visual","magnitude":"18.1","description":"approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,32 @@
+{
+	"SN1980K":{
+		"name":"SN1980K",
+		"sources":[
+			{"bibcode":"1980IAUC.3532....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03532.html","alias":"1"},
+			{"bibcode":"1980IAUC.3534....2K","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03534.html","alias":"2"},
+			{"bibcode":"1980IAUC.3537....1P","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03537.html","alias":"3"},
+			{"bibcode":"1980IAUC.3548....5D","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03548.html","alias":"4"},
+			{"bibcode":"1981IAUC.3574....3T","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03574.html","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44540.5","e_time":"0.5","band":"pv","magnitude":"13","observer":"P. Wild","source":"1"},
+			{"u_time":"MJD","time":"44541.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"11.8","observer":"R. Barbon et al.","source":"3"},
+			{"u_time":"MJD","time":"44542.5","e_time":"0.5","band":"V","telescope":"IUE","instrument":"FES","magnitude":"11.56","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"44542.5","e_time":"0.5","band":"U","system":"Vega","magnitude":"11.1","observer":"R. Barbon et al.","source":"3"},
+			{"u_time":"MJD","time":"44543.5","e_time":"0.5","band":"V","telescope":"IUE","instrument":"FES","magnitude":"11.56","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"44544.01","band":"pg","magnitude":"11.4","observer":"S. P. Tokarz and C.-Y. Shao","description":"approximate","source":"5"},
+			{"u_time":"MJD","time":"44544.5","e_time":"0.5","band":"V","telescope":"IUE","instrument":"FES","magnitude":"11.59","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"44545.5","e_time":"0.5","band":"V","telescope":"IUE","instrument":"FES","magnitude":"11.57","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"44545.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"11.75","observer":"R. Barbon et al.","source":"3"},
+			{"u_time":"MJD","time":"44545.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"11.55","observer":"R. Barbon et al.","source":"3"},
+			{"u_time":"MJD","time":"44548.5","e_time":"0.5","band":"visual","magnitude":"11.0","observer":"J. Bryan","source":"2"},
+			{"u_time":"MJD","time":"44548.5","e_time":"0.5","band":"V","telescope":"IUE","instrument":"FES","magnitude":"11.62","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"44550.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"12.1","observer":"R. Barbon et al.","source":"3"},
+			{"u_time":"MJD","time":"44550.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"11.6","observer":"R. Barbon et al.","source":"3"},
+			{"u_time":"MJD","time":"44551.5","e_time":"0.5","band":"U","system":"Vega","magnitude":"11.45","observer":"R. Barbon et al.","source":"3"},
+			{"u_time":"MJD","time":"44551.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"12.0","observer":"R. Barbon et al.","source":"3"},
+			{"u_time":"MJD","time":"44561.987","band":"visual","magnitude":"11.9","observer":"J. DeYoung","source":"4"},
+			{"u_time":"MJD","time":"44577.75","band":"visual","magnitude":"12.6","observer":"S. Baroni and M. Cavagna","source":"4"}
+		]
+	}
+}

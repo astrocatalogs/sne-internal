@@ -1,0 +1,16 @@
+{
+	"SN1985I":{
+		"name":"SN1985I",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1985IAUC.4058....1L","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04058.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46174.2","magnitude":"20","upperlimit":true,"observer":"B. Leibundgut and T. Albert","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"46183.22","magnitude":"17.8","observer":"B. Leibundgut and T. Albert","description":"band not stated; approximate","source":"1"},
+			{"u_time":"MJD","time":"46184.22","magnitude":"17.5","observer":"B. Leibundgut and T. Albert","description":"band not stated; approximate","source":"1"}
+		]
+	}
+}

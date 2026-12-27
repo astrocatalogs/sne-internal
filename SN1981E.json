@@ -1,0 +1,16 @@
+{
+	"SN1981E":{
+		"name":"SN1981E",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1981IAUC.3609....1T","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03609.html","alias":"1"},
+			{"bibcode":"1981IAUC.3614....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03614.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44753.124","band":"pg","magnitude":"17","observer":"E. Gonzalez","source":"1"},
+			{"u_time":"MJD","time":"44759.163","band":"pg","magnitude":"17.3","observer":"L. E. Gonzalez","description":"approximate","source":"2"}
+		]
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"SN1984J":{
+		"name":"SN1984J",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1984IAUC.3963....1E","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03963.html","alias":"1"},
+			{"bibcode":"1984IAUC.3967....2B","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03967.html","alias":"2"},
+			{"bibcode":"1984IAUC.3989....2E","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03989.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45908.82","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"45909.8","band":"visual","magnitude":"13.0","observer":"G. Thompson","source":"1"},
+			{"u_time":"MJD","time":"45909.8","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"45910.8","band":"visual","magnitude":"13.25","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"45911.6","band":"visual","magnitude":"13.25","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"45912.8","band":"visual","magnitude":"13.2","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"45913.77","band":"V","system":"Vega","magnitude":"13.40","description":"approximately corrected for the light of the galaxy","source":"2"},
+			{"u_time":"MJD","time":"45913.77","band":"B","system":"Vega","magnitude":"13.88","description":"from the color B-V; approximately corrected for the light of the galaxy","source":"2"},
+			{"u_time":"MJD","time":"45913.77","band":"U","system":"Vega","magnitude":"13.39","description":"from the color U-B; approximately corrected for the light of the galaxy","source":"2"},
+			{"u_time":"MJD","time":"45913.8","band":"visual","magnitude":"13.3","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"45917.8","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"45931.8","band":"visual","magnitude":"13.7","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"45943.8","band":"visual","magnitude":"14.0","observer":"R. Evans","source":"3"}
+		]
+	}
+}

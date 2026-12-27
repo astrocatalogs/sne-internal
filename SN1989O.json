@@ -1,0 +1,14 @@
+{
+	"SN1989O":{
+		"name":"SN1989O",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4846....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04846.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47772.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18","observer":"J. Mueller and D. Mendenhall","description":"red plate","source":"1"}
+		]
+	}
+}

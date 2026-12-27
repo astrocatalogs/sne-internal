@@ -1,0 +1,14 @@
+{
+	"SN1985K":{
+		"name":"SN1985K",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1985IAUC.4062....1A","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04062.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46200.5","e_time":"0.5","band":"pv","magnitude":"17.7","observer":"D. V. Arganbright","source":"1"}
+		]
+	}
+}

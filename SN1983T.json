@@ -1,0 +1,14 @@
+{
+	"SN1983T":{
+		"name":"SN1983T",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3873....0T","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03873.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45587.76","band":"pg","magnitude":"16","observer":"N. Metlova","description":"approximate","source":"1"}
+		]
+	}
+}

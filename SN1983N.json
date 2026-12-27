@@ -52,6 +52,37 @@
 				"kind":"bibcode",
 				"extra":"dec"
 			}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3835....1T","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03835.html","alias":"1"},
+			{"bibcode":"1983IAUC.3841....1P","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03841.html","alias":"2"},
+			{"bibcode":"1983IAUC.3842....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03842.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45518.477","band":"visual","magnitude":"13.0","observer":"G. D. Thompson","source":"1"},
+			{"u_time":"MJD","time":"45519.5","e_time":"0.5","band":"visual","magnitude":"12.5","observer":"T. Cragg","source":"1"},
+			{"u_time":"MJD","time":"45519.86","band":"V","telescope":"IUE","instrument":"FES","magnitude":"13.00","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"45519.94","band":"V","telescope":"IUE","instrument":"FES","magnitude":"12.84","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"45520.86","band":"V","telescope":"IUE","instrument":"FES","magnitude":"12.52","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"45521.5","band":"visual","magnitude":"11.8","observer":"R. Evans","source":"2"},
+			{"u_time":"MJD","time":"45522.4","band":"visual","magnitude":"11.6","observer":"R. Evans","source":"2"},
+			{"u_time":"MJD","time":"45523.57","band":"visual","magnitude":"11.5","observer":"R. Evans","source":"2"},
+			{"u_time":"MJD","time":"45523.88","band":"V","telescope":"IUE","instrument":"FES","magnitude":"12.02","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"45525.2","band":"visual","magnitude":"11.2","observer":"T. Langhans","source":"2"},
+			{"u_time":"MJD","time":"45526.2","band":"visual","magnitude":"11.2","observer":"T. Langhans","source":"2"},
+			{"u_time":"MJD","time":"45526.5","e_time":"1","band":"K","system":"Vega","magnitude":"10.82","e_magnitude":"0.03","description":"July 11-12","source":"3"},
+			{"u_time":"MJD","time":"45526.5","e_time":"1","band":"J","system":"Vega","magnitude":"11.07","e_magnitude":"0.04","description":"from the color J-K; July 11-12","source":"3"},
+			{"u_time":"MJD","time":"45526.5","e_time":"1","band":"H","system":"Vega","magnitude":"11.15","e_magnitude":"0.04","description":"from the color H-K; July 11-12","source":"3"},
+			{"u_time":"MJD","time":"45526.5","e_time":"1","band":"L","system":"Vega","magnitude":"9.68","e_magnitude":"0.04","description":"from the color K-L; July 11-12","source":"3"},
+			{"u_time":"MJD","time":"45527.03","band":"V","telescope":"IUE","instrument":"FES","magnitude":"11.70","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"45527.06","band":"V","telescope":"IUE","instrument":"FES","magnitude":"11.70","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"45527.2","band":"visual","magnitude":"11.2","observer":"T. Langhans","source":"2"},
+			{"u_time":"MJD","time":"45529.97","band":"V","telescope":"IUE","instrument":"FES","magnitude":"11.53","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"},
+			{"u_time":"MJD","time":"45533.5","e_time":"1","band":"K","system":"Vega","magnitude":"10.30","e_magnitude":"0.03","description":"July 18-19","source":"3"},
+			{"u_time":"MJD","time":"45533.5","e_time":"1","band":"J","system":"Vega","magnitude":"10.48","e_magnitude":"0.04","description":"from the color J-K; July 18-19","source":"3"},
+			{"u_time":"MJD","time":"45533.5","e_time":"1","band":"H","system":"Vega","magnitude":"10.59","e_magnitude":"0.04","description":"from the color H-K; July 18-19","source":"3"},
+			{"u_time":"MJD","time":"45533.5","e_time":"1","band":"L","system":"Vega","magnitude":"9.25","e_magnitude":"0.04","description":"from the color K-L; July 18-19","source":"3"},
+			{"u_time":"MJD","time":"45534.86","band":"V","telescope":"IUE","instrument":"FES","magnitude":"11.50","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"3"}
 		]
 	}
 }

@@ -1,0 +1,11 @@
+{
+	"SN1975T":{
+		"name":"SN1975T",
+		"sources":[
+			{"bibcode":"1976IAUC.2895....1W","url":"http://www.cbat.eps.harvard.edu/iauc/02800/02895.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42774.5","e_time":"0.5","band":"pv","magnitude":"17.5","observer":"P. Wild","source":"1"}
+		]
+	}
+}

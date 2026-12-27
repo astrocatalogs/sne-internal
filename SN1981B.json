@@ -4,7 +4,12 @@
 		"sources":[
 			{
 				"bibcode":"1983ApJ...268..718E"
-			}
+			},
+			{"bibcode":"1981IAUC.3580....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03580.html","alias":"2"},
+			{"bibcode":"1981IAUC.3583....2V","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03583.html","alias":"3"},
+			{"bibcode":"1981IAUC.3584....1V","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03584.html","alias":"4"},
+			{"bibcode":"1981IAUC.3587....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03587.html","alias":"5"},
+			{"bibcode":"1981IAUC.3589....2B","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03589.html","alias":"6"}
 		],
 		"alias":[
 			{
@@ -83,7 +88,30 @@
 				"band":"H",
 				"telescope":"CTIO 4m",
 				"observatory":"Cerro Tololo"
-			}
+			},
+			{"u_time":"MJD","time":"44663.249","band":"pg","magnitude":"13.4","observer":"S. P. Tokarz and C.-Y. Shao","description":"approximate","source":"4"},
+			{"u_time":"MJD","time":"44665.5","e_time":"0.5","band":"pg","magnitude":"12.3","observer":"D. Yu. Tsvetkov","source":"2"},
+			{"u_time":"MJD","time":"44670.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"12","observer":"G. Vettolani","description":"approximate","source":"3"},
+			{"u_time":"MJD","time":"44672.2","band":"V","telescope":"IUE","instrument":"FES","magnitude":"12.01","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"4"},
+			{"u_time":"MJD","time":"44673.4","band":"V","telescope":"IUE","instrument":"FES","magnitude":"12.04","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"4"},
+			{"u_time":"MJD","time":"44674.167","band":"J","system":"Vega","magnitude":"12.7","observer":"P. Rafanelli et al.","source":"4"},
+			{"u_time":"MJD","time":"44674.167","band":"H","system":"Vega","magnitude":"13.0","observer":"P. Rafanelli et al.","source":"4"},
+			{"u_time":"MJD","time":"44674.167","band":"K","system":"Vega","magnitude":"12.6","observer":"P. Rafanelli et al.","source":"4"},
+			{"u_time":"MJD","time":"44674.271","band":"pg","magnitude":"12.2","observer":"S. P. Tokarz and C.-Y. Shao","description":"approximate","source":"4"},
+			{"u_time":"MJD","time":"44674.5","band":"V","telescope":"IUE","instrument":"FES","magnitude":"12.14","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"4"},
+			{"u_time":"MJD","time":"44676.5","e_time":"1","band":"J","system":"Vega","magnitude":"12.97","observer":"P. M. Williams and W. J. Zealey","description":"Mar. 12 and 14","source":"5"},
+			{"u_time":"MJD","time":"44676.5","e_time":"1","band":"H","system":"Vega","magnitude":"12.90","observer":"P. M. Williams and W. J. Zealey","description":"Mar. 12 and 14","source":"5"},
+			{"u_time":"MJD","time":"44676.5","e_time":"1","band":"K","system":"Vega","magnitude":"12.81","observer":"P. M. Williams and W. J. Zealey","description":"Mar. 12 and 14","source":"5"},
+			{"u_time":"MJD","time":"44678.281","band":"visual","magnitude":"12.0","observer":"P. Collins","source":"5"},
+			{"u_time":"MJD","time":"44680.229","band":"J","system":"Vega","magnitude":"13.75","e_magnitude":"0.05","observer":"P. Salinari and A. F. M. Moorwood","source":"5"},
+			{"u_time":"MJD","time":"44680.229","band":"H","system":"Vega","magnitude":"13.27","e_magnitude":"0.05","observer":"P. Salinari and A. F. M. Moorwood","source":"5"},
+			{"u_time":"MJD","time":"44680.229","band":"K","system":"Vega","magnitude":"12.99","e_magnitude":"0.05","observer":"P. Salinari and A. F. M. Moorwood","source":"5"},
+			{"u_time":"MJD","time":"44685.146","band":"J","system":"Vega","magnitude":"14.57","e_magnitude":"0.05","observer":"P. Salinari and A. F. M. Moorwood","source":"5"},
+			{"u_time":"MJD","time":"44685.146","band":"H","system":"Vega","magnitude":"13.44","e_magnitude":"0.1","observer":"P. Salinari and A. F. M. Moorwood","source":"5"},
+			{"u_time":"MJD","time":"44685.146","band":"K","system":"Vega","magnitude":"13.34","e_magnitude":"0.06","observer":"P. Salinari and A. F. M. Moorwood","source":"5"},
+			{"u_time":"MJD","time":"44686.75","e_time":"0.56","band":"J","system":"Vega","magnitude":"14.2","e_magnitude":"0.1","observer":"E. G. Tanzi and M. Tarenghi","description":"mean of Mar. 23.19 and 24.30","source":"6"},
+			{"u_time":"MJD","time":"44686.75","e_time":"0.56","band":"H","system":"Vega","magnitude":"13.1","e_magnitude":"0.1","observer":"E. G. Tanzi and M. Tarenghi","description":"mean of Mar. 23.19 and 24.30","source":"6"},
+			{"u_time":"MJD","time":"44686.75","e_time":"0.56","band":"K","system":"Vega","magnitude":"12.9","e_magnitude":"0.1","observer":"E. G. Tanzi and M. Tarenghi","description":"mean of Mar. 23.19 and 24.30","source":"6"}
 		]
 	}
 }

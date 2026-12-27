@@ -1,0 +1,20 @@
+{
+	"SN1989E":{
+		"name":"SN1989E",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4736....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04736.html","alias":"1"},
+			{"bibcode":"1989IAUC.4759....2G","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04759.html","alias":"2"},
+			{"bibcode":"1989IAUC.4761....2G","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04761.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47564.17","band":"B","system":"Vega","magnitude":"18.6","observer":"C. Pollas","source":"1"},
+			{"u_time":"MJD","time":"47565.21","band":"R","system":"Vega","magnitude":"19","observer":"C. Pollas","source":"1"},
+			{"u_time":"MJD","time":"47566.16","band":"R","system":"Vega","magnitude":"19","observer":"C. Pollas","source":"1"},
+			{"u_time":"MJD","time":"47590.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"19.3","e_magnitude":"0.15","description":"from spectra","source":"2"},
+			{"u_time":"MJD","time":"47596.11","band":"B","system":"Vega","magnitude":"19.4","observer":"A. Maury and C. Pollas","source":"3"}
+		]
+	}
+}

@@ -1,0 +1,38 @@
+{
+	"SN1984A":{
+		"name":"SN1984A",
+		"sources":[
+			{"bibcode":"1984IAUC.3907....2A","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03907.html","alias":"1"},
+			{"bibcode":"1984IAUC.3910....1R","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03910.html","alias":"2"},
+			{"bibcode":"1984IAUC.3918....2M","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03918.html","alias":"3"},
+			{"bibcode":"1984IAUC.3924....3M","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03924.html","alias":"4"},
+			{"bibcode":"1984IAUC.3936....3V","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03936.html","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45703.096","band":"pv","magnitude":"16","observer":"G. N. Kimeridze","source":"1"},
+			{"u_time":"MJD","time":"45709.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"12.8","description":"Asiago Schmidt plates","source":"2"},
+			{"u_time":"MJD","time":"45709.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"13.1","description":"from the color B-V; Asiago Schmidt plates","source":"2"},
+			{"u_time":"MJD","time":"45735.90","band":"visual","magnitude":"13.4","observer":"M. Verdenet","source":"5"},
+			{"u_time":"MJD","time":"45740.17","band":"visual","magnitude":"13.2","observer":"M. Verdenet","source":"5"},
+			{"u_time":"MJD","time":"45740.3","band":"J","system":"Vega","magnitude":"13.92","e_magnitude":"0.05","source":"3"},
+			{"u_time":"MJD","time":"45740.3","band":"H","system":"Vega","magnitude":"12.89","e_magnitude":"0.02","source":"3"},
+			{"u_time":"MJD","time":"45740.3","band":"K","system":"Vega","magnitude":"12.80","e_magnitude":"0.02","source":"3"},
+			{"u_time":"MJD","time":"45741.3","band":"J","system":"Vega","magnitude":"13.89","e_magnitude":"0.03","source":"3"},
+			{"u_time":"MJD","time":"45741.3","band":"H","system":"Vega","magnitude":"12.98","e_magnitude":"0.02","source":"3"},
+			{"u_time":"MJD","time":"45741.3","band":"K","system":"Vega","magnitude":"13.09","e_magnitude":"0.04","source":"3"},
+			{"u_time":"MJD","time":"45743.20","band":"visual","magnitude":"13.6","observer":"M. Verdenet","source":"5"},
+			{"u_time":"MJD","time":"45743.4","band":"J","system":"Vega","magnitude":"13.77","e_magnitude":"0.06","source":"3"},
+			{"u_time":"MJD","time":"45743.4","band":"H","system":"Vega","magnitude":"12.83","e_magnitude":"0.04","source":"3"},
+			{"u_time":"MJD","time":"45743.4","band":"K","system":"Vega","magnitude":"12.92","e_magnitude":"0.04","source":"3"},
+			{"u_time":"MJD","time":"45745.20","band":"visual","magnitude":"13.7","observer":"M. Verdenet","source":"5"},
+			{"u_time":"MJD","time":"45753.9","band":"visual","magnitude":"15.0","observer":"M. Verdenet","description":"uncertain","source":"5"},
+			{"u_time":"MJD","time":"45759.6","band":"J","system":"Vega","magnitude":"14.55","e_magnitude":"0.03","observer":"W. P. S. Meikle and D. M. Walther","source":"4"},
+			{"u_time":"MJD","time":"45759.6","band":"H","system":"Vega","magnitude":"13.91","e_magnitude":"0.04","observer":"W. P. S. Meikle and D. M. Walther","source":"4"},
+			{"u_time":"MJD","time":"45759.6","band":"K","system":"Vega","magnitude":"14.03","e_magnitude":"0.04","observer":"W. P. S. Meikle and D. M. Walther","source":"4"},
+			{"u_time":"MJD","time":"45763.9","band":"visual","magnitude":"15.3","observer":"M. Verdenet","description":"uncertain","source":"5"},
+			{"u_time":"MJD","time":"45764.9","band":"visual","magnitude":"15.3","observer":"M. Verdenet","description":"uncertain","source":"5"},
+			{"u_time":"MJD","time":"45766.9","band":"visual","magnitude":"15.2","observer":"M. Verdenet","description":"uncertain","source":"5"},
+			{"u_time":"MJD","time":"45784.9","band":"visual","magnitude":"16.2","observer":"M. Verdenet","source":"5"}
+		]
+	}
+}

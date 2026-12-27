@@ -1,0 +1,14 @@
+{
+	"SN1976E":{
+		"name":"SN1976E",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1976IAUC.2991....1D","url":"http://www.cbat.eps.harvard.edu/iauc/02900/02991.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43049.2","band":"visual","magnitude":"16.5","observer":"J. R. Dunlap","source":"1"}
+		]
+	}
+}

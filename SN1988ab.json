@@ -1,0 +1,16 @@
+{
+	"SN1988ab":{
+		"name":"SN1988ab",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4836....3R","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04836.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47499.2","band":"R","system":"Vega","magnitude":"15.6","e_magnitude":"0.2","observer":"M. Richmond","source":"1"},
+			{"u_time":"MJD","time":"47529.2","magnitude":"17.9","e_magnitude":"0.2","observer":"M. Richmond","description":"band not stated; unfiltered","source":"1"},
+			{"u_time":"MJD","time":"47749.5","band":"R","system":"Vega","magnitude":"19.1","upperlimit":true,"observer":"M. Richmond","source":"1"}
+		]
+	}
+}

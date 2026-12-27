@@ -1,8 +1,8 @@
 {
 	"SN1953H":{
 		"name":"SN1953H",
-		"aliases":[
-			"SN1953H"
+		"alias":[
+			{"value":"SN1953H"}
 		],
 		"sources":[
 			{

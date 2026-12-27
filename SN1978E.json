@@ -1,0 +1,13 @@
+{
+	"SN1978E":{
+		"name":"SN1978E",
+		"sources":[
+			{"bibcode":"1978IAUC.3297....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03200/03297.html","alias":"1"},
+			{"bibcode":"1978IAUC.3302....3W","url":"http://www.cbat.eps.harvard.edu/iauc/03300/03302.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43808.5","e_time":"0.5","band":"pv","magnitude":"15.8","observer":"P. Wild","source":"1"},
+			{"u_time":"MJD","time":"43815.2","band":"visual","magnitude":"15.2","e_magnitude":"0.1","observer":"R. Buta and M. McCall","source":"2"}
+		]
+	}
+}

@@ -6,7 +6,28 @@
 				"value":"2012A&A...538A.120L",
 				"kind":"bibcode",
 				"extra":"dec"
-			}
+			},
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1984IAUC.3979....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03979.html","alias":"1"},
+			{"bibcode":"1984IAUC.3985....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03985.html","alias":"2"},
+			{"bibcode":"1984IAUC.3989....2E","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03989.html","alias":"3"},
+			{"bibcode":"1984IAUC.4001....3M","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04001.html","alias":"4"},
+			{"bibcode":"1984IAUC.4003....2G","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04003.html","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45909.8","band":"visual","magnitude":"15.0","upperlimit":true,"observer":"R. Evans","description":"not detected under excellent conditions","source":"3"},
+			{"u_time":"MJD","time":"45940.8","band":"visual","magnitude":"14.0","observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"45941.8","band":"visual","magnitude":"13.8","observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"45946.67","band":"visual","magnitude":"14.1","observer":"R. H. McNaught","source":"4"},
+			{"u_time":"MJD","time":"45948.12","band":"pg","magnitude":"14.0","observer":"R. W. Argyle","source":"2"},
+			{"u_time":"MJD","time":"45949.80","band":"visual","magnitude":"14.4","observer":"R. H. McNaught","source":"4"},
+			{"u_time":"MJD","time":"45965.69","band":"visual","magnitude":"15.0","observer":"R. H. McNaught","source":"4"},
+			{"u_time":"MJD","time":"45988.5","band":"J","system":"Vega","magnitude":"13.70","observer":"T. Geballe et al.","source":"5"},
+			{"u_time":"MJD","time":"45988.5","band":"H","system":"Vega","magnitude":"13.46","observer":"T. Geballe et al.","source":"5"},
+			{"u_time":"MJD","time":"45988.5","band":"K","system":"Vega","magnitude":"13.45","observer":"T. Geballe et al.","source":"5"},
+			{"u_time":"MJD","time":"45988.55","band":"visual","magnitude":"15.8","observer":"R. H. McNaught","source":"4"}
 		]
 	}
 }

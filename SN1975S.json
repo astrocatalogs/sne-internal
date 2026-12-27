@@ -1,0 +1,14 @@
+{
+	"SN1975S":{
+		"name":"SN1975S",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1975IAUC.2893....1D","url":"http://www.cbat.eps.harvard.edu/iauc/02800/02893.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42776.1597","band":"pv","magnitude":"14.6","observer":"J. and Y. Dunlap","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1983P":{
+		"name":"SN1983P",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3841....1P","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03841.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45526.5","e_time":"0.5","band":"visual","magnitude":"13","observer":"M. Nunes et al.","description":"approximate","source":"1"}
+		]
+	}
+}

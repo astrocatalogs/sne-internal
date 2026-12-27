@@ -1,0 +1,17 @@
+{
+	"SN1987M":{
+		"name":"SN1987M",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1987IAUC.4451....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04451.html","alias":"1"},
+			{"bibcode":"1987IAUC.4470....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04470.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47059.90","band":"pg","magnitude":"15.0","observer":"M. Lovas","source":"1"},
+			{"u_time":"MJD","time":"47071.5","band":"r","magnitude":"15.2","observer":"S. Djorgovski and A. C. Porter","source":"2"},
+			{"u_time":"MJD","time":"47071.5","band":"g","magnitude":"15.6","observer":"S. Djorgovski and A. C. Porter","description":"from the color g-r","source":"2"}
+		]
+	}
+}

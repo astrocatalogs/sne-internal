@@ -1,0 +1,16 @@
+{
+	"SN1978A":{
+		"name":"SN1978A",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1978IAUC.3221....2G","url":"http://www.cbat.eps.harvard.edu/iauc/03200/03221.html","alias":"1"},
+			{"bibcode":"1978IAUC.3224....3Z","url":"http://www.cbat.eps.harvard.edu/iauc/03200/03224.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43636.5","e_time":"1","magnitude":"17","observer":"G. Gilmore","description":"band not stated; approximate; May 8 and 9","source":"1"},
+			{"u_time":"MJD","time":"43653.5","e_time":"0.5","band":"pg","magnitude":"20.0","observer":"W. Zealey and S. B. Tritton","source":"2"}
+		]
+	}
+}

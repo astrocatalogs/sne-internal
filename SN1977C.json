@@ -1,0 +1,14 @@
+{
+	"SN1977C":{
+		"name":"SN1977C",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1977IAUC.3122....3K","url":"http://www.cbat.eps.harvard.edu/iauc/03100/03122.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43431.50","band":"pg","magnitude":"16","observer":"P. J. Young and D. Ritchie","source":"1"}
+		]
+	}
+}

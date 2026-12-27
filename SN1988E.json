@@ -1,0 +1,16 @@
+{
+	"SN1988E":{
+		"name":"SN1988E",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4543....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04543.html","alias":"1"},
+			{"bibcode":"1988IAUC.4546....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04546.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47180.844","band":"pg","magnitude":"17","observer":"M. Hamabe and T. Nakamura","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"47202.188","band":"V","system":"Vega","magnitude":"18.5","observer":"P. Murdin","source":"2"}
+		]
+	}
+}

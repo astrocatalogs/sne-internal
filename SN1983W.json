@@ -1,0 +1,15 @@
+{
+	"SN1983W":{
+		"name":"SN1983W",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3900....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03900.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45674.5","e_time":"0.5","band":"pv","magnitude":"16.5","observer":"T. Schildknecht","source":"1"},
+			{"u_time":"MJD","time":"45680.5","e_time":"0.5","band":"pv","magnitude":"15.2","observer":"T. Schildknecht","source":"1"}
+		]
+	}
+}

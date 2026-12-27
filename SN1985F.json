@@ -1,0 +1,11 @@
+{
+	"SN1985F":{
+		"name":"SN1985F",
+		"sources":[
+			{"name":"IAU Circular No. 4042","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04042.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46124.52","magnitude":"16","observer":"A. V. Filippenko and W. L. W. Sargent","description":"band not stated; approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1985R":{
+		"name":"SN1985R",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1985IAUC.4141....2K","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04141.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46385.4","band":"V","system":"Vega","magnitude":"17.4","observer":"I. R. G. Wilson","description":"approximate","source":"1"}
+		]
+	}
+}

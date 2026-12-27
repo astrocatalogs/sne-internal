@@ -1,0 +1,41 @@
+{
+	"SN1987N":{
+		"name":"SN1987N",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1987IAUC.4511....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04511.html","alias":"1"},
+			{"bibcode":"1987IAUC.4514....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04514.html","alias":"2"},
+			{"bibcode":"1987IAUC.4516....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04516.html","alias":"3"},
+			{"bibcode":"1988IAUC.4525....1B","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04525.html","alias":"4"},
+			{"bibcode":"1988IAUC.4543....4L","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04543.html","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47143.45","band":"visual","magnitude":"13.8","observer":"R. Evans and T. Cragg","source":"1"},
+			{"u_time":"MJD","time":"47143.50","band":"visual","magnitude":"14.0","observer":"R. H. McNaught","source":"1"},
+			{"u_time":"MJD","time":"47144.04","band":"V","system":"Vega","magnitude":"13.9","source":"2"},
+			{"u_time":"MJD","time":"47145.04","band":"V","system":"Vega","magnitude":"13.7","source":"2"},
+			{"u_time":"MJD","time":"47147.5","e_time":"1.5","band":"J","system":"Vega","magnitude":"13.2","observer":"J. Cepa et al.","description":"observed between Dec. 17 and 19","source":"3"},
+			{"u_time":"MJD","time":"47147.5","e_time":"1.5","band":"H","system":"Vega","magnitude":"12.1","observer":"J. Cepa et al.","description":"observed between Dec. 17 and 19","source":"3"},
+			{"u_time":"MJD","time":"47147.5","e_time":"1.5","band":"K","system":"Vega","magnitude":"11.9","observer":"J. Cepa et al.","description":"observed between Dec. 17 and 19","source":"3"},
+			{"u_time":"MJD","time":"47147.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"12.8","observer":"P. Charles et al.","description":"preliminary","source":"3"},
+			{"u_time":"MJD","time":"47147.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"13.4","observer":"P. Charles et al.","description":"from the color B-V; preliminary","source":"3"},
+			{"u_time":"MJD","time":"47147.5","e_time":"0.5","band":"U","system":"Vega","magnitude":"13.2","observer":"P. Charles et al.","description":"from the color U-B; preliminary","source":"3"},
+			{"u_time":"MJD","time":"47147.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"12.5","observer":"P. Charles et al.","description":"from the color V-R; preliminary","source":"3"},
+			{"u_time":"MJD","time":"47149.04","band":"V","system":"Vega","magnitude":"13.4","source":"3"},
+			{"u_time":"MJD","time":"47149.05","band":"visual","magnitude":"13.4","observer":"J. Bryan","source":"4"},
+			{"u_time":"MJD","time":"47150.02","band":"visual","magnitude":"14.1","observer":"S. H. Lucas","source":"4"},
+			{"u_time":"MJD","time":"47150.4","band":"visual","magnitude":"14.0","observer":"R. H. McNaught","description":"uncertain","source":"4"},
+			{"u_time":"MJD","time":"47151.5","e_time":"1","band":"V","system":"Vega","magnitude":"13.4","observer":"S. Kirhakos","description":"approximate; about Dec. 21-22","source":"3"},
+			{"u_time":"MJD","time":"47151.5","e_time":"1","band":"B","system":"Vega","magnitude":"13.5","observer":"S. Kirhakos","description":"approximate; from the color B-V; about Dec. 21-22","source":"3"},
+			{"u_time":"MJD","time":"47153.49","band":"visual","magnitude":"13.8","observer":"R. H. McNaught","source":"4"},
+			{"u_time":"MJD","time":"47154.47","band":"visual","magnitude":"13.8","observer":"R. H. McNaught","source":"4"},
+			{"u_time":"MJD","time":"47154.5","band":"visual","magnitude":"13.8","observer":"T. Cragg","source":"4"},
+			{"u_time":"MJD","time":"47166.4","band":"visual","magnitude":"14.1","observer":"T. Cragg","source":"5"},
+			{"u_time":"MJD","time":"47167.75","band":"visual","magnitude":"13.7","observer":"M. Verdenet","source":"5"},
+			{"u_time":"MJD","time":"47170.4","band":"visual","magnitude":"14.5","observer":"T. Cragg","source":"5"},
+			{"u_time":"MJD","time":"47173.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"14.8","observer":"S. H. Lucas","description":"blue-sensitive film","source":"5"}
+		]
+	}
+}

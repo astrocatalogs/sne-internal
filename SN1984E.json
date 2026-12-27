@@ -1,0 +1,17 @@
+{
+	"SN1984E":{
+		"name":"SN1984E",
+		"sources":[
+			{"bibcode":"1984IAUC.3931....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03931.html","alias":"1"},
+			{"bibcode":"1984IAUC.3936....2K","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03936.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45785.59","band":"visual","magnitude":"15.0","observer":"K. Okazaki","description":"hour of the discovery film from IAUC 3936","source":"1"},
+			{"u_time":"MJD","time":"45785.82","band":"pg","magnitude":"14.5","observer":"N. Metlova","source":"1"},
+			{"u_time":"MJD","time":"45788.5","band":"visual","magnitude":"15.0","observer":"T. Cragg","description":"confirmation of the discovery of Mar. 29.5","source":"1"},
+			{"u_time":"MJD","time":"45789.12","band":"visual","magnitude":"15.2","observer":"J. Bryan","source":"2"},
+			{"u_time":"MJD","time":"45792.12","band":"visual","magnitude":"14.5","observer":"C. Scovil","source":"2"},
+			{"u_time":"MJD","time":"45793.90","band":"pg","magnitude":"14.0","observer":"R. W. Argyle","source":"2"}
+		]
+	}
+}

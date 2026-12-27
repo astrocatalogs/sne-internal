@@ -1,8 +1,8 @@
 {
 	"SN1986P":{
 		"name":"SN1986P",
-		"aliases":[
-			"SN1986P"
+		"alias":[
+			{"value":"SN1986P"}
 		],
 		"sources":[
 			{

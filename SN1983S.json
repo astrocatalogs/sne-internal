@@ -1,0 +1,14 @@
+{
+	"SN1983S":{
+		"name":"SN1983S",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3877....2E","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03877.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45613.6","band":"visual","magnitude":"14.5","observer":"R. Evans","source":"1"}
+		]
+	}
+}

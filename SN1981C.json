@@ -1,0 +1,14 @@
+{
+	"SN1981C":{
+		"name":"SN1981C",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1981IAUC.3581....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03581.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44665.5","e_time":"0.5","band":"pg","magnitude":"14.5","observer":"J. Maza","source":"1"}
+		]
+	}
+}

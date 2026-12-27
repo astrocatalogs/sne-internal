@@ -1,0 +1,13 @@
+{
+	"SN1988U":{
+		"name":"SN1988U",
+		"sources":[
+			{"bibcode":"1988IAUC.4641....1H","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04641.html","alias":"1"},
+			{"bibcode":"1988IAUC.4656....1H","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04656.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47382.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"22.29","e_magnitude":"0.10","observer":"L. Hansen et al.","source":"1"},
+			{"u_time":"MJD","time":"47410.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"24.0","upperlimit":true,"observer":"L. Hansen et al.","source":"2"}
+		]
+	}
+}

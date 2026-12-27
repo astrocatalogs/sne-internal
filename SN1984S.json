@@ -1,0 +1,14 @@
+{
+	"SN1984S":{
+		"name":"SN1984S",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1984IAUC.4024....1W","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04024.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46054.5","e_time":"0.5","band":"visual","magnitude":"15.0","observer":"L. E. Gonzalez","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1976K":{
+		"name":"SN1976K",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1977IAUC.3029....1K","url":"http://www.cbat.eps.harvard.edu/iauc/03000/03029.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43133.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"17","observer":"B. F. Jones","source":"1"}
+		]
+	}
+}

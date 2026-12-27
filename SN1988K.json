@@ -1,0 +1,14 @@
+{
+	"SN1988K":{
+		"name":"SN1988K",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4580....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04580.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47263.29","magnitude":"18","observer":"J. Mueller and A. Maury","description":"band not stated; IIIa-J plate","source":"1"}
+		]
+	}
+}

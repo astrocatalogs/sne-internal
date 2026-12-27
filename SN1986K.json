@@ -1,0 +1,14 @@
+{
+	"SN1986K":{
+		"name":"SN1986K",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1986IAUC.4250....1W","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04250.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46674.05","magnitude":"16.5","observer":"T. Schildknecht","description":"band not stated","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1982D":{
+		"name":"SN1982D",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1982IAUC.3681....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03681.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45051.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"18.0","e_magnitude":"0.5","observer":"H. C. Arp and J. W. Sulentic","source":"1"}
+		]
+	}
+}

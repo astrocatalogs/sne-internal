@@ -1,0 +1,14 @@
+{
+	"SN1976F":{
+		"name":"SN1976F",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1976IAUC.2993....1A","url":"http://www.cbat.eps.harvard.edu/iauc/02900/02993.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43045.95","band":"pg","magnitude":"16.5","observer":"N. E. Kurochkin","source":"1"}
+		]
+	}
+}

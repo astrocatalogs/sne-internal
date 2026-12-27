@@ -1,0 +1,13 @@
+{
+	"SN1985G":{
+		"name":"SN1985G",
+		"sources":[
+			{"bibcode":"1985IAUC.4049....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04049.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46118.666","magnitude":"17","upperlimit":true,"description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"46145.631","band":"visual","magnitude":"14.5","source":"1"},
+			{"u_time":"MJD","time":"46148.59","band":"visual","magnitude":"15.0","description":"approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"SN1984P":{
+		"name":"SN1984P",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1984IAUC.4011....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04011.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45969.14","band":"B","system":"Vega","magnitude":"18","observer":"C. Pollas","source":"1"},
+			{"u_time":"MJD","time":"46003.03","band":"V","system":"Vega","magnitude":"17","observer":"C. Pollas","description":"approximate","source":"1"}
+		]
+	}
+}

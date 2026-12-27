@@ -1,0 +1,14 @@
+{
+	"SN1986C":{
+		"name":"SN1986C",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1986IAUC.4191....3L","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04191.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46494.2","band":"B","system":"Vega","magnitude":"18","observer":"B. Leibundgut and B. Binggeli","description":"approximate","source":"1"}
+		]
+	}
+}

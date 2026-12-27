@@ -1,0 +1,12 @@
+{
+	"SN1982M":{
+		"name":"SN1982M",
+		"sources":[
+			{"bibcode":"1982IAUC.3722....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03722.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45171.5","e_time":"0.5","band":"pg","magnitude":"19.8","observer":"L. E. Gonzalez","source":"1"},
+			{"u_time":"MJD","time":"45198.5","e_time":"0.5","band":"pg","magnitude":"20","observer":"L. E. Gonzalez","source":"1"}
+		]
+	}
+}
