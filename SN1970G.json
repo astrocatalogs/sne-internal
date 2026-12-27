@@ -1,0 +1,18 @@
+{
+	"SN1970G":{
+		"name":"SN1970G",
+		"sources":[
+			{"name":"IAU Circular No. 2271","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02271.html","alias":"1"},
+			{"name":"IAU Circular No. 2282","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02282.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40800.90","band":"visual","magnitude":"11.3","observer":"K. Locher","source":"1"},
+			{"u_time":"MJD","time":"40801.94","band":"visual","magnitude":"11.1","observer":"K. Locher","source":"1"},
+			{"u_time":"MJD","time":"40802.88","band":"visual","magnitude":"11.4","observer":"K. Locher","source":"1"},
+			{"u_time":"MJD","time":"40803.88","band":"visual","magnitude":"11.0","observer":"K. Locher","source":"1"},
+			{"u_time":"MJD","time":"40824.5","e_time":"0.5","band":"pg","magnitude":"13.0","observer":"B. Wedel","telescope":"Bamberg 30-cm refractor, Wilhelm Foerster Observatory","source":"2"},
+			{"u_time":"MJD","time":"40831.5","e_time":"0.5","band":"pg","magnitude":"13.1","observer":"B. Wedel","telescope":"Bamberg 30-cm refractor, Wilhelm Foerster Observatory","source":"2"},
+			{"u_time":"MJD","time":"40836.5","e_time":"0.5","band":"pg","magnitude":"13.2","observer":"B. Wedel","telescope":"Bamberg 30-cm refractor, Wilhelm Foerster Observatory","source":"2"}
+		]
+	}
+}

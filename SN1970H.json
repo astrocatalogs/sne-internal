@@ -1,0 +1,14 @@
+{
+	"SN1970H":{
+		"name":"SN1970H",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"IAU Circular No. 2275","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02275.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40827.5","e_time":"0.5","band":"pg","magnitude":"17","observer":"J. Priser","telescope":"USNO 61-inch astrometric reflector","source":"1"}
+		]
+	}
+}
