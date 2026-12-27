@@ -1,0 +1,11 @@
+{
+	"SN1956K":{
+		"name":"SN1956K",
+		"sources":[
+			{"bibcode":"1974PASP...86..516K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"35550.5","e_time":"1","magnitude":"19.6","telescope":"Palomar 48-inch Schmidt","description":"band not stated; magnitude is under the heading m_v in the table, but other Palomar reports give photographic magnitudes for Sky Survey plates","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"SN1967F":{
+		"name":"SN1967F",
+		"sources":[
+			{"bibcode":"1968PASP...80..462Z","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39565.5","e_time":"1","band":"pg","magnitude":"19.0","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"SN1975P":{
+		"name":"SN1975P",
+		"sources":[
+			{"bibcode":"1976PASP...88..521K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42747.5","e_time":"1","band":"pv","magnitude":"15.0","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"SN1972E":{
+		"name":"SN1972E",
+		"sources":[
+			{"bibcode":"1973PASP...85..427K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41451.5","e_time":"1","band":"pv","magnitude":"8.5","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

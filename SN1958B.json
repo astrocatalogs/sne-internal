@@ -1,0 +1,15 @@
+{
+	"SN1958B":{
+		"name":"SN1958B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1961PASP...73..175H","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"36542.5","e_time":"1","band":"pg","magnitude":"18.0","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"36629.5","e_time":"1","band":"pg","magnitude":"20","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","description":"below the plate limit of about 20","source":"1"}
+		]
+	}
+}

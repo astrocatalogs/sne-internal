@@ -1,0 +1,14 @@
+{
+	"SN1969N":{
+		"name":"SN1969N",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1970PASP...82..736K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40565.5","e_time":"1","band":"pg","magnitude":"16.0","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

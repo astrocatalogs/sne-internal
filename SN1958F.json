@@ -1,0 +1,11 @@
+{
+	"SN1958F":{
+		"name":"SN1958F",
+		"sources":[
+			{"bibcode":"1960PASP...72..208H","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"36367.5","e_time":"1","band":"pg","magnitude":"16.0","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

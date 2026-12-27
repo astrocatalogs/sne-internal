@@ -1,0 +1,13 @@
+{
+	"SN1965A":{
+		"name":"SN1965A",
+		"sources":[
+			{"bibcode":"1989A&A...217...79T","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"38767.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"16.9","telescope":"Asiago 122-cm telescope","source":"1"},
+			{"u_time":"MJD","time":"38784.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"17.0","upperlimit":true,"telescope":"Asiago 40/50-cm Schmidt","source":"1"},
+			{"u_time":"MJD","time":"38795.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18.3","upperlimit":true,"telescope":"Asiago 122-cm telescope","source":"1"}
+		]
+	}
+}

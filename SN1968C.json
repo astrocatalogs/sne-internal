@@ -1,0 +1,11 @@
+{
+	"SN1968C":{
+		"name":"SN1968C",
+		"sources":[
+			{"bibcode":"1969PASP...81..224Z","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39914.5","e_time":"1","band":"pg","magnitude":"17.8","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

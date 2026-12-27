@@ -1,0 +1,20 @@
+{
+	"SN1960I":{
+		"name":"SN1960I",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1961PASP...73..175H","alias":"1"},
+			{"bibcode":"1989A&A...217...79T","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"37072.5","e_time":"0.5","band":"pg","magnitude":"15.7","telescope":"Asiago 40/50-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"37076.5","e_time":"0.5","band":"pg","magnitude":"16.0","telescope":"Asiago 40/50-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"37077.5","e_time":"0.5","band":"pg","magnitude":"16.1","telescope":"Asiago 40/50-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"37081.5","e_time":"0.5","band":"pg","magnitude":"16.2","telescope":"Asiago 40/50-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"37103.5","e_time":"1","band":"pg","magnitude":"18.5","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37127.5","e_time":"0.5","band":"pg","magnitude":"17.4","upperlimit":true,"telescope":"Asiago 40/50-cm Schmidt","source":"2"}
+		]
+	}
+}

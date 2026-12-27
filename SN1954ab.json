@@ -1,0 +1,14 @@
+{
+	"SN1954ab":{
+		"name":"SN1954ab",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1974PASP...86..516K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34834.5","e_time":"1","magnitude":"17.5","telescope":"Palomar 48-inch Schmidt","description":"band not stated; magnitude is under the heading m_v in the table, but other Palomar reports give photographic magnitudes for Sky Survey plates","source":"1"}
+		]
+	}
+}

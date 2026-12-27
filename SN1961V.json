@@ -1,0 +1,59 @@
+{
+	"SN1961V":{
+		"name":"SN1961V",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1964ApJ...139..514Z","alias":"1"},
+			{"bibcode":"1967IBVS..196....1B","alias":"2"},
+			{"bibcode":"1970PASP...82..894B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"28816.5","e_time":"0.5","band":"pg","magnitude":"18.2","telescope":"Mount Wilson 100-inch","source":"1"},
+			{"u_time":"MJD","time":"28841.5","e_time":"0.5","band":"pg","magnitude":"18.2","telescope":"Lick Crossley 36-inch","source":"1"},
+			{"u_time":"MJD","time":"32151.5","e_time":"0.5","band":"pg","magnitude":"18.0","telescope":"Mount Wilson 100-inch","source":"1"},
+			{"u_time":"MJD","time":"32153.5","e_time":"0.5","band":"pg","magnitude":"18.0","telescope":"Mount Wilson 100-inch","source":"1"},
+			{"u_time":"MJD","time":"33211.5","e_time":"0.5","band":"pg","magnitude":"18.1","telescope":"Lick 20-inch astrograph","source":"1"},
+			{"u_time":"MJD","time":"33237.5","e_time":"0.5","band":"pg","magnitude":"17.9","telescope":"Lick 20-inch astrograph","source":"1"},
+			{"u_time":"MJD","time":"33942.5","e_time":"0.5","band":"pg","magnitude":"17.7","telescope":"Mount Wilson 100-inch","source":"1"},
+			{"u_time":"MJD","time":"33978.5","e_time":"0.5","band":"pg","magnitude":"17.7","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"34247.5","e_time":"0.5","band":"pg","magnitude":"17.7","telescope":"Mount Wilson 100-inch","source":"1"},
+			{"u_time":"MJD","time":"35097.5","e_time":"0.5","band":"pg","magnitude":"18.0","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37259.5","e_time":"0.5","band":"pg","magnitude":"15.8","telescope":"Bern 16-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37491.5","e_time":"0.5","band":"pg","magnitude":"13.5","telescope":"Bern 16-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37543.5","e_time":"0.5","band":"pg","magnitude":"14.0","telescope":"Palomar 200-inch","source":"1"},
+			{"u_time":"MJD","time":"37549.5","e_time":"0.5","band":"pg","magnitude":"13.6","telescope":"Palomar 18-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37583.5","e_time":"0.5","band":"pg","magnitude":"13.8","telescope":"Palomar 18-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37611.5","e_time":"0.5","band":"pg","magnitude":"14.2","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37637.5","e_time":"0.5","band":"pg","magnitude":"12.8","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37638.5","e_time":"0.5","band":"pg","magnitude":"12.2","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37672.5","e_time":"0.5","band":"pg","magnitude":"15.3","telescope":"Palomar 18-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37699.5","e_time":"0.5","band":"pg","magnitude":"16.3","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37726.5","e_time":"0.5","band":"pg","magnitude":"16.5","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37911.5","e_time":"0.5","band":"pg","magnitude":"16.8","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37937.5","e_time":"0.5","band":"pg","magnitude":"17.3","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37959.5","e_time":"0.5","band":"pg","magnitude":"17.6","telescope":"Palomar 200-inch","source":"1"},
+			{"u_time":"MJD","time":"37963.5","e_time":"0.5","band":"pg","magnitude":"17.4","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37964.5","e_time":"0.5","band":"pg","magnitude":"17.7","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37999.5","e_time":"0.5","band":"pg","magnitude":"17.8","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"38053.5","e_time":"0.5","band":"pg","magnitude":"18.1","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"38112.5","e_time":"0.5","band":"pg","magnitude":"19.0","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"39144.731","band":"pg","magnitude":"18.8","telescope":"Asiago 90/65-cm Schmidt","description":"uncertain","source":"2"},
+			{"u_time":"MJD","time":"39323.076","band":"pg","magnitude":"18","upperlimit":true,"telescope":"Asiago 122-cm reflector","source":"2"},
+			{"u_time":"MJD","time":"39349.007","band":"pg","magnitude":"19.5","telescope":"Asiago 122-cm reflector","source":"2"},
+			{"u_time":"MJD","time":"39381.012","band":"pg","magnitude":"19.6","telescope":"Asiago 122-cm reflector","source":"2"},
+			{"u_time":"MJD","time":"39390.035","band":"pg","magnitude":"19.5","telescope":"Asiago 122-cm reflector","source":"2"},
+			{"u_time":"MJD","time":"39412.075","band":"pg","magnitude":"19.5","telescope":"Asiago 90/65-cm Schmidt","description":"uncertain","source":"2"},
+			{"u_time":"MJD","time":"39419.965","band":"pg","magnitude":"19.5","telescope":"Asiago 90/65-cm Schmidt","description":"uncertain","source":"2"},
+			{"u_time":"MJD","time":"39436.856","band":"pg","magnitude":"19.6","telescope":"Asiago 90/65-cm Schmidt","description":"uncertain","source":"2"},
+			{"u_time":"MJD","time":"39469.960","band":"pg","magnitude":"19.3","telescope":"Asiago 122-cm reflector","source":"2"},
+			{"u_time":"MJD","time":"39505.997","band":"pg","magnitude":"19.2","telescope":"Asiago 122-cm reflector","source":"2"},
+			{"u_time":"MJD","time":"39530.756","band":"pg","magnitude":"18.9","telescope":"Asiago 122-cm reflector","source":"2"},
+			{"u_time":"MJD","time":"40122.5","e_time":"0.5","band":"pg","magnitude":"21.2","e_magnitude":"0.5","telescope":"Palomar 200-inch","source":"3"},
+			{"u_time":"MJD","time":"40150.5","e_time":"0.5","band":"pg","magnitude":"21.0","e_magnitude":"0.5","telescope":"Palomar 200-inch","source":"3"},
+			{"u_time":"MJD","time":"40150.5","e_time":"0.5","band":"pv","magnitude":"20.0","e_magnitude":"0.5","telescope":"Palomar 200-inch","source":"3"},
+			{"u_time":"MJD","time":"40651.5","e_time":"0.5","band":"pg","magnitude":"21.7","e_magnitude":"0.5","telescope":"Palomar 200-inch","source":"3"}
+		]
+	}
+}

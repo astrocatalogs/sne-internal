@@ -1,0 +1,19 @@
+{
+	"SN1962I":{
+		"name":"SN1962I",
+		"sources":[
+			{"bibcode":"1963PASP...75..236Z","alias":"1"},
+			{"bibcode":"1978AJ.....83...13B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"37812.5","e_time":"1","band":"pg","magnitude":"16.5","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"37813.5","e_time":"0.5","band":"pv","magnitude":"18.00","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"37814.5","e_time":"0.5","band":"pg","magnitude":"17.60","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"37844.5","e_time":"0.5","band":"pv","magnitude":"18.95","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"37845.5","e_time":"0.5","band":"pg","magnitude":"19.80","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"37846.5","e_time":"0.5","band":"pv","magnitude":"19.05","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"37875.5","e_time":"0.5","band":"pv","magnitude":"20.2","telescope":"Palomar 48-inch Schmidt","description":"uncertain","source":"2"},
+			{"u_time":"MJD","time":"37878.5","e_time":"0.5","band":"pg","magnitude":"20.05","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"2"}
+		]
+	}
+}

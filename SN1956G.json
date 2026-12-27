@@ -1,0 +1,11 @@
+{
+	"SN1956G":{
+		"name":"SN1956G",
+		"sources":[
+			{"bibcode":"1973PASP...85..427K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"35514.5","e_time":"1","band":"pg","magnitude":"19.3","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

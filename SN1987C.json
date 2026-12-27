@@ -6,11 +6,14 @@
 		],
 		"sources":[
 			{"bibcode":"1987IAUC.4358....1C","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04358.html","alias":"1"},
-			{"bibcode":"1987IAUC.4386....3M","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04386.html","alias":"2"}
+			{"bibcode":"1987IAUC.4386....3M","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04386.html","alias":"2"},
+			{"bibcode":"1989A&A...217...79T","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46875.5","e_time":"0.5","band":"pg","magnitude":"17.5","observer":"A. Petrosian and Oganian","source":"1"},
-			{"u_time":"MJD","time":"46895.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"17.55","e_magnitude":"0.05","source":"2"}
+			{"u_time":"MJD","time":"46875.5","e_time":"0.5","band":"pg","magnitude":"17.5","telescope":"Byurakan 2.6-m telescope","source":"3"},
+			{"u_time":"MJD","time":"46895.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"17.55","e_magnitude":"0.05","source":"2"},
+			{"u_time":"MJD","time":"47157.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"21.1","telescope":"Asiago 1.82-m telescope, CCD","source":"3"}
 		]
 	}
 }

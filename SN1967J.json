@@ -1,0 +1,14 @@
+{
+	"SN1967J":{
+		"name":"SN1967J",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1968PASP...80..462Z","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39800.5","e_time":"1","band":"pg","magnitude":"17.5","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

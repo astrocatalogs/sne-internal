@@ -1,0 +1,11 @@
+{
+	"SN1970B":{
+		"name":"SN1970B",
+		"sources":[
+			{"bibcode":"1971PASP...83..307K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40652.5","e_time":"1","band":"pg","magnitude":"15.5","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

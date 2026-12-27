@@ -1,0 +1,11 @@
+{
+	"SN1970N":{
+		"name":"SN1970N",
+		"sources":[
+			{"bibcode":"1971PASP...83..478V","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40806.0","e_time":"4","magnitude":"18.8","e_magnitude":"0.4","telescope":"Curtis Schmidt, Cerro Tololo","description":"band not stated; m_J = B - 0.10 (B-V); plates from August 4 to 11","source":"1"}
+		]
+	}
+}

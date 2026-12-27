@@ -1,0 +1,14 @@
+{
+	"SN1969P":{
+		"name":"SN1969P",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1971IBVS..515....1R","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40566.776","band":"pg","magnitude":"13.9","telescope":"Asiago 40/50/100-cm Schmidt","source":"1"}
+		]
+	}
+}

@@ -2,10 +2,12 @@
 	"SN1975O":{
 		"name":"SN1975O",
 		"sources":[
-			{"bibcode":"1975IAUC.2874....1K","url":"http://www.cbat.eps.harvard.edu/iauc/02800/02874.html","alias":"1"}
+			{"bibcode":"1975IAUC.2874....1K","url":"http://www.cbat.eps.harvard.edu/iauc/02800/02874.html","alias":"1"},
+			{"bibcode":"1976PASP...88..521K","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"42746.5","e_time":"0.5","band":"pg","magnitude":"14.5","observer":"C. Kowal","source":"1"}
+			{"u_time":"MJD","time":"42746.5","e_time":"0.5","band":"pg","magnitude":"14.5","observer":"C. Kowal","source":"1"},
+			{"u_time":"MJD","time":"42746.5","e_time":"1","band":"pv","magnitude":"14.5","telescope":"Palomar 18-inch Schmidt","source":"2"}
 		]
 	}
 }

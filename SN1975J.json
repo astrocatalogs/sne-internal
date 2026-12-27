@@ -5,10 +5,12 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1975IAUC.2825....1S","url":"http://www.cbat.eps.harvard.edu/iauc/02800/02825.html","alias":"1"}
+			{"bibcode":"1975IAUC.2825....1S","url":"http://www.cbat.eps.harvard.edu/iauc/02800/02825.html","alias":"1"},
+			{"bibcode":"1976PASP...88..521K","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"42635.5","e_time":"0.5","band":"pv","magnitude":"15.5","observer":"J. P. Huchra","source":"1"}
+			{"u_time":"MJD","time":"42635.5","e_time":"0.5","band":"pv","magnitude":"15.5","observer":"J. P. Huchra","source":"1"},
+			{"u_time":"MJD","time":"42635.5","e_time":"1","band":"pv","magnitude":"15.5","telescope":"Palomar Schmidt","source":"2"}
 		]
 	}
 }

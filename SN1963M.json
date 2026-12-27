@@ -1,0 +1,19 @@
+{
+	"SN1963M":{
+		"name":"SN1963M",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1964PASP...76..325Z","alias":"1"},
+			{"bibcode":"1978AJ.....83...13B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"38199.5","e_time":"1","band":"pg","magnitude":"16.5","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"38200.5","e_time":"0.5","band":"pv","magnitude":"15.95","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"38228.5","e_time":"0.5","band":"pv","magnitude":"17.55","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"38229.5","e_time":"0.5","band":"pv","magnitude":"17.95","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"38229.5","e_time":"0.5","band":"pg","magnitude":"18.60","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"2"}
+		]
+	}
+}

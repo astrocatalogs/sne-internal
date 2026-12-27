@@ -1,0 +1,21 @@
+{
+	"SN1974L":{
+		"name":"SN1974L",
+		"sources":[
+			{"bibcode":"1975PASP...87..401K","alias":"1"}
+		],
+		"ra":[
+			{"value":"11:06:06","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+28:12","u_value":"degrees","source":"1"}
+		],
+		"discoverdate":[
+			{"value":"1974/11/18","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42369.5","e_time":"1","band":"pv","magnitude":"18.0","telescope":"Palomar 48-inch Schmidt","description":"approximate; the note to the table prints the year as 1975","source":"1"},
+			{"u_time":"MJD","time":"42393.5","e_time":"1","band":"pv","magnitude":"17.0","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

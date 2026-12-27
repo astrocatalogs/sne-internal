@@ -1,0 +1,14 @@
+{
+	"SN1964C":{
+		"name":"SN1964C",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1965PASP...77..456Z","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"38435.5","e_time":"1","band":"pg","magnitude":"17.3","telescope":"Palomar 48-inch Schmidt","description":"given as \"<17.3\"","source":"1"}
+		]
+	}
+}

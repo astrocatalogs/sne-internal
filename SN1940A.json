@@ -4,7 +4,8 @@
 		"sources":[
 			{
 				"bibcode":"1965stst.conf..367Z"
-			}
+			},
+			{"bibcode":"1940PASP...52..146H","alias":"2"}
 		],
 		"alias":[
 			{
@@ -22,7 +23,8 @@
 			{"time":"29724.52255", "magnitude":"16.67345", "band":"pg", "u_time":"MJD"},
 			{"time":"29724.84330", "magnitude":"16.77107", "band":"pg", "u_time":"MJD"},
 			{"time":"29725.32119", "magnitude":"16.87616", "band":"pg", "u_time":"MJD"},
-			{"time":"29753.61694", "magnitude":"18.35424", "band":"pg", "u_time":"MJD"}
+			{"time":"29753.61694", "magnitude":"18.35424", "band":"pg", "u_time":"MJD"},
+			{"u_time":"MJD","time":"29675.5","e_time":"0.5","band":"pg","magnitude":"14","telescope":"Palomar 18-inch Schmidt","description":"approximate","source":"2"}
 		]
 	}
 }

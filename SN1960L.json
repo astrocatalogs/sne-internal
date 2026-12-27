@@ -1,0 +1,14 @@
+{
+	"SN1960L":{
+		"name":"SN1960L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1961PASP...73..175H","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"37160.5","e_time":"1","band":"pg","magnitude":"16.0","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

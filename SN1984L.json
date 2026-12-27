@@ -14,7 +14,8 @@
 			{"bibcode":"1984IAUC.3985....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03985.html","alias":"2"},
 			{"bibcode":"1984IAUC.3989....2E","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03989.html","alias":"3"},
 			{"bibcode":"1984IAUC.4001....3M","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04001.html","alias":"4"},
-			{"bibcode":"1984IAUC.4003....2G","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04003.html","alias":"5"}
+			{"bibcode":"1984IAUC.4003....2G","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04003.html","alias":"5"},
+			{"bibcode":"1989AJ.....98..577S","alias":"6"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"45909.8","band":"visual","magnitude":"15.0","upperlimit":true,"observer":"R. Evans","description":"not detected under excellent conditions","source":"3"},
@@ -27,7 +28,8 @@
 			{"u_time":"MJD","time":"45988.5","band":"J","system":"Vega","magnitude":"13.70","observer":"T. Geballe et al.","source":"5"},
 			{"u_time":"MJD","time":"45988.5","band":"H","system":"Vega","magnitude":"13.46","observer":"T. Geballe et al.","source":"5"},
 			{"u_time":"MJD","time":"45988.5","band":"K","system":"Vega","magnitude":"13.45","observer":"T. Geballe et al.","source":"5"},
-			{"u_time":"MJD","time":"45988.55","band":"visual","magnitude":"15.8","observer":"R. H. McNaught","source":"4"}
+			{"u_time":"MJD","time":"45988.55","band":"visual","magnitude":"15.8","observer":"R. H. McNaught","source":"4"},
+			{"u_time":"MJD","time":"46448.166","band":"V","system":"Vega","magnitude":"19.11","telescope":"Mount Hopkins 0.6-m","source":"6"}
 		]
 	}
 }
