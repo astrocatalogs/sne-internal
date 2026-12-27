@@ -1,10 +1,19 @@
 {
 	"SN1937F":{
 		"name":"SN1937F",
+		"errors":[
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"}
+		],
 		"sources":[
 			{
 				"bibcode":"1974ASSL...45...19R"
-			}
+			},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"}
 		],
 		"alias":[
 			{
@@ -18,7 +27,12 @@
 			{"time":"28892.20290", "magnitude":"13.90703", "band":"pg", "u_time":"MJD"},
 			{"time":"28900.95471", "magnitude":"14.19764", "band":"pg", "u_time":"MJD"},
 			{"time":"28924.26559", "magnitude":"15.39241", "band":"pg", "u_time":"MJD"},
-			{"time":"28953.44912", "magnitude":"14.99554", "band":"pg", "u_time":"MJD"}
+			{"time":"28953.44912", "magnitude":"14.99554", "band":"pg", "u_time":"MJD"},
+			{"u_time":"MJD","time":"28877.43","band":"B","system":"Vega","magnitude":"16.41","e_magnitude":"0.24","description":"Harvard plate mc29265, aperture photometry calibrated with APASS B; faint image, signal-to-noise ratio 7","source":"2"},
+			{"u_time":"MJD","time":"28878.36","band":"B","system":"Vega","magnitude":"14.31","e_magnitude":"0.12","description":"Harvard plate rh07951, aperture photometry calibrated with APASS B","source":"2"},
+			{"u_time":"MJD","time":"28878.44","band":"B","system":"Vega","magnitude":"14.84","e_magnitude":"0.22","description":"Harvard plate ac33975, aperture photometry calibrated with APASS B","source":"2"},
+			{"u_time":"MJD","time":"28894.35","band":"B","system":"Vega","magnitude":"14.28","e_magnitude":"0.18","description":"Harvard plate rh07993, aperture photometry calibrated with APASS B","source":"2"},
+			{"u_time":"MJD","time":"28902.36","band":"B","system":"Vega","magnitude":"14.88","e_magnitude":"0.28","description":"Harvard plate ac34027, aperture photometry calibrated with APASS B","source":"2"}
 		]
 	}
 }

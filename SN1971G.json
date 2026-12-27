@@ -1,0 +1,21 @@
+{
+	"SN1971G":{
+		"name":"SN1971G",
+		"errors":[
+			{"value":"1975IBVS.1046....1F","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"Information Bulletin on Variable Stars No. 1046 (Fomin & Urasin 1975)","url":"https://ibvs.konkoly.hu/pub/ibvs/1001/1046.pdf","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41069.865","band":"B","system":"Vega","magnitude":"15.2","telescope":"Engelhardt 35-cm Maksutov","description":"the light-curve catalogue lists the limits as detections, so the note is entered again","source":"1"},
+			{"u_time":"MJD","time":"41071.837","band":"B","system":"Vega","magnitude":"15.2","telescope":"Engelhardt 35-cm Maksutov","description":"the light-curve catalogue lists the limits as detections, so the note is entered again","source":"1"},
+			{"u_time":"MJD","time":"41084.919","band":"B","system":"Vega","magnitude":"16.5","upperlimit":true,"telescope":"Engelhardt 35-cm Maksutov","description":"the light-curve catalogue lists the limits as detections, so the note is entered again","source":"1"},
+			{"u_time":"MJD","time":"41088.869","band":"B","system":"Vega","magnitude":"16.5","upperlimit":true,"telescope":"Engelhardt 35-cm Maksutov","description":"the light-curve catalogue lists the limits as detections, so the note is entered again","source":"1"},
+			{"u_time":"MJD","time":"41092.869","band":"B","system":"Vega","magnitude":"17","telescope":"Engelhardt 35-cm Maksutov","description":"the light-curve catalogue lists the limits as detections, so the note is entered again; uncertain","source":"1"},
+			{"u_time":"MJD","time":"41093.852","band":"B","system":"Vega","magnitude":"17","upperlimit":true,"telescope":"Engelhardt 35-cm Maksutov","description":"the light-curve catalogue lists the limits as detections, so the note is entered again","source":"1"},
+			{"u_time":"MJD","time":"41097.884","band":"V","system":"Vega","magnitude":"17","upperlimit":true,"telescope":"Engelhardt 35-cm Maksutov","description":"the light-curve catalogue lists the limits as detections, so the note is entered again","source":"1"},
+			{"u_time":"MJD","time":"41098.870","band":"V","system":"Vega","magnitude":"17","upperlimit":true,"telescope":"Engelhardt 35-cm Maksutov","description":"the light-curve catalogue lists the limits as detections, so the note is entered again","source":"1"}
+		]
+	}
+}

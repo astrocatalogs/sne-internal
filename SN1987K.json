@@ -6,12 +6,18 @@
 		],
 		"sources":[
 			{"bibcode":"1987IAUC.4426....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04426.html","alias":"1"},
-			{"bibcode":"1987IAUC.4427....1W","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04427.html","alias":"2"}
+			{"bibcode":"1987IAUC.4427....1W","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04427.html","alias":"2"},
+			{"bibcode":"1988AJ.....96.1941F","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46989.5","e_time":"0.5","magnitude":"17","upperlimit":true,"observer":"C. Pennypacker et al.","description":"band not stated","source":"1"},
 			{"u_time":"MJD","time":"47004.5","e_time":"0.5","magnitude":"15","observer":"C. Pennypacker et al.","description":"band not stated; approximate","source":"1"},
-			{"u_time":"MJD","time":"47007.5","e_time":"0.5","band":"visual","magnitude":"13","description":"approximate","source":"2"}
+			{"u_time":"MJD","time":"47007.5","e_time":"0.5","band":"visual","magnitude":"13","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"47007.5","e_time":"0.5","band":"rs","magnitude":"14.24","telescope":"Lick 3-m Shane","description":"rs filter, effective wavelength 6890 A, mean of three images","source":"3"},
+			{"u_time":"MJD","time":"47008.5","e_time":"0.5","band":"rs","magnitude":"14.22","telescope":"Lick 3-m Shane","description":"rs filter, effective wavelength 6890 A, mean of three images","source":"3"},
+			{"u_time":"MJD","time":"47014.5","e_time":"0.5","magnitude":"14.27","telescope":"Lick 3-m Shane","description":"band not stated; from the spectrum at 6890 A","source":"3"},
+			{"u_time":"MJD","time":"47016.5","e_time":"0.5","magnitude":"14.6","telescope":"Lick 3-m Shane","description":"band not stated; from the spectrum at 6890 A","source":"3"},
+			{"u_time":"MJD","time":"47019.5","e_time":"0.5","magnitude":"14.4","telescope":"Lick 3-m Shane","description":"band not stated; from the spectrum at 6890 A","source":"3"}
 		]
 	}
 }

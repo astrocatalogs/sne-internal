@@ -1,0 +1,11 @@
+{
+	"SN1961H":{
+		"name":"SN1961H",
+		"sources":[
+			{"bibcode":"1961JRASC..55..173V","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"37439.1","e_time":"0.3","band":"visual","magnitude":"11","telescope":"David Dunlap 74-inch","description":"approximate","source":"1"}
+		]
+	}
+}

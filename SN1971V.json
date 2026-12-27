@@ -1,0 +1,15 @@
+{
+	"SN1971V":{
+		"name":"SN1971V",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1973A&A....22..461R","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41164.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"17.0","telescope":"Asiago Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"41235.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"19.5","telescope":"Asiago Schmidt","description":"approximate; barely visible","source":"1"}
+		]
+	}
+}

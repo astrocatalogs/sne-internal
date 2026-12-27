@@ -1,0 +1,19 @@
+{
+	"SN1945B":{
+		"name":"SN1945B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990IBVS.3497....1L","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"31619.0","band":"B","system":"Vega","magnitude":"15","upperlimit":true,"observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"1"},
+			{"u_time":"MJD","time":"31637.9","band":"B","system":"Vega","magnitude":"14.5","upperlimit":true,"observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"1"},
+			{"u_time":"MJD","time":"31649.9","band":"B","system":"Vega","magnitude":"14.2","observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"1"},
+			{"u_time":"MJD","time":"31666.9","band":"B","system":"Vega","magnitude":"13.7","observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"1"},
+			{"u_time":"MJD","time":"31668.9","band":"B","system":"Vega","magnitude":"14.0","observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"1"},
+			{"u_time":"MJD","time":"31674.9","band":"B","system":"Vega","magnitude":"14.5","observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"1"}
+		]
+	}
+}

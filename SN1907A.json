@@ -1,0 +1,13 @@
+{
+	"SN1907A":{
+		"name":"SN1907A",
+		"sources":[
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"17705.18","band":"B","system":"Vega","magnitude":"12.90","e_magnitude":"0.09","description":"Harvard plate a08267, aperture photometry calibrated with APASS B","source":"1"},
+			{"u_time":"MJD","time":"17707.21","band":"B","system":"Vega","magnitude":"13.04","e_magnitude":"0.13","description":"Harvard plate a08272, aperture photometry calibrated with APASS B","source":"1"},
+			{"u_time":"MJD","time":"17725.17","band":"B","system":"Vega","magnitude":"14.61","e_magnitude":"0.20","description":"Harvard plate a08324, aperture photometry calibrated with APASS B; may include light of the galaxy nucleus","source":"1"}
+		]
+	}
+}

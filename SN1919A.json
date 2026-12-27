@@ -6,10 +6,13 @@
 		],
 		"sources":[
 			{"name":"Astronomische Nachrichten 215, 215 (Balanowsky 1922)","url":"https://ui.adsabs.harvard.edu/abs/1922AN....215..215B","alias":"1"},
-			{"bibcode":"1923PASP...35..261H","alias":"2"}
+			{"bibcode":"1923PASP...35..261H","alias":"2"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"22013.5","e_time":"0.5","band":"pg","magnitude":"11.5","observer":"I. Balanowsky","telescope":"Pulkovo, Dallmeyer lens","description":"original estimate","source":"1"},
+			{"u_time":"MJD","time":"22019.34","band":"B","system":"Vega","magnitude":"12.23","e_magnitude":"0.19","description":"Harvard plate ac21219, aperture photometry calibrated with APASS B","source":"3"},
+			{"u_time":"MJD","time":"22020.27","band":"B","system":"Vega","magnitude":"12.13","e_magnitude":"0.19","description":"Harvard plate ac21223, aperture photometry calibrated with APASS B","source":"3"},
 			{"u_time":"MJD","time":"22039.5","e_time":"0.5","band":"pg","magnitude":"12.2","observer":"I. Balanowsky","telescope":"Pulkovo, Dallmeyer lens","description":"uncertain; original estimate","source":"1"},
 			{"u_time":"MJD","time":"22408.5","e_time":"0.5","band":"pg","magnitude":"11","upperlimit":true,"observer":"I. Balanowsky","telescope":"Pulkovo, Dallmeyer lens","source":"1"},
 			{"u_time":"MJD","time":"22728.5","e_time":"0.5","band":"pg","magnitude":"21.0","upperlimit":true,"telescope":"Mount Wilson 100-inch","source":"2"},

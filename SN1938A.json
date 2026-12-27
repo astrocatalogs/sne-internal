@@ -1,10 +1,25 @@
 {
 	"SN1938A":{
 		"name":"SN1938A",
+		"errors":[
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"}
+		],
 		"sources":[
 			{
 				"bibcode":"1939BHarO.910....1H"
-			}
+			},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"}
+		],
+		"ra":[
+			{"value":"02:37:39.33","u_value":"hours","source":"2"}
+		],
+		"dec":[
+			{"value":"+34:25:25.4","u_value":"degrees","source":"2"}
 		],
 		"alias":[
 			{
@@ -31,7 +46,12 @@
 				"time":"1938-12-15",
 				"magnitude":"16.8",
 				"band":"pg"
-			}
+			},
+			{"u_time":"MJD","time":"29223.07","band":"B","system":"Vega","magnitude":"15.14","e_magnitude":"0.14","description":"Harvard plate ir02508, aperture photometry calibrated with APASS B; may include up to 0.4 mag of host light","source":"2"},
+			{"u_time":"MJD","time":"29223.17","band":"B","system":"Vega","magnitude":"15.01","e_magnitude":"0.14","description":"Harvard plate ir02510, aperture photometry calibrated with APASS B; may include up to 0.4 mag of host light","source":"2"},
+			{"u_time":"MJD","time":"29224.07","band":"B","system":"Vega","magnitude":"15.24","e_magnitude":"0.18","description":"Harvard plate ir02522, aperture photometry calibrated with APASS B; may include up to 0.4 mag of host light","source":"2"},
+			{"u_time":"MJD","time":"29224.11","band":"B","system":"Vega","magnitude":"15.15","e_magnitude":"0.17","description":"Harvard plate ir02523, aperture photometry calibrated with APASS B; may include up to 0.4 mag of host light","source":"2"},
+			{"u_time":"MJD","time":"29224.15","band":"B","system":"Vega","magnitude":"15.46","e_magnitude":"0.14","description":"Harvard plate ir02524, aperture photometry calibrated with APASS B; may include up to 0.4 mag of host light","source":"2"}
 		]
 	}
 }
