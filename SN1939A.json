@@ -1,0 +1,20 @@
+{
+	"SN1939A":{
+		"name":"SN1939A",
+		"errors":[
+			{"value":"1939AnHar.910...47H","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1939BHarO.910....1H","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"29278.2","e_time":"0.3","band":"pg","magnitude":"14.0","upperlimit":true,"telescope":"3-inch Ross-Lundin","source":"1"},
+			{"u_time":"MJD","time":"29279.2","e_time":"0.3","band":"pg","magnitude":"13.0","upperlimit":true,"telescope":"1.25-inch Ross-Xpres","source":"1"},
+			{"u_time":"MJD","time":"29284.2","e_time":"0.3","band":"pg","magnitude":"12.5","telescope":"8-inch Draper","source":"1"},
+			{"u_time":"MJD","time":"29286.2","e_time":"0.3","band":"pg","magnitude":"12.2","telescope":"12-inch Metcalf","source":"1"},
+			{"u_time":"MJD","time":"29289.2","e_time":"0.3","band":"pg","magnitude":"12.5","telescope":"1.5-inch Cooke","source":"1"},
+			{"u_time":"MJD","time":"29291.2","e_time":"0.3","band":"pg","magnitude":"12.3","telescope":"1.5-inch Cooke","description":"uncertain","source":"1"},
+			{"u_time":"MJD","time":"29291.2","e_time":"0.3","band":"pg","magnitude":"11.8","telescope":"8-inch Draper","source":"1"}
+		]
+	}
+}

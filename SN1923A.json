@@ -4,7 +4,8 @@
 		"sources":[
 			{
 				"bibcode":"1936PASP...48..320L"
-			}
+			},
+			{"bibcode":"1939BHarO.910....1H","alias":"2"}
 		],
 		"alias":[
 			{
@@ -55,7 +56,10 @@
 			{"time":"23592.95317", "magnitude":"15.69966", "band":"pg", "u_time":"MJD"},
 			{"time":"23598.94053", "magnitude":"15.69969", "band":"pg", "u_time":"MJD"},
 			{"time":"23599.93510", "magnitude":"15.70097", "band":"pg", "u_time":"MJD"},
-			{"time":"23600.97856", "magnitude":"15.69840", "band":"pg", "u_time":"MJD"}
+			{"time":"23600.97856", "magnitude":"15.69840", "band":"pg", "u_time":"MJD"},
+			{"u_time":"MJD","time":"23516.2","e_time":"0.3","band":"pg","magnitude":"14.0","upperlimit":true,"telescope":"8-inch Bache","source":"2"},
+			{"u_time":"MJD","time":"23533.2","e_time":"0.3","band":"pg","magnitude":"13.5","upperlimit":true,"telescope":"8-inch Bache","source":"2"},
+			{"u_time":"MJD","time":"23576.2","e_time":"0.3","band":"pg","magnitude":"15.7","telescope":"24-inch Bruce","source":"2"}
 		]
 	}
 }

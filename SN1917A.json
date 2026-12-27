@@ -4,7 +4,8 @@
 		"sources":[
 			{
 				"bibcode":"1938ApJ....88..285B"
-			}
+			},
+			{"bibcode":"1939BHarO.910....1H","alias":"2"}
 		],
 		"alias":[
 			{
@@ -29,7 +30,12 @@
 				"u_time":"MJD",
 				"magnitude":"15.9",
 				"band":"pg"
-			}
+			},
+			{"u_time":"MJD","time":"21405.2","e_time":"0.3","band":"pg","magnitude":"15.0","upperlimit":true,"telescope":"16-inch Metcalf","source":"2"},
+			{"u_time":"MJD","time":"21438.2","e_time":"0.3","band":"pg","magnitude":"15.0","upperlimit":true,"telescope":"16-inch Metcalf","source":"2"},
+			{"u_time":"MJD","time":"21440.2","e_time":"0.3","band":"pg","magnitude":"15.4","telescope":"16-inch Metcalf","source":"2"},
+			{"u_time":"MJD","time":"21445.2","e_time":"0.3","band":"pg","magnitude":"15.4","upperlimit":true,"telescope":"16-inch Metcalf","source":"2"},
+			{"u_time":"MJD","time":"21482.2","e_time":"0.3","band":"pg","magnitude":"15.2","upperlimit":true,"telescope":"16-inch Metcalf","source":"2"}
 		]
 	}
 }

@@ -1,0 +1,17 @@
+{
+	"SN1901B":{
+		"name":"SN1901B",
+		"errors":[
+			{"value":"1917LicOB...9..108C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"Lick Observatory Bulletin No. 300 (Curtis 1917)","url":"https://ui.adsabs.harvard.edu/abs/1917LicOB...9..108C","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"15400.5","e_time":"0.5","band":"pg","magnitude":"14.5","upperlimit":true,"telescope":"Harvard plate","source":"1"},
+			{"u_time":"MJD","time":"15460.5","e_time":"0.5","band":"pg","magnitude":"13.5","telescope":"Lick 36-inch Crossley reflector","description":"approximate; original estimate","source":"1"},
+			{"u_time":"MJD","time":"15490.5","e_time":"0.5","band":"pg","magnitude":"14.5","telescope":"Lick 36-inch Crossley reflector","description":"approximate; original estimate","source":"1"},
+			{"u_time":"MJD","time":"15493.5","e_time":"0.5","band":"pg","magnitude":"14.5","telescope":"Lick 36-inch Crossley reflector","description":"approximate; original estimate, \"14.5 or fainter\"","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"SN1937C":{
+		"name":"SN1937C",
+		"sources":[
+			{"bibcode":"1939BHarO.910....1H","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"28654.2","e_time":"0.3","band":"pg","magnitude":"15.2","upperlimit":true,"telescope":"3-inch Ross-Lundin","source":"1"},
+			{"u_time":"MJD","time":"28666.2","e_time":"0.3","band":"pg","magnitude":"15.8","upperlimit":true,"telescope":"1.5-inch Cooke","source":"1"},
+			{"u_time":"MJD","time":"28800.2","e_time":"0.3","band":"pg","magnitude":"10.9","telescope":"8-inch Draper","source":"1"},
+			{"u_time":"MJD","time":"28879.2","e_time":"0.3","band":"pg","magnitude":"12.4","telescope":"8-inch Ross","source":"1"},
+			{"u_time":"MJD","time":"28898.2","e_time":"0.3","band":"pg","magnitude":"12.9","telescope":"1.5-inch Cooke","source":"1"},
+			{"u_time":"MJD","time":"28934.2","e_time":"0.3","band":"pg","magnitude":"13.8","telescope":"16-inch Metcalf","source":"1"},
+			{"u_time":"MJD","time":"28937.2","e_time":"0.3","band":"pg","magnitude":"13.4","telescope":"4-inch Ross-Lundin","source":"1"},
+			{"u_time":"MJD","time":"28983.2","e_time":"0.3","band":"pg","magnitude":"14.1","telescope":"3-inch Ross-Fecker","source":"1"},
+			{"u_time":"MJD","time":"28985.2","e_time":"0.3","band":"pg","magnitude":"14.2","telescope":"3-inch Ross-Fecker","source":"1"},
+			{"u_time":"MJD","time":"28994.2","e_time":"0.3","band":"pg","magnitude":"14.1","telescope":"3-inch Ross-Fecker","source":"1"}
+		]
+	}
+}

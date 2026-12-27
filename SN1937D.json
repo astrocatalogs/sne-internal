@@ -1,0 +1,15 @@
+{
+	"SN1937D":{
+		"name":"SN1937D",
+		"sources":[
+			{"bibcode":"1939BHarO.910....1H","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"28188.2","e_time":"0.3","band":"pg","magnitude":"16.6","upperlimit":true,"telescope":"12-inch Metcalf","source":"1"},
+			{"u_time":"MJD","time":"28218.2","e_time":"0.3","band":"pg","magnitude":"15.5","upperlimit":true,"telescope":"12-inch Metcalf","source":"1"},
+			{"u_time":"MJD","time":"28222.2","e_time":"0.3","band":"pg","magnitude":"15.5","upperlimit":true,"telescope":"12-inch Metcalf","source":"1"},
+			{"u_time":"MJD","time":"28508.2","e_time":"0.3","band":"pg","magnitude":"17.4","upperlimit":true,"telescope":"16-inch Metcalf","source":"1"},
+			{"u_time":"MJD","time":"28577.2","e_time":"0.3","band":"pg","magnitude":"13.8","upperlimit":true,"telescope":"1.5-inch Cooke","source":"1"}
+		]
+	}
+}

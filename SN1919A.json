@@ -1,11 +1,19 @@
 {
-  "SN1919A":{
-    "sources":[ { "bibcode":"1936PASP...48..226B" } ],
-    "photometry":[
-      { "u_time":"MJD", "time":"22013", "magnitude":"11.5" },
-      { "u_time":"MJD", "time":"22039", "magnitude":"12.2" },
-      { "u_time":"MJD", "time":"22408", "magnitude":"11.0" }
-    ]
-  }
+	"SN1919A":{
+		"name":"SN1919A",
+		"errors":[
+			{"value":"1922AN....215..215B","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"Astronomische Nachrichten 215, 215 (Balanowsky 1922)","url":"https://ui.adsabs.harvard.edu/abs/1922AN....215..215B","alias":"1"},
+			{"bibcode":"1923PASP...35..261H","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"22013.5","e_time":"0.5","band":"pg","magnitude":"11.5","observer":"I. Balanowsky","telescope":"Pulkovo, Dallmeyer lens","description":"original estimate","source":"1"},
+			{"u_time":"MJD","time":"22039.5","e_time":"0.5","band":"pg","magnitude":"12.2","observer":"I. Balanowsky","telescope":"Pulkovo, Dallmeyer lens","description":"uncertain; original estimate","source":"1"},
+			{"u_time":"MJD","time":"22408.5","e_time":"0.5","band":"pg","magnitude":"11","upperlimit":true,"observer":"I. Balanowsky","telescope":"Pulkovo, Dallmeyer lens","source":"1"},
+			{"u_time":"MJD","time":"22728.5","e_time":"0.5","band":"pg","magnitude":"21.0","upperlimit":true,"telescope":"Mount Wilson 100-inch","source":"2"},
+			{"u_time":"MJD","time":"22786.5","e_time":"0.5","band":"pg","magnitude":"20.5","upperlimit":true,"telescope":"Mount Wilson 100-inch","source":"2"}
+		]
+	}
 }
-

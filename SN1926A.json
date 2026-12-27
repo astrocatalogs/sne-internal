@@ -4,7 +4,8 @@
 		"sources":[
 			{
 				"bibcode":"1938ApJ....88..285B"
-			}
+			},
+			{"bibcode":"1939BHarO.910....1H","alias":"2"}
 		],
 		"alias":[
 			{
@@ -40,9 +41,10 @@
 			{
 				"time":"24667",
 				"u_time":"MJD",
-				"magnitude":"14.6",
+				"magnitude":"15.5",
 				"band":"pg"
-			}
+			},
+			{"u_time":"MJD","time":"24678.2","e_time":"0.3","band":"pg","magnitude":"15.7","telescope":"24-inch Bruce","source":"2"}
 		]
 	}
 }

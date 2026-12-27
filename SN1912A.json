@@ -1,0 +1,16 @@
+{
+	"SN1912A":{
+		"name":"SN1912A",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1939BHarO.910....1H","alias":"1"},
+			{"bibcode":"1938ApJ....88..285B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"19451.5","e_time":"0.5","band":"pg","magnitude":"18","observer":"F. G. Pease","telescope":"Mount Wilson 60-inch","description":"magnitude revised by Baade from 16","source":"2"},
+			{"u_time":"MJD","time":"19472.2","e_time":"0.3","band":"pg","magnitude":"13.0","upperlimit":true,"telescope":"1.5-inch Cooke","description":"an image is suspected at the plate limit","source":"1"}
+		]
+	}
+}
