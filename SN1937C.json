@@ -1,6 +1,9 @@
 {
 	"SN1937C":{
 		"name":"SN1937C",
+		"errors":[
+			{"value":"1991BAAS...23.1465C","kind":"bibcode","extra":"host"}
+		],
 		"sources":[
 			{"bibcode":"1937AN....263S.379.","alias":"1"},
 			{"bibcode":"1939BHarO.910....1H","alias":"2"},

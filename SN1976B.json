@@ -17,7 +17,8 @@
 				"kind":"name",
 				"extra":"redshift"
 			},
-			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"},
+			{"value":"1981PASP...93..181D","kind":"bibcode","extra":"photometry"}
 		],
 		"sources":[
 			{"bibcode":"1976IAUC.2935....1S","url":"http://www.cbat.eps.harvard.edu/iauc/02900/02935.html","alias":"1"},
@@ -38,6 +39,7 @@
 			{"u_time":"MJD","time":"42868.00","band":"B","system":"Vega","magnitude":"15.25","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
 			{"u_time":"MJD","time":"42868.02","band":"V","system":"Vega","magnitude":"13.75","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
 			{"u_time":"MJD","time":"42868.26","band":"B","system":"Vega","magnitude":"15.27","description":"uncertain; from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"42868.29","band":"V","system":"Vega","magnitude":"14.65","description":"uncertain","source":"2"},
 			{"u_time":"MJD","time":"42868.29","band":"B","system":"Vega","magnitude":"15.56","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
 			{"u_time":"MJD","time":"42868.29","band":"U","system":"Vega","magnitude":"16.04","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
 			{"u_time":"MJD","time":"42868.30","band":"B","system":"Vega","magnitude":"15.41","description":"uncertain; from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
@@ -50,6 +52,7 @@
 			{"u_time":"MJD","time":"42869.98","band":"B","system":"Vega","magnitude":"15.05","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
 			{"u_time":"MJD","time":"42870.95","band":"B","system":"Vega","magnitude":"14.85","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
 			{"u_time":"MJD","time":"42870.96","band":"V","system":"Vega","magnitude":"13.70","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"42871.20","band":"V","system":"Vega","magnitude":"14.07","source":"2"},
 			{"u_time":"MJD","time":"42871.20","band":"B","system":"Vega","magnitude":"15.18","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
 			{"u_time":"MJD","time":"42871.20","band":"U","system":"Vega","magnitude":"15.44","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
 			{"u_time":"MJD","time":"42871.90","band":"B","system":"Vega","magnitude":"15.27","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"5"},

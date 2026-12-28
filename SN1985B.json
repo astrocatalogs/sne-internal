@@ -2,7 +2,10 @@
 	"SN1985B":{
 		"name":"SN1985B",
 		"errors":[
-			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1988SSRv...48....1R","kind":"bibcode","extra":"host"},
+			{"value":"1988SSRv...48....1R","kind":"bibcode","extra":"comovingdist"},
+			{"value":"1988SSRv...48....1R","kind":"bibcode","extra":"redshift"}
 		],
 		"sources":[
 			{"bibcode":"1985IAUC.4035....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04035.html","alias":"1"},

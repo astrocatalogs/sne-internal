@@ -3,7 +3,9 @@
 		"name":"SN1971G",
 		"errors":[
 			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"},
-			{"value":"1975IBVS.1046....1F","kind":"bibcode","extra":"photometry"}
+			{"value":"1975IBVS.1046....1F","kind":"bibcode","extra":"photometry"},
+			{"value":"1988SSRv...48....1R","kind":"bibcode","extra":"host"},
+			{"value":"2000ApJ...540..634P","kind":"bibcode","extra":"host"}
 		],
 		"sources":[
 			{"name":"IAU Circular No. 2321","url":"http://www.cbat.eps.harvard.edu/iauc/02300/02321.html","alias":"1"},

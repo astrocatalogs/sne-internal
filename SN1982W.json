@@ -2,7 +2,8 @@
 	"SN1982W":{
 		"name":"SN1982W",
 		"errors":[
-			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1982IAUC.3754....1W","kind":"bibcode","extra":"photometry"}
 		],
 		"sources":[
 			{"bibcode":"1982IAUC.3754....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03754.html","alias":"1"}

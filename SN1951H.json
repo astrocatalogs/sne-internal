@@ -1,0 +1,18 @@
+{
+	"SN1951H":{
+		"name":"SN1951H",
+		"errors":[
+			{"value":"1988SSRv...48....1R","kind":"bibcode","extra":"host"},
+			{"value":"1988SSRv...48....1R","kind":"bibcode","extra":"comovingdist"},
+			{"value":"1988SSRv...48....1R","kind":"bibcode","extra":"redshift"}
+		],
+		"sources":[
+			{"bibcode":"1974ApJ...194..223S","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"33479.2","band":"B","system":"Vega","magnitude":"22.2","upperlimit":true,"telescope":"Palomar 5 m","source":"1"},
+			{"u_time":"MJD","time":"34179.2","band":"B","system":"Vega","magnitude":"21.8","upperlimit":true,"telescope":"Palomar 5 m","source":"1"},
+			{"u_time":"MJD","time":"34454.5","band":"B","system":"Vega","magnitude":"22.2","upperlimit":true,"telescope":"Palomar 5 m","source":"1"}
+		]
+	}
+}
