@@ -1,0 +1,33 @@
+{
+	"AT1987V":{
+		"name":"AT1987V",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1987V","alias":"1"},
+			{"bibcode":"2024TNSTR3966....1M","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1987V","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"09:05:49.180","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"+03:36:12.60","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1987/11/29","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"A. Maslak, D. Denisenko (Vorobyovy Gory Education Center)","source":"1,2"}
+		],
+		"host":[
+			{"value":"SDSS J090549.24+033608.8","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47128.492","band":"B","magnitude":"17.9","telescope":"Palomar 48-inch Schmidt","description":"POSS-II Blue photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 22.5","source":"1,2"}
+		]
+	}
+}

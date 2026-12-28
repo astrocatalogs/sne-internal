@@ -1,0 +1,12 @@
+{
+	"AT1989ah":{
+		"name":"AT1989ah",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1989ah","alias":"1"},
+			{"bibcode":"2021TNSTR4249....1D","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47919.335","band":"B","magnitude":"19.1","telescope":"Palomar 48-inch Schmidt","description":"POSS-II Blue photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 22.5","source":"1,2"}
+		]
+	}
+}

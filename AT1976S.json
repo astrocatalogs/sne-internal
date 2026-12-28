@@ -1,0 +1,34 @@
+{
+	"AT1976S":{
+		"name":"AT1976S",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1976S","alias":"1"},
+			{"bibcode":"2022TNSTR1015....1P","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1976S","source":"1,2"},
+			{"value":"GSC2.3 SATX032616","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"19:04:58.943","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-55:24:34.84","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1976/05/31","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Trygve Prestgard","source":"1,2"}
+		],
+		"host":[
+			{"value":"PGC 409697","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42929.694","band":"B","magnitude":"17.8","telescope":"UK Schmidt Telescope","description":"Band: Jpg. Instrument: the 1.2-meter UK Schmidt Telescope (UKST). Magnitude from the Guide Star Catalog, Version 2.3.2 (GSC2.3); plate limit 23","source":"1,2"}
+		]
+	}
+}

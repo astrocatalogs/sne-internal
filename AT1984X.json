@@ -1,0 +1,36 @@
+{
+	"AT1984X":{
+		"name":"AT1984X",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1984X","alias":"1"},
+			{"bibcode":"2022TNSTR.723....1N","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1984X","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"20:11:47.980","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-11:26:37.50","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1984/08/23","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"V. R. Bhaskaran Nair (Vorobyovy Gory education center), D. Denisenko (Vorobyovy Gory/SAI MSU)","source":"1,2"}
+		],
+		"host":[
+			{"value":"PGC965780","source":"1,2"}
+		],
+		"redshift":[
+			{"value":"0.03021","kind":"host","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45935.506","band":"R","magnitude":"16.7","telescope":"UK Schmidt Telescope","description":"SERC-ER Red photographic plate taken with the UK Schmidt telescope; plate limit 22","source":"1,2"}
+		]
+	}
+}

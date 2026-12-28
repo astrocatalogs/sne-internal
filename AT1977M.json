@@ -1,0 +1,30 @@
+{
+	"AT1977M":{
+		"name":"AT1977M",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1977M","alias":"1"},
+			{"bibcode":"2022TNSTR3119....1L","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1977M","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"20:24:37.010","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-19:30:56.60","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1977/09/08","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"R. Lisniak, D. Denisenko (Vorobyovy Gory education center)","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43394.458","band":"B","magnitude":"18.4","telescope":"UK Schmidt Telescope","description":"SERC-J Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"}
+		]
+	}
+}

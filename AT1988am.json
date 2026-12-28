@@ -1,0 +1,36 @@
+{
+	"AT1988am":{
+		"name":"AT1988am",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1988am","alias":"1"},
+			{"bibcode":"2022TNSTR2860....1G","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1988am","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"12:09:40.670","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"+01:10:34.10","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1988/04/20","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Andrey Gusev, Denis Denisenko (Vorobyovy Gory Education Center)","source":"1,2"}
+		],
+		"host":[
+			{"value":"LEDA 1186726","source":"1,2"}
+		],
+		"redshift":[
+			{"value":"0.07775","kind":"host","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47271.527","band":"R","magnitude":"18.7","telescope":"UK Schmidt Telescope","description":"Equatorial Red photographic plate taken with the 48-inch UK Schmidt telescope","source":"1,2"}
+		]
+	}
+}

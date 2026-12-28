@@ -1,0 +1,13 @@
+{
+	"AT1989ak":{
+		"name":"AT1989ak",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1989ak","alias":"1"},
+			{"bibcode":"2022TNSTR.369....1N","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45376.174","band":"V","magnitude":"19.5","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","description":"last non-detection: Quick-V photographic plate taken with the 48-inch Palomar Schmidt camera","source":"1,2"},
+			{"u_time":"MJD","time":"47879.283","band":"R","magnitude":"18","telescope":"Palomar 48-inch Schmidt","description":"POSS-II Red photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 20.8","source":"1,2"}
+		]
+	}
+}

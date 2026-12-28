@@ -1,0 +1,12 @@
+{
+	"AT1983ad":{
+		"name":"AT1983ad",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1983ad","alias":"1"},
+			{"bibcode":"2021TNSTR3570....1L","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45586.416","band":"V","magnitude":"19","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","description":"last non-detection: Nothing is present at this position on the 1983-09-09 Quick-V plate with 20-minutes exposure time; TNS lists the filter as B-Johnson","source":"1,2"}
+		]
+	}
+}

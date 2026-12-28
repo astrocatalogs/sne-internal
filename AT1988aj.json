@@ -1,0 +1,12 @@
+{
+	"AT1988aj":{
+		"name":"AT1988aj",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1988aj","alias":"1"},
+			{"bibcode":"2021TNSTR4205....1D","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34865.310","band":"B","magnitude":"21","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","description":"last non-detection: POSS-I Blue photographic plate taken with the 48-inch Palomar Schmidt camera","source":"1,2"}
+		]
+	}
+}

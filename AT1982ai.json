@@ -1,0 +1,30 @@
+{
+	"AT1982ai":{
+		"name":"AT1982ai",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1982ai","alias":"1"},
+			{"bibcode":"2024TNSTR4351....1K","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1982ai","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"03:34:30.480","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-11:27:48.80","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1982/10/17","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Leonid Konkov, Denis Denisenko","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45259.647","band":"B","magnitude":"18.7","telescope":"UK Schmidt Telescope","description":"Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"}
+		]
+	}
+}

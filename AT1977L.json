@@ -1,0 +1,36 @@
+{
+	"AT1977L":{
+		"name":"AT1977L",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1977L","alias":"1"},
+			{"bibcode":"2022TNSTR1268....1N","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1977L","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"13:24:54.640","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-29:17:49.90","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1977/03/20","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"V. R. Bhaskaran Nair (Vorobyovy Gory education center), D. Denisenko (Vorobyovy Gory/SAI MSU)","source":"1,2"}
+		],
+		"host":[
+			{"value":"LEDA 730986","source":"1,2"}
+		],
+		"redshift":[
+			{"value":"0.07673","kind":"host","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43222.662","band":"B","magnitude":"17.8","telescope":"UK Schmidt Telescope","description":"Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"}
+		]
+	}
+}

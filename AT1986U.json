@@ -1,0 +1,36 @@
+{
+	"AT1986U":{
+		"name":"AT1986U",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1986U","alias":"1"},
+			{"bibcode":"2023TNSTR2293....1D","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1986U","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"13:04:08.710","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"+19:12:37.10","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1986/03/05","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Artem Doronin, Leonid Konkov, Denis Denisenko","source":"1,2"}
+		],
+		"host":[
+			{"value":"IC 4141","source":"1,2"}
+		],
+		"redshift":[
+			{"value":"0.06634","kind":"host","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46494.245","band":"B","magnitude":"19","telescope":"Palomar 48-inch Schmidt","description":"Blue photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 22.5","source":"1,2"}
+		]
+	}
+}

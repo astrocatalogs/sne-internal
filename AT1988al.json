@@ -1,0 +1,33 @@
+{
+	"AT1988al":{
+		"name":"AT1988al",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1988al","alias":"1"},
+			{"bibcode":"2022TNSTR2633....1G","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1988al","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"12:00:49.120","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-01:14:58.60","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1988/04/20","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Andrey Gusev, Denis Denisenko (Vorobyovy Gory Education Center)","source":"1,2"}
+		],
+		"host":[
+			{"value":"PGC3292303","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47271.527","band":"R","magnitude":"15","description":"POSS-II Red photographic plate taken with the 48-inch Palomar Schmidt camera; TNS names the Palomar 48-inch Schmidt, where the object was not observable at this time","source":"1,2"}
+		]
+	}
+}

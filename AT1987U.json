@@ -1,0 +1,36 @@
+{
+	"AT1987U":{
+		"name":"AT1987U",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1987U","alias":"1"},
+			{"bibcode":"2022TNSTR.759....1L","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1987U","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"10:24:37.180","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-00:51:47.00","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1987/01/10","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Roman Lisniak (Vorobyovy Gory education center), Denis Denisenko (Vorobyovy Gory/SAI MSU)","source":"1,2"}
+		],
+		"host":[
+			{"value":"PGC030525","source":"1,2"}
+		],
+		"redshift":[
+			{"value":"0.03419","kind":"host","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46805.700","band":"R","magnitude":"16","telescope":"UK Schmidt Telescope","description":"SERC Equatorial Red photographic plate taken with the UK Schmidt telescope; plate limit 20.8","source":"1,2"}
+		]
+	}
+}

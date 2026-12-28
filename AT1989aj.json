@@ -1,0 +1,12 @@
+{
+	"AT1989aj":{
+		"name":"AT1989aj",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1989aj","alias":"1"},
+			{"bibcode":"2022TNSTR.249....1S","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45112.332","band":"V","magnitude":"19.5","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","description":"last non-detection: Quick-V photographic plate taken with the 48-inch Palomar Schmidt camera","source":"1,2"}
+		]
+	}
+}

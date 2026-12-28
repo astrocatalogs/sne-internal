@@ -1,0 +1,12 @@
+{
+	"AT1977K":{
+		"name":"AT1977K",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1977K","alias":"1"},
+			{"bibcode":"2022TNSTR..58....1D","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"36255.497","band":"B","magnitude":"21","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","description":"last non-detection: POSS-I Blue photographic plate taken with the 48-inch Palomar Schmidt camera","source":"1,2"}
+		]
+	}
+}

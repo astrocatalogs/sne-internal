@@ -1,0 +1,34 @@
+{
+	"AT1986T":{
+		"name":"AT1986T",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1986T","alias":"1"},
+			{"bibcode":"2022TNSTR2687....1G","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1986T","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"11:20:45.110","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-03:15:52.70","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1986/03/15","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Andrey Gusev, Denis Denisenko (Vorobyovy Gory Education Center)","source":"1,2"}
+		],
+		"host":[
+			{"value":"LEDA 1073810","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46504.596","band":"R","magnitude":"19.1","description":"POSS-II Red photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 20.8; TNS names the Palomar 48-inch Schmidt, where the object was not observable at this time","source":"1,2"},
+			{"u_time":"MJD","time":"46521.539","band":"I","magnitude":"19.2","description":"POSS-II Infrared photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 19.5; TNS names the Palomar 48-inch Schmidt, where the object was not observable at this time","source":"1,2"}
+		]
+	}
+}

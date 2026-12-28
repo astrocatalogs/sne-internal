@@ -1,0 +1,33 @@
+{
+	"AT1988an":{
+		"name":"AT1988an",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1988an","alias":"1"},
+			{"bibcode":"2022TNSTR3087....1D","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1988an","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"10:17:29.810","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-17:36:11.70","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1988/03/16","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Artem Doronin, Denis Denisenko (Vorobyovy Gory Education Center)","source":"1,2"}
+		],
+		"host":[
+			{"value":"WISE J101729.24-173611.2","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47236.532","band":"R","magnitude":"17.8","telescope":"UK Schmidt Telescope","description":"Equatorial Red photographic plate taken with the 48-inch UK Schmidt telescope; plate limit 22","source":"1,2"}
+		]
+	}
+}

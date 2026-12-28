@@ -1,0 +1,12 @@
+{
+	"AT1982ac":{
+		"name":"AT1982ac",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1982ac","alias":"1"},
+			{"bibcode":"2022TNSTR.152....1D","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"33892.413","band":"B","magnitude":"21","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","description":"last non-detection: POSS-I Blue photographic plate taken with the 48-inch Palomar Schmidt camera","source":"1,2"}
+		]
+	}
+}
