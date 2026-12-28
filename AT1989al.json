@@ -1,0 +1,34 @@
+{
+	"AT1989al":{
+		"name":"AT1989al",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1989al","alias":"1"},
+			{"bibcode":"2023TNSTR3356....1D","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1989al","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"08:30:11.160","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"+09:13:42.70","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1989/03/07","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Artem Doronin, Denis Denisenko","source":"1,2"}
+		],
+		"host":[
+			{"value":"LEDA 1361818","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47229.201","band":"B","magnitude":"22.5","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","description":"last non-detection: POSS-II Blue photographic plate taken with the 48-inch Palomar Schmidt camera","source":"1,2"},
+			{"u_time":"MJD","time":"47592.146","band":"R","magnitude":"17.4","telescope":"Palomar 48-inch Schmidt","description":"POSS-II Red photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 20.8","source":"1,2"}
+		]
+	}
+}

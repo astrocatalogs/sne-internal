@@ -1,0 +1,36 @@
+{
+	"AT1983af":{
+		"name":"AT1983af",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1983af","alias":"1"},
+			{"bibcode":"2022TNSTR3218....1N","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1983af","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"10:18:24.200","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-11:58:41.60","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1983/05/08","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Vijay Ram Bhaskaran Nair","source":"1,2"}
+		],
+		"host":[
+			{"value":"LEDA 103630","source":"1,2"}
+		],
+		"redshift":[
+			{"value":"0.051656","kind":"host","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45462.380","band":"B","magnitude":"17.5","telescope":"UK Schmidt Telescope","description":"Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"}
+		]
+	}
+}

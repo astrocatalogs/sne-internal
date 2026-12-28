@@ -1,0 +1,12 @@
+{
+	"AT1977J":{
+		"name":"AT1977J",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1977J","alias":"1"},
+			{"bibcode":"2022TNSTR..41....1D","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42562.448","band":"B","magnitude":"23","upperlimit":true,"telescope":"UK Schmidt Telescope","description":"last non-detection: SERC-J Blue photographic plate taken with the UK Schmidt telescope","source":"1,2"}
+		]
+	}
+}

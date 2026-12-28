@@ -1,0 +1,37 @@
+{
+	"AT1989am":{
+		"name":"AT1989am",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1989am","alias":"1"},
+			{"bibcode":"2024TNSTR2264....1D","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1989am","source":"1,2"},
+			{"value":"LANAT-SN-1","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"15:47:45.490","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"+29:07:39.00","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1989/03/07","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"D. Denisenko, I. Denisenko, K. Kozin, S. Potemkin, M. Goncharova, M. Mezentseva, D. Shamsov, V. Timofeev, A. Tokareva","source":"1,2"}
+		],
+		"host":[
+			{"value":"PGC1856569","source":"1,2"}
+		],
+		"redshift":[
+			{"value":"0.03284","kind":"host","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47592.448","band":"R","magnitude":"18","telescope":"Palomar 48-inch Schmidt","description":"POSS-II Red photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 20.8","source":"1,2"}
+		]
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"AT1989ag":{
+		"name":"AT1989ag",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1989ag","alias":"1"},
+			{"bibcode":"2019TNSTR1731....1K","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34628.267","band":"R","magnitude":"20","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","description":"last non-detection: Telescope= Samuel Oschin; Filter= plexi; Plate= R; band from the plate and filter in the TNS remarks","source":"1,2"},
+			{"u_time":"MJD","time":"47805.151","band":"I","magnitude":"16.5","telescope":"Palomar 48-inch Schmidt","description":"Telescope= Samuel Oschin; Filter= RG9; Plate= IR; The IR-band apparent magnitude based on the reference stars: USNO-B1.0 1290-0487181, USNO-B1.0 1290-0487221, USNO-B1.0 1290-0487234; plate limit 20; band from the plate and filter in the TNS remarks","source":"1,2"}
+		]
+	}
+}

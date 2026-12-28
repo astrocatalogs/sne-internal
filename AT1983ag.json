@@ -1,0 +1,33 @@
+{
+	"AT1983ag":{
+		"name":"AT1983ag",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1983ag","alias":"1"},
+			{"bibcode":"2022TNSTR3384....1B","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1983ag","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"13:32:10.770","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-10:15:22.30","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1983/03/12","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"U. Brik, D. Denisenko (Vorobyovy Gory education center)","source":"1,2"}
+		],
+		"host":[
+			{"value":"WISE J133210.41-101518.1","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45405.664","band":"B","magnitude":"19.5","telescope":"UK Schmidt Telescope","description":"Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"}
+		]
+	}
+}

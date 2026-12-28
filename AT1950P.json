@@ -1,0 +1,38 @@
+{
+	"AT1950P":{
+		"name":"AT1950P",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1950P","alias":"1"},
+			{"bibcode":"2026TNSTR5509....1T","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1950P","source":"1,2"},
+			{"value":"NGC5123-1950","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"13:23:09.394","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"+43:04:24.17","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1950/06/07","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Erwan Tous","source":"1,2"}
+		],
+		"host":[
+			{"value":"NGC 5123","source":"1,2"}
+		],
+		"redshift":[
+			{"value":"0.0277","kind":"host","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"33382.200","band":"B","magnitude":"18.7","upperlimit":true,"description":"last non-detection: Harvard photographic plate MC36773: nothing at this position, limit about B = 18.7","source":"1,2"},
+			{"u_time":"MJD","time":"33439.220","band":"B","magnitude":"19.4","e_magnitude":"0.25","telescope":"Palomar 48-inch Schmidt","description":"Blue POSS-I plate XO218 (48-inch Oschin Schmidt telescope, Palomar), approximate B magnitude","source":"1,2"}
+		]
+	}
+}

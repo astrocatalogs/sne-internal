@@ -1,0 +1,12 @@
+{
+	"AT1982ab":{
+		"name":"AT1982ab",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1982ab","alias":"1"},
+			{"bibcode":"2021TNSTR1778....1M","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44432.679","band":"B","magnitude":"22","upperlimit":true,"telescope":"UK Schmidt Telescope","description":"last non-detection: Nothing is present at this position on the 1980-07-12 SERC-J blue plate with 65-minutes exposure time","source":"1,2"}
+		]
+	}
+}

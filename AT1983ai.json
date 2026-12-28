@@ -1,0 +1,33 @@
+{
+	"AT1983ai":{
+		"name":"AT1983ai",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1983ai","alias":"1"},
+			{"bibcode":"2026TNSTR3704....1L","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1983ai","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"07:57:12.670","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-03:03:25.20","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1983/12/08","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"D. Leonov, D. Denisenko (Vorobyovy Gory Education Center)","source":"1,2"}
+		],
+		"host":[
+			{"value":"AllWISE J075712.77-030326.1","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45676.703","band":"B","magnitude":"17.8","telescope":"UK Schmidt Telescope","description":"Blue photographic plate taken with the 48-inch UK Schmidt telescope; plate limit 23","source":"1,2"}
+		]
+	}
+}

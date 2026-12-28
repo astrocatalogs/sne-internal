@@ -1,0 +1,36 @@
+{
+	"AT1989an":{
+		"name":"AT1989an",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1989an","alias":"1"},
+			{"bibcode":"2025TNSTR4494....1K","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1989an","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"02:56:28.210","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"+15:54:51.50","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1989/11/04","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"L. Konkov, D. Denisenko (Vorobyovy Gory Education Center)","source":"1,2"}
+		],
+		"host":[
+			{"value":"UGC02413","source":"1,2"}
+		],
+		"redshift":[
+			{"value":"0.03525","kind":"host","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47834.287","band":"R","magnitude":"16.8","telescope":"Palomar 48-inch Schmidt","description":"POSS-II Red photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 20.8","source":"1,2"}
+		]
+	}
+}

@@ -1,0 +1,36 @@
+{
+	"AT1982af":{
+		"name":"AT1982af",
+		"sources":[
+			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1982af","alias":"1"},
+			{"bibcode":"2022TNSTR3462....1D","alias":"2"}
+		],
+		"alias":[
+			{"value":"AT1982af","source":"1,2"}
+		],
+		"claimedtype":[
+			{"value":"Candidate","source":"1,2"}
+		],
+		"ra":[
+			{"value":"04:54:21.060","u_value":"hours","source":"1,2"}
+		],
+		"dec":[
+			{"value":"-27:31:56.10","u_value":"degrees","source":"1,2"}
+		],
+		"discoverdate":[
+			{"value":"1982/11/22","source":"1,2"}
+		],
+		"discoverer":[
+			{"value":"Artem Doronin, Denis Denisenko (Vorobyovy Gory Education Center)","source":"1,2"}
+		],
+		"host":[
+			{"value":"ESO 422-8","source":"1,2"}
+		],
+		"redshift":[
+			{"value":"0.04699","kind":"host","source":"1,2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45295.646","band":"B","magnitude":"16.2","telescope":"UK Schmidt Telescope","description":"Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"}
+		]
+	}
+}
