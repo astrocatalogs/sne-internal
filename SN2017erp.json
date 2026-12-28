@@ -6,6 +6,11 @@
 				"value":"Cambridge Photometric Calibration Server",
 				"kind":"name",
 				"extra":"ra"
+			},
+			{
+				"value":"Cambridge Photometric Calibration Server",
+				"kind":"name",
+				"extra":"dec"
 			}
 		]
 	}
