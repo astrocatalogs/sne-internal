@@ -1,0 +1,14 @@
+{
+	"SN1966G":{
+		"name":"SN1966G",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1967PASP...79..456Z","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39353.5","e_time":"0.5","band":"pg","magnitude":"15.5","observer":"G. Reaves","telescope":"Palomar Schmidt","description":"estimate","source":"1"}
+		]
+	}
+}
