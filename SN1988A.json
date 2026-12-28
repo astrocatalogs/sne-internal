@@ -17,8 +17,8 @@
 			{"bibcode":"1988IAUC.4601....3M","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04601.html","alias":"10"},
 			{"bibcode":"1988IAUC.4613....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04613.html","alias":"11"},
 			{"bibcode":"1988JBAA...98..176H","alias":"12"},
-			{"bibcode":"1991ApJ...378L..41R","alias":"13"},
-			{"name":"The Astronomer Electronic Circulars","url":"https://web.archive.org/web/2016/http://www.theastronomer.org/tacirc/","alias":"14"}
+			{"bibcode":"1990AJ....100..782R","alias":"13"},
+			{"bibcode":"1991ApJ...378L..41R","alias":"14"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47175.7","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"R. Evans","source":"2"},
@@ -76,12 +76,19 @@
 			{"u_time":"MJD","time":"47220.26","band":"visual","magnitude":"15.0","observer":"GRW (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"47240.27","band":"visual","magnitude":"15.1","observer":"J. Bryan","source":"10"},
 			{"u_time":"MJD","time":"47244.5","e_time":"0.05","magnitude":"15.4","observer":"RR (AAVSO)","description":"band not stated","source":"1"},
-			{"u_time":"MJD","time":"47246.014","band":"pv","magnitude":"14.7","observer":"G. Johnstone","description":"Electronic Circular 142; the same value as a month earlier","source":"14"},
+			{"u_time":"MJD","time":"47246.02","band":"pv","magnitude":"14.7","observer":"G. Johnstone","description":"estimate sent to the authors privately","source":"13"},
+			{"u_time":"MJD","time":"47260.5","e_time":"0.5","band":"visual","magnitude":"14.7","observer":"G. Hurst","description":"estimate sent to the authors privately","source":"13"},
+			{"u_time":"MJD","time":"47261.5","e_time":"0.5","band":"visual","magnitude":"14.7","observer":"G. Hurst","description":"estimate sent to the authors privately","source":"13"},
+			{"u_time":"MJD","time":"47263.03","band":"pv","magnitude":"15.1","observer":"D. Buczynski","description":"estimate sent to the authors privately","source":"13"},
+			{"u_time":"MJD","time":"47263.5","e_time":"0.5","band":"visual","magnitude":"14.8","observer":"G. Hurst","description":"estimate sent to the authors privately","source":"13"},
+			{"u_time":"MJD","time":"47263.90","band":"pv","magnitude":"15.0","observer":"G. Johnstone","description":"estimate sent to the authors privately","source":"13"},
+			{"u_time":"MJD","time":"47287.93","band":"pv","magnitude":"15.2","observer":"M. Mobberley","description":"estimate sent to the authors privately","source":"13"},
+			{"u_time":"MJD","time":"47291.96","band":"pv","magnitude":"15.4","observer":"G. Johnstone","description":"estimate sent to the authors privately","source":"13"},
 			{"u_time":"MJD","time":"47323.85","band":"K","system":"Vega","magnitude":"13.2","observer":"P. Hammersley and F. Garzon","source":"11"},
-			{"u_time":"MJD","time":"47891.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.5","e_magnitude":"0.2","telescope":"La Palma","source":"13"},
-			{"u_time":"MJD","time":"48039.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"22.5","upperlimit":true,"telescope":"La Palma","source":"13"},
-			{"u_time":"MJD","time":"48056.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"23","upperlimit":true,"telescope":"La Palma","source":"13"},
-			{"u_time":"MJD","time":"48056.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20.9","e_magnitude":"0.2","telescope":"La Palma","source":"13"}
+			{"u_time":"MJD","time":"47891.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.5","e_magnitude":"0.2","telescope":"La Palma","source":"14"},
+			{"u_time":"MJD","time":"48039.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"22.5","upperlimit":true,"telescope":"La Palma","source":"14"},
+			{"u_time":"MJD","time":"48056.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"23","upperlimit":true,"telescope":"La Palma","source":"14"},
+			{"u_time":"MJD","time":"48056.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20.9","e_magnitude":"0.2","telescope":"La Palma","source":"14"}
 		]
 	}
 }
