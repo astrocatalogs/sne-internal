@@ -1,0 +1,26 @@
+{
+	"SN1971S":{
+		"name":"SN1971S",
+		"sources":[
+			{"bibcode":"1974ApJ...191..739S","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41265.75","e_time":"1.25","energy":["1","5"],"u_energy":"keV","flux":"44000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"41265.75","e_time":"1.25","energy":["3","9"],"u_energy":"keV","flux":"160000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"41265.75","e_time":"1.25","energy":["15","40"],"u_energy":"keV","flux":"1200000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"41265.75","e_time":"1.25","energy":["25","60"],"u_energy":"keV","flux":"3500000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"41267.85","e_time":"3.35","energy":["1","5"],"u_energy":"keV","flux":"60000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit; whole period","source":"1"},
+			{"u_time":"MJD","time":"41267.85","e_time":"3.35","energy":["3","9"],"u_energy":"keV","flux":"96000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit; whole period","source":"1"},
+			{"u_time":"MJD","time":"41267.85","e_time":"3.35","energy":["15","40"],"u_energy":"keV","flux":"700000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit; whole period","source":"1"},
+			{"u_time":"MJD","time":"41267.85","e_time":"3.35","energy":["25","60"],"u_energy":"keV","flux":"1000000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit; whole period","source":"1"},
+			{"u_time":"MJD","time":"41268","e_time":"1","energy":["1","5"],"u_energy":"keV","flux":"100000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"41268","e_time":"1","energy":["3","9"],"u_energy":"keV","flux":"100000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"41268","e_time":"1","energy":["15","40"],"u_energy":"keV","flux":"770000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"41268","e_time":"1","energy":["25","60"],"u_energy":"keV","flux":"1300000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"41270.1","e_time":"1.1","energy":["1","5"],"u_energy":"keV","flux":"190000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"41270.1","e_time":"1.1","energy":["3","9"],"u_energy":"keV","flux":"230000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"41270.1","e_time":"1.1","energy":["15","40"],"u_energy":"keV","flux":"1800000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"41270.1","e_time":"1.1","energy":["25","60"],"u_energy":"keV","flux":"5900000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-7","description":"3 sigma limit","source":"1"}
+		]
+	}
+}

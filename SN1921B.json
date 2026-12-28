@@ -10,13 +10,15 @@
 			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"}
 		],
 		"sources":[
-			{"bibcode":"2002ApJ...573..306E","alias":"1"},
-			{"bibcode":"1978ApJ...220..467B","alias":"2"}
+			{"bibcode":"1973A&A....26..105D","alias":"1"},
+			{"bibcode":"2002ApJ...573..306E","alias":"2"},
+			{"bibcode":"1978ApJ...220..467B","alias":"3"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"2"},
-			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"8.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"2"},
-			{"u_time":"MJD","time":"45685.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.51","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"1"}
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"2","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"1"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"3"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"8.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"3"},
+			{"u_time":"MJD","time":"45685.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.51","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"}
 		]
 	}
 }

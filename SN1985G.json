@@ -3,13 +3,17 @@
 		"name":"SN1985G",
 		"sources":[
 			{"bibcode":"1985IAUC.4049....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04049.html","alias":"1"},
-			{"bibcode":"1985IAUC.4052....1C","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04052.html","alias":"2"}
+			{"bibcode":"1985IAUC.4052....1C","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04052.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46118.666","magnitude":"17","upperlimit":true,"description":"band not stated","source":"1"},
 			{"u_time":"MJD","time":"46145.631","band":"visual","magnitude":"14.5","source":"1"},
 			{"u_time":"MJD","time":"46148.59","band":"visual","magnitude":"15.0","description":"approximate","source":"1"},
-			{"u_time":"MJD","time":"46165.5","e_time":"0.5","band":"J","system":"Vega","magnitude":"15.4","e_magnitude":"0.4","observer":"A. Chalabaev et al.","telescope":"ESO 1 m","description":"the date is that of the spectrum","source":"2"}
+			{"u_time":"MJD","time":"46165.5","e_time":"0.5","band":"J","system":"Vega","magnitude":"15.4","e_magnitude":"0.4","observer":"A. Chalabaev et al.","telescope":"ESO 1 m","description":"the date is that of the spectrum","source":"2"},
+			{"u_time":"MJD","time":"46192.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.212","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"46309.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.675","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"46779.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.623","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
 		]
 	}
 }

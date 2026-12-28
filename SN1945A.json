@@ -5,7 +5,8 @@
 			{
 				"name":"HCO #704"
 			},
-			{"bibcode":"1945PASP...57..174H","alias":"2"}
+			{"bibcode":"1973A&A....26..105D","alias":"2"},
+			{"bibcode":"1945PASP...57..174H","alias":"3"}
 		],
 		"alias":[
 			{
@@ -34,10 +35,11 @@
 				"band":"red",
 				"upperlimit":true
 			},
-			{"u_time":"MJD","time":"31553.5","e_time":"0.5","band":"visual","magnitude":"14.0","observer":"E. Pettit","telescope":"Mount Wilson 60-inch","source":"2"},
-			{"u_time":"MJD","time":"31557.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"13.5","observer":"W. Baade","telescope":"Mount Wilson 60-inch","source":"2"},
-			{"u_time":"MJD","time":"31563.5","e_time":"0.5","band":"visual","magnitude":"14.5","observer":"E. Pettit","telescope":"Mount Wilson 60-inch","source":"2"},
-			{"u_time":"MJD","time":"31586.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.0","observer":"W. Baade","telescope":"Mount Wilson 60-inch","description":"red magnitude","source":"2"}
+			{"u_time":"MJD","time":"31553.5","e_time":"0.5","band":"visual","magnitude":"14.0","observer":"E. Pettit","telescope":"Mount Wilson 60-inch","source":"3"},
+			{"u_time":"MJD","time":"31557.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"13.5","observer":"W. Baade","telescope":"Mount Wilson 60-inch","source":"3"},
+			{"u_time":"MJD","time":"31563.5","e_time":"0.5","band":"visual","magnitude":"14.5","observer":"E. Pettit","telescope":"Mount Wilson 60-inch","source":"3"},
+			{"u_time":"MJD","time":"31586.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.0","observer":"W. Baade","telescope":"Mount Wilson 60-inch","description":"red magnitude","source":"3"},
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"2"}
 		]
 	}
 }

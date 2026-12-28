@@ -10,21 +10,23 @@
 			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"}
 		],
 		"sources":[
-			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"1"},
-			{"bibcode":"2002ApJ...573..306E","alias":"2"}
+			{"bibcode":"1973A&A....26..105D","alias":"1"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"},
+			{"bibcode":"2002ApJ...573..306E","alias":"3"}
 		],
 		"ra":[
-			{"value":"10:18:23.63","u_value":"hours","source":"1"}
+			{"value":"10:18:23.63","u_value":"hours","source":"2"}
 		],
 		"dec":[
-			{"value":"+41:21:32.2","u_value":"degrees","source":"1"}
+			{"value":"+41:21:32.2","u_value":"degrees","source":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"23031.36","band":"B","system":"Vega","magnitude":"11.40","e_magnitude":"0.15","description":"Harvard plate ac24449, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"1"},
-			{"u_time":"MJD","time":"23032.39","band":"B","system":"Vega","magnitude":"11.19","e_magnitude":"0.13","description":"Harvard plate ac24462, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"1"},
-			{"u_time":"MJD","time":"23056.37","band":"B","system":"Vega","magnitude":"12.96","e_magnitude":"0.14","description":"Harvard plate mc18301, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"1"},
-			{"u_time":"MJD","time":"23081.30","band":"B","system":"Vega","magnitude":"14.28","e_magnitude":"0.16","description":"Harvard plate i40912, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"1"},
-			{"u_time":"MJD","time":"45685.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.51","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"}
+			{"u_time":"MJD","time":"23031.36","band":"B","system":"Vega","magnitude":"11.40","e_magnitude":"0.15","description":"Harvard plate ac24449, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"2"},
+			{"u_time":"MJD","time":"23032.39","band":"B","system":"Vega","magnitude":"11.19","e_magnitude":"0.13","description":"Harvard plate ac24462, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"2"},
+			{"u_time":"MJD","time":"23056.37","band":"B","system":"Vega","magnitude":"12.96","e_magnitude":"0.14","description":"Harvard plate mc18301, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"2"},
+			{"u_time":"MJD","time":"23081.30","band":"B","system":"Vega","magnitude":"14.28","e_magnitude":"0.16","description":"Harvard plate i40912, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"2"},
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"2","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"1"},
+			{"u_time":"MJD","time":"45685.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.51","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
 		]
 	}
 }

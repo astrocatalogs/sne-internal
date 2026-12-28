@@ -1,8 +1,9 @@
 {
   "SN1937A":{
     "sources":[ { "bibcode":"1937PASP...49..204Z" },
-			{"bibcode":"1939BHarO.910....1H","alias":"2"},
-			{"bibcode":"1978ApJ...220..467B","alias":"3"}
+			{"bibcode":"1973A&A....26..105D","alias":"2"},
+			{"bibcode":"1939BHarO.910....1H","alias":"3"},
+			{"bibcode":"1978ApJ...220..467B","alias":"4"}
 		],
     "photometry":[
       { "u_time":"JD", "time":"2428521", "band":"pg", "magnitude":"17.5", "instrument":"18-inch Schmidt", "upperlimit":true },
@@ -14,10 +15,11 @@
       { "u_time":"JD", "time":"2428636", "band":"pg", "magnitude":"17.2", "instrument":"18-inch Schmidt" },
       { "u_time":"JD", "time":"2428664", "band":"pg", "magnitude":"17.5", "instrument":"18-inch Schmidt", "upperlimit":true },
       { "u_time":"JD", "time":"2428667", "band":"pg", "magnitude":"19.3", "instrument":"60-inch" },
-			{"u_time":"MJD","time":"28568.2","e_time":"0.3","band":"pg","magnitude":"15.5","upperlimit":true,"telescope":"3-inch Ross-Fecker","source":"2"},
-			{"u_time":"MJD","time":"28602.2","e_time":"0.3","band":"pg","magnitude":"15.8","upperlimit":true,"telescope":"3-inch Ross-Fecker","source":"2"},
-			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"2.695","u_frequency":"GHz","fluxdensity":"7","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"3"},
-			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"8.085","u_frequency":"GHz","fluxdensity":"8","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"3"}
+			{"u_time":"MJD","time":"28568.2","e_time":"0.3","band":"pg","magnitude":"15.5","upperlimit":true,"telescope":"3-inch Ross-Fecker","source":"3"},
+			{"u_time":"MJD","time":"28602.2","e_time":"0.3","band":"pg","magnitude":"15.8","upperlimit":true,"telescope":"3-inch Ross-Fecker","source":"3"},
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"2"},
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"2.695","u_frequency":"GHz","fluxdensity":"7","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"8.085","u_frequency":"GHz","fluxdensity":"8","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"4"}
     ]
   }
 }

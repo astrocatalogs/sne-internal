@@ -4,8 +4,9 @@
 		"sources":[
 			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
 			{"bibcode":"1973A&A....22..317D","alias":"2"},
-			{"bibcode":"1985ApJ...296..379E","alias":"3"},
-			{"bibcode":"1989ApJ...336..421W","alias":"4"}
+			{"bibcode":"1973A&A....26..105D","alias":"3"},
+			{"bibcode":"1985ApJ...296..379E","alias":"4"},
+			{"bibcode":"1989ApJ...336..421W","alias":"5"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"41104.1","e_time":"0.05","band":"visual","magnitude":"11.6","observer":"LK (AAVSO)","source":"1"},
@@ -62,7 +63,7 @@
 			{"u_time":"MJD","time":"41130.1","e_time":"0.05","band":"visual","magnitude":"13.5","observer":"FD (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41130.2","e_time":"0.05","band":"visual","magnitude":"14.5","observer":"P (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41132.2","e_time":"0.05","band":"visual","magnitude":"14.5","observer":"P (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"41132.3","band":"K","system":"Vega","magnitude":"13.06","e_magnitude":"0.14","telescope":"Palomar 5 m","source":"3"},
+			{"u_time":"MJD","time":"41132.3","band":"K","system":"Vega","magnitude":"13.06","e_magnitude":"0.14","telescope":"Palomar 5 m","source":"4"},
 			{"u_time":"MJD","time":"41135.1","e_time":"0.05","band":"visual","magnitude":"14.3","observer":"LX (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41135.1","e_time":"0.05","band":"visual","magnitude":"13.0","upperlimit":true,"observer":"SC (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41135.2","e_time":"0.05","band":"visual","magnitude":"13.7","observer":"GLF (AAVSO)","source":"1"},
@@ -90,7 +91,7 @@
 			{"u_time":"MJD","time":"41153.2","e_time":"0.05","band":"visual","magnitude":"14.5","observer":"HR (AAVSO) and P (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41154.2","e_time":"0.05","band":"visual","magnitude":"14.0","upperlimit":true,"observer":"HR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41154.2","e_time":"0.05","band":"visual","magnitude":"14.5","observer":"P (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"41156.3","band":"K","system":"Vega","magnitude":"14.46","e_magnitude":"0.35","telescope":"Palomar 5 m","source":"3"},
+			{"u_time":"MJD","time":"41156.3","band":"K","system":"Vega","magnitude":"14.46","e_magnitude":"0.35","telescope":"Palomar 5 m","source":"4"},
 			{"u_time":"MJD","time":"41159.2","e_time":"0.05","band":"visual","magnitude":"14.6","observer":"HR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41159.2","e_time":"0.05","band":"visual","magnitude":"14.7","observer":"P (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41160.14","band":"visual","magnitude":"15.2","observer":"SCE (AAVSO)","source":"1"},
@@ -109,13 +110,14 @@
 			{"u_time":"MJD","time":"41189.1","e_time":"0.05","band":"visual","magnitude":"13.0","upperlimit":true,"observer":"HK (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41201.1","e_time":"0.05","band":"visual","magnitude":"13.0","upperlimit":true,"observer":"HK (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41308.37","band":"visual","magnitude":"15.0","upperlimit":true,"observer":"SCE (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"41384","e_time":"289","frequency":"1.415","u_frequency":"GHz","fluxdensity":"3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"3"},
 			{"u_time":"MJD","time":"41384.95","band":"pg","magnitude":"18.00","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"2"},
 			{"u_time":"MJD","time":"41384.98","band":"pg","magnitude":"18.00","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"2"},
 			{"u_time":"MJD","time":"41394.05","band":"pg","magnitude":"18.00","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"2"},
 			{"u_time":"MJD","time":"41424.2","e_time":"0.05","band":"visual","magnitude":"14.6","observer":"MUR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41466.1","e_time":"0.05","band":"visual","magnitude":"9.3","observer":"HK (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41479.2","e_time":"0.05","band":"visual","magnitude":"14.1","upperlimit":true,"observer":"MUR (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"45099.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"4"}
+			{"u_time":"MJD","time":"45099.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"5"}
 		]
 	}
 }

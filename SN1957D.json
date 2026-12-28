@@ -2,22 +2,26 @@
 	"SN1957D":{
 		"name":"SN1957D",
 		"sources":[
-			{"bibcode":"2002ApJ...573..306E","alias":"1"},
-			{"bibcode":"2006AJ....131..889S","alias":"2"},
-			{"bibcode":"2020ApJ...901..119R","alias":"3"}
+			{"bibcode":"2020MNRAS.495..479R","alias":"1"},
+			{"bibcode":"2002ApJ...573..306E","alias":"2"},
+			{"bibcode":"2006AJ....131..889S","alias":"3"},
+			{"bibcode":"2020ApJ...901..119R","alias":"4"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"45683.5","e_time":"0.5","frequency":"1.446","u_frequency":"GHz","fluxdensity":"2.7","u_fluxdensity":"mJy","e_fluxdensity":"0.1","telescope":"VLA","source":"1"},
-			{"u_time":"MJD","time":"45772.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"2.1","u_fluxdensity":"mJy","e_fluxdensity":"0.06","telescope":"VLA","source":"1"},
-			{"u_time":"MJD","time":"48178.5","e_time":"0.5","frequency":"4.848","u_frequency":"GHz","fluxdensity":"1.50","u_fluxdensity":"mJy","e_fluxdensity":"0.04","telescope":"VLA","description":"new reduction of archival data","source":"2"},
-			{"u_time":"MJD","time":"48625.5","e_time":"0.5","frequency":"1.515","u_frequency":"GHz","fluxdensity":"1.75","u_fluxdensity":"mJy","e_fluxdensity":"0.07","telescope":"VLA","description":"new reduction of archival data","source":"2"},
-			{"u_time":"MJD","time":"50978.5","e_time":"1.5","frequency":"1.450","u_frequency":"GHz","fluxdensity":"0.73","u_fluxdensity":"mJy","e_fluxdensity":"0.09","telescope":"VLA","source":"2"},
-			{"u_time":"MJD","time":"51118","e_time":"1","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.64","u_fluxdensity":"mJy","e_fluxdensity":"0.05","telescope":"VLA","source":"2"},
-			{"u_time":"MJD","time":"51663.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"2.337E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (thermal plasma)","source":"3"},
-			{"u_time":"MJD","time":"52156.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"6.281E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (thermal plasma)","source":"3"},
-			{"u_time":"MJD","time":"55554.5","e_time":"1.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"1.035E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.319E-15","e_lower_flux":"0.319E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (thermal plasma)","source":"3"},
-			{"u_time":"MJD","time":"55779.5","e_time":"144.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"0.744E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.197E-15","e_lower_flux":"0.197E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (thermal plasma)","source":"3"},
-			{"u_time":"MJD","time":"56815.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"0.912E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.853E-15","e_lower_flux":"0.853E-15","telescope":"Chandra","instrument":"ACIS-I","description":"unabsorbed flux from a spectral model (thermal plasma)","source":"3"}
+			{"u_time":"MJD","time":"45683.5","e_time":"0.5","frequency":"1.446","u_frequency":"GHz","fluxdensity":"2.7","u_fluxdensity":"mJy","e_fluxdensity":"0.1","telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"45772.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"2.1","u_fluxdensity":"mJy","e_fluxdensity":"0.06","telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"48178.5","e_time":"0.5","frequency":"4.848","u_frequency":"GHz","fluxdensity":"1.50","u_fluxdensity":"mJy","e_fluxdensity":"0.04","telescope":"VLA","description":"new reduction of archival data","source":"3"},
+			{"u_time":"MJD","time":"48625.5","e_time":"0.5","frequency":"1.515","u_frequency":"GHz","fluxdensity":"1.75","u_fluxdensity":"mJy","e_fluxdensity":"0.07","telescope":"VLA","description":"new reduction of archival data","source":"3"},
+			{"u_time":"MJD","time":"50978.5","e_time":"1.5","frequency":"1.450","u_frequency":"GHz","fluxdensity":"0.73","u_fluxdensity":"mJy","e_fluxdensity":"0.09","telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"51118","e_time":"1","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.64","u_fluxdensity":"mJy","e_fluxdensity":"0.05","telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"51663.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"2.337E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (thermal plasma)","source":"4"},
+			{"u_time":"MJD","time":"52156.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"6.281E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (thermal plasma)","source":"4"},
+			{"u_time":"MJD","time":"55554.5","e_time":"1.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"1.035E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.319E-15","e_lower_flux":"0.319E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (thermal plasma)","source":"4"},
+			{"u_time":"MJD","time":"55680.5","e_time":"1.5","frequency":"5.5","u_frequency":"GHz","fluxdensity":"0.30","u_fluxdensity":"mJy","e_fluxdensity":"0.03","telescope":"ATCA","source":"1"},
+			{"u_time":"MJD","time":"55779.5","e_time":"144.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"0.744E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.197E-15","e_lower_flux":"0.197E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (thermal plasma)","source":"4"},
+			{"u_time":"MJD","time":"56815.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"0.912E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.853E-15","e_lower_flux":"0.853E-15","telescope":"Chandra","instrument":"ACIS-I","description":"unabsorbed flux from a spectral model (thermal plasma)","source":"4"},
+			{"u_time":"MJD","time":"57198.5","e_time":"1.5","frequency":"5.5","u_frequency":"GHz","fluxdensity":"0.195","u_fluxdensity":"mJy","e_fluxdensity":"0.01","telescope":"ATCA","source":"1"},
+			{"u_time":"MJD","time":"58078.5","e_time":"1.5","frequency":"5.5","u_frequency":"GHz","fluxdensity":"0.160","u_fluxdensity":"mJy","e_fluxdensity":"0.02","telescope":"ATCA","source":"1"}
 		]
 	}
 }

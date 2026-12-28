@@ -10,7 +10,8 @@
 			{"bibcode":"1989IAUC.4802....3P","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04802.html","alias":"3"},
 			{"bibcode":"1989IAUC.4820....3P","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04820.html","alias":"4"},
 			{"bibcode":"1989IAUC.4838....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04838.html","alias":"5"},
-			{"bibcode":"1989IAUC.4792....3U","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04792.html","alias":"6"}
+			{"bibcode":"1989IAUC.4792....3U","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04792.html","alias":"6"},
+			{"bibcode":"2021ApJ...908...75B","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47650.5","e_time":"0.5","magnitude":"17.5","description":"band not stated; seen with 90 percent confidence","source":"1"},
@@ -26,7 +27,10 @@
 			{"u_time":"MJD","time":"47717.8","band":"visual","magnitude":"16.5","observer":"T. Martinez","description":"uncertain; replaces the estimate for July 10.3 in IAUC 4820","source":"5"},
 			{"u_time":"MJD","time":"47721.1","band":"visual","magnitude":"16.0","observer":"R. Parmentier","source":"4"},
 			{"u_time":"MJD","time":"47736.21","band":"visual","magnitude":"16.8","observer":"R. Bunge","source":"5"},
-			{"u_time":"MJD","time":"47740.21","band":"visual","magnitude":"16.8","observer":"R. Bunge","source":"5"}
+			{"u_time":"MJD","time":"47740.21","band":"visual","magnitude":"16.8","observer":"R. Bunge","source":"5"},
+			{"u_time":"MJD","time":"47884.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.254","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"},
+			{"u_time":"MJD","time":"47938.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.162","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"},
+			{"u_time":"MJD","time":"48016.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.204","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"}
 		]
 	}
 }

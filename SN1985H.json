@@ -5,10 +5,13 @@
 			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1985IAUC.4053....2W","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04053.html","alias":"1"}
+			{"bibcode":"1985IAUC.4053....2W","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04053.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"46167.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.4","observer":"C. Opal and E. Bozyan","source":"1"}
+			{"u_time":"MJD","time":"46167.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.4","observer":"C. Opal and E. Bozyan","source":"1"},
+			{"u_time":"MJD","time":"46192.5","e_time":"0.5","frequency":"4.85","u_frequency":"GHz","fluxdensity":"0.155","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"47192.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration AB","source":"2"}
 		]
 	}
 }

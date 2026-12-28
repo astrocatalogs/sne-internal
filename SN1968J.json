@@ -10,7 +10,12 @@
 				"url":"http://adsabs.harvard.edu/abs/2013Ap.....56..153A",
 				"bibcode":"2013Ap.....56..153A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1972ApJ...173..205U","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39987","e_time":"8","energy":["7.7","22"],"u_energy":"keV","flux":"1100000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"2"},
+			{"u_time":"MJD","time":"39987","e_time":"8","energy":["7.7","113"],"u_energy":"keV","flux":"2800000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"2"}
 		],
 		"claimedtype":[
 			{
