@@ -6,10 +6,18 @@
 			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"}
 		],
 		"sources":[
-			{"bibcode":"1975PASP...87..401K","alias":"1"}
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
+			{"bibcode":"1975PASP...87..401K","alias":"2"}
+		],
+		"ra":[
+			{"value":"11:12:27.11","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+21:46:53.5","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"35187.5","e_time":"1","band":"pg","magnitude":"19.3","telescope":"Palomar 48-inch Schmidt","description":"plates of March 21 and 22","source":"1"}
+			{"u_time":"MJD","time":"35187.5","e_time":"1","band":"pg","magnitude":"19.3","telescope":"Palomar 48-inch Schmidt","description":"plates of March 21 and 22","source":"2"},
+			{"u_time":"MJD","time":"35188.326","band":"R","system":"Vega","magnitude":"18.65","e_magnitude":"0.31","telescope":"Palomar Schmidt","description":"plate E1353, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }

@@ -11,7 +11,7 @@
 			{"value":"+49:19:54.6","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"35221.256","band":"R","system":"Vega","magnitude":"17.44","e_magnitude":"0.14","telescope":"Palomar Schmidt","description":"plate E1408, aperture photometry calibrated with Gaia DR3 stars; light at the position on a later survey plate subtracted","source":"1"}
+			{"u_time":"MJD","time":"35221.256","band":"R","system":"Vega","magnitude":"17.95","e_magnitude":"0.15","telescope":"Palomar Schmidt","description":"plate E1408, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; fainter than the comparison stars, so extrapolated","source":"1"}
 		]
 	}
 }

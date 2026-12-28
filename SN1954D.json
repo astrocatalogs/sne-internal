@@ -11,7 +11,7 @@
 			{"value":"+31:40:37.3","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"35019.323","band":"R","system":"Vega","magnitude":"16.65","e_magnitude":"0.17","telescope":"Palomar Schmidt","description":"plate e1244, aperture photometry calibrated with Gaia DR3 stars","source":"1"}
+			{"u_time":"MJD","time":"35019.323","band":"R","system":"Vega","magnitude":"16.51","e_magnitude":"0.17","telescope":"Palomar Schmidt","description":"plate e1244, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }

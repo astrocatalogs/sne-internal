@@ -1,0 +1,17 @@
+{
+	"SN1975U":{
+		"name":"SN1975U",
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"}
+		],
+		"ra":[
+			{"value":"00:29:13.13","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"-60:04:29.8","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42665.652","band":"B_J","magnitude":"19.30","e_magnitude":"0.26","telescope":"UK Schmidt","description":"plate J 1812, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

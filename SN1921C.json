@@ -19,10 +19,10 @@
 			{"value":"+41:21:32.2","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"23031.36","band":"B","system":"Vega","magnitude":"11.40","e_magnitude":"0.15","description":"Harvard plate ac24449, aperture photometry calibrated with APASS B","source":"1"},
-			{"u_time":"MJD","time":"23032.39","band":"B","system":"Vega","magnitude":"11.19","e_magnitude":"0.13","description":"Harvard plate ac24462, aperture photometry calibrated with APASS B","source":"1"},
-			{"u_time":"MJD","time":"23056.37","band":"B","system":"Vega","magnitude":"12.96","e_magnitude":"0.14","description":"Harvard plate mc18301, aperture photometry calibrated with APASS B","source":"1"},
-			{"u_time":"MJD","time":"23081.30","band":"B","system":"Vega","magnitude":"14.28","e_magnitude":"0.16","description":"Harvard plate i40912, aperture photometry calibrated with APASS B","source":"1"}
+			{"u_time":"MJD","time":"23031.36","band":"B","system":"Vega","magnitude":"11.40","e_magnitude":"0.15","description":"Harvard plate ac24449, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"1"},
+			{"u_time":"MJD","time":"23032.39","band":"B","system":"Vega","magnitude":"11.19","e_magnitude":"0.13","description":"Harvard plate ac24462, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"1"},
+			{"u_time":"MJD","time":"23056.37","band":"B","system":"Vega","magnitude":"12.96","e_magnitude":"0.14","description":"Harvard plate mc18301, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"1"},
+			{"u_time":"MJD","time":"23081.30","band":"B","system":"Vega","magnitude":"14.28","e_magnitude":"0.16","description":"Harvard plate i40912, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"1"}
 		]
 	}
 }

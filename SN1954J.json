@@ -13,7 +13,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"35039.5","e_time":"1","band":"pg","magnitude":"16.0","telescope":"Palomar 48-inch Schmidt","source":"2"},
-			{"u_time":"MJD","time":"35136.390","band":"R","system":"Vega","magnitude":"16.19","e_magnitude":"0.13","telescope":"Palomar Schmidt","description":"plate E1330, aperture photometry calibrated with Gaia DR3 stars","source":"1"}
+			{"u_time":"MJD","time":"35136.390","band":"R","system":"Vega","magnitude":"14.79","e_magnitude":"0.37","telescope":"Palomar Schmidt","description":"plate E1330, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; brighter than the comparison stars, so extrapolated","source":"1"}
 		]
 	}
 }

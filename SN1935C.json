@@ -17,12 +17,12 @@
 		"photometry":[
 			{"u_time":"MJD","time":"28041.06","band":"B","system":"Vega","magnitude":"15.3","upperlimit":true,"description":"Harvard plate b60116, no star at the position; plate limit from APASS B","source":"2"},
 			{"u_time":"MJD","time":"28047.04","band":"B","system":"Vega","magnitude":"15.5","upperlimit":true,"description":"Harvard plate b60144, no star at the position; plate limit from APASS B","source":"2"},
-			{"u_time":"MJD","time":"28063.14","band":"B","system":"Vega","magnitude":"12.79","e_magnitude":"0.18","description":"Harvard plate am17121, aperture photometry calibrated with APASS B","source":"2"},
+			{"u_time":"MJD","time":"28063.14","band":"B","system":"Vega","magnitude":"12.99","e_magnitude":"0.22","description":"Harvard plate am17121, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 14.7) subtracted with a modern template image","source":"2"},
 			{"u_time":"MJD","time":"28064.5","e_time":"0.5","band":"pg","magnitude":"12.5","observer":"E. H. Boyce","description":"observed maximum, Harvard plate","source":"1"},
-			{"u_time":"MJD","time":"28066.14","band":"B","system":"Vega","magnitude":"12.60","e_magnitude":"0.18","description":"Harvard plate am17141, aperture photometry calibrated with APASS B","source":"2"},
-			{"u_time":"MJD","time":"28070.98","band":"B","system":"Vega","magnitude":"13.01","e_magnitude":"0.14","description":"Harvard plate mf21120, aperture photometry calibrated with APASS B","source":"2"},
-			{"u_time":"MJD","time":"28072.98","band":"B","system":"Vega","magnitude":"13.16","e_magnitude":"0.12","description":"Harvard plate mf21145, aperture photometry calibrated with APASS B","source":"2"},
-			{"u_time":"MJD","time":"28075.03","band":"B","system":"Vega","magnitude":"13.15","e_magnitude":"0.24","description":"Harvard plate am17169, aperture photometry calibrated with APASS B","source":"2"}
+			{"u_time":"MJD","time":"28066.14","band":"B","system":"Vega","magnitude":"12.77","e_magnitude":"0.21","description":"Harvard plate am17141, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 14.7) subtracted with a modern template image","source":"2"},
+			{"u_time":"MJD","time":"28070.98","band":"B","system":"Vega","magnitude":"13.26","e_magnitude":"0.19","description":"Harvard plate mf21120, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 14.7) subtracted with a modern template image","source":"2"},
+			{"u_time":"MJD","time":"28072.98","band":"B","system":"Vega","magnitude":"13.46","e_magnitude":"0.18","description":"Harvard plate mf21145, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 14.7) subtracted with a modern template image","source":"2"},
+			{"u_time":"MJD","time":"28075.03","band":"B","system":"Vega","magnitude":"13.45","e_magnitude":"0.33","description":"Harvard plate am17169, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 14.7) subtracted with a modern template image","source":"2"}
 		]
 	}
 }

@@ -11,7 +11,7 @@
 			{"value":"+11:10:36.4","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"47506.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.99","e_magnitude":"0.15","telescope":"Palomar Schmidt","description":"plate SF02245, aperture photometry calibrated with Gaia DR3 stars; light at the position on a later survey plate subtracted","source":"1"}
+			{"u_time":"MJD","time":"47506.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.67","e_magnitude":"0.38","telescope":"Palomar Schmidt","description":"plate SF02245, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }

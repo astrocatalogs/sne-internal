@@ -12,6 +12,18 @@
 			{"value":"CBAT SN","kind":"name","extra":"dec"},
 			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
 			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"}
+		],
+		"ra":[
+			{"value":"11:04:58.95","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+30:01:57.2","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"35188.319","band":"R","system":"Vega","magnitude":"16.37","e_magnitude":"0.17","telescope":"Palomar Schmidt","description":"plate E 1357, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }
