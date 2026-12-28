@@ -6,10 +6,13 @@
 		],
 		"sources":[
 			{"bibcode":"1985IAUC.4053....2W","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04053.html","alias":"1"},
-			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+			{"bibcode":"2021ApJ...908...75B","alias":"2"},
+			{"bibcode":"1985IBVS.2768....1S","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46167.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.4","observer":"C. Opal and E. Bozyan","source":"1"},
+			{"u_time":"MJD","time":"46168.183","band":"V","system":"Vega","magnitude":"17.0","e_magnitude":"0.2","telescope":"McGraw-Hill 1.3 m","instrument":"Mark II intensified Reticon","description":"from a flux-calibrated spectrum","source":"3"},
+			{"u_time":"MJD","time":"46168.183","band":"B","system":"Vega","magnitude":"18.5","telescope":"McGraw-Hill 1.3 m","instrument":"Mark II intensified Reticon","description":"from a flux-calibrated spectrum","source":"3"},
 			{"u_time":"MJD","time":"46192.5","e_time":"0.5","frequency":"4.85","u_frequency":"GHz","fluxdensity":"0.155","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
 			{"u_time":"MJD","time":"47192.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration AB","source":"2"}
 		]

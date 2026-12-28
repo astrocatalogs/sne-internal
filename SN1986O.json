@@ -7,11 +7,13 @@
 		"sources":[
 			{"bibcode":"1987IAUC.4298....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04298.html","alias":"1"},
 			{"bibcode":"2006ApJ...646..369P","alias":"2"},
-			{"bibcode":"1990AJ....100..771T","alias":"3"}
+			{"bibcode":"1988A&A...202...55A","alias":"3"},
+			{"bibcode":"1990AJ....100..771T","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46788.5","e_time":"0.5","magnitude":"14","observer":"C. Pennypacker et al.","description":"band not stated","source":"1"},
-			{"u_time":"MJD","time":"47177.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"22.0","upperlimit":true,"telescope":"Danish 1.5-m","source":"3"},
+			{"u_time":"MJD","time":"46827.13","band":"V","system":"Vega","magnitude":"16.03","e_magnitude":"0.05","telescope":"ESO 3.6 m","instrument":"EFOSC","source":"3"},
+			{"u_time":"MJD","time":"47177.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"22.0","upperlimit":true,"telescope":"Danish 1.5-m","source":"4"},
 			{"u_time":"MJD","time":"47254.5","e_time":"0.5","frequency":"1.4","u_frequency":"GHz","fluxdensity":"1.47","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"2"},
 			{"u_time":"MJD","time":"47254.5","e_time":"0.5","frequency":"4.8","u_frequency":"GHz","fluxdensity":"0.18","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"2"},
 			{"u_time":"MJD","time":"47724.5","e_time":"0.5","frequency":"4.8","u_frequency":"GHz","fluxdensity":"0.24","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"2"}
