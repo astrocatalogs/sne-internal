@@ -3,7 +3,8 @@
 		"name":"AT1983ah",
 		"sources":[
 			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1983ah","alias":"1"},
-			{"bibcode":"2024TNSTR.694....1D","alias":"2"}
+			{"bibcode":"2024TNSTR.694....1D","alias":"2"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"3"}
 		],
 		"alias":[
 			{"value":"AT1983ah","source":"1,2"}
@@ -27,7 +28,11 @@
 			{"value":"PGC045473","source":"1,2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"45465.494","band":"B","magnitude":"15.2","telescope":"UK Schmidt Telescope","description":"Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"}
+			{"u_time":"MJD","time":"45431.54","band":"B","system":"Vega","magnitude":"15.3","upperlimit":true,"telescope":"Harvard plate dsb01034","description":"no star at the position; plate limit from APASS B","source":"3"},
+			{"u_time":"MJD","time":"45441.49","band":"B","system":"Vega","magnitude":"14.9","upperlimit":true,"telescope":"Harvard plate dsb01035","description":"no star at the position; plate limit from APASS B","source":"3"},
+			{"u_time":"MJD","time":"45465.494","band":"B","magnitude":"15.2","telescope":"UK Schmidt Telescope","description":"Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"},
+			{"u_time":"MJD","time":"45488.40","band":"B","system":"Vega","magnitude":"15.1","upperlimit":true,"telescope":"Harvard plate dsb01043","description":"no star at the position; plate limit from APASS B","source":"3"},
+			{"u_time":"MJD","time":"45520.34","band":"B","system":"Vega","magnitude":"15.2","upperlimit":true,"telescope":"Harvard plate dsb01071","description":"no star at the position; plate limit from APASS B","source":"3"}
 		]
 	}
 }

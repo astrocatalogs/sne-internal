@@ -3,7 +3,8 @@
 		"name":"AT1982ae",
 		"sources":[
 			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1982ae","alias":"1"},
-			{"bibcode":"2022TNSTR2634....1D","alias":"2"}
+			{"bibcode":"2022TNSTR2634....1D","alias":"2"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"3"}
 		],
 		"alias":[
 			{"value":"AT1982ae","source":"1,2"}
@@ -24,7 +25,10 @@
 			{"value":"Artem Doronin, Denis Denisenko (Vorobyovy Gory Education Center)","source":"1,2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"44971.710","band":"B","magnitude":"15.2","telescope":"UK Schmidt Telescope","description":"SERC-J Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"}
+			{"u_time":"MJD","time":"44964.57","band":"B","system":"Vega","magnitude":"14.8","upperlimit":true,"telescope":"Harvard plate dsb00842","description":"no star at the position; plate limit from APASS B","source":"3"},
+			{"u_time":"MJD","time":"44971.710","band":"B","magnitude":"15.2","telescope":"UK Schmidt Telescope","description":"SERC-J Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"},
+			{"u_time":"MJD","time":"44993.60","band":"B","system":"Vega","magnitude":"14.8","upperlimit":true,"telescope":"Harvard plate dsb00852","description":"no star at the position; plate limit from APASS B","source":"3"},
+			{"u_time":"MJD","time":"45086.34","band":"B","system":"Vega","magnitude":"15.0","upperlimit":true,"telescope":"Harvard plate dsb00881","description":"no star at the position; plate limit from APASS B","source":"3"}
 		]
 	}
 }
