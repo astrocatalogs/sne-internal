@@ -40,7 +40,6 @@
 				"band":"pg",
 				"upperlimit":true
 			},
-			{"u_time":"MJD","time":"28422.06","band":"B","system":"Vega","magnitude":"15.72","e_magnitude":"0.16","description":"Harvard plate a18893, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 17.1) subtracted with a modern template image","source":"2"},
 			{"u_time":"MJD","time":"28428.00","band":"B","system":"Vega","magnitude":"14.99","e_magnitude":"0.23","description":"Harvard plate mf22397, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 17.5) subtracted with a modern template image","source":"2"},
 			{"u_time":"MJD","time":"28431.97","band":"B","system":"Vega","magnitude":"14.96","e_magnitude":"0.22","description":"Harvard plate mf22470, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 17.5) subtracted with a modern template image","source":"2"}
 		]
