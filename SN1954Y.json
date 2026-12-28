@@ -1,8 +1,8 @@
 {
 	"SN1954Y":{
 		"name":"SN1954Y",
-		"aliases":[
-			"SN1954Y"
+		"alias":[
+			{"value":"SN1954Y"}
 		],
 		"sources":[
 			{
@@ -10,7 +10,11 @@
 				"url":"http://adsabs.harvard.edu/abs/2013Ap.....56..153A",
 				"bibcode":"2013Ap.....56..153A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1974PASP...86..516K","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34833.5","e_time":"1","magnitude":"19.4","telescope":"Palomar 48-inch Schmidt","description":"band not stated; magnitude is under the heading m_v in the table, but other Palomar reports give photographic magnitudes for Sky Survey plates","source":"2"}
 		],
 		"claimedtype":[
 			{

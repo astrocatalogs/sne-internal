@@ -1,0 +1,16 @@
+{
+	"SN1983O":{
+		"name":"SN1983O",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3835....0W","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03835.html","alias":"1"},
+			{"bibcode":"1983IAUC.3839....2A","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03839.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45515.5","e_time":"0.5","band":"pv","magnitude":"14.5","observer":"P. Wild","source":"1"},
+			{"u_time":"MJD","time":"45521.924","band":"pg","magnitude":"15.2","observer":"R. W. Argyle","source":"2"}
+		]
+	}
+}

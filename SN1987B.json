@@ -1,0 +1,29 @@
+{
+	"SN1987B":{
+		"name":"SN1987B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
+			{"bibcode":"1987IAUC.4321....1E","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04321.html","alias":"2"},
+			{"bibcode":"1987IAUC.4322....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04322.html","alias":"3"},
+			{"bibcode":"1987IAUC.4370....3M","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04370.html","alias":"4"},
+			{"bibcode":"1996AJ....111.1271V","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46850.7","band":"visual","magnitude":"15","observer":"R. Evans","source":"2"},
+			{"u_time":"MJD","time":"46853.70","band":"visual","magnitude":"14.4","observer":"T. Cragg","description":"uncertain","source":"3"},
+			{"u_time":"MJD","time":"46854.6","e_time":"0.05","band":"visual","magnitude":"14.5","observer":"CR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"46862.34","band":"visual","magnitude":"14.5","observer":"J. Griese","source":"4"},
+			{"u_time":"MJD","time":"46864.4","e_time":"0.05","band":"visual","magnitude":"14.5","observer":"RR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"46865.36","band":"visual","magnitude":"14.5","observer":"J. Griese","source":"4"},
+			{"u_time":"MJD","time":"46879.34","band":"visual","magnitude":"14.4","observer":"J. Griese","description":"uncertain","source":"4"},
+			{"u_time":"MJD","time":"46887.3","e_time":"0.05","band":"visual","magnitude":"15.3","observer":"RR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"46887.33","band":"visual","magnitude":"15.5","observer":"R. Royer","source":"4"},
+			{"u_time":"MJD","time":"46971.2","e_time":"0.05","magnitude":"17.0","upperlimit":true,"observer":"RR (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"49008.5","e_time":"0.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.12","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"5"},
+			{"u_time":"MJD","time":"49008.5","e_time":"0.5","frequency":"1.435","u_frequency":"GHz","fluxdensity":"0.18","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"5"}
+		]
+	}
+}

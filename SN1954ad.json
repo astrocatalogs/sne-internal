@@ -1,0 +1,17 @@
+{
+	"SN1954ad":{
+		"name":"SN1954ad",
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"}
+		],
+		"ra":[
+			{"value":"08:32:46.38","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+00:13:34.8","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"35097.449","band":"R","system":"Vega","magnitude":"18.13","e_magnitude":"0.33","telescope":"Palomar Schmidt","description":"plate E1305, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

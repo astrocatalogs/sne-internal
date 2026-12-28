@@ -4,7 +4,8 @@
 		"sources":[
 			{
 				"bibcode":"1938ApJ....88..285B"
-			}
+			},
+			{"bibcode":"1939BHarO.910....1H","alias":"2"}
 		],
 		"alias":[
 			{
@@ -29,7 +30,10 @@
 				"u_time":"MJD",
 				"magnitude":"12.9",
 				"band":"pg"
-			}
+			},
+			{"u_time":"MJD","time":"13301.2","e_time":"0.3","band":"pg","magnitude":"12.5","telescope":"8-inch Draper","source":"2"},
+			{"u_time":"MJD","time":"13324.2","e_time":"0.3","band":"pg","magnitude":"13.3","telescope":"8-inch Draper and 8-inch Bache","source":"2"},
+			{"u_time":"MJD","time":"13350.2","e_time":"0.3","band":"pg","magnitude":"14.0","telescope":"8-inch Bache","source":"2"}
 		]
 	}
 }

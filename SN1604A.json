@@ -1,9 +1,9 @@
 {
   "SN1604A":{
     "name":"SN1604A",
-    "aliases":[
-      "SN1604A",
-      "Kepler's supernova"
+    "alias":[
+      {"value":"SN1604A"},
+      {"value":"Kepler's supernova"}
     ],
     "sources":[
       {

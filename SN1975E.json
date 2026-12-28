@@ -1,0 +1,16 @@
+{
+	"SN1975E":{
+		"name":"SN1975E",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1975IAUC.2776....1D","url":"http://www.cbat.eps.harvard.edu/iauc/02700/02776.html","alias":"1"},
+			{"bibcode":"1975IAUC.2782....1D","url":"http://www.cbat.eps.harvard.edu/iauc/02700/02782.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42539.1284","band":"pv","magnitude":"16.7","observer":"Y. and J. R. Dunlap","source":"1"},
+			{"u_time":"MJD","time":"42547.1","band":"pv","magnitude":"17.4","observer":"J. R. Dunlap","source":"2"}
+		]
+	}
+}

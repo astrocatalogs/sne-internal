@@ -1,0 +1,24 @@
+{
+	"SN1954D":{
+		"name":"SN1954D",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
+			{"bibcode":"1967PASP...79..456Z","alias":"2"},
+			{"bibcode":"1998yCat.1252....0M","alias":"3"}
+		],
+		"ra":[
+			{"value":"00:32:11.14","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+31:40:37.3","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"35018.5","e_time":"0.5","band":"pg","magnitude":"17.4","observer":"C. T. Kowal","telescope":"Palomar Schmidt","description":"estimate","source":"2"},
+			{"u_time":"MJD","time":"35019.32","e_time":"0.1","band":"B","system":"Vega","magnitude":"18.85","e_magnitude":"0.35","telescope":"Palomar Schmidt","description":"Palomar Observatory Sky Survey blue plate, USNO-A2.0 magnitude recalibrated with Gaia DR3 stars of the same field; host galaxy light is faint and is not subtracted","source":"3"},
+			{"u_time":"MJD","time":"35019.323","band":"R","system":"Vega","magnitude":"16.51","e_magnitude":"0.17","telescope":"Palomar Schmidt","description":"plate e1244, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

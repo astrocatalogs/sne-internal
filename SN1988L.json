@@ -1,0 +1,17 @@
+{
+	"SN1988L":{
+		"name":"SN1988L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4590....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04590.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47281.39","magnitude":"16.5","observer":"S. Perlmutter and C. Pennypacker","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"47285.1","band":"J","system":"Vega","magnitude":"15.15","e_magnitude":"0.05","observer":"J. R. Graham and B. T. Soifer","source":"1"},
+			{"u_time":"MJD","time":"47285.1","band":"H","system":"Vega","magnitude":"14.90","e_magnitude":"0.05","observer":"J. R. Graham and B. T. Soifer","source":"1"},
+			{"u_time":"MJD","time":"47285.1","band":"K","system":"Vega","magnitude":"14.85","e_magnitude":"0.05","observer":"J. R. Graham and B. T. Soifer","source":"1"}
+		]
+	}
+}

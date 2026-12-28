@@ -1,0 +1,12 @@
+{
+	"SN1968I":{
+		"name":"SN1968I",
+		"sources":[
+			{"bibcode":"1972ApJ...173..205U","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39953","e_time":"13","energy":["7.7","22"],"u_energy":"keV","flux":"790000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"39953","e_time":"13","energy":["7.7","113"],"u_energy":"keV","flux":"1800000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"1"}
+		]
+	}
+}

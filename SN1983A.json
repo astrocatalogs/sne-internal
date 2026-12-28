@@ -1,0 +1,16 @@
+{
+	"SN1983A":{
+		"name":"SN1983A",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3764......","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03764.html","alias":"1"},
+			{"bibcode":"1983IAUC.3769....2G","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03769.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45347.29","band":"pg","magnitude":"17.5","observer":"L. E. Gonzalez and J. Maza","source":"1"},
+			{"u_time":"MJD","time":"45359.2","band":"pg","magnitude":"18.5","description":"approximate","source":"2"}
+		]
+	}
+}

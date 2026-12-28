@@ -1,0 +1,14 @@
+{
+	"SN1961T":{
+		"name":"SN1961T",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1963PASP...75..236Z","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"37611.5","e_time":"1","band":"pg","magnitude":"17.5","telescope":"Palomar 48-inch Schmidt","description":"listed as 1961x in the report","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"SN1972P":{
+		"name":"SN1972P",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"ra"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1973PASP...85..427K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41598.5","e_time":"1","band":"pv","magnitude":"18.0","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

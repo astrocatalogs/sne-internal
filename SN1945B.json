@@ -1,0 +1,31 @@
+{
+	"SN1945B":{
+		"name":"SN1945B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2020MNRAS.495..479R","alias":"1"},
+			{"bibcode":"1990IBVS.3497....1L","alias":"2"},
+			{"bibcode":"2002ApJ...573..306E","alias":"3"},
+			{"bibcode":"2006AJ....131..889S","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"31619.0","band":"B","system":"Vega","magnitude":"15","upperlimit":true,"observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"2"},
+			{"u_time":"MJD","time":"31637.9","band":"B","system":"Vega","magnitude":"14.5","upperlimit":true,"observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"2"},
+			{"u_time":"MJD","time":"31649.9","band":"B","system":"Vega","magnitude":"14.2","observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"2"},
+			{"u_time":"MJD","time":"31666.9","band":"B","system":"Vega","magnitude":"13.7","observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"2"},
+			{"u_time":"MJD","time":"31668.9","band":"B","system":"Vega","magnitude":"14.0","observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"2"},
+			{"u_time":"MJD","time":"31674.9","band":"B","system":"Vega","magnitude":"14.5","observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"2"},
+			{"u_time":"MJD","time":"45683.5","e_time":"0.5","frequency":"1.446","u_frequency":"GHz","fluxdensity":"0.57","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"45772.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.16","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"48178.5","e_time":"0.5","frequency":"4.848","u_frequency":"GHz","fluxdensity":"0.084","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"48625.5","e_time":"0.5","frequency":"1.515","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"50978.5","e_time":"1.5","frequency":"1.450","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
+			{"u_time":"MJD","time":"51118","e_time":"1","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.12","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
+			{"u_time":"MJD","time":"55680.5","e_time":"1.5","frequency":"5.5","u_frequency":"GHz","fluxdensity":"0.075","u_fluxdensity":"mJy","upperlimit":true,"telescope":"ATCA","source":"1"},
+			{"u_time":"MJD","time":"57198.5","e_time":"1.5","frequency":"5.5","u_frequency":"GHz","fluxdensity":"0.025","u_fluxdensity":"mJy","upperlimit":true,"telescope":"ATCA","source":"1"},
+			{"u_time":"MJD","time":"58078.5","e_time":"1.5","frequency":"5.5","u_frequency":"GHz","fluxdensity":"0.060","u_fluxdensity":"mJy","upperlimit":true,"telescope":"ATCA","source":"1"}
+		]
+	}
+}

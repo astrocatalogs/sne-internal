@@ -1,0 +1,14 @@
+{
+	"SN1988J":{
+		"name":"SN1988J",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4568....2S","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04568.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47234.89","band":"pg","magnitude":"17.0","observer":"G. N. Kimeridze","source":"1"}
+		]
+	}
+}

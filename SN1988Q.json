@@ -1,0 +1,17 @@
+{
+	"SN1988Q":{
+		"name":"SN1988Q",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4623....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04623.html","alias":"1"},
+			{"bibcode":"1988IAUC.4625....3P","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04625.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47347.91","magnitude":"18","observer":"C. Pollas","description":"band not stated; approximate; IIIa-J plate","source":"1"},
+			{"u_time":"MJD","time":"47349.92","band":"U","system":"Vega","magnitude":"18.0","observer":"C. Pollas","source":"2"},
+			{"u_time":"MJD","time":"47350.92","band":"B","system":"Vega","magnitude":"18.7","observer":"C. Pollas","source":"2"}
+		]
+	}
+}

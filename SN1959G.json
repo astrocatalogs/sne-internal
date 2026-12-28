@@ -13,43 +13,43 @@
 		],
 		"photometry":[
 			{
-				"time":"1959-08-04.78",
+				"u_time":"MJD","time":"36784.78",
 				"magnitude":"16",
 				"band":"pg",
 				"upperlimit":true
 			},
 			{
-				"time":"1959-08-24.73",
+				"u_time":"MJD","time":"36804.73",
 				"magnitude":"15.54",
 				"band":"pg"
 			},
 			{
-				"time":"1959-08-26.82",
+				"u_time":"MJD","time":"36806.82",
 				"magnitude":"15.21",
 				"band":"pg"
 			},
 			{
-				"time":"1959-08-29.74",
+				"u_time":"MJD","time":"36809.74",
 				"magnitude":"14.72",
 				"band":"pg"
 			},
 			{
-				"time":"1959-09-05.74",
+				"u_time":"MJD","time":"36816.74",
 				"magnitude":"14.46",
 				"band":"pg"
 			},
 			{
-				"time":"1959-09-06.74",
+				"u_time":"MJD","time":"36817.74",
 				"magnitude":"14.84",
 				"band":"pg"
 			},
 			{
-				"time":"1959-09-25.84",
+				"u_time":"MJD","time":"36836.84",
 				"magnitude":"16",
 				"band":"pg"
 			},
 			{
-				"time":"1959-10-05.74",
+				"u_time":"MJD","time":"36846.74",
 				"magnitude":"16",
 				"band":"pg",
 				"upperlimit":true

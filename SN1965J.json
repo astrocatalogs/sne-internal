@@ -6,7 +6,14 @@
 				"value":"2012A&A...538A.120L",
 				"kind":"bibcode",
 				"extra":"dec"
-			}
+			},
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1966PASP...78..471Z","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39003.5","e_time":"1","band":"pg","magnitude":"18.0","telescope":"Palomar 48-inch Schmidt","source":"1"}
 		]
 	}
 }

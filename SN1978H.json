@@ -1,0 +1,14 @@
+{
+	"SN1978H":{
+		"name":"SN1978H",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1978IAUC.3303....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03300/03303.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43819.5","e_time":"0.5","band":"pv","magnitude":"16.5","observer":"P. Wild","source":"1"}
+		]
+	}
+}

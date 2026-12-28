@@ -1,0 +1,19 @@
+{
+	"SN1969P":{
+		"name":"SN1969P",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1973A&A....26..105D","alias":"1"},
+			{"bibcode":"1971IBVS..515....1R","alias":"2"},
+			{"bibcode":"1978ApJ...220..467B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40566.776","band":"pg","magnitude":"13.9","telescope":"Asiago 40/50/100-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"2","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"1"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"3"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"3"}
+		]
+	}
+}

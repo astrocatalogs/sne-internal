@@ -1,0 +1,29 @@
+{
+	"SN1987P":{
+		"name":"SN1987P",
+		"errors":[
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4525....1B","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04525.html","alias":"1"},
+			{"bibcode":"1988IAUC.4532....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04532.html","alias":"2"},
+			{"bibcode":"1990AJ....100..771T","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47149.1","magnitude":"19","observer":"C. Pollas","description":"band not stated; 15301 emulsion; revised value","source":"2"},
+			{"u_time":"MJD","time":"47157.5","e_time":"0.5","band":"U","system":"Vega","magnitude":"18.5","observer":"C. Pollas","source":"2"},
+			{"u_time":"MJD","time":"47158.1","band":"B","system":"Vega","magnitude":"17.8","observer":"C. Pollas","description":"revised value","source":"2"},
+			{"u_time":"MJD","time":"47162.4","band":"V","system":"Vega","magnitude":"17.5","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"47178.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"20.18","telescope":"Danish 1.5-m","source":"3"},
+			{"u_time":"MJD","time":"47178.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"19.00","telescope":"Danish 1.5-m","source":"3"},
+			{"u_time":"MJD","time":"47178.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.45","telescope":"Danish 1.5-m","source":"3"}
+		]
+	}
+}

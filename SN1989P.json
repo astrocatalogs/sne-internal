@@ -1,0 +1,23 @@
+{
+	"SN1989P":{
+		"name":"SN1989P",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4847....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04847.html","alias":"1"},
+			{"bibcode":"1989IAUC.4888....2T","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04888.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47772.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.5","observer":"J. Mueller and D. Mendenhall","description":"approximate; red plate","source":"1"},
+			{"u_time":"MJD","time":"47801.85","band":"V","system":"Vega","magnitude":"17.71","observer":"M. Turatto et al.","source":"2"},
+			{"u_time":"MJD","time":"47801.86","band":"R","system":"Vega","magnitude":"17.48","observer":"M. Turatto et al.","source":"2"},
+			{"u_time":"MJD","time":"47801.88","band":"B","system":"Vega","magnitude":"18.83","observer":"M. Turatto et al.","source":"2"},
+			{"u_time":"MJD","time":"47825.85","band":"V","system":"Vega","magnitude":"18.63","observer":"M. Turatto et al.","source":"2"},
+			{"u_time":"MJD","time":"47825.87","band":"R","system":"Vega","magnitude":"18.46","observer":"M. Turatto et al.","source":"2"},
+			{"u_time":"MJD","time":"47825.88","band":"B","system":"Vega","magnitude":"19.50","observer":"M. Turatto et al.","source":"2"},
+			{"u_time":"MJD","time":"47826.88","band":"V","system":"Vega","magnitude":"18.62","observer":"M. Turatto et al.","source":"2"},
+			{"u_time":"MJD","time":"47826.89","band":"R","system":"Vega","magnitude":"18.47","observer":"M. Turatto et al.","source":"2"}
+		]
+	}
+}

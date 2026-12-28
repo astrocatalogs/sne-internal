@@ -1,0 +1,24 @@
+{
+	"SN1985B":{
+		"name":"SN1985B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1988SSRv...48....1R","kind":"bibcode","extra":"host"},
+			{"value":"1988SSRv...48....1R","kind":"bibcode","extra":"comovingdist"},
+			{"value":"1988SSRv...48....1R","kind":"bibcode","extra":"redshift"}
+		],
+		"sources":[
+			{"bibcode":"1985IAUC.4035....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04035.html","alias":"1"},
+			{"bibcode":"1985IAUC.4038....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04038.html","alias":"2"},
+			{"bibcode":"2006ApJ...646..369P","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46064.5","e_time":"0.5","magnitude":"17","upperlimit":true,"observer":"S. Horiguchi","description":"band not stated; Tri-X film","source":"1"},
+			{"u_time":"MJD","time":"46082.72","magnitude":"13.0","observer":"S. Horiguchi","description":"band not stated; Tri-X film","source":"1"},
+			{"u_time":"MJD","time":"46091.69","magnitude":"14","observer":"S. Horiguchi","description":"band not stated; approximate; Tri-X film","source":"1"},
+			{"u_time":"MJD","time":"46111.673","band":"B","system":"Vega","magnitude":"15","description":"Kiso Schmidt plate","source":"2"},
+			{"u_time":"MJD","time":"46550.5","e_time":"0.5","frequency":"4.8","u_frequency":"GHz","fluxdensity":"0.48","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"3"},
+			{"u_time":"MJD","time":"47056.5","e_time":"0.5","frequency":"4.8","u_frequency":"GHz","fluxdensity":"0.21","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"3"}
+		]
+	}
+}

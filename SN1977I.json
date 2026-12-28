@@ -1,0 +1,17 @@
+{
+	"SN1977I":{
+		"name":"SN1977I",
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"}
+		],
+		"ra":[
+			{"value":"01:08:06.36","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"-27:38:04.2","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43373.728","band":"B_J","magnitude":"20.45","e_magnitude":"0.18","telescope":"UK Schmidt","description":"plate J 3516, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

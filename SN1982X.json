@@ -1,0 +1,24 @@
+{
+	"SN1982X":{
+		"name":"SN1982X",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1982IAUC.3671....1S","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03671.html","alias":"1"},
+			{"bibcode":"1982IAUC.3683....2W","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03683.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45019.5","e_time":"0.5","band":"pg","magnitude":"16.5","observer":"M. Lovas","source":"1"},
+			{"u_time":"MJD","time":"45029.5","e_time":"0.5","band":"pg","magnitude":"17.5","upperlimit":true,"observer":"R. W. Argyle","description":"expected limit 17.5-18.0","source":"2"}
+		]
+	}
+}

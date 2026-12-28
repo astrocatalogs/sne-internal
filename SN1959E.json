@@ -1,0 +1,23 @@
+{
+	"SN1959E":{
+		"name":"SN1959E",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1981ApJ...243L.151W","alias":"1"},
+			{"bibcode":"1981ApJ...247..484P","alias":"2"},
+			{"bibcode":"1973A&A....26..105D","alias":"3"},
+			{"bibcode":"1998A&A...331..601I","alias":"4"},
+			{"bibcode":"1961PASP...73..175H","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"36985.5","e_time":"1","band":"pg","magnitude":"17.5","telescope":"Palomar 48-inch Schmidt","source":"5"},
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"3"},
+			{"u_time":"MJD","time":"43990.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.48","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"44217.5","e_time":"0.5","energy":["0.1","4.5"],"u_energy":"keV","flux":"199E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Einstein","instrument":"HRI","description":"flux from the published luminosity at 16 Mpc","source":"2"},
+			{"u_time":"MJD","time":"44333.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.27","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"49884.5","e_time":"11.5","energy":["0.1","2.4"],"u_energy":"keV","flux":"7.9E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"3 sigma limit","source":"4"}
+		]
+	}
+}

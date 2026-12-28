@@ -1,8 +1,8 @@
 {
 	"SN1976G":{
 		"name":"SN1976G",
-		"aliases":[
-			"SN1976G"
+		"alias":[
+			{"value":"SN1976G"}
 		],
 		"sources":[
 			{

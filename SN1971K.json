@@ -1,0 +1,11 @@
+{
+	"SN1971K":{
+		"name":"SN1971K",
+		"sources":[
+			{"bibcode":"1989A&A...217...79T","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41118.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"16.3","telescope":"Asiago 67/92-cm Schmidt","source":"1"}
+		]
+	}
+}

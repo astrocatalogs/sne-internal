@@ -4,7 +4,9 @@
 		"sources":[
 			{
 				"name":"HCO #1585"
-			}
+			},
+			{"bibcode":"1964PASP...76..325Z","alias":"2"},
+			{"bibcode":"1978AJ.....83...13B","alias":"3"}
 		],
 		"alias":[
 			{
@@ -17,7 +19,16 @@
 				"magnitude":"20.5",
 				"band":"pg",
 				"upperlimit":true
-			}
+			},
+			{"u_time":"MJD","time":"38053.5","e_time":"1","band":"pg","magnitude":"15.6","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"38053.5","e_time":"0.5","band":"pv","magnitude":"16.10","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"3"},
+			{"u_time":"MJD","time":"38076.5","e_time":"0.5","band":"pv","magnitude":"17.45","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"3"},
+			{"u_time":"MJD","time":"38078.5","e_time":"0.5","band":"pv","magnitude":"17.05","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"3"},
+			{"u_time":"MJD","time":"38108.5","e_time":"0.5","band":"pv","magnitude":"18.50","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"3"},
+			{"u_time":"MJD","time":"38111.5","e_time":"0.5","band":"pv","magnitude":"18.45","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"3"},
+			{"u_time":"MJD","time":"38113.5","e_time":"0.5","band":"pv","magnitude":"18.50","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"3"},
+			{"u_time":"MJD","time":"38142.5","e_time":"0.5","band":"pv","magnitude":"19.40","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"3"},
+			{"u_time":"MJD","time":"38144.5","e_time":"0.5","band":"pg","magnitude":"19.20","e_magnitude":"0.1","telescope":"Palomar 48-inch Schmidt","source":"3"}
 		]
 	}
 }

@@ -1,0 +1,14 @@
+{
+	"SN1984F":{
+		"name":"SN1984F",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1984IAUC.3937....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03937.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45789.83","band":"pg","magnitude":"16.0","observer":"N. Metlova","source":"1"}
+		]
+	}
+}

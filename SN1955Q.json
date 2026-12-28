@@ -1,0 +1,19 @@
+{
+	"SN1955Q":{
+		"name":"SN1955Q",
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
+			{"bibcode":"1998yCat.1252....0M","alias":"2"}
+		],
+		"ra":[
+			{"value":"10:56:08.45","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+24:09:19.3","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"35191.278","band":"R","system":"Vega","magnitude":"17.78","e_magnitude":"0.12","telescope":"Palomar Schmidt","description":"plate E1366, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; fainter than the comparison stars, so extrapolated","source":"1"},
+			{"u_time":"MJD","time":"35191.28","e_time":"0.1","band":"B","system":"Vega","magnitude":"17.08","e_magnitude":"0.35","telescope":"Palomar Schmidt","description":"Palomar Observatory Sky Survey blue plate, USNO-A2.0 magnitude recalibrated with Gaia DR3 stars of the same field; host galaxy light is faint and is not subtracted","source":"2"}
+		]
+	}
+}

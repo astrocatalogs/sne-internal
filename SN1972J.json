@@ -1,0 +1,26 @@
+{
+	"SN1972J":{
+		"name":"SN1972J",
+		"errors":[
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"IAU Circular No. 2437","url":"http://www.cbat.eps.harvard.edu/iauc/02400/02437.html","alias":"1"},
+			{"bibcode":"1978A&AS...34..387C","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41543.90","band":"pg","magnitude":"14.90","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"41547.00","band":"B","system":"Vega","magnitude":"14.50","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"41548.00","band":"B","system":"Vega","magnitude":"14.30","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"41777.06","band":"V","system":"Vega","magnitude":"18.00","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"2"}
+		]
+	}
+}

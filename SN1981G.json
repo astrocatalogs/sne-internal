@@ -1,0 +1,16 @@
+{
+	"SN1981G":{
+		"name":"SN1981G",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
+			{"bibcode":"1981IAUC.3610....1S","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03610.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44757.5","e_time":"0.5","band":"pg","magnitude":"15","observer":"M. Lovas","source":"2"},
+			{"u_time":"MJD","time":"44761.93","band":"visual","magnitude":"13.0","upperlimit":true,"observer":"HUR (AAVSO)","source":"1"}
+		]
+	}
+}

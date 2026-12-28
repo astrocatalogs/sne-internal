@@ -1,0 +1,9 @@
+{
+	"SN1985M":{
+		"name":"SN1985M",
+		"errors":[
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"ra"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"}
+		]
+	}
+}

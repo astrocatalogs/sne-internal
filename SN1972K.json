@@ -1,0 +1,14 @@
+{
+	"SN1972K":{
+		"name":"SN1972K",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1973PASP...85..427K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41562.5","e_time":"1","band":"pv","magnitude":"16.0","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

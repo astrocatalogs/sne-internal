@@ -1,0 +1,19 @@
+{
+	"SN1960F":{
+		"name":"SN1960F",
+		"sources":[
+			{"bibcode":"1961MmSAI..32..249T","alias":"1"},
+			{"bibcode":"1996ApJ...460L..19S","alias":"2"},
+			{"bibcode":"1961PASP...73..175H","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"37050.4","band":"visual","magnitude":"11.68","observer":"A. Jones","telescope":"12.5 inch reflector","description":"published by Schaefer (1996)","source":"2"},
+			{"u_time":"MJD","time":"37050.5","band":"visual","magnitude":"11.70","observer":"A. Jones","telescope":"12.5 inch reflector","description":"published by Schaefer (1996)","source":"2"},
+			{"u_time":"MJD","time":"37057.5","band":"visual","magnitude":"11.86","observer":"A. Jones","telescope":"12.5 inch reflector","description":"published by Schaefer (1996)","source":"2"},
+			{"u_time":"MJD","time":"37058.5","band":"visual","magnitude":"11.90","observer":"A. Jones","telescope":"12.5 inch reflector","description":"published by Schaefer (1996)","source":"2"},
+			{"u_time":"MJD","time":"37059.4","band":"visual","magnitude":"12.05","observer":"A. Jones","telescope":"12.5 inch reflector","description":"published by Schaefer (1996)","source":"2"},
+			{"u_time":"MJD","time":"37314.5","e_time":"1","band":"pg","magnitude":"20.0","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"3"},
+			{"u_time":"MJD","time":"37382.01","band":"pg","magnitude":"15.90","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"}
+		]
+	}
+}

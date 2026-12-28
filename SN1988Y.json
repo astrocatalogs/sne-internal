@@ -1,0 +1,15 @@
+{
+	"SN1988Y":{
+		"name":"SN1988Y",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4688....1W","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04688.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47479.9","band":"pv","magnitude":"16.0","observer":"P. Wild","source":"1"},
+			{"u_time":"MJD","time":"47498.8","band":"pv","magnitude":"17","observer":"P. Wild","description":"approximate","source":"1"}
+		]
+	}
+}

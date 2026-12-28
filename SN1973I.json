@@ -1,0 +1,14 @@
+{
+	"SN1973I":{
+		"name":"SN1973I",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1974PASP...86..516K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41778.5","e_time":"1","band":"pv","magnitude":"20.5","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

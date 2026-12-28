@@ -1,0 +1,29 @@
+{
+	"SN1967J":{
+		"name":"SN1967J",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1972ApJ...173..205U","alias":"1"},
+			{"bibcode":"1968PASP...80..462Z","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39774","e_time":"2","energy":["7.7","22"],"u_energy":"keV","flux":"2200000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"39774","e_time":"2","energy":["7.7","113"],"u_energy":"keV","flux":"4900000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"39778.5","e_time":"2.5","energy":["7.7","22"],"u_energy":"keV","flux":"1400000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"39778.5","e_time":"2.5","energy":["7.7","113"],"u_energy":"keV","flux":"3100000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"39781.5","e_time":"10.5","energy":["7.7","22"],"u_energy":"keV","flux":"680000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"39781.5","e_time":"10.5","energy":["7.7","113"],"u_energy":"keV","flux":"1700000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"39800.5","e_time":"1","band":"pg","magnitude":"17.5","telescope":"Palomar 48-inch Schmidt","source":"2"}
+		]
+	}
+}

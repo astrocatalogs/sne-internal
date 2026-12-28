@@ -1,0 +1,23 @@
+{
+	"SN1988T":{
+		"name":"SN1988T",
+		"sources":[
+			{"bibcode":"1989A&A...211L...9H","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46857.3","e_time":"0.2","band":"V","system":"Vega","magnitude":"24.0","upperlimit":true,"telescope":"Danish 1.5 m","description":"reference image, no supernova","source":"1"},
+			{"u_time":"MJD","time":"47207.3","e_time":"0.2","band":"V","system":"Vega","magnitude":"23.63","e_magnitude":"0.28","telescope":"Danish 1.5 m","description":"host galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"47208.3","e_time":"0.2","band":"V","system":"Vega","magnitude":"23.24","e_magnitude":"0.20","telescope":"Danish 1.5 m","description":"host galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"47208.6","e_time":"0.2","band":"R","system":"Vega","magnitude":"23.25","e_magnitude":"0.22","telescope":"AAT 3.9 m","description":"host galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"47209.6","e_time":"0.2","band":"R","system":"Vega","magnitude":"23.20","e_magnitude":"0.15","telescope":"AAT 3.9 m","description":"host galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"47258.2","e_time":"0.2","band":"V","system":"Vega","magnitude":"24.0","upperlimit":true,"telescope":"Danish 1.5 m","description":"host galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"47262.2","e_time":"0.2","band":"V","system":"Vega","magnitude":"24.0","upperlimit":true,"telescope":"Danish 1.5 m","description":"host galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"47271.0","e_time":"0.2","band":"V","system":"Vega","magnitude":"24.0","upperlimit":true,"telescope":"INT 2.5 m","description":"host galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"47274.2","e_time":"0.2","band":"V","system":"Vega","magnitude":"24.0","upperlimit":true,"telescope":"Danish 1.5 m","description":"host galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"47297.2","e_time":"0.2","band":"V","system":"Vega","magnitude":"24.0","upperlimit":true,"telescope":"Danish 1.5 m","description":"host galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"47299.2","e_time":"0.2","band":"V","system":"Vega","magnitude":"24.0","upperlimit":true,"telescope":"Danish 1.5 m","description":"host galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"47356.5","e_time":"0.2","band":"V","system":"Vega","magnitude":"24.0","upperlimit":true,"telescope":"AAT 3.9 m","description":"host galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"47356.5","e_time":"0.2","band":"R","system":"Vega","magnitude":"24.0","upperlimit":true,"telescope":"AAT 3.9 m","description":"host galaxy subtracted","source":"1"}
+		]
+	}
+}

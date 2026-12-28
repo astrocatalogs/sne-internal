@@ -1,0 +1,11 @@
+{
+	"SN1962A":{
+		"name":"SN1962A",
+		"sources":[
+			{"bibcode":"1963PASP...75..236Z","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"37670.5","e_time":"1","band":"pg","magnitude":"16.5","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

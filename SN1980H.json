@@ -1,0 +1,15 @@
+{
+	"SN1980H":{
+		"name":"SN1980H",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1980IAUC.3491....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03400/03491.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44403.139","band":"pg","magnitude":"18.0","observer":"C. Torres","source":"1"},
+			{"u_time":"MJD","time":"44420.983","band":"pg","magnitude":"19.5","observer":"J. Maza and L. E. Gonzalez","source":"1"}
+		]
+	}
+}

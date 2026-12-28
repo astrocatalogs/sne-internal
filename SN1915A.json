@@ -4,7 +4,8 @@
 		"sources":[
 			{
 				"bibcode":"1938ApJ....88..285B"
-			}
+			},
+			{"bibcode":"1939BHarO.910....1H","alias":"2"}
 		],
 		"alias":[
 			{
@@ -23,7 +24,8 @@
 				"u_time":"MJD",
 				"magnitude":"16.4",
 				"band":"pg"
-			}
+			},
+			{"u_time":"MJD","time":"20511.2","e_time":"0.3","band":"pg","magnitude":"13.2","upperlimit":true,"telescope":"1.5-inch Cooke","description":"an image is suspected at the plate limit","source":"2"}
 		]
 	}
 }

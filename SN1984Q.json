@@ -1,0 +1,14 @@
+{
+	"SN1984Q":{
+		"name":"SN1984Q",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1984IAUC.4024....1W","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04024.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46057.1","magnitude":"16.8","observer":"P. Wild","description":"band not stated","source":"1"}
+		]
+	}
+}

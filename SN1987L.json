@@ -1,0 +1,27 @@
+{
+	"SN1987L":{
+		"name":"SN1987L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
+			{"bibcode":"1987IAUC.4441....1B","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04441.html","alias":"2"},
+			{"bibcode":"1987IAUC.4445....1H","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04445.html","alias":"3"},
+			{"bibcode":"1988IAUC.4574....4R","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04574.html","alias":"4"},
+			{"name":"The Astronomer Electronic Circulars","url":"https://web.archive.org/web/2016/http://www.theastronomer.org/tacirc/","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47003.5","e_time":"0.5","band":"visual","magnitude":"13.5","observer":"D. Patchick","description":"suspected, not confirmed at the time","source":"2"},
+			{"u_time":"MJD","time":"47010.99","band":"visual","magnitude":"14","observer":"S. Lubbock","description":"approximate","source":"3"},
+			{"u_time":"MJD","time":"47023.5","e_time":"0.5","band":"pg","magnitude":"14.2","observer":"D. Patchick","description":"photographic according to the correction in IAUC 4445","source":"2"},
+			{"u_time":"MJD","time":"47024.5","e_time":"0.5","band":"visual","magnitude":"14.5","observer":"J. Bryan","source":"2"},
+			{"u_time":"MJD","time":"47030.1","band":"visual","magnitude":"14.5","observer":"S. Lucas","source":"3"},
+			{"u_time":"MJD","time":"47034.5","e_time":"0.5","magnitude":"14.6","observer":"A. Young","description":"band not stated; Electronic Circular 60; photographs, estimated by G. M. Hurst","source":"5"},
+			{"u_time":"MJD","time":"47037.12","band":"visual","magnitude":"14.7","observer":"S. Lucas","source":"3"},
+			{"u_time":"MJD","time":"47040.47","band":"visual","magnitude":"15.1","observer":"A. Hale","source":"3"},
+			{"u_time":"MJD","time":"47181.3","e_time":"0.05","magnitude":"18.5","upperlimit":true,"observer":"RR (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"47182.5","e_time":"0.5","band":"pg","magnitude":"18.1","e_magnitude":"0.1","observer":"R. Royer","description":"given as 18.0-18.2","source":"4"}
+		]
+	}
+}

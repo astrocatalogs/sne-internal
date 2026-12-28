@@ -1,0 +1,11 @@
+{
+	"SN1940E":{
+		"name":"SN1940E",
+		"sources":[
+			{"bibcode":"1999A&A...342..101V","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49237","e_time":"669","energy":["0.1","2.4"],"u_energy":"keV","flux":"9.3E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"5.3E-15","e_lower_flux":"5.3E-15","telescope":"ROSAT","instrument":"HRI","description":"from the authors' 1.8 sigma excess of (7.4+-4.2)e36 erg/s at 2.58 Mpc, which may be diffuse emission of the galaxy; HRI observations from 1991 to 1995","source":"1"}
+		]
+	}
+}

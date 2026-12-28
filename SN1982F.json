@@ -1,0 +1,21 @@
+{
+	"SN1982F":{
+		"name":"SN1982F",
+		"sources":[
+			{"bibcode":"1982IAUC.3689....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03689.html","alias":"1"},
+			{"bibcode":"1982IAUC.3690....2A","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03690.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"},
+			{"bibcode":"1982IBVS.2204....1Y","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45057.24","band":"R","system":"Vega","magnitude":"14.8","observer":"J. Newton","description":"Ektachrome 400, compared with the Palomar Sky Survey red print","source":"2"},
+			{"u_time":"MJD","time":"45074.5","e_time":"0.5","band":"pv","magnitude":"16","observer":"P. Wild","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"45080.21","band":"R","system":"Vega","magnitude":"14.5","observer":"J. Newton","description":"Ektachrome 400, compared with the Palomar Sky Survey red print","source":"2"},
+			{"u_time":"MJD","time":"45081.21","band":"pv","magnitude":"16.1","observer":"J. Newton","description":"Tri-X","source":"2"},
+			{"u_time":"MJD","time":"45108.325","band":"B","system":"Vega","magnitude":"15.0","telescope":"Okayama 1.88 m","description":"photographic, IIa-O and L35 filter","source":"4"},
+			{"u_time":"MJD","time":"45113.486","band":"B","system":"Vega","magnitude":"15.5","telescope":"Kiso 1.05 m Schmidt","description":"photographic, IIa-O and GG385 filter","source":"4"},
+			{"u_time":"MJD","time":"45943.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"1.16","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration D","source":"3"},
+			{"u_time":"MJD","time":"46057.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.18","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration A","source":"3"}
+		]
+	}
+}

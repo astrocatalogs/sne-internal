@@ -1,0 +1,14 @@
+{
+	"SN1982N":{
+		"name":"SN1982N",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1982IAUC.3722....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03722.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45199.5","e_time":"0.5","band":"pg","magnitude":"17.0","observer":"L. E. Gonzalez","source":"1"}
+		]
+	}
+}

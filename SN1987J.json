@@ -1,0 +1,14 @@
+{
+	"SN1987J":{
+		"name":"SN1987J",
+		"sources":[
+			{"bibcode":"1987IAUC.4426....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04426.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47001.083","band":"pv","magnitude":"17.4","observer":"C. Pollas","source":"1"},
+			{"u_time":"MJD","time":"47004.031","band":"pv","magnitude":"17.2","observer":"C. Pollas","source":"1"},
+			{"u_time":"MJD","time":"47005.038","band":"U","system":"Vega","magnitude":"18.5","upperlimit":true,"observer":"C. Pollas","source":"1"},
+			{"u_time":"MJD","time":"47005.094","band":"B","system":"Vega","magnitude":"18.3","observer":"C. Pollas","source":"1"}
+		]
+	}
+}

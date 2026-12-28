@@ -1,0 +1,16 @@
+{
+	"SN1969O":{
+		"name":"SN1969O",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1971PASP...83...56V","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40212.5","e_time":"0.5","band":"pg","magnitude":"21","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"40481.0","e_time":"1","band":"pg","magnitude":"18.2","e_magnitude":"0.4","telescope":"Palomar 48-inch Schmidt","description":"plates of September 16 and 17","source":"1"},
+			{"u_time":"MJD","time":"40849.5","e_time":"0.5","band":"pg","magnitude":"22","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

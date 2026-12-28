@@ -1,0 +1,18 @@
+{
+	"SN1988R":{
+		"name":"SN1988R",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4646....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04646.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47391.87","band":"pg","magnitude":"15.5","observer":"M. Lovas","source":"1"}
+		]
+	}
+}

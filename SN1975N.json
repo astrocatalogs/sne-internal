@@ -1,0 +1,40 @@
+{
+	"SN1975N":{
+		"name":"SN1975N",
+		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1975IAUC.2859....1L","url":"http://www.cbat.eps.harvard.edu/iauc/02800/02859.html","alias":"1"},
+			{"bibcode":"1975IAUC.2866....2T","url":"http://www.cbat.eps.harvard.edu/iauc/02800/02866.html","alias":"2"},
+			{"bibcode":"1989ApJ...336..421W","alias":"3"},
+			{"bibcode":"1975IAUC.2866....1B","url":"http://www.cbat.eps.harvard.edu/iauc/02800/02866.html","alias":"4"},
+			{"bibcode":"1983PZP.....5..176T","alias":"5"},
+			{"bibcode":"1977MNRAS.181..677W","alias":"6"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42709.0","band":"V","system":"Vega","magnitude":"15.0","source":"4"},
+			{"u_time":"MJD","time":"42712.5","e_time":"0.5","band":"pg","magnitude":"14.5","observer":"V. A. Lipovetskij","source":"1"},
+			{"u_time":"MJD","time":"42713.0","band":"V","system":"Vega","magnitude":"14.0","source":"4"},
+			{"u_time":"MJD","time":"42714.0","band":"B","system":"Vega","magnitude":"14.25","source":"4"},
+			{"u_time":"MJD","time":"42715.0","band":"B","system":"Vega","magnitude":"14.25","source":"4"},
+			{"u_time":"MJD","time":"42715.13","band":"B","system":"Vega","magnitude":"14.13","source":"4"},
+			{"u_time":"MJD","time":"42715.131","band":"B","system":"Vega","magnitude":"14.13","e_magnitude":"0.02","observer":"L. A. Thompson","description":"from the color B-V","source":"2"},
+			{"u_time":"MJD","time":"42716.12","band":"B","system":"Vega","magnitude":"14.1","source":"4"},
+			{"u_time":"MJD","time":"42716.122","band":"B","system":"Vega","magnitude":"14.10","e_magnitude":"0.02","observer":"L. A. Thompson","description":"from the color B-V","source":"2"},
+			{"u_time":"MJD","time":"42717.8","band":"B","system":"Vega","magnitude":"13.79","source":"5"},
+			{"u_time":"MJD","time":"42721.8","band":"B","system":"Vega","magnitude":"13.81","source":"5"},
+			{"u_time":"MJD","time":"42721.82","band":"B","system":"Vega","magnitude":"13.74","source":"6"},
+			{"u_time":"MJD","time":"42722.8","band":"B","system":"Vega","magnitude":"13.78","source":"5"},
+			{"u_time":"MJD","time":"42722.84","band":"B","system":"Vega","magnitude":"13.75","source":"6"},
+			{"u_time":"MJD","time":"42723.8","band":"B","system":"Vega","magnitude":"13.74","source":"5"},
+			{"u_time":"MJD","time":"42726.79","band":"B","system":"Vega","magnitude":"13.94","source":"6"},
+			{"u_time":"MJD","time":"42743.81","band":"B","system":"Vega","magnitude":"15.64","source":"6"},
+			{"u_time":"MJD","time":"42746.83","band":"B","system":"Vega","magnitude":"15.78","source":"6"},
+			{"u_time":"MJD","time":"42747.86","band":"B","system":"Vega","magnitude":"15.86","source":"6"},
+			{"u_time":"MJD","time":"42748.81","band":"B","system":"Vega","magnitude":"15.94","source":"6"},
+			{"u_time":"MJD","time":"42753.79","band":"B","system":"Vega","magnitude":"16.08","source":"6"},
+			{"u_time":"MJD","time":"45112.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"3"}
+		]
+	}
+}

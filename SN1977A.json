@@ -1,0 +1,14 @@
+{
+	"SN1977A":{
+		"name":"SN1977A",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1977IAUC.3035....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03000/03035.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43170.0","band":"pg","magnitude":"16.2","source":"1"}
+		]
+	}
+}

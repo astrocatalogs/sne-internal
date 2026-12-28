@@ -1,0 +1,27 @@
+{
+	"SN1969J":{
+		"name":"SN1969J",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1970PASP...82..736K","alias":"1"},
+			{"bibcode":"1989A&A...217...79T","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40484.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18","upperlimit":true,"telescope":"Asiago 67/92-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"40498.5","e_time":"1","band":"pg","magnitude":"17.0","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"40498.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18.0","telescope":"Asiago 67/92-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"40504.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18","upperlimit":true,"telescope":"Asiago 67/92-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"40508.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18","upperlimit":true,"telescope":"Asiago 67/92-cm Schmidt","source":"2"}
+		]
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"SN1975A":{
+		"name":"SN1975A",
+		"sources":[
+			{"bibcode":"1975IAUC.2738....1D","url":"http://www.cbat.eps.harvard.edu/iauc/02700/02738.html","alias":"1"},
+			{"bibcode":"1975IAUC.2753....1V","url":"http://www.cbat.eps.harvard.edu/iauc/02700/02753.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42427.323","band":"pv","magnitude":"14.4","observer":"J. R. and Y. Dunlap","source":"1"},
+			{"u_time":"MJD","time":"42435.63","band":"visual","magnitude":"14.5","observer":"N. V. Vidal","description":"approximate","source":"2"}
+		]
+	}
+}

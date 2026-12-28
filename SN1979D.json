@@ -1,0 +1,13 @@
+{
+	"SN1979D":{
+		"name":"SN1979D",
+		"sources":[
+			{"bibcode":"1979IAUC.3424....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03400/03424.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44104.338","band":"pg","magnitude":"18.25","e_magnitude":"0.25","observer":"J. Maza","description":"given as 18-18.5","source":"1"},
+			{"u_time":"MJD","time":"44132.277","band":"pg","magnitude":"19","observer":"J. Maza","source":"1"},
+			{"u_time":"MJD","time":"44161.168","band":"pg","magnitude":"20.5","observer":"J. Maza","source":"1"}
+		]
+	}
+}

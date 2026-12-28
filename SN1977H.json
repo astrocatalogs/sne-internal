@@ -1,0 +1,11 @@
+{
+	"SN1977H":{
+		"name":"SN1977H",
+		"sources":[
+			{"bibcode":"1977IAUC.3069....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03000/03069.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43263.0","band":"pg","magnitude":"19.0","observer":"I. D. Karachentsev and I. M. Kopylov","source":"1"}
+		]
+	}
+}

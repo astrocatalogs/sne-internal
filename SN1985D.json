@@ -1,0 +1,14 @@
+{
+	"SN1985D":{
+		"name":"SN1985D",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1985IAUC.4038....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04038.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46112.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18.2","observer":"A. Spaenhauer and L. Cameron","description":"approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"SN1984N":{
+		"name":"SN1984N",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1984IAUC.3962....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03962.html","alias":"1"},
+			{"bibcode":"1984IAUC.4013....2H","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04013.html","alias":"2"},
+			{"bibcode":"1985ApJ...296..379E","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45901.52","band":"visual","magnitude":"14","observer":"R. Evans","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"45909.5","e_time":"0.5","band":"pv","magnitude":"14.5","observer":"A. Young","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"45941.3","band":"J","system":"Vega","magnitude":"14.01","e_magnitude":"0.05","telescope":"Palomar 5 m","source":"3"},
+			{"u_time":"MJD","time":"45941.3","band":"H","system":"Vega","magnitude":"13.83","e_magnitude":"0.05","telescope":"Palomar 5 m","source":"3"},
+			{"u_time":"MJD","time":"45941.3","band":"K","system":"Vega","magnitude":"13.74","e_magnitude":"0.05","telescope":"Palomar 5 m","source":"3"},
+			{"u_time":"MJD","time":"45965.5","e_time":"0.5","band":"pv","magnitude":"15.5","observer":"A. Young","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"45979.1","band":"J","system":"Vega","magnitude":"14.16","e_magnitude":"0.04","telescope":"Palomar 5 m","source":"3"},
+			{"u_time":"MJD","time":"45979.1","band":"H","system":"Vega","magnitude":"13.97","e_magnitude":"0.04","telescope":"Palomar 5 m","source":"3"},
+			{"u_time":"MJD","time":"45979.1","band":"K","system":"Vega","magnitude":"13.85","e_magnitude":"0.04","telescope":"Palomar 5 m","source":"3"}
+		]
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"SN1950L":{
+		"name":"SN1950L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1974PASP...86..516K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"33417.5","e_time":"1","magnitude":"19.9","telescope":"Palomar 48-inch Schmidt","description":"band not stated; magnitude is under the heading m_v in the table, but other Palomar reports give photographic magnitudes for Sky Survey plates","source":"1"}
+		]
+	}
+}

@@ -1,8 +1,11 @@
 {
 	"SN1953H":{
 		"name":"SN1953H",
-		"aliases":[
-			"SN1953H"
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"alias":[
+			{"value":"SN1953H"}
 		],
 		"sources":[
 			{
@@ -10,7 +13,11 @@
 				"url":"http://adsabs.harvard.edu/abs/2013Ap.....56..153A",
 				"bibcode":"2013Ap.....56..153A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1970IBVS..459....1N","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34452.3","e_time":"0.2","band":"pg","magnitude":"17.0","telescope":"Palomar Schmidt","description":"Palomar Sky Survey plate O-709","source":"2"}
 		],
 		"claimedtype":[
 			{

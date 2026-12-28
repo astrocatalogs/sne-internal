@@ -1,0 +1,19 @@
+{
+	"SN1976J":{
+		"name":"SN1976J",
+		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1976IAUC.3021....1R","url":"http://www.cbat.eps.harvard.edu/iauc/03000/03021.html","alias":"1"},
+			{"bibcode":"1979AJ.....84..502W","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43127.903","band":"pg","magnitude":"15.5","observer":"L. Rosino","source":"1"},
+			{"u_time":"MJD","time":"43127.93","band":"pg","magnitude":"15.5","source":"1"},
+			{"u_time":"MJD","time":"43150.81","band":"B","system":"Vega","magnitude":"16.85","source":"2"},
+			{"u_time":"MJD","time":"43151.8","band":"B","system":"Vega","magnitude":"16.98","source":"2"},
+			{"u_time":"MJD","time":"43165.8","band":"B","system":"Vega","magnitude":"17.95","source":"2"}
+		]
+	}
+}

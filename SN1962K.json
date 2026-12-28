@@ -7,6 +7,12 @@
 				"kind":"bibcode",
 				"extra":"dec"
 			}
+		],
+		"sources":[
+			{"bibcode":"1963PASP...75..236Z","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"37910.5","e_time":"1","band":"pg","magnitude":"17.5","telescope":"Palomar 48-inch Schmidt","source":"1"}
 		]
 	}
 }

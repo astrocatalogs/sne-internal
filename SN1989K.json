@@ -1,0 +1,14 @@
+{
+	"SN1989K":{
+		"name":"SN1989K",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4778....1B","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04778.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47650.20","band":"R","system":"Vega","magnitude":"17.5","observer":"C. Brewer and J. Mueller","description":"red plate","source":"1"}
+		]
+	}
+}

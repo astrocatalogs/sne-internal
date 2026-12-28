@@ -1,0 +1,21 @@
+{
+	"SN1912A":{
+		"name":"SN1912A",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1973A&A....26..105D","alias":"1"},
+			{"bibcode":"1939BHarO.910....1H","alias":"2"},
+			{"bibcode":"1938ApJ....88..285B","alias":"3"},
+			{"bibcode":"1978ApJ...220..467B","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"19451.5","e_time":"0.5","band":"pg","magnitude":"18","observer":"F. G. Pease","telescope":"Mount Wilson 60-inch","description":"magnitude revised by Baade from 16","source":"3"},
+			{"u_time":"MJD","time":"19472.2","e_time":"0.3","band":"pg","magnitude":"13.0","upperlimit":true,"telescope":"1.5-inch Cooke","description":"an image is suspected at the plate limit","source":"2"},
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"1"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"4"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"9","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"4"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1980E":{
+		"name":"SN1980E",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1980IAUC.3471....1S","url":"http://www.cbat.eps.harvard.edu/iauc/03400/03471.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44347.5","e_time":"0.5","band":"pg","magnitude":"16.0","observer":"M. Lovas","source":"1"}
+		]
+	}
+}

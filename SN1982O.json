@@ -1,0 +1,14 @@
+{
+	"SN1982O":{
+		"name":"SN1982O",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1982IAUC.3724....1S","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03724.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45200.5","e_time":"0.5","band":"pg","magnitude":"15.0","observer":"M. Lovas","source":"1"}
+		]
+	}
+}

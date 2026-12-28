@@ -1,0 +1,14 @@
+{
+	"SN1968H":{
+		"name":"SN1968H",
+		"sources":[
+			{"bibcode":"1972ApJ...173..205U","alias":"1"},
+			{"bibcode":"1969PASP...81..224Z","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39970","e_time":"7","energy":["7.7","22"],"u_energy":"keV","flux":"1300000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"39970","e_time":"7","energy":["7.7","113"],"u_energy":"keV","flux":"2700000E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"OSO-3","description":"2 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"39970.5","e_time":"1","band":"pg","magnitude":"17.1","telescope":"Palomar 48-inch Schmidt","source":"2"}
+		]
+	}
+}

@@ -1,0 +1,42 @@
+{
+	"SN1968D":{
+		"name":"SN1968D",
+		"sources":[
+			{"bibcode":"2026ApJ...997..180A","alias":"1"},
+			{"bibcode":"1973A&A....26..105D","alias":"2"},
+			{"bibcode":"2012ApJ...749..173T","alias":"3"},
+			{"bibcode":"1995ApJ...443L..77H","alias":"4"},
+			{"bibcode":"1978ApJ...220..467B","alias":"5"},
+			{"bibcode":"2020ApJ...901..119R","alias":"6"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"2"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"7","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"5"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"5"},
+			{"u_time":"MJD","time":"49456.5","e_time":"12.5","frequency":"1.425","u_frequency":"GHz","fluxdensity":"0.62","u_fluxdensity":"mJy","e_fluxdensity":"0.04","telescope":"VLA","description":"from observations on 2, 21 and 26 April 1994","source":"4"},
+			{"u_time":"MJD","time":"49468.5","e_time":"0.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.20","u_fluxdensity":"mJy","e_fluxdensity":"0.03","telescope":"VLA","source":"4"},
+			{"u_time":"MJD","time":"52159.5","e_time":"0.5","energy":["0.5","10"],"u_energy":"keV","flux":"8.7E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"3.6E-15","e_lower_flux":"3.6E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 1043","source":"1"},
+			{"u_time":"MJD","time":"52159.5","e_time":"0.5","energy":["2","10"],"u_energy":"keV","flux":"6.0E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"2.8E-15","e_lower_flux":"3.5E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 1043","source":"1"},
+			{"u_time":"MJD","time":"52381.5","e_time":"222.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"4.07E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.90E-15","e_lower_flux":"0.90E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model; two observations combined","source":"6"},
+			{"u_time":"MJD","time":"52603.5","e_time":"0.5","energy":["0.5","10"],"u_energy":"keV","flux":"6.2E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"2.7E-15","e_lower_flux":"2.4E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 4404","source":"1"},
+			{"u_time":"MJD","time":"52603.5","e_time":"0.5","energy":["2","10"],"u_energy":"keV","flux":"0.59E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.77E-15","e_lower_flux":"0.48E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 4404","source":"1"},
+			{"u_time":"MJD","time":"53300.5","e_time":"0.5","energy":["0.5","10"],"u_energy":"keV","flux":"3.9E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"2.5E-15","e_lower_flux":"1.8E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 4631","source":"1"},
+			{"u_time":"MJD","time":"53300.5","e_time":"0.5","energy":["2","10"],"u_energy":"keV","flux":"1.08E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"1.79E-15","e_lower_flux":"0.67E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 4631","source":"1"},
+			{"u_time":"MJD","time":"53315.5","e_time":"0.5","energy":["0.5","10"],"u_energy":"keV","flux":"5.7E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"3.0E-15","e_lower_flux":"2.3E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 4632","source":"1"},
+			{"u_time":"MJD","time":"53315.5","e_time":"0.5","energy":["2","10"],"u_energy":"keV","flux":"1.57E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"2.35E-15","e_lower_flux":"0.91E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 4632","source":"1"},
+			{"u_time":"MJD","time":"53321.5","e_time":"21.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"4.69E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.57E-15","e_lower_flux":"0.57E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model","source":"6"},
+			{"u_time":"MJD","time":"53342.5","e_time":"0.5","energy":["0.5","10"],"u_energy":"keV","flux":"6.0E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"3.2E-15","e_lower_flux":"2.5E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 4633","source":"1"},
+			{"u_time":"MJD","time":"53342.5","e_time":"0.5","energy":["2","10"],"u_energy":"keV","flux":"1.7E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"2.4E-15","e_lower_flux":"1.0E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 4633","source":"1"},
+			{"u_time":"MJD","time":"54087.5","e_time":"0.5","band":"N3","system":"AB","magnitude":"17.70","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54087.5","e_time":"0.5","band":"N4","system":"AB","magnitude":"17.70","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54087.5","e_time":"0.5","band":"S7","system":"AB","magnitude":"14.89","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54087.5","e_time":"0.5","band":"S11","system":"AB","magnitude":"14.65","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54267.5","e_time":"0.5","band":"L15","system":"AB","magnitude":"14.45","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54267.5","e_time":"0.5","band":"L24","system":"AB","magnitude":"14.14","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54291.5","e_time":"0.5","band":"MIPS24","system":"AB","magnitude":"14.65","upperlimit":true,"telescope":"Spitzer","instrument":"MIPS","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"56068.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"3.02E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"1.26E-15","e_lower_flux":"1.26E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model","source":"6"},
+			{"u_time":"MJD","time":"57659.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"2.68E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"1.24E-15","e_lower_flux":"1.24E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model","source":"6"},
+			{"u_time":"MJD","time":"57915.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"0.85E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"1.65E-15","e_lower_flux":"0.84E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model","source":"6"}
+		]
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"SN1983L":{
+		"name":"SN1983L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3828....3S","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03828.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45499.3","band":"V","system":"Vega","magnitude":"17.1","e_magnitude":"0.2","observer":"K. Jensen","source":"1"}
+		]
+	}
+}

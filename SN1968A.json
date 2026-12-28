@@ -1,0 +1,23 @@
+{
+	"SN1968A":{
+		"name":"SN1968A",
+		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"Kaho, S.: 1968, Tokyo Astr. Bull. 189, 2213","alias":"1"},
+			{"name":"IAU Circular No. 2051","url":"http://www.cbat.eps.harvard.edu/iauc/02000/02051.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39880.00","band":"pg","magnitude":"15.50","description":"galactic extinction of 0.44 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"39887.47","band":"pg","magnitude":"15.18","description":"galactic extinction of 0.44 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39910.45","band":"pg","magnitude":"16.46","description":"galactic extinction of 0.44 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39910.46","band":"pg","magnitude":"16.38","description":"galactic extinction of 0.44 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39910.48","band":"pg","magnitude":"16.63","description":"galactic extinction of 0.44 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39911.43","band":"pg","magnitude":"16.75","description":"galactic extinction of 0.44 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39911.45","band":"pg","magnitude":"16.53","description":"galactic extinction of 0.44 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39912.43","band":"pg","magnitude":"16.65","description":"galactic extinction of 0.44 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39912.44","band":"pg","magnitude":"16.66","description":"galactic extinction of 0.44 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"}
+		]
+	}
+}

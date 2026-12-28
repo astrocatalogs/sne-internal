@@ -1,9 +1,18 @@
 {
 	"SN1954A":{
 		"name":"SN1954A",
+		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{"name":"Guillochon (2026), measurements of DASCH DR7 plates with corrected times","url":"https://skydex.org/harvard-plate-dates-and-times","alias":"1"},
-			{"bibcode":"2012IAUS..285...29G","alias":"2"}
+			{"bibcode":"2012IAUS..285...29G","alias":"2"},
+			{"bibcode":"1955MmSAI..26..185P","alias":"3"},
+			{"bibcode":"1955ZA.....35..205W","alias":"4"},
+			{"bibcode":"1960PASP...72...97W","alias":"5"},
+			{"bibcode":"1973A&A....26..105D","alias":"6"},
+			{"bibcode":"1955MitVS...1..208H","alias":"7"},
+			{"bibcode":"2002ApJ...573..306E","alias":"8"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"34813.49","band":"B","system":"Vega","magnitude":"12.85","upperlimit":true,"telescope":"Harvard AI series","instrument":"Photographic plate ai44287","source":"1,2"},
@@ -25,7 +34,52 @@
 			{"u_time":"MJD","time":"34867.315","band":"B","system":"Vega","magnitude":"11.82","e_magnitude":"0.16","telescope":"Harvard FA series","instrument":"Photographic plate fa13571","source":"1,2"},
 			{"u_time":"MJD","time":"34868.273","band":"B","system":"Vega","magnitude":"11.95","e_magnitude":"0.19","telescope":"Harvard AI series","instrument":"Photographic plate ai44377","source":"1,2"},
 			{"u_time":"MJD","time":"34868.317","band":"B","system":"Vega","magnitude":"11.82","e_magnitude":"0.13","telescope":"Harvard AI series","instrument":"Photographic plate ai44378","source":"1,2"},
-			{"u_time":"MJD","time":"34889.252","band":"B","system":"Vega","magnitude":"12.26","e_magnitude":"0.12","telescope":"Harvard FA series","instrument":"Photographic plate fa13600","source":"1,2"}
+			{"u_time":"MJD","time":"34889.252","band":"B","system":"Vega","magnitude":"12.26","e_magnitude":"0.12","telescope":"Harvard FA series","instrument":"Photographic plate fa13600","source":"1,2"},
+			{"u_time":"MJD","time":"34824.89","band":"pg","magnitude":"12.5","telescope":"Sonneberg","source":"7"},
+			{"u_time":"MJD","time":"34866.91","band":"pg","magnitude":"11.60","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34897.00","band":"V","system":"Vega","magnitude":"11.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34898.00","band":"V","system":"Vega","magnitude":"11.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34898.91","band":"pg","magnitude":"12.05","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34899.93","band":"pg","magnitude":"12.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34900.94","band":"pg","magnitude":"12.50","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34901.00","band":"V","system":"Vega","magnitude":"11.90","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34901.89","band":"pg","magnitude":"12.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34904.00","band":"V","system":"Vega","magnitude":"12.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34906.00","band":"V","system":"Vega","magnitude":"12.10","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34907.00","band":"V","system":"Vega","magnitude":"12.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34909.00","band":"V","system":"Vega","magnitude":"12.10","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34914.88","band":"pg","magnitude":"12.55","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34915.00","band":"V","system":"Vega","magnitude":"12.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34915.88","band":"pg","magnitude":"12.35","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34918.94","band":"pg","magnitude":"12.90","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34920.00","band":"V","system":"Vega","magnitude":"12.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34921.00","band":"V","system":"Vega","magnitude":"12.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34921.88","band":"pg","magnitude":"12.90","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34923.00","band":"V","system":"Vega","magnitude":"12.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34923.92","band":"pg","magnitude":"12.85","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34924.00","band":"V","system":"Vega","magnitude":"12.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34925.94","band":"pg","magnitude":"13.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34928.00","band":"V","system":"Vega","magnitude":"12.40","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34929.00","band":"V","system":"Vega","magnitude":"12.40","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34933.00","band":"V","system":"Vega","magnitude":"12.40","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"34944.86","band":"pg","magnitude":"13.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34946.89","band":"pg","magnitude":"13.05","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34947.90","band":"pg","magnitude":"13.60","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34952.86","band":"pg","magnitude":"13.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34956.86","band":"pg","magnitude":"13.90","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34958.86","band":"pg","magnitude":"13.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34960.87","band":"pg","magnitude":"13.90","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"34986.82","band":"pg","magnitude":"14.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35043.11","band":"pg","magnitude":"15.45","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35050.08","band":"pg","magnitude":"15.60","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35067.09","band":"pg","magnitude":"15.75","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35096.08","band":"pg","magnitude":"16.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35100.10","band":"pg","magnitude":"16.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35101.07","band":"pg","magnitude":"16.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35152.40","band":"pg","magnitude":"17.08","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"5"},
+			{"u_time":"MJD","time":"35184.95","band":"pg","magnitude":"17.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"6"},
+			{"u_time":"MJD","time":"46553.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.068","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"8"}
 		]
 	}
 }

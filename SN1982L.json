@@ -1,0 +1,17 @@
+{
+	"SN1982L":{
+		"name":"SN1982L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1982IAUC.3717....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03717.html","alias":"1"},
+			{"bibcode":"1982IAUC.3720....2S","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03720.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45171.5","e_time":"0.5","band":"pg","magnitude":"16.0","observer":"L. E. Gonzalez","source":"1"},
+			{"u_time":"MJD","time":"45183.31","band":"B","system":"Vega","magnitude":"16.4","e_magnitude":"0.2","source":"2"},
+			{"u_time":"MJD","time":"45183.31","band":"V","system":"Vega","magnitude":"16.2","e_magnitude":"0.22","description":"from the color B-V","source":"2"}
+		]
+	}
+}

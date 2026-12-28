@@ -1,0 +1,19 @@
+{
+	"SN1989Y":{
+		"name":"SN1989Y",
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
+			{"name":"SuperCOSMOS Sky Surveys (ESO red survey)","url":"http://www-wfau.roe.ac.uk/sss/","alias":"2"}
+		],
+		"ra":[
+			{"value":"21:18:06.39","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"-46:18:33.8","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47775.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"16.34","e_magnitude":"0.22","telescope":"UK Schmidt","description":"plate I13289, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"47796.077","band":"R","system":"Vega","magnitude":"17.96","e_magnitude":"0.14","telescope":"ESO 1-m Schmidt","description":"plate R8231, SuperCOSMOS scan, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
+		]
+	}
+}

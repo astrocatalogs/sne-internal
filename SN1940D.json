@@ -1,10 +1,21 @@
 {
 	"SN1940D":{
 		"name":"SN1940D",
+		"errors":[
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
 		"sources":[
 			{
 				"name":"Harvard College Observatory Announcement Card 530"
-			}
+			},
+			{"bibcode":"1940PASP...52..331J","alias":"2"}
 		],
 		"alias":[
 			{
@@ -22,7 +33,8 @@
 				"time":"1940-07-25",
 				"magnitude":"15",
 				"band":"pg"
-			}
+			},
+			{"u_time":"MJD","time":"29836.5","e_time":"0.5","band":"pg","magnitude":"15","telescope":"Palomar 18-inch Schmidt","description":"approximate","source":"2"}
 		]
 	}
 }

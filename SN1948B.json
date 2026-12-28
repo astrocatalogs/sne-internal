@@ -1,0 +1,35 @@
+{
+	"SN1948B":{
+		"name":"SN1948B",
+		"sources":[
+			{"bibcode":"1973A&A....26..105D","alias":"1"},
+			{"bibcode":"1949BHarO.919...26M","alias":"2"},
+			{"bibcode":"1948PASP...60..266M","alias":"3"},
+			{"bibcode":"1978ApJ...220..467B","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"32659.2","e_time":"0.3","band":"pg","magnitude":"14.4","upperlimit":true,"telescope":"1.5-inch Cooke","description":"Harvard plate AC 40687","source":"2"},
+			{"u_time":"MJD","time":"32708.2","e_time":"0.3","band":"pg","magnitude":"14.0","telescope":"1.5-inch Cooke","description":"Harvard plate AC 40718","source":"2"},
+			{"u_time":"MJD","time":"32735.2","e_time":"0.3","band":"pg","magnitude":"14.5","telescope":"3-inch Ross-Fecker","description":"Harvard plate RH 14524","source":"2"},
+			{"u_time":"MJD","time":"32736.2","e_time":"0.3","band":"pg","magnitude":"14.3","telescope":"1.5-inch Cooke","description":"Harvard plate AC 40733","source":"2"},
+			{"u_time":"MJD","time":"32736.2","e_time":"0.3","band":"pg","magnitude":"14.6","telescope":"8-inch Ross-Lundin","description":"Harvard plate IR 10579","source":"2"},
+			{"u_time":"MJD","time":"32741.2","e_time":"0.3","band":"pg","magnitude":"15.0","telescope":"16-inch Metcalf","description":"Harvard plate MC 30037","source":"2"},
+			{"u_time":"MJD","time":"32741.2","e_time":"0.3","band":"pg","magnitude":"15.0","telescope":"24-inch Jewett-Schmidt","description":"Harvard plate J 2315","source":"2"},
+			{"u_time":"MJD","time":"32742.2","e_time":"0.3","band":"pg","magnitude":"15.2","telescope":"61-inch Wyeth reflector","description":"Harvard plate SH 2551","source":"2"},
+			{"u_time":"MJD","time":"32742.2","e_time":"0.3","band":"pg","magnitude":"15.1","telescope":"61-inch Wyeth reflector","description":"Harvard plates SH 2552 and SH 2553","source":"2"},
+			{"u_time":"MJD","time":"32743.2","e_time":"0.3","band":"pg","magnitude":"15.2","telescope":"24-inch Jewett-Schmidt","description":"Harvard plate J 2327","source":"2"},
+			{"u_time":"MJD","time":"32743.2","e_time":"0.3","band":"pg","magnitude":"15.2","telescope":"61-inch Wyeth reflector","description":"Harvard plate SH 2561","source":"2"},
+			{"u_time":"MJD","time":"32743.2","e_time":"0.3","band":"pg","magnitude":"15.1","telescope":"8-inch Ross-Lundin","description":"uncertain; Harvard plate IR 10590","source":"2"},
+			{"u_time":"MJD","time":"32744.2","e_time":"0.3","band":"pg","magnitude":"15.2","telescope":"61-inch Wyeth reflector","description":"Harvard plate SH 2571","source":"2"},
+			{"u_time":"MJD","time":"32744.5","e_time":"0.5","band":"pg","magnitude":"15.1","telescope":"Lick 36-inch Crossley reflector","source":"3"},
+			{"u_time":"MJD","time":"32750.2","e_time":"0.3","band":"pg","magnitude":"15.2","telescope":"61-inch Wyeth reflector","description":"Harvard plate SH 2581","source":"2"},
+			{"u_time":"MJD","time":"32761.2","e_time":"0.3","band":"pg","magnitude":"15.2","telescope":"61-inch Wyeth reflector","description":"Harvard plate SH 2638","source":"2"},
+			{"u_time":"MJD","time":"32770.2","e_time":"0.3","band":"pg","magnitude":"15.0","upperlimit":true,"telescope":"1.5-inch Cooke","description":"Harvard plate AC 40783","source":"2"},
+			{"u_time":"MJD","time":"32799.2","e_time":"0.3","band":"pg","magnitude":"15.3","telescope":"61-inch Wyeth reflector","description":"Harvard plate SH 2671","source":"2"},
+			{"u_time":"MJD","time":"32802.2","e_time":"0.3","band":"pg","magnitude":"15.0","upperlimit":true,"telescope":"1.5-inch Cooke","description":"Harvard plate AC 40859","source":"2"},
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"2","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published; uncertain because of a nearby H II region","source":"1"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"7","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"4"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"4"}
+		]
+	}
+}

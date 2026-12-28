@@ -1,0 +1,14 @@
+{
+	"SN1989U":{
+		"name":"SN1989U",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4920....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04900/04920.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47867.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17","observer":"J. Mueller","description":"approximate; red plate","source":"1"}
+		]
+	}
+}

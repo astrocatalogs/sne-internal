@@ -1,0 +1,14 @@
+{
+	"SN1971J":{
+		"name":"SN1971J",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1972PASP...84..844K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41095.5","e_time":"1","band":"pg","magnitude":"18","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

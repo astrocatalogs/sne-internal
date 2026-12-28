@@ -1,0 +1,46 @@
+{
+	"SN1987M":{
+		"name":"SN1987M",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1990AJ....100.1575F","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990AJ....100.1575F","alias":"1"},
+			{"bibcode":"1987IAUC.4451....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04451.html","alias":"2"},
+			{"bibcode":"2003ApJ...596..323B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47059.90","band":"pg","magnitude":"15.0","observer":"M. Lovas","source":"2"},
+			{"u_time":"MJD","time":"47066.535","band":"B","system":"Vega","magnitude":"16.25","telescope":"Lick 3 m","description":"from a spectrum","source":"1"},
+			{"u_time":"MJD","time":"47066.535","band":"g","magnitude":"15.20","telescope":"Lick 3 m","description":"from a spectrum","source":"1"},
+			{"u_time":"MJD","time":"47066.535","band":"V","system":"Vega","magnitude":"15.02","telescope":"Lick 3 m","description":"from a spectrum","source":"1"},
+			{"u_time":"MJD","time":"47066.535","band":"r","magnitude":"14.92","telescope":"Lick 3 m","description":"from a spectrum","source":"1"},
+			{"u_time":"MJD","time":"47070.514","band":"B","system":"Vega","magnitude":"17.06","telescope":"Palomar 5 m","description":"uncertain; from a spectrum, B may be too faint because of atmospheric dispersion","source":"1"},
+			{"u_time":"MJD","time":"47070.514","band":"g","magnitude":"15.68","telescope":"Palomar 5 m","description":"from a spectrum, B may be too faint because of atmospheric dispersion","source":"1"},
+			{"u_time":"MJD","time":"47070.514","band":"V","system":"Vega","magnitude":"15.39","telescope":"Palomar 5 m","description":"from a spectrum, B may be too faint because of atmospheric dispersion","source":"1"},
+			{"u_time":"MJD","time":"47070.514","band":"r","magnitude":"15.10","telescope":"Palomar 5 m","description":"from a spectrum, B may be too faint because of atmospheric dispersion","source":"1"},
+			{"u_time":"MJD","time":"47071.541","band":"r","magnitude":"15.20","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"47071.545","band":"g","magnitude":"15.60","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"47084.456","band":"r","magnitude":"16.16","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"47085.452","band":"g","magnitude":"17.00","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"47085.465","band":"r","magnitude":"16.28","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"47088.527","band":"B","system":"Vega","magnitude":"18.84","telescope":"Palomar 5 m","description":"from a spectrum","source":"1"},
+			{"u_time":"MJD","time":"47088.527","band":"g","magnitude":"17.32","telescope":"Palomar 5 m","description":"from a spectrum","source":"1"},
+			{"u_time":"MJD","time":"47088.527","band":"V","system":"Vega","magnitude":"16.98","telescope":"Palomar 5 m","description":"from a spectrum","source":"1"},
+			{"u_time":"MJD","time":"47088.527","band":"r","magnitude":"16.51","telescope":"Palomar 5 m","description":"from a spectrum","source":"1"},
+			{"u_time":"MJD","time":"47094.517","band":"r","magnitude":"16.65","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"47094.526","band":"g","magnitude":"17.29","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"47096.452","band":"r","magnitude":"16.95","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"47096.462","band":"g","magnitude":"17.68","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"47121.50","band":"B","system":"Vega","magnitude":"19.53","telescope":"Lick 3 m","description":"from spectra","source":"1"},
+			{"u_time":"MJD","time":"47121.50","band":"g","magnitude":"18.20","telescope":"Lick 3 m","description":"from spectra","source":"1"},
+			{"u_time":"MJD","time":"47121.50","band":"V","system":"Vega","magnitude":"17.98","telescope":"Lick 3 m","description":"from spectra","source":"1"},
+			{"u_time":"MJD","time":"47121.50","band":"r","magnitude":"17.67","telescope":"Lick 3 m","description":"from spectra","source":"1"},
+			{"u_time":"MJD","time":"47150.480","band":"r","magnitude":"18.47","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"47150.485","band":"g","magnitude":"19.40","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"47203.348","band":"r","magnitude":"19.77","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"49970.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"60.0E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"0.5-2 keV upper limit, corrected for absorption","source":"3"}
+		]
+	}
+}

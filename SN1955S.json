@@ -1,0 +1,17 @@
+{
+	"SN1955S":{
+		"name":"SN1955S",
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"}
+		],
+		"ra":[
+			{"value":"15:36:40.61","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+43:32:37.6","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"35198.434","band":"R","system":"Vega","magnitude":"17.27","e_magnitude":"0.31","telescope":"Palomar Schmidt","description":"plate E1376, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

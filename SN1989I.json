@@ -1,0 +1,14 @@
+{
+	"SN1989I":{
+		"name":"SN1989I",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4774....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04774.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47596.15","band":"B","system":"Vega","magnitude":"19","observer":"A. Maury and C. Pollas","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"SN1980M":{
+		"name":"SN1980M",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1980IAUC.3550....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03550.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44573.5","e_time":"1","band":"pg","magnitude":"17","observer":"J. Maza","description":"Nov. 30 and Dec. 1","source":"1"},
+			{"u_time":"MJD","time":"44580.5","e_time":"1","band":"pg","magnitude":"18","observer":"J. Maza","description":"Dec. 7 and 8","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1979G":{
+		"name":"SN1979G",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4591....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04591.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44224.23","band":"B","system":"Vega","magnitude":"16.5","observer":"B. F. Jones","description":"approximate","source":"1"}
+		]
+	}
+}

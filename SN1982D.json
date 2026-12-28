@@ -1,0 +1,22 @@
+{
+	"SN1982D":{
+		"name":"SN1982D",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1982IAUC.3681....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03681.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45051.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"18.0","e_magnitude":"0.5","observer":"H. C. Arp and J. W. Sulentic","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"SN1980I":{
+		"name":"SN1980I",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1980IAUC.3492....1K","url":"http://www.cbat.eps.harvard.edu/iauc/03400/03492.html","alias":"1"},
+			{"bibcode":"1981AJ.....86..998S","alias":"2"},
+			{"bibcode":"1989ApJ...336..421W","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44395.1","band":"pg","magnitude":"20","upperlimit":true,"observer":"J. Maza","description":"approximate plate limit","source":"2"},
+			{"u_time":"MJD","time":"44403.5","e_time":"0.5","band":"visual","magnitude":"14","observer":"M. Rosker","source":"1"},
+			{"u_time":"MJD","time":"44403.5","e_time":"0.5","band":"pg","magnitude":"14.4","e_magnitude":"0.3","telescope":"Palomar 1.2 m Schmidt","description":"eye estimate by H. A. Smith on a patrol film","source":"2"},
+			{"u_time":"MJD","time":"44432.5","e_time":"0.5","band":"visual","magnitude":"14","observer":"M. Rosker","source":"1"},
+			{"u_time":"MJD","time":"44435.2","band":"pg","magnitude":"14.9","e_magnitude":"0.3","telescope":"Palomar 1.2 m Schmidt","source":"2"},
+			{"u_time":"MJD","time":"44436.2","band":"pg","magnitude":"14.9","e_magnitude":"0.3","telescope":"Palomar 1.2 m Schmidt","source":"2"},
+			{"u_time":"MJD","time":"45092.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"3"}
+		]
+	}
+}

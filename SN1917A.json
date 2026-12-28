@@ -4,7 +4,11 @@
 		"sources":[
 			{
 				"bibcode":"1938ApJ....88..285B"
-			}
+			},
+			{"bibcode":"1973A&A....26..105D","alias":"2"},
+			{"bibcode":"2012ApJ...749..173T","alias":"3"},
+			{"bibcode":"1939BHarO.910....1H","alias":"4"},
+			{"bibcode":"1978ApJ...220..467B","alias":"5"}
 		],
 		"alias":[
 			{
@@ -29,7 +33,22 @@
 				"u_time":"MJD",
 				"magnitude":"15.9",
 				"band":"pg"
-			}
+			},
+			{"u_time":"MJD","time":"21405.2","e_time":"0.3","band":"pg","magnitude":"15.0","upperlimit":true,"telescope":"16-inch Metcalf","source":"4"},
+			{"u_time":"MJD","time":"21438.2","e_time":"0.3","band":"pg","magnitude":"15.0","upperlimit":true,"telescope":"16-inch Metcalf","source":"4"},
+			{"u_time":"MJD","time":"21440.2","e_time":"0.3","band":"pg","magnitude":"15.4","telescope":"16-inch Metcalf","source":"4"},
+			{"u_time":"MJD","time":"21445.2","e_time":"0.3","band":"pg","magnitude":"15.4","upperlimit":true,"telescope":"16-inch Metcalf","source":"4"},
+			{"u_time":"MJD","time":"21482.2","e_time":"0.3","band":"pg","magnitude":"15.2","upperlimit":true,"telescope":"16-inch Metcalf","source":"4"},
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"2","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"2"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"5"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"5"},
+			{"u_time":"MJD","time":"54087.5","e_time":"0.5","band":"N3","system":"AB","magnitude":"18.90","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54087.5","e_time":"0.5","band":"N4","system":"AB","magnitude":"18.14","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54087.5","e_time":"0.5","band":"S7","system":"AB","magnitude":"14.14","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54087.5","e_time":"0.5","band":"S11","system":"AB","magnitude":"14.45","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54267.5","e_time":"0.5","band":"L15","system":"AB","magnitude":"13.90","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54267.5","e_time":"0.5","band":"L24","system":"AB","magnitude":"13.90","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"54291.5","e_time":"0.5","band":"MIPS24","system":"AB","magnitude":"13.90","upperlimit":true,"telescope":"Spitzer","instrument":"MIPS","description":"converted from the published flux density; 3-sigma limit","source":"3"}
 		]
 	}
 }

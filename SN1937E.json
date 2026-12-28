@@ -1,0 +1,23 @@
+{
+	"SN1937E":{
+		"name":"SN1937E",
+		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1967AN....290...85R","alias":"1"},
+			{"bibcode":"1942ApJ....96...28Z","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"28865.30","band":"panchr.","magnitude":"16.80","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"28898.00","band":"pg","magnitude":"16.50","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"28899.30","band":"panchr.","magnitude":"14.30","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"28926.10","band":"orthochr.","magnitude":"12.80","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"28926.20","band":"pv","magnitude":"12.60","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"28928.20","band":"orthochr.","magnitude":"14.60","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"28928.20","band":"pv","magnitude":"14.00","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"28954.10","band":"orthochr.","magnitude":"15.20","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"28964.10","band":"orthochr.","magnitude":"16.00","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"}
+		]
+	}
+}

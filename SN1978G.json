@@ -7,6 +7,22 @@
 				"kind":"bibcode",
 				"extra":"dec"
 			}
+		],
+		"sources":[
+			{"bibcode":"1978IAUC.3309....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03300/03309.html","alias":"1"},
+			{"bibcode":"1978IAUC.3316....1K","url":"http://www.cbat.eps.harvard.edu/iauc/03300/03316.html","alias":"2"},
+			{"bibcode":"1989ApJ...336..421W","alias":"3"},
+			{"bibcode":"1996AJ....111.1271V","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43836.5","band":"R","system":"Vega","magnitude":"13.5","observer":"M. J. Ward","description":"red-sensitive television finder; no significant change until Nov. 27.5","source":"1"},
+			{"u_time":"MJD","time":"43842.35","band":"V","system":"Vega","magnitude":"12.86","e_magnitude":"0.07","observer":"E. Sadler and S. M. Simkin","source":"2"},
+			{"u_time":"MJD","time":"43842.35","band":"U","system":"Vega","magnitude":"13.53","e_magnitude":"0.16","observer":"E. Sadler and S. M. Simkin","description":"from the color U-V","source":"2"},
+			{"u_time":"MJD","time":"43842.35","band":"B","system":"Vega","magnitude":"13.23","e_magnitude":"0.11","observer":"E. Sadler and S. M. Simkin","description":"from the color B-V","source":"2"},
+			{"u_time":"MJD","time":"43842.35","band":"R","system":"Vega","magnitude":"12.59","e_magnitude":"0.11","observer":"E. Sadler and S. M. Simkin","description":"from the color V-R","source":"2"},
+			{"u_time":"MJD","time":"43842.35","band":"I","system":"Vega","magnitude":"12.58","e_magnitude":"0.17","observer":"E. Sadler and S. M. Simkin","description":"from the color V-I","source":"2"},
+			{"u_time":"MJD","time":"45112.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"3"},
+			{"u_time":"MJD","time":"49010.5","e_time":"0.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.24","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"}
 		]
 	}
 }

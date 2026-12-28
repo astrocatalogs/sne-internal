@@ -1,0 +1,14 @@
+{
+	"SN1983F":{
+		"name":"SN1983F",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3787....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03787.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45405.5","e_time":"0.5","band":"pg","magnitude":"18.0","observer":"L. E. Gonzalez","source":"1"}
+		]
+	}
+}

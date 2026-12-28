@@ -1,0 +1,14 @@
+{
+	"SN1980F":{
+		"name":"SN1980F",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1980IAUC.3480....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03400/03480.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44377.124","band":"pg","magnitude":"17","observer":"J. Maza and L. E. Gonzalez","source":"1"}
+		]
+	}
+}

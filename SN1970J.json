@@ -1,0 +1,22 @@
+{
+	"SN1970J":{
+		"name":"SN1970J",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1975IBVS.1062....1D","alias":"1"},
+			{"name":"IAU Circular No. 2279","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02279.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40855.00","band":"pg","magnitude":"14.50","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"40867.70","band":"B","system":"Vega","magnitude":"14.30","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"40867.70","band":"B","system":"Vega","magnitude":"14.15","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"40881.60","band":"B","system":"Vega","magnitude":"15.20","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"40882.60","band":"B","system":"Vega","magnitude":"15.30","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"40883.60","band":"B","system":"Vega","magnitude":"15.50","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"40884.70","band":"B","system":"Vega","magnitude":"15.70","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"}
+		]
+	}
+}

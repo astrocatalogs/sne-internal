@@ -1,0 +1,15 @@
+{
+	"SN1989T":{
+		"name":"SN1989T",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4905....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04900/04905.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47825.97","magnitude":"20","observer":"C. Pollas","description":"band not stated; 15301 emulsion","source":"1"},
+			{"u_time":"MJD","time":"47829.96","magnitude":"20","observer":"C. Pollas","description":"band not stated; 15301 emulsion","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"SN1965K":{
+		"name":"SN1965K",
+		"errors":[
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1965IBVS..110....1H","alias":"1"},
+			{"bibcode":"1965IBVS..113....2L","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39026.5","e_time":"2.5","band":"pg","magnitude":"16","telescope":"Sonneberg astrograph","description":"mean of 11 plates from September 20/21 to 25/26","source":"1"},
+			{"u_time":"MJD","time":"39057.0","e_time":"0.5","band":"pg","magnitude":"18.5","telescope":"Tautenburg Schmidt","source":"2"}
+		]
+	}
+}

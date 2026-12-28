@@ -1,0 +1,14 @@
+{
+	"SN1954L":{
+		"name":"SN1954L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1973PASP...85..427K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34783.5","e_time":"1","band":"pg","magnitude":"19.3","telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

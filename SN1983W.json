@@ -1,0 +1,17 @@
+{
+	"SN1983W":{
+		"name":"SN1983W",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1983IAUC.3900....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03900.html","alias":"1"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45674.5","e_time":"0.5","band":"pv","magnitude":"16.5","observer":"T. Schildknecht","source":"1"},
+			{"u_time":"MJD","time":"45680.5","e_time":"0.5","band":"pv","magnitude":"15.2","observer":"T. Schildknecht","source":"1"},
+			{"u_time":"MJD","time":"45699.26","band":"B","system":"Vega","magnitude":"13.56","e_magnitude":"0.20","description":"Harvard plate dnb03913, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 15.4) subtracted with a modern template image","source":"2"}
+		]
+	}
+}

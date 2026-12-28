@@ -1,0 +1,23 @@
+{
+	"SN1988V":{
+		"name":"SN1988V",
+		"errors":[
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4678....2T","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04678.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47443.5","e_time":"0.5","magnitude":"17.5","upperlimit":true,"observer":"M. Turatto et al.","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"47471.85","band":"V","system":"Vega","magnitude":"17.2","observer":"M. Turatto et al.","description":"replaces about 16.5 in IAUC 4675","source":"1"},
+			{"u_time":"MJD","time":"47479.81","band":"R","system":"Vega","magnitude":"17.70","observer":"M. Turatto et al.","source":"1"},
+			{"u_time":"MJD","time":"47479.83","band":"V","system":"Vega","magnitude":"17.55","observer":"M. Turatto et al.","source":"1"},
+			{"u_time":"MJD","time":"47480.78","band":"R","system":"Vega","magnitude":"17.80","observer":"M. Turatto et al.","source":"1"},
+			{"u_time":"MJD","time":"47480.80","band":"V","system":"Vega","magnitude":"17.65","observer":"M. Turatto et al.","source":"1"},
+			{"u_time":"MJD","time":"47480.83","band":"B","system":"Vega","magnitude":"18.80","observer":"M. Turatto et al.","source":"1"}
+		]
+	}
+}

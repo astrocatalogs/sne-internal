@@ -1,0 +1,38 @@
+{
+	"SN1989L":{
+		"name":"SN1989L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1989IAUC.4791....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04791.html","alias":"1"},
+			{"bibcode":"1989IAUC.4798....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04798.html","alias":"2"},
+			{"bibcode":"1989IAUC.4802....3P","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04802.html","alias":"3"},
+			{"bibcode":"1989IAUC.4820....3P","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04820.html","alias":"4"},
+			{"bibcode":"1989IAUC.4838....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04838.html","alias":"5"},
+			{"bibcode":"1989IAUC.4792....3U","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04792.html","alias":"6"},
+			{"bibcode":"2021ApJ...908...75B","alias":"7"},
+			{"bibcode":"2003ApJ...596..323B","alias":"8"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47650.5","e_time":"0.5","magnitude":"17.5","description":"band not stated; seen with 90 percent confidence","source":"1"},
+			{"u_time":"MJD","time":"47662.5","e_time":"0.5","magnitude":"17","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"47678.4","magnitude":"16","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"47681.46","band":"V","system":"Vega","magnitude":"15.4","e_magnitude":"0.1","observer":"A. Uomoto","telescope":"Kitt Peak 4 m","description":"from the spectrometer","source":"6"},
+			{"u_time":"MJD","time":"47683.43","band":"B","system":"Vega","magnitude":"15.5","observer":"N. D. Tyson and M. Rich","source":"2"},
+			{"u_time":"MJD","time":"47683.43","band":"V","system":"Vega","magnitude":"15.4","observer":"N. D. Tyson and M. Rich","source":"2"},
+			{"u_time":"MJD","time":"47687.47","band":"visual","magnitude":"15.5","observer":"D. Patchick","description":"uncertain","source":"3"},
+			{"u_time":"MJD","time":"47706.33","band":"visual","magnitude":"16.4","observer":"R. Bunge","source":"3"},
+			{"u_time":"MJD","time":"47710.4","band":"visual","magnitude":"15.7","observer":"D. Patchick","source":"4"},
+			{"u_time":"MJD","time":"47713.2","band":"visual","magnitude":"16.0","observer":"R. Parmentier","source":"4"},
+			{"u_time":"MJD","time":"47717.8","band":"visual","magnitude":"16.5","observer":"T. Martinez","description":"uncertain; replaces the estimate for July 10.3 in IAUC 4820","source":"5"},
+			{"u_time":"MJD","time":"47721.1","band":"visual","magnitude":"16.0","observer":"R. Parmentier","source":"4"},
+			{"u_time":"MJD","time":"47736.21","band":"visual","magnitude":"16.8","observer":"R. Bunge","source":"5"},
+			{"u_time":"MJD","time":"47740.21","band":"visual","magnitude":"16.8","observer":"R. Bunge","source":"5"},
+			{"u_time":"MJD","time":"47884.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.254","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"},
+			{"u_time":"MJD","time":"47938.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.162","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"},
+			{"u_time":"MJD","time":"48016.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.204","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"},
+			{"u_time":"MJD","time":"49896.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"37.8E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"0.5-2 keV upper limit, corrected for absorption","source":"8"}
+		]
+	}
+}

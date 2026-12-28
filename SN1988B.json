@@ -1,0 +1,23 @@
+{
+	"SN1988B":{
+		"name":"SN1988B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1988IAUC.4533....2S","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04533.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47178.94","magnitude":"15.5","observer":"P. Wild","description":"band not stated; approximate","source":"1"},
+			{"u_time":"MJD","time":"47181.85","magnitude":"15.5","observer":"P. Wild","description":"band not stated; approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"SN1975G":{
+		"name":"SN1975G",
+		"errors":[
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"IAU Circular No. 2789","url":"http://www.cbat.eps.harvard.edu/iauc/02700/02789.html","alias":"1"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42562.175","band":"B","system":"Vega","magnitude":"14.1","upperlimit":true,"description":"Harvard plate dnb01049, no separate star at the position; 2 sigma limit from aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 15.6) subtracted with a modern template image","source":"2"},
+			{"u_time":"MJD","time":"42574.5","e_time":"0.5","band":"pg","magnitude":"14.5","observer":"M. Lovas","source":"1"}
+		]
+	}
+}

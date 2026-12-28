@@ -1,0 +1,28 @@
+{
+	"SN1962E":{
+		"name":"SN1962E",
+		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1967AJ.....72..407R","alias":"1"},
+			{"bibcode":"1963PASP...75..236Z","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"37699.40","band":"pv","magnitude":"19.10","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37725.40","band":"pv","magnitude":"17.50","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37725.5","e_time":"1","band":"pg","magnitude":"19.0","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"37729.30","band":"pv","magnitude":"17.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37751.20","band":"pg","magnitude":"19.40","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37751.20","band":"pv","magnitude":"19.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37752.30","band":"pv","magnitude":"18.70","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37754.30","band":"pg","magnitude":"19.70","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37763.30","band":"pv","magnitude":"19.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37783.30","band":"pv","magnitude":"18.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37786.20","band":"pg","magnitude":"19.70","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37786.20","band":"pv","magnitude":"19.10","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37789.20","band":"pv","magnitude":"19.10","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"37813.20","band":"pv","magnitude":"19.10","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"}
+		]
+	}
+}

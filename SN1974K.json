@@ -1,0 +1,12 @@
+{
+	"SN1974K":{
+		"name":"SN1974K",
+		"sources":[
+			{"bibcode":"1975PASP...87..401K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42369.5","e_time":"1","band":"pv","magnitude":"18","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"42390.5","e_time":"1","band":"pv","magnitude":"17.5","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

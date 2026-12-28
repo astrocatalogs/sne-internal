@@ -1,0 +1,17 @@
+{
+	"SN1953L":{
+		"name":"SN1953L",
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"}
+		],
+		"ra":[
+			{"value":"05:15:46.66","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+71:27:40.9","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34664.491","band":"R","system":"Vega","magnitude":"14.10","e_magnitude":"0.37","telescope":"Palomar Schmidt","description":"plate E866, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; brighter than the comparison stars, so extrapolated","source":"1"}
+		]
+	}
+}

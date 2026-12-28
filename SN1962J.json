@@ -1,0 +1,14 @@
+{
+	"SN1962J":{
+		"name":"SN1962J",
+		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1965MmSAI..36..299B","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"37895.90","band":"pg","magnitude":"13.65","description":"galactic extinction of 0.26 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"}
+		]
+	}
+}

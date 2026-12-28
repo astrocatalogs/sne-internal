@@ -1,0 +1,17 @@
+{
+	"SN1962M":{
+		"name":"SN1962M",
+		"sources":[
+			{"bibcode":"2012ApJ...749..173T","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"54072.5","e_time":"0.5","band":"N3","system":"AB","magnitude":"18.14","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"1"},
+			{"u_time":"MJD","time":"54072.5","e_time":"0.5","band":"N4","system":"AB","magnitude":"18.14","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"1"},
+			{"u_time":"MJD","time":"54072.5","e_time":"0.5","band":"S7","system":"AB","magnitude":"18.14","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"1"},
+			{"u_time":"MJD","time":"54072.5","e_time":"0.5","band":"S11","system":"AB","magnitude":"18.14","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"1"},
+			{"u_time":"MJD","time":"54073.5","e_time":"0.5","band":"L15","system":"AB","magnitude":"16.51","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"1"},
+			{"u_time":"MJD","time":"54073.5","e_time":"0.5","band":"L24","system":"AB","magnitude":"15.64","upperlimit":true,"telescope":"AKARI","instrument":"IRC","description":"converted from the published flux density; 3-sigma limit","source":"1"},
+			{"u_time":"MJD","time":"54372.5","e_time":"0.5","band":"MIPS24","system":"AB","magnitude":"16.40","upperlimit":true,"telescope":"Spitzer","instrument":"MIPS","description":"converted from the published flux density; 3-sigma limit","source":"1"}
+		]
+	}
+}

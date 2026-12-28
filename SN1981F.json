@@ -1,0 +1,20 @@
+{
+	"SN1981F":{
+		"name":"SN1981F",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1981IAUC.3610....1S","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03610.html","alias":"1"},
+			{"bibcode":"1981IAUC.3611....1K","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03611.html","alias":"2"},
+			{"bibcode":"1981IAUC.3614....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03614.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44754.089","band":"pg","magnitude":"15","observer":"L. E. Gonzalez","source":"1"},
+			{"u_time":"MJD","time":"44760.060","band":"pg","magnitude":"15","observer":"L. E. Gonzalez","description":"approximate","source":"3"},
+			{"u_time":"MJD","time":"44764.049","band":"V","system":"Vega","magnitude":"14.98","observer":"A. U. Landolt","source":"2"},
+			{"u_time":"MJD","time":"44764.049","band":"B","system":"Vega","magnitude":"15.39","observer":"A. U. Landolt","description":"from the color B-V","source":"2"},
+			{"u_time":"MJD","time":"44764.049","band":"U","system":"Vega","magnitude":"15.22","observer":"A. U. Landolt","description":"from the color U-V","source":"2"}
+		]
+	}
+}

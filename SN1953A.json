@@ -1,0 +1,14 @@
+{
+	"SN1953A":{
+		"name":"SN1953A",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1966PASP...78..471Z","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34483.5","e_time":"1","band":"pg","magnitude":"16.0","telescope":"Palomar 200-inch","description":"given as \"<16.0\"","source":"1"}
+		]
+	}
+}

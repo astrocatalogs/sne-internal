@@ -1,0 +1,21 @@
+{
+	"SN1901A":{
+		"name":"SN1901A",
+		"errors":[
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"photometry"},
+			{"value":"2008yCat.2283....0B","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"1989A&AS...81..421B","kind":"bibcode","extra":"dec"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1924AN....221...47R","alias":"1"},
+			{"bibcode":"1938ApJ....88..285B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"15394.5","e_time":"0.5","band":"pg","magnitude":"16.4","telescope":"Heidelberg","source":"2"},
+			{"u_time":"MJD","time":"15402.5","e_time":"0.5","band":"pg","magnitude":"14.7","telescope":"Heidelberg","source":"2"},
+			{"u_time":"MJD","time":"15785.4","band":"pg","magnitude":"14.5","upperlimit":true,"telescope":"Heidelberg 6-inch","source":"1"}
+		]
+	}
+}

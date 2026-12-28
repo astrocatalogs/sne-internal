@@ -1,0 +1,22 @@
+{
+	"SN1980B":{
+		"name":"SN1980B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1980IAUC.3456....1S","url":"http://www.cbat.eps.harvard.edu/iauc/03400/03456.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44291.5","e_time":"0.5","band":"pg","magnitude":"16.0","observer":"M. Lovas","source":"1"}
+		]
+	}
+}

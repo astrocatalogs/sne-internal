@@ -1,0 +1,44 @@
+{
+	"SN1986I":{
+		"name":"SN1986I",
+		"sources":[
+			{"bibcode":"1986IAUC.4225....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04225.html","alias":"1"},
+			{"bibcode":"1989AJ.....97..186P","alias":"2"},
+			{"bibcode":"1990AJ....100..771T","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46558.3","band":"C","magnitude":"16.6","upperlimit":true,"description":"unfiltered CCD, zero point from the A0 star HR 4752; from the search image","source":"2"},
+			{"u_time":"MJD","time":"46562.9","band":"pg","magnitude":"16.0","upperlimit":true,"observer":"A. Jager","source":"1"},
+			{"u_time":"MJD","time":"46567.3","band":"C","magnitude":"13.88","description":"unfiltered CCD, zero point from the A0 star HR 4752; discovery","source":"2"},
+			{"u_time":"MJD","time":"46570.5","e_time":"0.5","band":"C","magnitude":"13.88","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46575.5","e_time":"0.5","band":"C","magnitude":"13.72","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46576.5","e_time":"0.5","band":"C","magnitude":"13.82","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46576.9","band":"pg","magnitude":"14.0","observer":"A. Jager","source":"1"},
+			{"u_time":"MJD","time":"46577.5","e_time":"0.5","band":"C","magnitude":"13.66","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46578.5","e_time":"0.5","band":"C","magnitude":"13.72","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46579.5","e_time":"0.5","band":"C","magnitude":"13.88","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46580.5","e_time":"0.5","band":"C","magnitude":"13.74","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46585.5","e_time":"0.5","band":"C","magnitude":"13.64","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46590.5","e_time":"0.5","band":"C","magnitude":"13.93","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46591.5","e_time":"0.5","band":"C","magnitude":"13.90","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46591.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"14.8","telescope":"Asiago 67/92-cm Schmidt","source":"3"},
+			{"u_time":"MJD","time":"46594.5","e_time":"0.5","band":"C","magnitude":"13.93","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46601.5","e_time":"0.5","band":"C","magnitude":"13.85","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46610.5","e_time":"0.5","band":"C","magnitude":"13.96","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46614.5","e_time":"0.5","band":"C","magnitude":"13.82","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46618.5","e_time":"0.5","band":"C","magnitude":"13.77","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46620.5","e_time":"0.5","band":"C","magnitude":"13.88","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46628.5","e_time":"0.5","band":"C","magnitude":"13.99","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46631.5","e_time":"0.5","band":"C","magnitude":"14.09","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46642.5","e_time":"0.5","band":"C","magnitude":"13.74","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46647.5","e_time":"0.5","band":"C","magnitude":"13.96","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46653.5","e_time":"0.5","band":"C","magnitude":"14.28","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46728.5","e_time":"0.5","band":"C","magnitude":"15.62","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46746.5","e_time":"0.5","band":"C","magnitude":"16.00","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46764.5","e_time":"0.5","band":"C","magnitude":"16.04","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"46771.5","e_time":"0.5","band":"C","magnitude":"15.99","description":"unfiltered CCD, zero point from the A0 star HR 4752","source":"2"},
+			{"u_time":"MJD","time":"47179.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.90","telescope":"Danish 1.5-m","source":"3"},
+			{"u_time":"MJD","time":"47179.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20.84","telescope":"Danish 1.5-m","source":"3"}
+		]
+	}
+}

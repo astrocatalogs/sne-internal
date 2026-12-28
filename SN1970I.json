@@ -1,0 +1,20 @@
+{
+	"SN1970I":{
+		"name":"SN1970I",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1971PASP...83..307K","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40833.5","e_time":"1","band":"pg","magnitude":"18.0","telescope":"Palomar 48-inch Schmidt","source":"1"},
+			{"u_time":"MJD","time":"40865.5","e_time":"1","band":"pv","magnitude":"20","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"40866.5","e_time":"1","band":"pg","magnitude":"20","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","source":"1"}
+		]
+	}
+}

@@ -1,10 +1,10 @@
 {
 	"Vela":{
 		"name":"Vela",
-		"aliases":[
-			"Vela",
-			"G263.9-03.3",
-			"HSN11k"
+		"alias":[
+			{"value":"Vela"},
+			{"value":"G263.9-03.3"},
+			{"value":"HSN11k"}
 		],
 		"sources":[
 			{

@@ -1,0 +1,14 @@
+{
+	"SN1978D":{
+		"name":"SN1978D",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1978IAUC.3282....2Z","url":"http://www.cbat.eps.harvard.edu/iauc/03200/03282.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43774.5","e_time":"0.5","band":"pv","magnitude":"20.0","observer":"W. Zealey and S. Lee","source":"1"}
+		]
+	}
+}

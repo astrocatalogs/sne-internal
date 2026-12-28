@@ -1,0 +1,14 @@
+{
+	"SN1982G":{
+		"name":"SN1982G",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1982IAUC.3693....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03693.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45075.5","e_time":"0.5","band":"pg","magnitude":"18","observer":"M. Wischnjewsky","source":"1"}
+		]
+	}
+}

@@ -1,10 +1,21 @@
 {
 	"SN1937F":{
 		"name":"SN1937F",
+		"errors":[
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"}
+		],
 		"sources":[
 			{
 				"bibcode":"1974ASSL...45...19R"
-			}
+			},
+			{"bibcode":"1973A&A....26..105D","alias":"2"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"3"},
+			{"bibcode":"2002ApJ...573..306E","alias":"4"}
 		],
 		"alias":[
 			{
@@ -18,7 +29,13 @@
 			{"time":"28892.20290", "magnitude":"13.90703", "band":"pg", "u_time":"MJD"},
 			{"time":"28900.95471", "magnitude":"14.19764", "band":"pg", "u_time":"MJD"},
 			{"time":"28924.26559", "magnitude":"15.39241", "band":"pg", "u_time":"MJD"},
-			{"time":"28953.44912", "magnitude":"14.99554", "band":"pg", "u_time":"MJD"}
+			{"time":"28953.44912", "magnitude":"14.99554", "band":"pg", "u_time":"MJD"},
+			{"u_time":"MJD","time":"28878.36","band":"B","system":"Vega","magnitude":"14.35","e_magnitude":"0.13","description":"Harvard plate rh07951, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 17.9) subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"28878.44","band":"B","system":"Vega","magnitude":"14.91","e_magnitude":"0.23","description":"Harvard plate ac33975, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 17.9) subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"28894.35","band":"B","system":"Vega","magnitude":"14.32","e_magnitude":"0.19","description":"Harvard plate rh07993, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 17.9) subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"28902.36","band":"B","system":"Vega","magnitude":"14.95","e_magnitude":"0.30","description":"Harvard plate ac34027, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 17.8) subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"2","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"2"},
+			{"u_time":"MJD","time":"45685.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.51","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"}
 		]
 	}
 }

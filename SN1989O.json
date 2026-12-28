@@ -1,0 +1,23 @@
+{
+	"SN1989O":{
+		"name":"SN1989O",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
+			{"bibcode":"1989IAUC.4846....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04846.html","alias":"2"}
+		],
+		"ra":[
+			{"value":"00:21:06.24","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+34:31:02.7","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47771.5","e_time":"0.5","band":"B_J","magnitude":"18.37","e_magnitude":"0.14","telescope":"Palomar Schmidt","description":"plate SJ02672, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"47772.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.17","e_magnitude":"0.14","telescope":"Palomar Schmidt","description":"plate SF02678, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"47772.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18","observer":"J. Mueller and D. Mendenhall","description":"red plate","source":"2"}
+		]
+	}
+}
