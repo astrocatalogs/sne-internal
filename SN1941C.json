@@ -5,7 +5,8 @@
 			{
 				"name":"Harvard College Observatory Announcement Card #581"
 			},
-			{"bibcode":"1978ApJ...220..467B","alias":"2"}
+			{"bibcode":"2026ApJ...997..180A","alias":"2"},
+			{"bibcode":"1978ApJ...220..467B","alias":"3"}
 		],
 		"alias":[
 			{
@@ -33,7 +34,11 @@
 				"magnitude":"16.9",
 				"band":"pg"
 			},
-			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"2.695","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"2"}
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"2.695","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"3"},
+			{"u_time":"MJD","time":"52340.5","e_time":"0.5","energy":["0.5","10"],"u_energy":"keV","flux":"5.0E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"4.6E-15","e_lower_flux":"2.5E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 2920","source":"2"},
+			{"u_time":"MJD","time":"52340.5","e_time":"0.5","energy":["2","10"],"u_energy":"keV","flux":"2.8E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"3.9E-15","e_lower_flux":"1.9E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 2920","source":"2"},
+			{"u_time":"MJD","time":"52433.5","e_time":"0.5","energy":["0.5","10"],"u_energy":"keV","flux":"4.8E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"4.8E-15","e_lower_flux":"2.4E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 2921","source":"2"},
+			{"u_time":"MJD","time":"52433.5","e_time":"0.5","energy":["2","10"],"u_energy":"keV","flux":"2.7E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"4.1E-15","e_lower_flux":"1.8E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 2921","source":"2"}
 		]
 	}
 }

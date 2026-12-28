@@ -7,7 +7,8 @@
 		"sources":[
 			{"bibcode":"1984IAUC.3963....1E","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03963.html","alias":"1"},
 			{"bibcode":"1984IAUC.3967....2B","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03967.html","alias":"2"},
-			{"bibcode":"1984IAUC.3989....2E","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03989.html","alias":"3"}
+			{"bibcode":"1984IAUC.3989....2E","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03989.html","alias":"3"},
+			{"bibcode":"2026ApJ...997..180A","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"45908.82","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"1"},
@@ -22,7 +23,9 @@
 			{"u_time":"MJD","time":"45913.8","band":"visual","magnitude":"13.3","observer":"R. Evans","source":"3"},
 			{"u_time":"MJD","time":"45917.8","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"3"},
 			{"u_time":"MJD","time":"45931.8","band":"visual","magnitude":"13.7","observer":"R. Evans","source":"3"},
-			{"u_time":"MJD","time":"45943.8","band":"visual","magnitude":"14.0","observer":"R. Evans","source":"3"}
+			{"u_time":"MJD","time":"45943.8","band":"visual","magnitude":"14.0","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"57548.5","e_time":"0.5","energy":["0.5","10"],"u_energy":"keV","flux":"13.2E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"4.7E-15","e_lower_flux":"3.5E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 16745","source":"4"},
+			{"u_time":"MJD","time":"57548.5","e_time":"0.5","energy":["2","10"],"u_energy":"keV","flux":"6.7E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"4.2E-15","e_lower_flux":"2.7E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 16745","source":"4"}
 		]
 	}
 }

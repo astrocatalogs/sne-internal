@@ -7,7 +7,8 @@
 		"sources":[
 			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
 			{"bibcode":"1982IAUC.3739....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03739.html","alias":"2"},
-			{"bibcode":"1982IAUC.3740....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03740.html","alias":"3"}
+			{"bibcode":"1982IAUC.3740....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03700/03740.html","alias":"3"},
+			{"bibcode":"2026ApJ...997..180A","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"45266.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"14.4","observer":"B. Westerlund","source":"2"},
@@ -21,7 +22,9 @@
 			{"u_time":"MJD","time":"45268.6","e_time":"0.05","band":"visual","magnitude":"15.0","observer":"CR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"45269.12","band":"J","system":"Vega","magnitude":"14.0","observer":"J. Koornneef","source":"3"},
 			{"u_time":"MJD","time":"45269.12","band":"H","system":"Vega","magnitude":"14.2","observer":"J. Koornneef","source":"3"},
-			{"u_time":"MJD","time":"45269.12","band":"K","system":"Vega","magnitude":"13.9","observer":"J. Koornneef","source":"3"}
+			{"u_time":"MJD","time":"45269.12","band":"K","system":"Vega","magnitude":"13.9","observer":"J. Koornneef","source":"3"},
+			{"u_time":"MJD","time":"56579.5","e_time":"0.5","energy":["0.5","10"],"u_energy":"keV","flux":"2.8E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"3.5E-15","e_lower_flux":"1.7E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 16487","source":"4"},
+			{"u_time":"MJD","time":"56579.5","e_time":"0.5","energy":["2","10"],"u_energy":"keV","flux":"1.1E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"3.2E-15","e_lower_flux":"1.0E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 16487","source":"4"}
 		]
 	}
 }
