@@ -1,0 +1,57 @@
+{
+	"SN1939B":{
+		"name":"SN1939B",
+		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"Shapley, H.: 1939, Harvard Coll.Ann.Card No. 487","alias":"1"},
+			{"bibcode":"1964ARA&A...2..247M","alias":"2"},
+			{"bibcode":"1939AnHar.190...31C","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"29350.50","band":"pg","magnitude":"15.40","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"29362.50","band":"pg","magnitude":"13.80","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"29366.50","band":"pg","magnitude":"13.60","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"29375.50","band":"pg","magnitude":"13.90","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29376.00","band":"pg","magnitude":"13.60","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29378.50","band":"pg","magnitude":"12.70","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29379.00","band":"pg","magnitude":"12.70","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29389.00","band":"pg","magnitude":"12.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29389.00","band":"pg","magnitude":"12.10","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29390.00","band":"pg","magnitude":"12.60","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29390.50","band":"pg","magnitude":"12.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29391.00","band":"pg","magnitude":"12.90","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29391.50","band":"pg","magnitude":"12.60","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29392.50","band":"pg","magnitude":"13.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29393.00","band":"pg","magnitude":"13.50","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29394.00","band":"pg","magnitude":"13.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29394.50","band":"pg","magnitude":"13.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29394.50","band":"pg","magnitude":"13.50","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29395.00","band":"pg","magnitude":"13.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29395.00","band":"pg","magnitude":"13.60","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29396.00","band":"pg","magnitude":"13.70","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29396.00","band":"pg","magnitude":"14.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29396.50","band":"pg","magnitude":"14.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29397.00","band":"pg","magnitude":"13.90","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29397.50","band":"pg","magnitude":"14.10","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29398.00","band":"pg","magnitude":"13.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29399.00","band":"pg","magnitude":"13.70","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29399.00","band":"pg","magnitude":"13.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"29401.50","band":"pg","magnitude":"15.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29402.50","band":"pg","magnitude":"15.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29402.50","band":"pg","magnitude":"15.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"29405.50","band":"pg","magnitude":"15.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29423.50","band":"pg","magnitude":"15.90","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29426.50","band":"pg","magnitude":"16.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29427.50","band":"pg","magnitude":"16.10","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29429.50","band":"pg","magnitude":"16.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29431.50","band":"pg","magnitude":"16.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29434.50","band":"pg","magnitude":"16.10","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29436.50","band":"pg","magnitude":"16.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29457.50","band":"pg","magnitude":"16.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29457.50","band":"pg","magnitude":"16.40","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"29611.50","band":"pg","magnitude":"18.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"}
+		]
+	}
+}

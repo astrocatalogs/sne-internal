@@ -2,10 +2,15 @@
 	"SN1965N":{
 		"name":"SN1965N",
 		"sources":[
-			{"bibcode":"1966PASP...78..471Z","alias":"1"}
+			{"bibcode":"1967AN....289..247R","alias":"1"},
+			{"bibcode":"1966PASP...78..471Z","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"39115.5","e_time":"1","band":"pg","magnitude":"15.8","telescope":"Palomar 48-inch Schmidt","source":"1"}
+			{"u_time":"MJD","time":"39090.50","band":"pv","magnitude":"19.50","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"39115.5","e_time":"1","band":"pg","magnitude":"15.8","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"39239.30","band":"pg","magnitude":"19.50","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"39260.20","band":"pg","magnitude":"19.50","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"39289.20","band":"pg","magnitude":"19.50","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"}
 		]
 	}
 }

@@ -60,7 +60,8 @@
 			{"u_time":"MJD","time":"44693.0","band":"K","system":"Vega","magnitude":"13.28","e_magnitude":"0.08","telescope":"Las Campanas 2.5 m","description":"host galaxy subtracted (correction <2%)","source":"4"},
 			{"u_time":"MJD","time":"44695.0","band":"J","system":"Vega","magnitude":"14.49","e_magnitude":"0.07","telescope":"Las Campanas 2.5 m","description":"host galaxy subtracted (correction >10%)","source":"4"},
 			{"u_time":"MJD","time":"44695.0","band":"H","system":"Vega","magnitude":"13.22","e_magnitude":"0.03","telescope":"Las Campanas 2.5 m","description":"host galaxy subtracted (correction >10%)","source":"4"},
-			{"u_time":"MJD","time":"44695.0","band":"K","system":"Vega","magnitude":"13.25","e_magnitude":"0.07","telescope":"Las Campanas 2.5 m","description":"host galaxy subtracted (correction >10%)","source":"4"}
+			{"u_time":"MJD","time":"44695.0","band":"K","system":"Vega","magnitude":"13.25","e_magnitude":"0.07","telescope":"Las Campanas 2.5 m","description":"host galaxy subtracted (correction >10%)","source":"4"},
+			{"u_time":"MJD","time":"44953.2","band":"J","system":"Vega","magnitude":"19.25","e_magnitude":"0.23","telescope":"CTIO 4 m","description":"corrected for the light of the host galaxy"}
 		]
 	}
 }

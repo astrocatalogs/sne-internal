@@ -1,0 +1,16 @@
+{
+	"SN1970L":{
+		"name":"SN1970L",
+		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1973MmSAI..44...65B","alias":"1"},
+			{"name":"IAU Circular No. 2287","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02287.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40890.14","band":"pg","magnitude":"15.50","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41001.90","band":"B","system":"Vega","magnitude":"17.50","upperlimit":true,"description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"}
+		]
+	}
+}

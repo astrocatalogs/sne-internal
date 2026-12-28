@@ -9,7 +9,21 @@
 			{"value":"Transient Name Server","kind":"name","extra":"ra"},
 			{"value":"Transient Name Server","kind":"name","extra":"dec"},
 			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
-			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1967AN....290..135R","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39118.52","band":"pv","magnitude":"19.90","upperlimit":true,"description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39146.54","band":"pv","magnitude":"16.70","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39149.47","band":"pg","magnitude":"16.80","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39149.51","band":"pv","magnitude":"17.00","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39176.49","band":"pv","magnitude":"17.20","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39210.44","band":"pv","magnitude":"19.80","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39238.46","band":"pv","magnitude":"19.90","upperlimit":true,"description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39239.42","band":"pg","magnitude":"19.70","upperlimit":true,"description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"}
 		]
 	}
 }

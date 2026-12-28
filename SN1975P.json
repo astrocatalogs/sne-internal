@@ -9,13 +9,27 @@
 			{"value":"Transient Name Server","kind":"name","extra":"ra"},
 			{"value":"Transient Name Server","kind":"name","extra":"dec"},
 			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
-			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1976PASP...88..521K","alias":"1"}
+			{"bibcode":"1978A&AS...34..387C","alias":"1"},
+			{"bibcode":"1975IAUC.2878....1K","url":"http://www.cbat.eps.harvard.edu/iauc/02800/02878.html","alias":"2"},
+			{"bibcode":"1976PASP...88..521K","alias":"3"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"42747.5","e_time":"1","band":"pv","magnitude":"15.0","telescope":"Palomar 48-inch Schmidt","source":"1"}
+			{"u_time":"MJD","time":"42747.5","e_time":"0.5","band":"pg","magnitude":"15.0","observer":"C. Kowal","source":"2"},
+			{"u_time":"MJD","time":"42747.5","e_time":"1","band":"pv","magnitude":"15.0","telescope":"Palomar 48-inch Schmidt","source":"3"},
+			{"u_time":"MJD","time":"42750.93","band":"V","system":"Vega","magnitude":"15.40","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"42751.98","band":"V","system":"Vega","magnitude":"15.50","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"42752.01","band":"B","system":"Vega","magnitude":"16.75","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"42779.97","band":"B","system":"Vega","magnitude":"17.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"42784.09","band":"B","system":"Vega","magnitude":"17.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"42784.09","band":"V","system":"Vega","magnitude":"16.75","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"42805.97","band":"B","system":"Vega","magnitude":"18.00","description":"uncertain; from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"42805.97","band":"V","system":"Vega","magnitude":"17.00","description":"uncertain; from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"42829.94","band":"B","system":"Vega","magnitude":"18.50","description":"uncertain; from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"42866.98","band":"B","system":"Vega","magnitude":"18.50","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"}
 		]
 	}
 }

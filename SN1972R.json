@@ -1,0 +1,52 @@
+{
+	"SN1972R":{
+		"name":"SN1972R",
+		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"IAU Circular No. 2476","url":"http://www.cbat.eps.harvard.edu/iauc/02400/02476.html","alias":"1"},
+			{"bibcode":"1973A&A....29...57B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41656.00","band":"pv","magnitude":"16.50","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"41675.00","band":"V","system":"Vega","magnitude":"15.90","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41682.40","band":"pv","magnitude":"16.00","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"41688.00","band":"V","system":"Vega","magnitude":"16.25","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41689.90","band":"V","system":"Vega","magnitude":"16.30","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41693.00","band":"V","system":"Vega","magnitude":"16.15","description":"uncertain; galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41709.00","band":"B","system":"Vega","magnitude":"17.00","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41709.00","band":"V","system":"Vega","magnitude":"16.40","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41711.90","band":"B","system":"Vega","magnitude":"16.95","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41712.00","band":"V","system":"Vega","magnitude":"16.55","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41713.00","band":"B","system":"Vega","magnitude":"17.10","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41713.00","band":"V","system":"Vega","magnitude":"16.70","description":"uncertain; galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41717.00","band":"V","system":"Vega","magnitude":"16.70","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41718.00","band":"B","system":"Vega","magnitude":"17.15","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41718.00","band":"V","system":"Vega","magnitude":"16.70","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41719.00","band":"B","system":"Vega","magnitude":"17.20","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41719.00","band":"V","system":"Vega","magnitude":"16.75","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41719.90","band":"B","system":"Vega","magnitude":"17.20","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41719.90","band":"V","system":"Vega","magnitude":"16.85","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41721.00","band":"B","system":"Vega","magnitude":"17.15","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41721.00","band":"V","system":"Vega","magnitude":"16.85","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41732.80","band":"B","system":"Vega","magnitude":"17.45","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41732.80","band":"V","system":"Vega","magnitude":"17.00","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41735.90","band":"B","system":"Vega","magnitude":"17.60","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41735.90","band":"V","system":"Vega","magnitude":"17.15","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41737.90","band":"B","system":"Vega","magnitude":"17.65","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41737.90","band":"V","system":"Vega","magnitude":"17.20","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41738.90","band":"B","system":"Vega","magnitude":"17.80","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41738.90","band":"V","system":"Vega","magnitude":"17.25","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41739.90","band":"V","system":"Vega","magnitude":"17.20","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41744.00","band":"B","system":"Vega","magnitude":"17.75","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41744.00","band":"V","system":"Vega","magnitude":"17.40","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41745.00","band":"B","system":"Vega","magnitude":"17.90","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41745.00","band":"V","system":"Vega","magnitude":"17.45","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41746.90","band":"B","system":"Vega","magnitude":"17.20","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41750.00","band":"B","system":"Vega","magnitude":"17.85","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41761.80","band":"V","system":"Vega","magnitude":"17.65","description":"uncertain; galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"41762.90","band":"V","system":"Vega","magnitude":"18.40","description":"uncertain; galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"}
+		]
+	}
+}

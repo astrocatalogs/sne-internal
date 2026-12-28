@@ -5,7 +5,8 @@
 			{
 				"bibcode":"1938ApJ....88..285B"
 			},
-			{"bibcode":"1939BHarO.910....1H","alias":"2"}
+			{"bibcode":"1961LAstr..75..268B","alias":"2"},
+			{"bibcode":"1939BHarO.910....1H","alias":"3"}
 		],
 		"alias":[
 			{
@@ -44,7 +45,9 @@
 				"magnitude":"15.5",
 				"band":"pg"
 			},
-			{"u_time":"MJD","time":"24678.2","e_time":"0.3","band":"pg","magnitude":"15.7","telescope":"24-inch Bruce","source":"2"}
+			{"u_time":"MJD","time":"24651.5","e_time":"0.5","band":"visual","magnitude":"13.5","observer":"W. H. Steavenson","telescope":"28-inch telescope","source":"2"},
+			{"u_time":"MJD","time":"24665.5","e_time":"0.5","band":"visual","magnitude":"14.1","observer":"W. H. Steavenson","telescope":"28-inch telescope","source":"2"},
+			{"u_time":"MJD","time":"24678.2","e_time":"0.3","band":"pg","magnitude":"15.7","telescope":"24-inch Bruce","source":"3"}
 		]
 	}
 }

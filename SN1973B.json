@@ -7,13 +7,19 @@
 			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
 			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
 			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"ra"},
-			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"}
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"},
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1974PASP...86..516K","alias":"1"}
+			{"name":"IAU Circular No. 2485","url":"http://www.cbat.eps.harvard.edu/iauc/02400/02485.html","alias":"1"},
+			{"bibcode":"1978A&AS...34..387C","alias":"2"},
+			{"bibcode":"1974PASP...86..516K","alias":"3"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"41694.5","e_time":"1","band":"pv","magnitude":"15.0","telescope":"Palomar 48-inch Schmidt","source":"1"}
+			{"u_time":"MJD","time":"41694.00","band":"V","system":"Vega","magnitude":"16.50","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"41694.5","e_time":"1","band":"pv","magnitude":"15.0","telescope":"Palomar 48-inch Schmidt","source":"3"},
+			{"u_time":"MJD","time":"41712.00","band":"V","system":"Vega","magnitude":"15.00","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"41777.06","band":"V","system":"Vega","magnitude":"18.00","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"}
 		]
 	}
 }

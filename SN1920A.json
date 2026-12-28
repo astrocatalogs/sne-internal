@@ -2,37 +2,42 @@
 	"SN1920A":{
 		"name":"SN1920A",
 		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"},
 			{"value":"1939AnHar.910...47H","kind":"bibcode","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1939BHarO.910....1H","alias":"1"},
-			{"bibcode":"1938ApJ....88..285B","alias":"2"}
+			{"bibcode":"1920AN....210..373W","alias":"1"},
+			{"bibcode":"1939BHarO.910....1H","alias":"2"},
+			{"bibcode":"1938ApJ....88..285B","alias":"3"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"22283.2","e_time":"0.3","band":"pg","magnitude":"15.0","upperlimit":true,"telescope":"16-inch Metcalf","source":"1"},
-			{"u_time":"MJD","time":"22325.2","e_time":"0.3","band":"pg","magnitude":"11.8","telescope":"1.5-inch Cooke","description":"uncertain","source":"1"},
-			{"u_time":"MJD","time":"22326.2","e_time":"0.3","band":"pg","magnitude":"12.0","telescope":"1.5-inch Cooke","source":"1"},
-			{"u_time":"MJD","time":"22345.2","e_time":"0.3","band":"pg","magnitude":"12.0","telescope":"1.5-inch Cooke","description":"uncertain","source":"1"},
-			{"u_time":"MJD","time":"22352.2","e_time":"0.3","band":"pg","magnitude":"12.9","telescope":"8-inch Draper","source":"1"},
-			{"u_time":"MJD","time":"22362.2","e_time":"0.3","band":"pg","magnitude":"12.6","telescope":"8-inch Draper","source":"1"},
-			{"u_time":"MJD","time":"22362.5","e_time":"0.5","band":"pg","magnitude":"12.9","observer":"M. Wolf","description":"reduced to the international system","source":"2"},
-			{"u_time":"MJD","time":"22364.2","e_time":"0.3","band":"pg","magnitude":"12.2","telescope":"1.5-inch Cooke","description":"uncertain","source":"1"},
-			{"u_time":"MJD","time":"22369.5","e_time":"0.5","band":"pg","magnitude":"13.5","observer":"W. Baade","telescope":"Bergedorf 40-inch","source":"2"},
-			{"u_time":"MJD","time":"22369.5","e_time":"0.5","band":"visual","magnitude":"12.05","observer":"K. Graff","source":"2"},
-			{"u_time":"MJD","time":"22372.5","e_time":"0.5","band":"pg","magnitude":"13.6","observer":"W. Baade","telescope":"Bergedorf 40-inch","source":"2"},
-			{"u_time":"MJD","time":"22381.5","e_time":"0.5","band":"visual","magnitude":"12.21","observer":"K. Graff","source":"2"},
-			{"u_time":"MJD","time":"22390.2","e_time":"0.3","band":"pg","magnitude":"14.0","telescope":"16-inch Metcalf","source":"1"},
-			{"u_time":"MJD","time":"22393.5","e_time":"0.5","band":"pg","magnitude":"13.7","observer":"M. Wolf","description":"reduced to the international system","source":"2"},
-			{"u_time":"MJD","time":"22393.5","e_time":"0.5","band":"pg","magnitude":"13.9","observer":"E. Hubble","telescope":"Mount Wilson 10-inch Cooke","source":"2"},
-			{"u_time":"MJD","time":"22393.5","e_time":"0.5","band":"visual","magnitude":"12.31","observer":"K. Graff","source":"2"},
-			{"u_time":"MJD","time":"22394.5","e_time":"0.5","band":"pg","magnitude":"13.4","observer":"W. Baade","source":"2"},
-			{"u_time":"MJD","time":"22402.2","e_time":"0.3","band":"pg","magnitude":"13.8","telescope":"16-inch Metcalf","source":"1"},
-			{"u_time":"MJD","time":"22404.5","e_time":"0.5","band":"pg","magnitude":"13.7","observer":"E. Hubble","telescope":"Mount Wilson 60-inch","source":"2"},
-			{"u_time":"MJD","time":"22422.5","e_time":"0.5","band":"pg","magnitude":"14.4","observer":"E. Hubble","telescope":"Mount Wilson 10-inch Cooke","source":"2"},
-			{"u_time":"MJD","time":"22428.5","e_time":"0.5","band":"visual","magnitude":"13.28","observer":"K. Graff","source":"2"},
-			{"u_time":"MJD","time":"22615.5","e_time":"0.5","band":"pg","magnitude":"15.7","observer":"W. Baade","source":"2"},
-			{"u_time":"MJD","time":"22615.5","e_time":"0.5","band":"pg","magnitude":"15.6","observer":"W. Baade","source":"2"},
-			{"u_time":"MJD","time":"22782.5","e_time":"0.5","band":"pg","magnitude":"17.5","observer":"W. Baade","source":"2"}
+			{"u_time":"MJD","time":"22283.2","e_time":"0.3","band":"pg","magnitude":"15.0","upperlimit":true,"telescope":"16-inch Metcalf","source":"2"},
+			{"u_time":"MJD","time":"22325.2","e_time":"0.3","band":"pg","magnitude":"11.8","telescope":"1.5-inch Cooke","description":"uncertain","source":"2"},
+			{"u_time":"MJD","time":"22326.2","e_time":"0.3","band":"pg","magnitude":"12.0","telescope":"1.5-inch Cooke","source":"2"},
+			{"u_time":"MJD","time":"22345.2","e_time":"0.3","band":"pg","magnitude":"12.0","telescope":"1.5-inch Cooke","description":"uncertain","source":"2"},
+			{"u_time":"MJD","time":"22352.2","e_time":"0.3","band":"pg","magnitude":"12.9","telescope":"8-inch Draper","source":"2"},
+			{"u_time":"MJD","time":"22362.00","band":"pg","magnitude":"10.50","description":"galactic extinction of 0.10 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"22362.2","e_time":"0.3","band":"pg","magnitude":"12.6","telescope":"8-inch Draper","source":"2"},
+			{"u_time":"MJD","time":"22362.5","e_time":"0.5","band":"pg","magnitude":"12.9","observer":"M. Wolf","description":"reduced to the international system","source":"3"},
+			{"u_time":"MJD","time":"22364.2","e_time":"0.3","band":"pg","magnitude":"12.2","telescope":"1.5-inch Cooke","description":"uncertain","source":"2"},
+			{"u_time":"MJD","time":"22365.00","band":"pg","magnitude":"10.70","description":"galactic extinction of 0.10 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"22366.00","band":"pg","magnitude":"10.70","description":"galactic extinction of 0.10 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"22369.5","e_time":"0.5","band":"pg","magnitude":"13.5","observer":"W. Baade","telescope":"Bergedorf 40-inch","source":"3"},
+			{"u_time":"MJD","time":"22369.5","e_time":"0.5","band":"visual","magnitude":"12.05","observer":"K. Graff","source":"3"},
+			{"u_time":"MJD","time":"22372.5","e_time":"0.5","band":"pg","magnitude":"13.6","observer":"W. Baade","telescope":"Bergedorf 40-inch","source":"3"},
+			{"u_time":"MJD","time":"22381.5","e_time":"0.5","band":"visual","magnitude":"12.21","observer":"K. Graff","source":"3"},
+			{"u_time":"MJD","time":"22390.2","e_time":"0.3","band":"pg","magnitude":"14.0","telescope":"16-inch Metcalf","source":"2"},
+			{"u_time":"MJD","time":"22393.5","e_time":"0.5","band":"pg","magnitude":"13.7","observer":"M. Wolf","description":"reduced to the international system","source":"3"},
+			{"u_time":"MJD","time":"22393.5","e_time":"0.5","band":"pg","magnitude":"13.9","observer":"E. Hubble","telescope":"Mount Wilson 10-inch Cooke","source":"3"},
+			{"u_time":"MJD","time":"22393.5","e_time":"0.5","band":"visual","magnitude":"12.31","observer":"K. Graff","source":"3"},
+			{"u_time":"MJD","time":"22394.5","e_time":"0.5","band":"pg","magnitude":"13.4","observer":"W. Baade","source":"3"},
+			{"u_time":"MJD","time":"22402.2","e_time":"0.3","band":"pg","magnitude":"13.8","telescope":"16-inch Metcalf","source":"2"},
+			{"u_time":"MJD","time":"22404.5","e_time":"0.5","band":"pg","magnitude":"13.7","observer":"E. Hubble","telescope":"Mount Wilson 60-inch","source":"3"},
+			{"u_time":"MJD","time":"22422.5","e_time":"0.5","band":"pg","magnitude":"14.4","observer":"E. Hubble","telescope":"Mount Wilson 10-inch Cooke","source":"3"},
+			{"u_time":"MJD","time":"22428.5","e_time":"0.5","band":"visual","magnitude":"13.28","observer":"K. Graff","source":"3"},
+			{"u_time":"MJD","time":"22615.5","e_time":"0.5","band":"pg","magnitude":"15.7","observer":"W. Baade","source":"3"},
+			{"u_time":"MJD","time":"22615.5","e_time":"0.5","band":"pg","magnitude":"15.6","observer":"W. Baade","source":"3"},
+			{"u_time":"MJD","time":"22782.5","e_time":"0.5","band":"pg","magnitude":"17.5","observer":"W. Baade","source":"3"}
 		]
 	}
 }

@@ -2,30 +2,10 @@
 	"SN1968L":{
 		"name":"SN1968L",
 		"sources":[
-			{"bibcode":"1972A&A....19...99W","alias":"1"}
+			{"bibcode":"1974MNRAS.167...13W","alias":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"40053.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.84","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40054.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.82","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40055.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.86","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40056.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.81","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40069.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.83","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40070.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.86","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40071.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.87","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40074.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.87","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40075.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.84","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40076.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.84","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40080.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.87","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40082.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.87","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40083.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.90","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40087.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.93","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40092.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.95","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40098.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.90","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40102.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.85","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40107.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.86","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40111.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.93","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40113.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.93","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"},
-			{"u_time":"MJD","time":"40115.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"10.90","e_magnitude":"0.04","description":"computed from Walraven photometry","source":"1"}
+			{"u_time":"MJD","time":"40067.5","e_time":"0.5","band":"visual","magnitude":"12.2","telescope":"Radcliffe 1.9 m","description":"about as bright as a comparison star of V 12.18","source":"1"}
 		]
 	}
 }

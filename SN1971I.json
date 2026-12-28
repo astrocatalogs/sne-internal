@@ -2,11 +2,15 @@
 	"SN1971I":{
 		"name":"SN1971I",
 		"sources":[
-			{"bibcode":"1985ApJ...296..379E","alias":"1"}
+			{"bibcode":"1973A&A....22..317D","alias":"1"},
+			{"bibcode":"1985ApJ...296..379E","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"41132.3","band":"K","system":"Vega","magnitude":"13.06","e_magnitude":"0.14","telescope":"Palomar 5 m","source":"1"},
-			{"u_time":"MJD","time":"41156.3","band":"K","system":"Vega","magnitude":"14.46","e_magnitude":"0.35","telescope":"Palomar 5 m","source":"1"}
+			{"u_time":"MJD","time":"41132.3","band":"K","system":"Vega","magnitude":"13.06","e_magnitude":"0.14","telescope":"Palomar 5 m","source":"2"},
+			{"u_time":"MJD","time":"41156.3","band":"K","system":"Vega","magnitude":"14.46","e_magnitude":"0.35","telescope":"Palomar 5 m","source":"2"},
+			{"u_time":"MJD","time":"41384.95","band":"pg","magnitude":"18.00","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"41384.98","band":"pg","magnitude":"18.00","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"41394.05","band":"pg","magnitude":"18.00","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"}
 		]
 	}
 }

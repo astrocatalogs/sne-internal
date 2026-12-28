@@ -9,7 +9,18 @@
 			{"value":"Transient Name Server","kind":"name","extra":"ra"},
 			{"value":"Transient Name Server","kind":"name","extra":"dec"},
 			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
-			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1978A&AS...34..387C","alias":"1"},
+			{"bibcode":"1977IAUC.3037....1R","url":"http://www.cbat.eps.harvard.edu/iauc/03000/03037.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43136.01","band":"B","system":"Vega","magnitude":"17.00","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"43156.96","band":"B","system":"Vega","magnitude":"16.10","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"43158.93","band":"B","system":"Vega","magnitude":"16.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"43158.93","band":"pg","magnitude":"16.5","observer":"L. Rosino","source":"2"}
 		]
 	}
 }

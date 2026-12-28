@@ -5,10 +5,14 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1938ApJ....88..285B","alias":"1"}
+			{"bibcode":"1917BHarO.642....1C","alias":"1"},
+			{"bibcode":"1938ApJ....88..285B","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"20193.5","e_time":"0.5","band":"pg","magnitude":"15.7","telescope":"Lick 36-inch Crossley reflector","source":"1"}
+			{"u_time":"MJD","time":"19454.5","e_time":"0.5","band":"pg","magnitude":"16.2","upperlimit":true,"telescope":"Harvard","source":"1"},
+			{"u_time":"MJD","time":"19474.5","e_time":"0.5","band":"pg","magnitude":"15.5","upperlimit":true,"telescope":"Harvard","source":"1"},
+			{"u_time":"MJD","time":"19808.5","e_time":"0.5","band":"pg","magnitude":"15.2","upperlimit":true,"telescope":"Harvard","source":"1"},
+			{"u_time":"MJD","time":"20193.5","e_time":"0.5","band":"pg","magnitude":"15.7","telescope":"Lick 36-inch Crossley reflector","source":"2"}
 		]
 	}
 }

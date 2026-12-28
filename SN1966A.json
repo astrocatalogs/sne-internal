@@ -9,7 +9,21 @@
 			{"value":"Transient Name Server","kind":"name","extra":"ra"},
 			{"value":"Transient Name Server","kind":"name","extra":"dec"},
 			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
-			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1971MmSAI..42..145C","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"39143.40","band":"pg","magnitude":"15.50","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39153.00","band":"pg","magnitude":"16.50","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39170.90","band":"B","system":"Vega","magnitude":"17.90","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39171.90","band":"B","system":"Vega","magnitude":"18.10","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39180.90","band":"B","system":"Vega","magnitude":"18.30","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39180.90","band":"B","system":"Vega","magnitude":"18.20","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39200.00","band":"B","system":"Vega","magnitude":"18.65","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"39205.00","band":"B","system":"Vega","magnitude":"18.80","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"}
 		]
 	}
 }

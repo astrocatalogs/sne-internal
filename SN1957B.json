@@ -1,0 +1,41 @@
+{
+	"SN1957B":{
+		"name":"SN1957B",
+		"errors":[
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1964AJ.....69..236B","alias":"1"},
+			{"bibcode":"1958AN....284..141G","alias":"2"},
+			{"bibcode":"1958AJ.....63..146G","alias":"3"},
+			{"name":"Romano, G.: 1957, Comm.Padova No. 1 (= Ric.Sci.Roma 27, 10)","alias":"4"},
+			{"name":"Romano, G.: 1957, Sky Telescope 16, 432","alias":"5"},
+			{"name":"Gates, H.S.: 1957, Sky Telescope 16, 432","alias":"6"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"35930.99","band":"pg","magnitude":"17.70","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"35950.83","band":"pg","magnitude":"14.00","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"35951.00","band":"pg","magnitude":"13.40","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"6"},
+			{"u_time":"MJD","time":"35951.84","band":"pg","magnitude":"14.00","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"35976.00","band":"pg","magnitude":"13.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"5"},
+			{"u_time":"MJD","time":"35981.52","band":"blue","magnitude":"12.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35981.52","band":"red","magnitude":"12.40","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35982.52","band":"blue","magnitude":"12.90","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35982.52","band":"red","magnitude":"12.40","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35983.52","band":"blue","magnitude":"13.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35983.52","band":"red","magnitude":"12.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35983.92","band":"pg","magnitude":"13.60","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
+			{"u_time":"MJD","time":"35984.52","band":"blue","magnitude":"13.10","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35984.52","band":"red","magnitude":"12.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35986.52","band":"blue","magnitude":"13.30","description":"uncertain; from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"35989.88","band":"pg","magnitude":"13.60","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"35989.96","band":"pg","magnitude":"14.45","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"35990.96","band":"pg","magnitude":"14.60","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"36006.95","band":"pg","magnitude":"15.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"36006.97","band":"pg","magnitude":"15.15","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"36017.94","band":"pg","magnitude":"15.60","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"36039.92","band":"pg","magnitude":"15.90","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
+			{"u_time":"MJD","time":"36049.91","band":"pg","magnitude":"16.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"}
+		]
+	}
+}

@@ -2,10 +2,12 @@
 	"SN1960F":{
 		"name":"SN1960F",
 		"sources":[
-			{"bibcode":"1961PASP...73..175H","alias":"1"}
+			{"bibcode":"1961MmSAI..32..249T","alias":"1"},
+			{"bibcode":"1961PASP...73..175H","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"37314.5","e_time":"1","band":"pg","magnitude":"20.0","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"1"}
+			{"u_time":"MJD","time":"37314.5","e_time":"1","band":"pg","magnitude":"20.0","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"37382.01","band":"pg","magnitude":"15.90","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"}
 		]
 	}
 }

@@ -2,13 +2,23 @@
 	"SN1976K":{
 		"name":"SN1976K",
 		"errors":[
-			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1977IAUC.3029....3M","kind":"bibcode","extra":"ra"},
+			{"value":"1977IAUC.3029....3M","kind":"bibcode","extra":"dec"}
 		],
 		"sources":[
-			{"bibcode":"1977IAUC.3029....1K","url":"http://www.cbat.eps.harvard.edu/iauc/03000/03029.html","alias":"1"}
+			{"bibcode":"1977IAUC.3029....1K","url":"http://www.cbat.eps.harvard.edu/iauc/03000/03029.html","alias":"1"},
+			{"bibcode":"1986PASP...98..464K","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"43133.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"17","observer":"B. F. Jones","source":"1"}
+			{"u_time":"MJD","time":"43133.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"17","observer":"B. F. Jones","source":"1"},
+			{"u_time":"MJD","time":"43157.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.5","telescope":"Lick 3 m","description":"synthesized from a spectrum by M. Cohen and L. Kuhi, approximate","source":"2"},
+			{"u_time":"MJD","time":"43157.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.8","telescope":"Lick 3 m","description":"synthesized from a spectrum by M. Cohen and L. Kuhi, approximate","source":"2"},
+			{"u_time":"MJD","time":"43157.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"16.7","telescope":"Lick 3 m","description":"synthesized from a spectrum by M. Cohen and L. Kuhi, approximate","source":"2"}
 		]
 	}
 }
