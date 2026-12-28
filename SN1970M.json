@@ -1,0 +1,14 @@
+{
+	"SN1970M":{
+		"name":"SN1970M",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"IAU Circular No. 2290","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02290.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40916.5","e_time":"0.5","band":"pg","magnitude":"16.5","observer":"M. Lovas","source":"1"}
+		]
+	}
+}

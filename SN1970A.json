@@ -1,0 +1,12 @@
+{
+	"SN1970A":{
+		"name":"SN1970A",
+		"sources":[
+			{"name":"IAU Circular No. 2229","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02229.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"40673.88","band":"visual","magnitude":"13.6","e_magnitude":"0.2","observer":"K. Locher","source":"1"},
+			{"u_time":"MJD","time":"40675.85","band":"visual","magnitude":"13.8","e_magnitude":"0.2","observer":"K. Locher","source":"1"}
+		]
+	}
+}
