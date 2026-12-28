@@ -23,6 +23,18 @@
 				"source":"1"
 			}
 		],
+		"claimedtype":[
+			{
+				"value":"SLSN-I",
+				"source":"2"
+			}
+		],
+		"redshift":[
+			{
+				"value":"0.5215",
+				"source":"2"
+			}
+		],
 		"photometry":[
 			{
 				"time":"56618.6",

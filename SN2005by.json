@@ -1,0 +1,23 @@
+{
+	"SN2005by":{
+		"name":"SN2005by",
+		"sources":[
+			{
+				"bibcode":"2005ATel..509....1G",
+				"alias":"1"
+			}
+		],
+		"alias":[
+			{
+				"value":"SN2005by",
+				"source":"1"
+			}
+		],
+		"claimedtype":[
+			{
+				"value":"IIb",
+				"source":"1"
+			}
+		]
+	}
+}

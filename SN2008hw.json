@@ -1,0 +1,23 @@
+{
+	"SN2008hw":{
+		"name":"SN2008hw",
+		"sources":[
+			{
+				"bibcode":"2008CBET.1602....1D",
+				"alias":"1"
+			}
+		],
+		"alias":[
+			{
+				"value":"SN2008hw",
+				"source":"1"
+			}
+		],
+		"claimedtype":[
+			{
+				"value":"Ic BL",
+				"source":"1"
+			}
+		]
+	}
+}
