@@ -2,14 +2,10 @@
 	"SN1988Z":{
 		"name":"SN1988Z",
 		"sources":[
-			{"bibcode":"1988IAUC.4691....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04691.html","alias":"1"},
-			{"bibcode":"1988IAUC.4696....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04696.html","alias":"2"}
+			{"bibcode":"1988IAUC.4696....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04696.html","alias":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"47509.22","magnitude":"17.4","observer":"C. Pollas","description":"band not stated; 15301 emulsion","source":"1"},
-			{"u_time":"MJD","time":"47511.21","band":"B","system":"Vega","magnitude":"16.80","observer":"G. Comte","source":"2"},
-			{"u_time":"MJD","time":"47511.21","band":"R","system":"Vega","magnitude":"16.10","observer":"G. Comte","source":"2"},
-			{"u_time":"MJD","time":"47511.21","band":"I","system":"Vega","magnitude":"15.84","observer":"G. Comte","source":"2"}
+			{"u_time":"MJD","time":"47511.21","band":"I","system":"Vega","magnitude":"15.84","observer":"G. Comte","source":"1"}
 		]
 	}
 }

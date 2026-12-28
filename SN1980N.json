@@ -5,7 +5,8 @@
 			{
 				"bibcode":"1983ApJ...268..718E"
 			},
-			{"bibcode":"1980IAUC.3556....2B","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03556.html","alias":"2"}
+			{"bibcode":"1980IAUC.3556....2B","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03556.html","alias":"2"},
+			{"bibcode":"1981ApJ...251L..13E","alias":"3"}
 		],
 		"alias":[
 			{
@@ -40,12 +41,50 @@
 				"telescope":"CTIO 4m",
 				"observatory":"Cerro Tololo"
 			},
+			{"u_time":"MJD","time":"44590.2","band":"J","system":"Vega","magnitude":"13.32","e_magnitude":"0.05","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44590.2","band":"H","system":"Vega","magnitude":"13.43","e_magnitude":"0.05","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44590.2","band":"K","system":"Vega","magnitude":"13.23","e_magnitude":"0.09","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
 			{"u_time":"MJD","time":"44590.7","e_time":"0.5","band":"J","system":"Vega","magnitude":"13.4","observer":"J. A. Hackwell","description":"Dec. 17.2 and 18.2","source":"2"},
 			{"u_time":"MJD","time":"44590.7","e_time":"0.5","band":"H","system":"Vega","magnitude":"13.4","observer":"J. A. Hackwell","description":"Dec. 17.2 and 18.2","source":"2"},
 			{"u_time":"MJD","time":"44590.7","e_time":"0.5","band":"K","system":"Vega","magnitude":"13.3","observer":"J. A. Hackwell","description":"Dec. 17.2 and 18.2","source":"2"},
+			{"u_time":"MJD","time":"44591.0","band":"J","system":"Vega","magnitude":"13.50","e_magnitude":"0.08","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44591.0","band":"H","system":"Vega","magnitude":"13.46","e_magnitude":"0.09","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44591.0","band":"K","system":"Vega","magnitude":"13.32","e_magnitude":"0.10","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44592.2","band":"J","system":"Vega","magnitude":"13.61","e_magnitude":"0.04","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44592.2","band":"H","system":"Vega","magnitude":"13.38","e_magnitude":"0.02","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44592.2","band":"K","system":"Vega","magnitude":"13.32","e_magnitude":"0.05","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
 			{"u_time":"MJD","time":"44594.71","e_time":"0.46","band":"J","system":"Vega","magnitude":"14.23","e_magnitude":"0.16","observer":"J. Koornneef et al.","description":"Dec. 21.25 and 22.17","source":"2"},
 			{"u_time":"MJD","time":"44594.71","e_time":"0.46","band":"H","system":"Vega","magnitude":"13.62","e_magnitude":"0.12","observer":"J. Koornneef et al.","description":"Dec. 21.25 and 22.17","source":"2"},
-			{"u_time":"MJD","time":"44594.71","e_time":"0.46","band":"K","system":"Vega","magnitude":"13.41","e_magnitude":"0.10","observer":"J. Koornneef et al.","description":"Dec. 21.25 and 22.17","source":"2"}
+			{"u_time":"MJD","time":"44594.71","e_time":"0.46","band":"K","system":"Vega","magnitude":"13.41","e_magnitude":"0.10","observer":"J. Koornneef et al.","description":"Dec. 21.25 and 22.17","source":"2"},
+			{"u_time":"MJD","time":"44596.1","band":"J","system":"Vega","magnitude":"14.40","e_magnitude":"0.04","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44596.1","band":"H","system":"Vega","magnitude":"13.44","e_magnitude":"0.03","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44596.1","band":"K","system":"Vega","magnitude":"13.38","e_magnitude":"0.04","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44618.1","band":"J","system":"Vega","magnitude":"14.15","e_magnitude":"0.03","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44618.1","band":"H","system":"Vega","magnitude":"13.47","e_magnitude":"0.02","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44618.1","band":"K","system":"Vega","magnitude":"13.59","e_magnitude":"0.02","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44618.1","band":"L","system":"Vega","magnitude":"13.0","upperlimit":true,"telescope":"CTIO 4 m","description":"3-sigma limit","source":"3"},
+			{"u_time":"MJD","time":"44621.1","band":"J","system":"Vega","magnitude":"14.47","e_magnitude":"0.03","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44621.1","band":"H","system":"Vega","magnitude":"13.66","e_magnitude":"0.02","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44621.1","band":"K","system":"Vega","magnitude":"13.82","e_magnitude":"0.02","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44624.1","band":"J","system":"Vega","magnitude":"14.76","e_magnitude":"0.04","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44624.1","band":"H","system":"Vega","magnitude":"13.84","e_magnitude":"0.02","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44624.1","band":"K","system":"Vega","magnitude":"14.01","e_magnitude":"0.03","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44631.2","band":"J","system":"Vega","magnitude":"15.42","e_magnitude":"0.05","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44631.2","band":"H","system":"Vega","magnitude":"14.18","e_magnitude":"0.03","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44631.2","band":"K","system":"Vega","magnitude":"14.34","e_magnitude":"0.04","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44653.0","band":"J","system":"Vega","magnitude":"16.74","e_magnitude":"0.09","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%); marginal photometric conditions","source":"3"},
+			{"u_time":"MJD","time":"44653.0","band":"H","system":"Vega","magnitude":"15.11","e_magnitude":"0.04","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%); marginal photometric conditions","source":"3"},
+			{"u_time":"MJD","time":"44653.0","band":"K","system":"Vega","magnitude":"15.20","e_magnitude":"0.12","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%); marginal photometric conditions","source":"3"},
+			{"u_time":"MJD","time":"44657.1","band":"J","system":"Vega","magnitude":"16.80","e_magnitude":"0.24","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"44657.1","band":"H","system":"Vega","magnitude":"15.15","e_magnitude":"0.09","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"44667.0","band":"H","system":"Vega","magnitude":"15.74","e_magnitude":"0.12","telescope":"CTIO 1.5 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44676.0","band":"J","system":"Vega","magnitude":"17.65","e_magnitude":"0.17","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44676.0","band":"H","system":"Vega","magnitude":"16.00","e_magnitude":"0.09","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44677.0","band":"J","system":"Vega","magnitude":"17.69","e_magnitude":"0.22","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44677.0","band":"H","system":"Vega","magnitude":"16.24","e_magnitude":"0.08","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44677.0","band":"K","system":"Vega","magnitude":"16.21","e_magnitude":"0.12","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44685.0","band":"J","system":"Vega","magnitude":"17.54","e_magnitude":"0.21","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"},
+			{"u_time":"MJD","time":"44685.0","band":"H","system":"Vega","magnitude":"16.50","e_magnitude":"0.10","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"3"}
 		]
 	}
 }

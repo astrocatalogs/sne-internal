@@ -3,11 +3,21 @@
 		"name":"SN1983R",
 		"sources":[
 			{"bibcode":"1983IAUC.3875....2W","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03875.html","alias":"1"},
-			{"bibcode":"1983IAUC.3884....3A","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03884.html","alias":"2"}
+			{"bibcode":"1983IAUC.3884....3A","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03884.html","alias":"2"},
+			{"bibcode":"1985ApJ...296..379E","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"45594.99","band":"pg","magnitude":"14.0","observer":"N. Metlova","source":"2"},
-			{"u_time":"MJD","time":"45608.5","e_time":"0.5","band":"pg","magnitude":"14","observer":"P. Wild","source":"1"}
+			{"u_time":"MJD","time":"45608.5","e_time":"0.5","band":"pg","magnitude":"14","observer":"P. Wild","source":"1"},
+			{"u_time":"MJD","time":"45626.3","band":"J","system":"Vega","magnitude":"16.23","e_magnitude":"0.16","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"3"},
+			{"u_time":"MJD","time":"45626.3","band":"H","system":"Vega","magnitude":"15.05","e_magnitude":"0.11","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"3"},
+			{"u_time":"MJD","time":"45626.3","band":"K","system":"Vega","magnitude":"15.11","e_magnitude":"0.14","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"3"},
+			{"u_time":"MJD","time":"45631.4","band":"J","system":"Vega","magnitude":"16.18","e_magnitude":"0.20","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"3"},
+			{"u_time":"MJD","time":"45631.4","band":"H","system":"Vega","magnitude":"15.01","e_magnitude":"0.13","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"3"},
+			{"u_time":"MJD","time":"45631.4","band":"K","system":"Vega","magnitude":"14.88","e_magnitude":"0.13","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"3"},
+			{"u_time":"MJD","time":"45658.2","band":"J","system":"Vega","magnitude":"17.07","e_magnitude":"0.12","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"45658.2","band":"H","system":"Vega","magnitude":"15.88","e_magnitude":"0.09","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"45658.2","band":"K","system":"Vega","magnitude":"15.92","e_magnitude":"0.10","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"}
 		]
 	}
 }

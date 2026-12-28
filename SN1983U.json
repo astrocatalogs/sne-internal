@@ -2,10 +2,13 @@
 	"SN1983U":{
 		"name":"SN1983U",
 		"sources":[
-		  {"bibcode":"1984IAUC.3915....3V","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03915.html","alias":"1"}
+		  {"bibcode":"1985ApJ...296..379E","alias":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"45671.2","band":"visual","magnitude":"13.8","observer":"M. Verdenet","source":"1"}
+			{"u_time":"MJD","time":"45660.6","band":"J","system":"Vega","magnitude":"14.93","e_magnitude":"0.10","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"1"},
+			{"u_time":"MJD","time":"45660.6","band":"H","system":"Vega","magnitude":"13.69","e_magnitude":"0.08","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"1"},
+			{"u_time":"MJD","time":"45660.6","band":"K","system":"Vega","magnitude":"13.74","e_magnitude":"0.07","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"1"},
+			{"u_time":"MJD","time":"45806.3","band":"H","system":"Vega","magnitude":"17.5","upperlimit":true,"telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"1"}
 		]
 	}
 }

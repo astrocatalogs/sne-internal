@@ -1,0 +1,14 @@
+{
+	"SN1989X":{
+		"name":"SN1989X",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990IBVS.3465....1L","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47860.0875","band":"pg","magnitude":"17.5","telescope":"Konkoly 60/90/180-cm Schmidt","source":"1"}
+		]
+	}
+}

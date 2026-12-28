@@ -35,8 +35,6 @@
 				"upperlimit":true
 			},
 			{"u_time":"MJD","time":"31553.5","e_time":"0.5","band":"visual","magnitude":"14.0","observer":"E. Pettit","telescope":"Mount Wilson 60-inch","source":"2"},
-			{"u_time":"MJD","time":"31557.5","e_time":"0.5","band":"pg","magnitude":"16.0","observer":"W. Baade","telescope":"Mount Wilson 60-inch","source":"2"},
-			{"u_time":"MJD","time":"31557.5","e_time":"0.5","band":"pv","magnitude":"14.0","observer":"W. Baade","telescope":"Mount Wilson 60-inch","source":"2"},
 			{"u_time":"MJD","time":"31557.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"13.5","observer":"W. Baade","telescope":"Mount Wilson 60-inch","source":"2"},
 			{"u_time":"MJD","time":"31563.5","e_time":"0.5","band":"visual","magnitude":"14.5","observer":"E. Pettit","telescope":"Mount Wilson 60-inch","source":"2"},
 			{"u_time":"MJD","time":"31586.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.0","observer":"W. Baade","telescope":"Mount Wilson 60-inch","description":"red magnitude","source":"2"}

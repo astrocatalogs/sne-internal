@@ -2,19 +2,10 @@
 	"SN1959D":{
 		"name":"SN1959D",
 		"sources":[
-			{"bibcode":"1960PASP...72..208H","alias":"1"},
-			{"bibcode":"1960PASP...72..127W","alias":"2"}
+			{"bibcode":"1960PASP...72..208H","alias":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"36747.5","e_time":"1","band":"pg","magnitude":"13.0","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"1"},
-			{"u_time":"MJD","time":"36763.4","band":"V","system":"Vega","magnitude":"13.93","telescope":"Crossley 36-inch","source":"2"},
-			{"u_time":"MJD","time":"36763.4","band":"B","system":"Vega","magnitude":"14.60","telescope":"Crossley 36-inch","description":"from the color B-V","source":"2"},
-			{"u_time":"MJD","time":"36763.4","band":"U","system":"Vega","magnitude":"14.80","telescope":"Crossley 36-inch","description":"from the color U-B","source":"2"},
-			{"u_time":"MJD","time":"36793.4","band":"V","system":"Vega","magnitude":"14.97","telescope":"Crossley 36-inch","source":"2"},
-			{"u_time":"MJD","time":"36793.4","band":"B","system":"Vega","magnitude":"16.33","telescope":"Crossley 36-inch","description":"from the color B-V","source":"2"},
-			{"u_time":"MJD","time":"36793.4","band":"U","system":"Vega","magnitude":"17.37","telescope":"Crossley 36-inch","description":"from the color U-B","source":"2"},
-			{"u_time":"MJD","time":"36818.4","band":"V","system":"Vega","magnitude":"16.46","telescope":"Crossley 36-inch","description":"uncertain","source":"2"},
-			{"u_time":"MJD","time":"36818.4","band":"B","system":"Vega","magnitude":"17.99","telescope":"Crossley 36-inch","description":"uncertain; from the color B-V","source":"2"}
+			{"u_time":"MJD","time":"36747.5","e_time":"1","band":"pg","magnitude":"13.0","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"1"}
 		]
 	}
 }

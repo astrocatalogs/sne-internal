@@ -11,7 +11,6 @@
 			{"u_time":"MJD","time":"40802.88","band":"visual","magnitude":"11.4","observer":"K. Locher","source":"1"},
 			{"u_time":"MJD","time":"40803.88","band":"visual","magnitude":"11.0","observer":"K. Locher","source":"1"},
 			{"u_time":"MJD","time":"40824.5","e_time":"0.5","band":"pg","magnitude":"13.0","observer":"B. Wedel","telescope":"Bamberg 30-cm refractor, Wilhelm Foerster Observatory","source":"2"},
-			{"u_time":"MJD","time":"40831.5","e_time":"0.5","band":"pg","magnitude":"13.1","observer":"B. Wedel","telescope":"Bamberg 30-cm refractor, Wilhelm Foerster Observatory","source":"2"},
 			{"u_time":"MJD","time":"40836.5","e_time":"0.5","band":"pg","magnitude":"13.2","observer":"B. Wedel","telescope":"Bamberg 30-cm refractor, Wilhelm Foerster Observatory","source":"2"}
 		]
 	}

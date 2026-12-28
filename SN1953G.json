@@ -1,0 +1,15 @@
+{
+	"SN1953G":{
+		"name":"SN1953G",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1970IBVS..459....1N","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34422.3","e_time":"0.2","band":"pg","magnitude":"16.5","telescope":"Palomar Schmidt","description":"Palomar Sky Survey plate O-673","source":"1"},
+			{"u_time":"MJD","time":"34452.3","e_time":"0.2","band":"pg","magnitude":"18.0","e_magnitude":"0.5","telescope":"Palomar Schmidt","description":"Palomar Sky Survey plate O-709, uncertain","source":"1"}
+		]
+	}
+}

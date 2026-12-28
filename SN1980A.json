@@ -2,6 +2,7 @@
 	"SN1980A":{
 		"name":"SN1980A",
 		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
 			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
 			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
 			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},

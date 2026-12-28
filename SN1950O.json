@@ -2,7 +2,8 @@
 	"SN1950O":{
 		"name":"SN1950O",
 		"sources":[
-			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"}
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
+			{"bibcode":"1998yCat.1252....0M","alias":"2"}
 		],
 		"ra":[
 			{"value":"16:15:09.39","u_value":"hours","source":"1"}
@@ -11,7 +12,8 @@
 			{"value":"+18:57:14.9","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"33389.470","band":"R","system":"Vega","magnitude":"15.93","e_magnitude":"0.24","telescope":"Palomar Schmidt","description":"plate E83, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"33389.470","band":"R","system":"Vega","magnitude":"15.93","e_magnitude":"0.24","telescope":"Palomar Schmidt","description":"plate E83, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"33389.47","e_time":"0.1","band":"B","system":"Vega","magnitude":"16.68","e_magnitude":"0.35","telescope":"Palomar Schmidt","description":"Palomar Observatory Sky Survey blue plate, USNO-A2.0 magnitude recalibrated with Gaia DR3 stars of the same field; host galaxy light is faint and is not subtracted","source":"2"}
 		]
 	}
 }

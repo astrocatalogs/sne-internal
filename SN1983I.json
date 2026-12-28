@@ -3,13 +3,29 @@
 		"name":"SN1983I",
 		"sources":[
 			{"bibcode":"1983IAUC.3813....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03813.html","alias":"1"},
-			{"bibcode":"1987PASP...99..374K","alias":"2"}
+			{"bibcode":"1987PASP...99..374K","alias":"2"},
+			{"bibcode":"1985ApJ...296..379E","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"45465.18","band":"pg","magnitude":"15.0","e_magnitude":"0.2","telescope":"Moore Observatory, 35-cm Schmidt","source":"2"},
 			{"u_time":"MJD","time":"45465.5","e_time":"0.5","band":"pg","magnitude":"13.5","observer":"J. Kielkopf et al.","source":"1"},
 			{"u_time":"MJD","time":"45466.00","band":"pg","magnitude":"15.0","source":"1"},
-			{"u_time":"MJD","time":"45471.13","band":"pg","magnitude":"15.2","e_magnitude":"0.2","telescope":"Moore Observatory, 35-cm Schmidt","source":"2"}
+			{"u_time":"MJD","time":"45471.13","band":"pg","magnitude":"15.2","e_magnitude":"0.2","telescope":"Moore Observatory, 35-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"45493.3","band":"J","system":"Vega","magnitude":"14.39","e_magnitude":"0.12","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"45493.3","band":"H","system":"Vega","magnitude":"13.93","e_magnitude":"0.08","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"45493.3","band":"K","system":"Vega","magnitude":"13.90","e_magnitude":"0.05","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"45496.1","band":"J","system":"Vega","magnitude":"14.47","e_magnitude":"0.07","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"45496.1","band":"H","system":"Vega","magnitude":"13.97","e_magnitude":"0.04","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"45496.1","band":"K","system":"Vega","magnitude":"13.96","e_magnitude":"0.03","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"45538.2","band":"J","system":"Vega","magnitude":"15.91","e_magnitude":"0.07","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 10-30%)","source":"3"},
+			{"u_time":"MJD","time":"45538.2","band":"H","system":"Vega","magnitude":"15.15","e_magnitude":"0.04","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 10-30%)","source":"3"},
+			{"u_time":"MJD","time":"45538.2","band":"K","system":"Vega","magnitude":"15.16","e_magnitude":"0.08","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 10-30%)","source":"3"},
+			{"u_time":"MJD","time":"45539.2","band":"J","system":"Vega","magnitude":"15.80","e_magnitude":"0.09","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"45539.2","band":"H","system":"Vega","magnitude":"15.08","e_magnitude":"0.05","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"45539.2","band":"K","system":"Vega","magnitude":"15.13","e_magnitude":"0.05","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 2-10%)","source":"3"},
+			{"u_time":"MJD","time":"45543.2","band":"J","system":"Vega","magnitude":"16.10","e_magnitude":"0.08","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 10-30%)","source":"3"},
+			{"u_time":"MJD","time":"45543.2","band":"H","system":"Vega","magnitude":"15.22","e_magnitude":"0.05","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 10-30%)","source":"3"},
+			{"u_time":"MJD","time":"45543.2","band":"K","system":"Vega","magnitude":"15.20","e_magnitude":"0.07","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction 10-30%)","source":"3"}
 		]
 	}
 }

@@ -1,0 +1,11 @@
+{
+	"SN1979B":{
+		"name":"SN1979B",
+		"sources":[
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43955.14","band":"B","system":"Vega","magnitude":"12.70","e_magnitude":"0.24","description":"Harvard plate dnb02285, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 16.5) subtracted with a modern template image","source":"1"}
+		]
+	}
+}

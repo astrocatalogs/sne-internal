@@ -5,13 +5,11 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1988IAUC.4560....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04560.html","alias":"1"},
-			{"bibcode":"1988IAUC.4566....2C","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04566.html","alias":"2"}
+			{"bibcode":"1988IAUC.4560....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04560.html","alias":"1"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47203.5","e_time":"0.5","magnitude":"16","observer":"S. Perlmutter and C. Pennypacker","description":"band not stated; approximate","source":"1"},
-			{"u_time":"MJD","time":"47223.499","magnitude":"15.5","observer":"S. Perlmutter and C. Pennypacker","description":"band not stated; approximate","source":"1"},
-			{"u_time":"MJD","time":"47236.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.2","observer":"E. Cappellaro and M. Turatto","source":"2"}
+			{"u_time":"MJD","time":"47223.499","magnitude":"15.5","observer":"S. Perlmutter and C. Pennypacker","description":"band not stated; approximate","source":"1"}
 		]
 	}
 }

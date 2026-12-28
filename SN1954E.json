@@ -6,7 +6,8 @@
 		],
 		"sources":[
 			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
-			{"bibcode":"1970PASP...82..736K","alias":"2"}
+			{"bibcode":"1970PASP...82..736K","alias":"2"},
+			{"bibcode":"1998yCat.1252....0M","alias":"3"}
 		],
 		"ra":[
 			{"value":"01:57:38.76","u_value":"hours","source":"1"}
@@ -16,6 +17,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"35011.5","e_time":"1","band":"pg","magnitude":"18.5","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"35012.40","e_time":"0.1","band":"B","system":"Vega","magnitude":"18.72","e_magnitude":"0.35","telescope":"Palomar Schmidt","description":"Palomar Observatory Sky Survey blue plate, USNO-A2.0 magnitude recalibrated with Gaia DR3 stars of the same field; host galaxy light is faint and is not subtracted","source":"3"},
 			{"u_time":"MJD","time":"35012.405","band":"R","system":"Vega","magnitude":"18.18","e_magnitude":"0.19","telescope":"Palomar Schmidt","description":"plate E1225, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}

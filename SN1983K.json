@@ -9,11 +9,16 @@
 			}
 		],
 		"sources":[
-			{"bibcode":"1983IAUC.3827....2M","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03827.html","alias":"1"}
+			{"bibcode":"1983IAUC.3827....2M","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03827.html","alias":"1"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"45488.37","band":"B","system":"Vega","magnitude":"14.9","upperlimit":true,"description":"Harvard plate dsb01041, no star at the position; plate limit from APASS B","source":"2"},
+			{"u_time":"MJD","time":"45488.42","band":"B","system":"Vega","magnitude":"14.9","upperlimit":true,"description":"Harvard plate dsb01043, no star at the position; plate limit from APASS B","source":"2"},
 			{"u_time":"MJD","time":"45491.12","band":"pg","magnitude":"17","source":"1"},
-			{"u_time":"MJD","time":"45495.12","band":"pg","magnitude":"14","source":"1"}
+			{"u_time":"MJD","time":"45495.12","band":"pg","magnitude":"14","source":"1"},
+			{"u_time":"MJD","time":"45496.10","band":"B","system":"Vega","magnitude":"13.29","e_magnitude":"0.17","description":"Harvard plate dnb03604, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"2"},
+			{"u_time":"MJD","time":"45520.35","band":"B","system":"Vega","magnitude":"12.91","e_magnitude":"0.15","description":"Harvard plate dsb01071, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"2"}
 		]
 	}
 }

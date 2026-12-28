@@ -6,11 +6,16 @@
 		],
 		"sources":[
 			{"bibcode":"1984IAUC.3981....1S","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03981.html","alias":"1"},
-			{"bibcode":"1984IAUC.3985....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03985.html","alias":"2"}
+			{"bibcode":"1984IAUC.3985....1A","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03985.html","alias":"2"},
+			{"bibcode":"1985ApJ...296..379E","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"45941.5","e_time":"0.5","band":"pg","magnitude":"14.0","source":"1"},
-			{"u_time":"MJD","time":"45949.05","band":"pg","magnitude":"15.0","observer":"R. W. Argyle","source":"2"}
+			{"u_time":"MJD","time":"45949.05","band":"pg","magnitude":"15.0","observer":"R. W. Argyle","source":"2"},
+			{"u_time":"MJD","time":"45959.2","band":"J","system":"Vega","magnitude":"17.77","e_magnitude":"0.27","telescope":"Palomar 5 m","source":"3"},
+			{"u_time":"MJD","time":"45959.2","band":"H","system":"Vega","magnitude":"17.21","e_magnitude":"0.30","telescope":"Palomar 5 m","source":"3"},
+			{"u_time":"MJD","time":"45979.2","band":"J","system":"Vega","magnitude":"18.52","e_magnitude":"0.23","telescope":"Palomar 5 m","source":"3"},
+			{"u_time":"MJD","time":"45979.2","band":"H","system":"Vega","magnitude":"18.85","e_magnitude":"0.15","telescope":"Palomar 5 m","source":"3"}
 		]
 	}
 }

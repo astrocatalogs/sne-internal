@@ -8,7 +8,6 @@
 		"photometry":[
 			{"u_time":"MJD","time":"36722.5","e_time":"0.5","band":"pg","magnitude":"20.5","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","source":"2"},
 			{"u_time":"MJD","time":"36747.5","e_time":"1","band":"pg","magnitude":"14.0","telescope":"Palomar 48-inch Schmidt","source":"1"},
-			{"u_time":"MJD","time":"36747.5","e_time":"0.5","band":"pg","magnitude":"14.1","telescope":"Palomar 48-inch Schmidt","description":"from comparison with stars in Selected Area 57","source":"2"},
 			{"u_time":"MJD","time":"36750.5","e_time":"0.5","band":"pg","magnitude":"14.2","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"2"}
 		]
 	}

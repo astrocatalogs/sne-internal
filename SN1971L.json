@@ -1,0 +1,11 @@
+{
+	"SN1971L":{
+		"name":"SN1971L",
+		"sources":[
+			{"bibcode":"1985ApJ...296..379E","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41132.3","band":"K","system":"Vega","magnitude":"13.40","e_magnitude":"0.21","telescope":"Palomar 5 m","source":"1"}
+		]
+	}
+}
