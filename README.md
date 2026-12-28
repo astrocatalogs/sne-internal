@@ -27,7 +27,7 @@ Here's an example file for SN1937A:
 
 ## Sources wanted
 
-Papers and data on supernovae of 1900 to 1989 that we could not get or may not republish. Each holds photometry that this repository lacks, or probably does. When one has been read and its data added, delete its entry.
+Papers and data on supernovae of 1901 to 1989 that we could not get or may not republish. Each holds photometry that this repository lacks, or probably does. When one has been read and its data added, delete its entry.
 
 ### Free in a browser
 
