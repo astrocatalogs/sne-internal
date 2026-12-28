@@ -43,6 +43,7 @@ Papers and data on supernovae of 1901 to 1989 that we could not get or may not r
 - **Hao, Bao & Liu 1982**, Chinese Astronomy and Astrophysics 6, 172 (https://doi.org/10.1016/0275-1062(82)90052-2): photographic observations of SN 1979C.
 - **Osmer et al. 1972** (https://doi.org/10.1038/physci238021a0) and **Wamsteker et al. 1973** (https://doi.org/10.1038/physci241007b0), Nature Physical Science: SN 1972E.
 - **Graham et al. 1983**, Nature (https://doi.org/10.1038/304709a0): an infrared echo from a supernova.
+- **Bradt et al. 1968**, Nature 218, 856 (https://doi.org/10.1038/218856b0): X-ray limits for SN 1967H.
 - **Hawkins 1980**, Nature (https://doi.org/10.1038/286467a0).
 - **Nørgaard-Nielsen et al. 1989**, Nature (https://doi.org/10.1038/339523a0): SN 1988U.
 - **McCall et al. 1984**, MNRAS 210, 839 (https://doi.org/10.1093/mnras/210.4.839): spectropolarimetry of SN 1983G, perhaps with magnitudes.

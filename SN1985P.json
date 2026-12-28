@@ -6,15 +6,16 @@
 			{"bibcode":"1985IAUC.4119....2E","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04119.html","alias":"2"},
 			{"bibcode":"1985IAUC.4124....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04124.html","alias":"3"},
 			{"bibcode":"1987ESOC...26..655C","alias":"4"},
-			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"5"}
+			{"bibcode":"2003ApJ...596..323B","alias":"5"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"6"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"46348.65","band":"B","system":"Vega","magnitude":"13.81","e_magnitude":"0.21","description":"Harvard plate dsb01818, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 15.9) subtracted with a modern template image","source":"5"},
+			{"u_time":"MJD","time":"46348.65","band":"B","system":"Vega","magnitude":"13.81","e_magnitude":"0.21","description":"Harvard plate dsb01818, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 15.9) subtracted with a modern template image","source":"6"},
 			{"u_time":"MJD","time":"46348.67","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"2"},
 			{"u_time":"MJD","time":"46352.5","e_time":"0.05","band":"visual","magnitude":"13.5","observer":"CR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"46352.54","band":"visual","magnitude":"13.7","observer":"R. H. McNaught","source":"3"},
 			{"u_time":"MJD","time":"46354.78","band":"visual","magnitude":"13.4","observer":"R. H. McNaught","source":"3"},
-			{"u_time":"MJD","time":"46355.64","band":"B","system":"Vega","magnitude":"13.68","e_magnitude":"0.20","description":"Harvard plate dsb01832, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 15.9) subtracted with a modern template image","source":"5"},
+			{"u_time":"MJD","time":"46355.64","band":"B","system":"Vega","magnitude":"13.68","e_magnitude":"0.20","description":"Harvard plate dsb01832, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 15.9) subtracted with a modern template image","source":"6"},
 			{"u_time":"MJD","time":"46358.76","band":"visual","magnitude":"13.5","observer":"R. H. McNaught","source":"3"},
 			{"u_time":"MJD","time":"46408.5","e_time":"0.05","band":"visual","magnitude":"14.1","observer":"CR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"46412.5","e_time":"0.05","band":"visual","magnitude":"14.3","observer":"CR (AAVSO)","source":"1"},
@@ -30,7 +31,8 @@
 			{"u_time":"MJD","time":"46510.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18.8","e_magnitude":"0.40","observer":"Chalabaev & Bouchet","telescope":"ESO 2.2 m","instrument":"CCD","source":"4"},
 			{"u_time":"MJD","time":"46510.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"17.3","e_magnitude":"0.20","observer":"Chalabaev & Bouchet","telescope":"ESO 2.2 m","instrument":"CCD","source":"4"},
 			{"u_time":"MJD","time":"46524.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18.8","e_magnitude":"0.30","observer":"Chalabaev & Keel","telescope":"ESO 3.6 m","instrument":"EFOSC","source":"4"},
-			{"u_time":"MJD","time":"46524.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"17.4","e_magnitude":"0.10","observer":"Chalabaev & Keel","telescope":"ESO 3.6 m","instrument":"EFOSC","source":"4"}
+			{"u_time":"MJD","time":"46524.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"17.4","e_magnitude":"0.10","observer":"Chalabaev & Keel","telescope":"ESO 3.6 m","instrument":"EFOSC","source":"4"},
+			{"u_time":"MJD","time":"49925.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"21.0E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"0.5-2 keV upper limit, corrected for absorption","source":"5"}
 		]
 	}
 }

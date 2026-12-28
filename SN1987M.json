@@ -7,7 +7,8 @@
 		],
 		"sources":[
 			{"bibcode":"1990AJ....100.1575F","alias":"1"},
-			{"bibcode":"1987IAUC.4451....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04451.html","alias":"2"}
+			{"bibcode":"1987IAUC.4451....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04451.html","alias":"2"},
+			{"bibcode":"2003ApJ...596..323B","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47059.90","band":"pg","magnitude":"15.0","observer":"M. Lovas","source":"2"},
@@ -38,7 +39,8 @@
 			{"u_time":"MJD","time":"47121.50","band":"r","magnitude":"17.67","telescope":"Lick 3 m","description":"from spectra","source":"1"},
 			{"u_time":"MJD","time":"47150.480","band":"r","magnitude":"18.47","telescope":"Palomar 1.5 m","source":"1"},
 			{"u_time":"MJD","time":"47150.485","band":"g","magnitude":"19.40","telescope":"Palomar 1.5 m","source":"1"},
-			{"u_time":"MJD","time":"47203.348","band":"r","magnitude":"19.77","telescope":"Palomar 1.5 m","source":"1"}
+			{"u_time":"MJD","time":"47203.348","band":"r","magnitude":"19.77","telescope":"Palomar 1.5 m","source":"1"},
+			{"u_time":"MJD","time":"49970.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"60.0E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"0.5-2 keV upper limit, corrected for absorption","source":"3"}
 		]
 	}
 }

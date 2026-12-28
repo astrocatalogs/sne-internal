@@ -10,7 +10,8 @@
 			{"bibcode":"1986IAUC.4261....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04261.html","alias":"3"},
 			{"bibcode":"1986IAUC.4262....2L","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04262.html","alias":"4"},
 			{"bibcode":"1986IAUC.4270....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04270.html","alias":"5"},
-			{"bibcode":"1990AJ....100..771T","alias":"6"}
+			{"bibcode":"2003ApJ...596..323B","alias":"6"},
+			{"bibcode":"1990AJ....100..771T","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46705.5","e_time":"0.5","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"R. Evans","source":"2"},
@@ -59,8 +60,9 @@
 			{"u_time":"MJD","time":"46832.5","e_time":"0.05","band":"visual","magnitude":"16.1","observer":"CR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"46844.5","e_time":"0.05","band":"visual","magnitude":"16.3","observer":"CR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"46853.5","e_time":"0.05","band":"visual","magnitude":"16.0","upperlimit":true,"observer":"CR (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"47178.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"21.0","upperlimit":true,"telescope":"Danish 1.5-m","source":"6"},
-			{"u_time":"MJD","time":"47422.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"21.0","upperlimit":true,"telescope":"Danish 1.5-m","source":"6"}
+			{"u_time":"MJD","time":"47178.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"21.0","upperlimit":true,"telescope":"Danish 1.5-m","source":"7"},
+			{"u_time":"MJD","time":"47422.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"21.0","upperlimit":true,"telescope":"Danish 1.5-m","source":"7"},
+			{"u_time":"MJD","time":"50443.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"31.8E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"0.5-2 keV upper limit, corrected for absorption","source":"6"}
 		]
 	}
 }

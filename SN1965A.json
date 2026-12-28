@@ -14,12 +14,14 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
 		],
 		"sources":[
-			{"bibcode":"1989A&A...217...79T","alias":"1"}
+			{"bibcode":"2003AJ....126.1763S","alias":"1"},
+			{"bibcode":"1989A&A...217...79T","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"38767.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"16.9","telescope":"Asiago 122-cm telescope","source":"1"},
-			{"u_time":"MJD","time":"38784.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"17.0","upperlimit":true,"telescope":"Asiago 40/50-cm Schmidt","source":"1"},
-			{"u_time":"MJD","time":"38795.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18.3","upperlimit":true,"telescope":"Asiago 122-cm telescope","source":"1"}
+			{"u_time":"MJD","time":"38767.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"16.9","telescope":"Asiago 122-cm telescope","source":"2"},
+			{"u_time":"MJD","time":"38784.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"17.0","upperlimit":true,"telescope":"Asiago 40/50-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"38795.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18.3","upperlimit":true,"telescope":"Asiago 122-cm telescope","source":"2"},
+			{"u_time":"MJD","time":"52368.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"0.9E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"from an upper limit of about 1e39 erg/s at the authors' distance of 97 Mpc","source":"1"}
 		]
 	}
 }
