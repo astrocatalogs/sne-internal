@@ -23,12 +23,6 @@
 		"discoverer":[
 			{"value":"Artem Doronin, Denis Denisenko (Vorobyovy Gory Education Center)","source":"1,2"}
 		],
-		"host":[
-			{"value":"WISE J084845.06-145849.2","source":"1,2"}
-		],
-		"redshift":[
-			{"value":"0.0879","kind":"host","source":"1,2"}
-		],
 		"photometry":[
 			{"u_time":"MJD","time":"44971.710","band":"B","magnitude":"15.2","telescope":"UK Schmidt Telescope","description":"SERC-J Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"}
 		]

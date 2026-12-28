@@ -23,12 +23,6 @@
 		"discoverer":[
 			{"value":"Leonid Konkov, Denis Denisenko","source":"1,2"}
 		],
-		"host":[
-			{"value":"DES J033430.50-112747.3","source":"1,2"}
-		],
-		"redshift":[
-			{"value":"0.655","kind":"host","source":"1,2"}
-		],
 		"photometry":[
 			{"u_time":"MJD","time":"45259.647","band":"B","magnitude":"18.7","telescope":"UK Schmidt Telescope","description":"Blue photographic plate taken with the UK Schmidt telescope; plate limit 23","source":"1,2"}
 		]
