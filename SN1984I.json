@@ -2,7 +2,8 @@
 	"SN1984I":{
 		"name":"SN1984I",
 		"errors":[
-			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"}
+			{"value":"1990A&AS...82..145C","kind":"bibcode","extra":"photometry"},
+			{"value":"Unknown,?","kind":"name","extra":"photometry"}
 		],
 		"sources":[
 			{"bibcode":"1990PASP..102..898L","alias":"1"},

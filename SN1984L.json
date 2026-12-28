@@ -7,7 +7,8 @@
 				"kind":"bibcode",
 				"extra":"dec"
 			},
-			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1984IAUC.3991....1M","kind":"bibcode","extra":"photometry"}
 		],
 		"sources":[
 			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
@@ -55,7 +56,13 @@
 			{"u_time":"MJD","time":"46050.1","band":"K","system":"Vega","magnitude":"15.05","e_magnitude":"0.04","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"8"},
 			{"u_time":"MJD","time":"46051.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.28","u_fluxdensity":"mJy","e_fluxdensity":"0.07","telescope":"VLA","source":"9"},
 			{"u_time":"MJD","time":"46120.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.30","u_fluxdensity":"mJy","e_fluxdensity":"0.08","telescope":"VLA","source":"9"},
-			{"u_time":"MJD","time":"46448.166","band":"V","system":"Vega","magnitude":"19.11","telescope":"Mount Hopkins 0.6-m","source":"7"}
+			{"u_time":"MJD","time":"46329.479","band":"V","system":"Vega","magnitude":"18.46","telescope":"Mount Hopkins 0.6-m","source":"7"},
+			{"u_time":"MJD","time":"46357.414","band":"V","system":"Vega","magnitude":"18.98","telescope":"Mount Hopkins 0.6-m","source":"7"},
+			{"u_time":"MJD","time":"46384.328","band":"V","system":"Vega","magnitude":"19.30","telescope":"Mount Hopkins 0.6-m","source":"7"},
+			{"u_time":"MJD","time":"46441.115","band":"R","system":"Vega","magnitude":"19.97","telescope":"Mount Hopkins 0.6-m","description":"measured in the F filter, which is approximately R","source":"7"},
+			{"u_time":"MJD","time":"46448.151","band":"R","system":"Vega","magnitude":"19.25","telescope":"Mount Hopkins 0.6-m","description":"measured in the F filter, which is approximately R","source":"7"},
+			{"u_time":"MJD","time":"46448.166","band":"V","system":"Vega","magnitude":"19.11","telescope":"Mount Hopkins 0.6-m","source":"7"},
+			{"u_time":"MJD","time":"46483.120","band":"R","system":"Vega","magnitude":"20.36","telescope":"Mount Hopkins 0.6-m","description":"measured in the F filter, which is approximately R","source":"7"}
 		]
 	}
 }
