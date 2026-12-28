@@ -15,7 +15,8 @@
 			{"bibcode":"1988IAUC.4563....2S","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04563.html","alias":"8"},
 			{"bibcode":"1988IAUC.4601....3M","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04601.html","alias":"9"},
 			{"bibcode":"1988IAUC.4613....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04613.html","alias":"10"},
-			{"bibcode":"1988JBAA...98..176H","alias":"11"}
+			{"bibcode":"1988JBAA...98..176H","alias":"11"},
+			{"bibcode":"1991ApJ...378L..41R","alias":"12"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47175.7","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"R. Evans","source":"1"},
@@ -60,7 +61,11 @@
 			{"u_time":"MJD","time":"47206.37","band":"visual","magnitude":"14.8","observer":"J. Griese","source":"7"},
 			{"u_time":"MJD","time":"47217.16","band":"pv","magnitude":"14.8","observer":"G. Johnstone","source":"11"},
 			{"u_time":"MJD","time":"47240.27","band":"visual","magnitude":"15.1","observer":"J. Bryan","source":"9"},
-			{"u_time":"MJD","time":"47323.85","band":"K","system":"Vega","magnitude":"13.2","observer":"P. Hammersley and F. Garzon","source":"10"}
+			{"u_time":"MJD","time":"47323.85","band":"K","system":"Vega","magnitude":"13.2","observer":"P. Hammersley and F. Garzon","source":"10"},
+			{"u_time":"MJD","time":"47891.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.5","e_magnitude":"0.2","telescope":"La Palma","source":"12"},
+			{"u_time":"MJD","time":"48039.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"22.5","upperlimit":true,"telescope":"La Palma","source":"12"},
+			{"u_time":"MJD","time":"48056.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"23","upperlimit":true,"telescope":"La Palma","source":"12"},
+			{"u_time":"MJD","time":"48056.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20.9","e_magnitude":"0.2","telescope":"La Palma","source":"12"}
 		]
 	}
 }

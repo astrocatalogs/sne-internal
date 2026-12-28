@@ -8,7 +8,8 @@
 			{"bibcode":"1986IAUC.4260....1E","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04260.html","alias":"1"},
 			{"bibcode":"1986IAUC.4261....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04261.html","alias":"2"},
 			{"bibcode":"1986IAUC.4262....2L","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04262.html","alias":"3"},
-			{"bibcode":"1986IAUC.4270....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04270.html","alias":"4"}
+			{"bibcode":"1986IAUC.4270....2M","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04270.html","alias":"4"},
+			{"bibcode":"1990AJ....100..771T","alias":"5"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46705.5","e_time":"0.5","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"R. Evans","source":"1"},
@@ -26,7 +27,9 @@
 			{"u_time":"MJD","time":"46728.5","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"4"},
 			{"u_time":"MJD","time":"46730.5","band":"visual","magnitude":"13.7","observer":"R. H. McNaught","source":"4"},
 			{"u_time":"MJD","time":"46731.6","band":"visual","magnitude":"13.7","observer":"R. H. McNaught","source":"4"},
-			{"u_time":"MJD","time":"46733.5","band":"visual","magnitude":"13.6","observer":"R. Evans","source":"4"}
+			{"u_time":"MJD","time":"46733.5","band":"visual","magnitude":"13.6","observer":"R. Evans","source":"4"},
+			{"u_time":"MJD","time":"47178.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"21.0","upperlimit":true,"telescope":"Danish 1.5-m","source":"5"},
+			{"u_time":"MJD","time":"47422.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"21.0","upperlimit":true,"telescope":"Danish 1.5-m","source":"5"}
 		]
 	}
 }

@@ -6,13 +6,17 @@
 		],
 		"sources":[
 			{"bibcode":"1986IAUC.4219....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04219.html","alias":"1"},
-			{"bibcode":"1986IAUC.4225....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04225.html","alias":"2"}
+			{"bibcode":"1986IAUC.4225....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04225.html","alias":"2"},
+			{"bibcode":"1990AJ....100..771T","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46558.5","e_time":"0.5","magnitude":"17","upperlimit":true,"observer":"C. Pennypacker et al.","description":"band not stated","source":"1"},
 			{"u_time":"MJD","time":"46562.9","band":"pg","magnitude":"16.0","upperlimit":true,"observer":"A. Jager","source":"2"},
 			{"u_time":"MJD","time":"46567.5","e_time":"0.5","magnitude":"14","observer":"C. Pennypacker et al.","description":"band not stated","source":"1"},
-			{"u_time":"MJD","time":"46576.9","band":"pg","magnitude":"14.0","observer":"A. Jager","source":"2"}
+			{"u_time":"MJD","time":"46576.9","band":"pg","magnitude":"14.0","observer":"A. Jager","source":"2"},
+			{"u_time":"MJD","time":"46591.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"14.8","telescope":"Asiago 67/92-cm Schmidt","source":"3"},
+			{"u_time":"MJD","time":"47179.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.90","telescope":"Danish 1.5-m","source":"3"},
+			{"u_time":"MJD","time":"47179.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20.84","telescope":"Danish 1.5-m","source":"3"}
 		]
 	}
 }

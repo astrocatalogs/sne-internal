@@ -12,12 +12,16 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
 		],
 		"sources":[
-			{"bibcode":"1988IAUC.4532....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04532.html","alias":"1"}
+			{"bibcode":"1988IAUC.4532....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04532.html","alias":"1"},
+			{"bibcode":"1990AJ....100..771T","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47149.1","magnitude":"17.6","observer":"C. Pollas","description":"band not stated; 15301 emulsion; revised value","source":"1"},
 			{"u_time":"MJD","time":"47157.5","e_time":"0.5","band":"U","system":"Vega","magnitude":"18.5","upperlimit":true,"observer":"C. Pollas","source":"1"},
-			{"u_time":"MJD","time":"47158.1","band":"B","system":"Vega","magnitude":"18.5","observer":"C. Pollas","description":"revised value","source":"1"}
+			{"u_time":"MJD","time":"47158.1","band":"B","system":"Vega","magnitude":"18.5","observer":"C. Pollas","description":"revised value","source":"1"},
+			{"u_time":"MJD","time":"47178.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"19.30","telescope":"Danish 1.5-m","source":"2"},
+			{"u_time":"MJD","time":"47178.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"18.56","telescope":"Danish 1.5-m","source":"2"},
+			{"u_time":"MJD","time":"47178.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.43","telescope":"Danish 1.5-m","source":"2"}
 		]
 	}
 }

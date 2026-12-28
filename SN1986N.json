@@ -5,11 +5,16 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1986IAUC.4287....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04287.html","alias":"1"}
+			{"bibcode":"1986IAUC.4287....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04287.html","alias":"1"},
+			{"bibcode":"1990AJ....100..771T","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46746.5","e_time":"0.5","magnitude":"17.5","upperlimit":true,"observer":"C. Pennypacker et al.","description":"band not stated","source":"1"},
-			{"u_time":"MJD","time":"46775.5","e_time":"0.5","magnitude":"15","observer":"C. Pennypacker et al.","description":"band not stated","source":"1"}
+			{"u_time":"MJD","time":"46775.5","e_time":"0.5","magnitude":"15","observer":"C. Pennypacker et al.","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"46801.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.6","telescope":"Asiago 67/92-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"46802.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.8","telescope":"Asiago 1.8-m","source":"2"},
+			{"u_time":"MJD","time":"46818.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.9","telescope":"Asiago 67/92-cm Schmidt","source":"2"},
+			{"u_time":"MJD","time":"47177.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"21.5","upperlimit":true,"telescope":"Danish 1.5-m","source":"2"}
 		]
 	}
 }
