@@ -11,7 +11,8 @@
 			{"bibcode":"1933AnHar..84..189W","alias":"4"},
 			{"name":"Cannon, A.J.: 1916, Harvard Ann. 76, 34","alias":"5"},
 			{"bibcode":"1898AJ.....19...92P","alias":"6"},
-			{"bibcode":"2002ApJ...573..306E","alias":"7"}
+			{"bibcode":"2002ApJ...573..306E","alias":"7"},
+			{"bibcode":"2020ApJ...894...39C","alias":"8"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"13358.50","band":"pg","magnitude":"11.20","upperlimit":true,"description":"galactic extinction of 0.13 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"5"},
@@ -100,7 +101,12 @@
 			{"u_time":"MJD","time":"14391.50","band":"pg","magnitude":"16.50","description":"galactic extinction of 0.13 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"3"},
 			{"u_time":"MJD","time":"14400.50","band":"pg","magnitude":"16.50","upperlimit":true,"description":"galactic extinction of 0.13 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"3"},
 			{"u_time":"MJD","time":"44723.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.9","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"},
-			{"u_time":"MJD","time":"46050.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"}
+			{"u_time":"MJD","time":"46050.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"},
+			{"u_time":"MJD","time":"48542.5","e_time":"0.5","frequency":"8.40","u_frequency":"GHz","fluxdensity":"2.46","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit","source":"8"},
+			{"u_time":"MJD","time":"51227.5","e_time":"0.5","frequency":"8.30","u_frequency":"GHz","fluxdensity":"0.099","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit","source":"8"},
+			{"u_time":"MJD","time":"56052.5","e_time":"0.5","frequency":"5.85","u_frequency":"GHz","fluxdensity":"0.099","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit","source":"8"},
+			{"u_time":"MJD","time":"57470.5","e_time":"0.5","frequency":"9.00","u_frequency":"GHz","fluxdensity":"0.231","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit","source":"8"},
+			{"u_time":"MJD","time":"57738.5","e_time":"0.5","frequency":"8.35","u_frequency":"GHz","fluxdensity":"0.075","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit","source":"8"}
 		]
 	}
 }

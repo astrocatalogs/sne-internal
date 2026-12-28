@@ -5,10 +5,16 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1983IAUC.3877....2E","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03877.html","alias":"1"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
+			{"bibcode":"1983IAUC.3877....2E","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03877.html","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"45613.6","band":"visual","magnitude":"14.5","observer":"R. Evans","source":"1"}
+			{"u_time":"MJD","time":"45613.6","e_time":"0.05","band":"visual","magnitude":"14.3","observer":"CR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"45613.6","band":"visual","magnitude":"14.5","observer":"R. Evans","source":"2"},
+			{"u_time":"MJD","time":"45614.6","e_time":"0.05","band":"visual","magnitude":"14.3","observer":"CR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"45616.6","e_time":"0.05","band":"visual","magnitude":"14.0","observer":"CR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"45642.6","e_time":"0.05","band":"visual","magnitude":"15.1","observer":"CR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"45647.5","e_time":"0.05","band":"visual","magnitude":"15.3","observer":"CR (AAVSO)","source":"1"}
 		]
 	}
 }

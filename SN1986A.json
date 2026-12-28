@@ -5,15 +5,21 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1986IAUC.4173....1E","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04173.html","alias":"1"},
-			{"bibcode":"1986IAUC.4177....2K","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04177.html","alias":"2"},
-			{"bibcode":"1986IAUC.4175....1C","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04175.html","alias":"3"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
+			{"bibcode":"1986IAUC.4173....1E","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04173.html","alias":"2"},
+			{"bibcode":"1986IAUC.4177....2K","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04177.html","alias":"3"},
+			{"bibcode":"1986IAUC.4175....1C","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04175.html","alias":"4"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"46465.1","band":"B","system":"Vega","magnitude":"14","observer":"L. Cameron and B. Leibundgut","telescope":"Swope 1 m, Las Campanas","description":"uncertain","source":"3"},
-			{"u_time":"MJD","time":"46465.6","band":"visual","magnitude":"14.0","observer":"R. Evans","source":"1"},
-			{"u_time":"MJD","time":"46466.74","band":"visual","magnitude":"14.2","observer":"R. H. McNaught","description":"uncertain","source":"2"},
-			{"u_time":"MJD","time":"46473.5","e_time":"1.5","band":"B","system":"Vega","magnitude":"13.7","observer":"P. Marziani","description":"Feb. 11, 12 and 13","source":"2"}
+			{"u_time":"MJD","time":"46465.1","band":"B","system":"Vega","magnitude":"14","observer":"L. Cameron and B. Leibundgut","telescope":"Swope 1 m, Las Campanas","description":"uncertain","source":"4"},
+			{"u_time":"MJD","time":"46465.6","band":"visual","magnitude":"14.0","observer":"R. Evans","source":"2"},
+			{"u_time":"MJD","time":"46466.74","band":"visual","magnitude":"14.2","observer":"R. H. McNaught","description":"uncertain","source":"3"},
+			{"u_time":"MJD","time":"46469.5","e_time":"0.05","band":"visual","magnitude":"14.0","observer":"CR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"46472.01","band":"visual","magnitude":"14.0","observer":"GRL (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"46472.1146","band":"visual","magnitude":"14.3","observer":"SET (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"46473.04","band":"visual","magnitude":"14.1","observer":"GRL (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"46473.5","e_time":"1.5","band":"B","system":"Vega","magnitude":"13.7","observer":"P. Marziani","description":"Feb. 11, 12 and 13","source":"3"},
+			{"u_time":"MJD","time":"46497.91","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"GRL (AAVSO)","source":"1"}
 		]
 	}
 }

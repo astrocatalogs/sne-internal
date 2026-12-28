@@ -9,16 +9,20 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
 		],
 		"sources":[
-			{"bibcode":"1989IAUC.4721....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04721.html","alias":"1"},
-			{"bibcode":"1989IAUC.4729....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04729.html","alias":"2"},
-			{"bibcode":"1989IAUC.4740....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04740.html","alias":"3"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
+			{"bibcode":"1989IAUC.4721....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04721.html","alias":"2"},
+			{"bibcode":"1989IAUC.4729....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04729.html","alias":"3"},
+			{"bibcode":"1989IAUC.4740....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04740.html","alias":"4"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"47532.5","e_time":"0.5","magnitude":"18","upperlimit":true,"observer":"S. Perlmutter and C. Pennypacker","description":"band not stated","source":"1"},
-			{"u_time":"MJD","time":"47545.475","magnitude":"15.3","observer":"S. Perlmutter and C. Pennypacker","description":"band not stated","source":"1"},
-			{"u_time":"MJD","time":"47556.5","e_time":"0.5","band":"J","system":"Vega","magnitude":"13.8","e_magnitude":"0.15","source":"3"},
-			{"u_time":"MJD","time":"47558.94","band":"visual","magnitude":"13.8","observer":"R. Monella","source":"2"},
-			{"u_time":"MJD","time":"47559.05","band":"visual","magnitude":"13.7","observer":"R. Monella","source":"2"}
+			{"u_time":"MJD","time":"47532.5","e_time":"0.5","magnitude":"18","upperlimit":true,"observer":"S. Perlmutter and C. Pennypacker","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"47545.475","magnitude":"15.3","observer":"S. Perlmutter and C. Pennypacker","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"47556.5","e_time":"0.5","band":"J","system":"Vega","magnitude":"13.8","e_magnitude":"0.15","source":"4"},
+			{"u_time":"MJD","time":"47558.94","band":"visual","magnitude":"13.8","observer":"R. Monella","source":"3"},
+			{"u_time":"MJD","time":"47559.05","band":"visual","magnitude":"13.7","observer":"R. Monella","source":"3"},
+			{"u_time":"MJD","time":"47564.225","band":"visual","magnitude":"14.2","observer":"KRB (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"47567.242","band":"visual","magnitude":"14.4","observer":"KRB (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"47588.888","band":"visual","magnitude":"15.0","observer":"BAX (AAVSO)","source":"1"}
 		]
 	}
 }

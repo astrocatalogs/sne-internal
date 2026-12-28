@@ -2,29 +2,35 @@
 	"SN1984A":{
 		"name":"SN1984A",
 		"sources":[
-			{"bibcode":"1984IAUC.3918....2M","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03918.html","alias":"1"},
-			{"bibcode":"1984IAUC.3924....3M","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03924.html","alias":"2"},
-			{"bibcode":"1984IAUC.3936....3V","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03936.html","alias":"3"},
-			{"bibcode":"1985ApJ...296..379E","alias":"4"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
+			{"bibcode":"1984IAUC.3918....2M","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03918.html","alias":"2"},
+			{"bibcode":"1984IAUC.3924....3M","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03924.html","alias":"3"},
+			{"bibcode":"1984IAUC.3936....3V","url":"http://www.cbat.eps.harvard.edu/iauc/03900/03936.html","alias":"4"},
+			{"bibcode":"1985ApJ...296..379E","alias":"5"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"45740.3","band":"J","system":"Vega","magnitude":"13.92","e_magnitude":"0.05","source":"1"},
-			{"u_time":"MJD","time":"45740.3","band":"H","system":"Vega","magnitude":"12.89","e_magnitude":"0.02","source":"1"},
-			{"u_time":"MJD","time":"45740.3","band":"K","system":"Vega","magnitude":"12.80","e_magnitude":"0.02","source":"1"},
-			{"u_time":"MJD","time":"45741.3","band":"J","system":"Vega","magnitude":"13.89","e_magnitude":"0.03","source":"1"},
-			{"u_time":"MJD","time":"45741.3","band":"H","system":"Vega","magnitude":"12.98","e_magnitude":"0.02","source":"1"},
-			{"u_time":"MJD","time":"45741.3","band":"K","system":"Vega","magnitude":"13.09","e_magnitude":"0.04","source":"1"},
-			{"u_time":"MJD","time":"45743.20","band":"visual","magnitude":"13.6","observer":"M. Verdenet","source":"3"},
-			{"u_time":"MJD","time":"45743.4","band":"J","system":"Vega","magnitude":"13.77","e_magnitude":"0.06","source":"1"},
-			{"u_time":"MJD","time":"45743.4","band":"H","system":"Vega","magnitude":"12.83","e_magnitude":"0.04","source":"1"},
-			{"u_time":"MJD","time":"45743.4","band":"K","system":"Vega","magnitude":"12.92","e_magnitude":"0.04","source":"1"},
-			{"u_time":"MJD","time":"45745.20","band":"visual","magnitude":"13.7","observer":"M. Verdenet","source":"3"},
-			{"u_time":"MJD","time":"45759.6","band":"J","system":"Vega","magnitude":"14.55","e_magnitude":"0.03","observer":"W. P. S. Meikle and D. M. Walther","source":"2"},
-			{"u_time":"MJD","time":"45759.6","band":"H","system":"Vega","magnitude":"13.91","e_magnitude":"0.04","observer":"W. P. S. Meikle and D. M. Walther","source":"2"},
-			{"u_time":"MJD","time":"45759.6","band":"K","system":"Vega","magnitude":"14.03","e_magnitude":"0.04","observer":"W. P. S. Meikle and D. M. Walther","source":"2"},
-			{"u_time":"MJD","time":"45807.4","band":"J","system":"Vega","magnitude":"18.06","e_magnitude":"0.33","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"4"},
-			{"u_time":"MJD","time":"45807.4","band":"H","system":"Vega","magnitude":"16.12","e_magnitude":"0.13","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"4"},
-			{"u_time":"MJD","time":"45807.4","band":"K","system":"Vega","magnitude":"16.11","e_magnitude":"0.14","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"4"}
+			{"u_time":"MJD","time":"45740.3","band":"J","system":"Vega","magnitude":"13.92","e_magnitude":"0.05","source":"2"},
+			{"u_time":"MJD","time":"45740.3","band":"H","system":"Vega","magnitude":"12.89","e_magnitude":"0.02","source":"2"},
+			{"u_time":"MJD","time":"45740.3","band":"K","system":"Vega","magnitude":"12.80","e_magnitude":"0.02","source":"2"},
+			{"u_time":"MJD","time":"45741.3","band":"J","system":"Vega","magnitude":"13.89","e_magnitude":"0.03","source":"2"},
+			{"u_time":"MJD","time":"45741.3","band":"H","system":"Vega","magnitude":"12.98","e_magnitude":"0.02","source":"2"},
+			{"u_time":"MJD","time":"45741.3","band":"K","system":"Vega","magnitude":"13.09","e_magnitude":"0.04","source":"2"},
+			{"u_time":"MJD","time":"45743.20","band":"visual","magnitude":"13.6","observer":"M. Verdenet","source":"4"},
+			{"u_time":"MJD","time":"45743.4","band":"J","system":"Vega","magnitude":"13.77","e_magnitude":"0.06","source":"2"},
+			{"u_time":"MJD","time":"45743.4","band":"H","system":"Vega","magnitude":"12.83","e_magnitude":"0.04","source":"2"},
+			{"u_time":"MJD","time":"45743.4","band":"K","system":"Vega","magnitude":"12.92","e_magnitude":"0.04","source":"2"},
+			{"u_time":"MJD","time":"45745.20","band":"visual","magnitude":"13.7","observer":"M. Verdenet","source":"4"},
+			{"u_time":"MJD","time":"45759.6","band":"J","system":"Vega","magnitude":"14.55","e_magnitude":"0.03","observer":"W. P. S. Meikle and D. M. Walther","source":"3"},
+			{"u_time":"MJD","time":"45759.6","band":"H","system":"Vega","magnitude":"13.91","e_magnitude":"0.04","observer":"W. P. S. Meikle and D. M. Walther","source":"3"},
+			{"u_time":"MJD","time":"45759.6","band":"K","system":"Vega","magnitude":"14.03","e_magnitude":"0.04","observer":"W. P. S. Meikle and D. M. Walther","source":"3"},
+			{"u_time":"MJD","time":"45767.92","band":"visual","magnitude":"15.2","observer":"VET (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"45807.4","band":"J","system":"Vega","magnitude":"18.06","e_magnitude":"0.33","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"5"},
+			{"u_time":"MJD","time":"45807.4","band":"H","system":"Vega","magnitude":"16.12","e_magnitude":"0.13","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"5"},
+			{"u_time":"MJD","time":"45807.4","band":"K","system":"Vega","magnitude":"16.11","e_magnitude":"0.14","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction >30%)","source":"5"},
+			{"u_time":"MJD","time":"45808.87","band":"visual","magnitude":"16.0","upperlimit":true,"observer":"VET (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"45811.89","band":"visual","magnitude":"16.2","observer":"VET (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"45814.89","band":"visual","magnitude":"16.3","observer":"VET (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"45824.9","e_time":"0.05","band":"visual","magnitude":"16.5","upperlimit":true,"observer":"VET (AAVSO)","source":"1"}
 		]
 	}
 }
