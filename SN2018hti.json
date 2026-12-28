@@ -65,7 +65,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "17.37",
                 "u_time": "MJD",
                 "time": "58430.52"
@@ -75,7 +75,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.76",
                 "u_time": "MJD",
                 "time": "58430.52"
@@ -85,7 +85,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.79",
                 "u_time": "MJD",
                 "time": "58430.52"
@@ -95,7 +95,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.42",
                 "u_time": "MJD",
                 "time": "58430.52"
@@ -105,7 +105,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "18.05",
                 "u_time": "MJD",
                 "time": "58430.52"
@@ -115,7 +115,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.49",
                 "u_time": "MJD",
                 "time": "58430.52"
@@ -125,7 +125,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "17.25",
                 "u_time": "MJD",
                 "time": "58431.53"
@@ -135,7 +135,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.68",
                 "u_time": "MJD",
                 "time": "58431.53"
@@ -145,7 +145,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.67",
                 "u_time": "MJD",
                 "time": "58431.53"
@@ -155,7 +155,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.1",
                 "u_time": "MJD",
                 "time": "58431.53"
@@ -165,7 +165,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "18.02",
                 "u_time": "MJD",
                 "time": "58431.53"
@@ -175,7 +175,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.6",
                 "u_time": "MJD",
                 "time": "58431.53"
@@ -285,7 +285,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "17.15",
                 "u_time": "MJD",
                 "time": "58433.85"
@@ -295,7 +295,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.41",
                 "u_time": "MJD",
                 "time": "58433.85"
@@ -305,7 +305,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.45",
                 "u_time": "MJD",
                 "time": "58433.85"
@@ -315,7 +315,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "16.99",
                 "u_time": "MJD",
                 "time": "58433.85"
@@ -325,7 +325,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.85",
                 "u_time": "MJD",
                 "time": "58433.85"
@@ -335,7 +335,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.24",
                 "u_time": "MJD",
                 "time": "58433.85"
@@ -385,7 +385,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "17.1",
                 "u_time": "MJD",
                 "time": "58434.85"
@@ -395,7 +395,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.4",
                 "u_time": "MJD",
                 "time": "58434.85"
@@ -405,7 +405,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.38",
                 "u_time": "MJD",
                 "time": "58434.85"
@@ -415,7 +415,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.0",
                 "u_time": "MJD",
                 "time": "58434.85"
@@ -425,7 +425,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.85",
                 "u_time": "MJD",
                 "time": "58434.85"
@@ -435,7 +435,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.2",
                 "u_time": "MJD",
                 "time": "58434.85"
@@ -445,7 +445,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "17.02",
                 "u_time": "MJD",
                 "time": "58436.05"
@@ -455,7 +455,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.28",
                 "u_time": "MJD",
                 "time": "58436.05"
@@ -465,7 +465,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.35",
                 "u_time": "MJD",
                 "time": "58436.05"
@@ -475,7 +475,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "16.88",
                 "u_time": "MJD",
                 "time": "58436.05"
@@ -485,7 +485,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.74",
                 "u_time": "MJD",
                 "time": "58436.05"
@@ -495,7 +495,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.2",
                 "u_time": "MJD",
                 "time": "58436.05"
@@ -705,7 +705,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.87",
                 "u_time": "MJD",
                 "time": "58440.36"
@@ -715,7 +715,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.03",
                 "u_time": "MJD",
                 "time": "58440.36"
@@ -725,7 +725,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.12",
                 "u_time": "MJD",
                 "time": "58440.36"
@@ -735,7 +735,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "16.71",
                 "u_time": "MJD",
                 "time": "58440.36"
@@ -745,7 +745,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.75",
                 "u_time": "MJD",
                 "time": "58440.36"
@@ -755,7 +755,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.21",
                 "u_time": "MJD",
                 "time": "58440.36"
@@ -965,7 +965,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.64",
                 "u_time": "MJD",
                 "time": "58442.69"
@@ -975,7 +975,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.95",
                 "u_time": "MJD",
                 "time": "58442.69"
@@ -985,7 +985,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.1",
                 "u_time": "MJD",
                 "time": "58442.69"
@@ -995,7 +995,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "16.71",
                 "u_time": "MJD",
                 "time": "58442.69"
@@ -1005,7 +1005,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.56",
                 "u_time": "MJD",
                 "time": "58442.69"
@@ -1015,7 +1015,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "17.99",
                 "u_time": "MJD",
                 "time": "58442.69"
@@ -1075,7 +1075,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.58",
                 "u_time": "MJD",
                 "time": "58446.67"
@@ -1085,7 +1085,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.91",
                 "u_time": "MJD",
                 "time": "58446.67"
@@ -1095,7 +1095,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.01",
                 "u_time": "MJD",
                 "time": "58446.67"
@@ -1105,7 +1105,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "16.82",
                 "u_time": "MJD",
                 "time": "58446.67"
@@ -1115,7 +1115,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.8",
                 "u_time": "MJD",
                 "time": "58446.67"
@@ -1125,7 +1125,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.06",
                 "u_time": "MJD",
                 "time": "58446.67"
@@ -1205,7 +1205,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.45",
                 "u_time": "MJD",
                 "time": "58448.6"
@@ -1215,7 +1215,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.84",
                 "u_time": "MJD",
                 "time": "58448.6"
@@ -1225,7 +1225,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "15.9",
                 "u_time": "MJD",
                 "time": "58448.6"
@@ -1235,7 +1235,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "16.83",
                 "u_time": "MJD",
                 "time": "58448.6"
@@ -1245,7 +1245,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.69",
                 "u_time": "MJD",
                 "time": "58448.6"
@@ -1255,7 +1255,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.0",
                 "u_time": "MJD",
                 "time": "58448.6"
@@ -1405,7 +1405,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.39",
                 "u_time": "MJD",
                 "time": "58450.53"
@@ -1415,7 +1415,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.75",
                 "u_time": "MJD",
                 "time": "58450.53"
@@ -1425,7 +1425,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "15.95",
                 "u_time": "MJD",
                 "time": "58450.53"
@@ -1435,7 +1435,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "16.8",
                 "u_time": "MJD",
                 "time": "58450.53"
@@ -1445,7 +1445,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.73",
                 "u_time": "MJD",
                 "time": "58450.53"
@@ -1455,7 +1455,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.08",
                 "u_time": "MJD",
                 "time": "58450.53"
@@ -1665,7 +1665,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.32",
                 "u_time": "MJD",
                 "time": "58453.12"
@@ -1675,7 +1675,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.71",
                 "u_time": "MJD",
                 "time": "58453.12"
@@ -1685,7 +1685,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "15.85",
                 "u_time": "MJD",
                 "time": "58453.12"
@@ -1695,7 +1695,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "16.8",
                 "u_time": "MJD",
                 "time": "58453.12"
@@ -1705,7 +1705,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.95",
                 "u_time": "MJD",
                 "time": "58453.12"
@@ -1715,7 +1715,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.21",
                 "u_time": "MJD",
                 "time": "58453.12"
@@ -1725,7 +1725,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.31",
                 "u_time": "MJD",
                 "time": "58454.25"
@@ -1735,7 +1735,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.75",
                 "u_time": "MJD",
                 "time": "58454.25"
@@ -1745,7 +1745,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "15.82",
                 "u_time": "MJD",
                 "time": "58454.25"
@@ -1755,7 +1755,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "16.76",
                 "u_time": "MJD",
                 "time": "58454.25"
@@ -1765,7 +1765,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.77",
                 "u_time": "MJD",
                 "time": "58454.25"
@@ -1775,7 +1775,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.24",
                 "u_time": "MJD",
                 "time": "58454.25"
@@ -1835,7 +1835,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.31",
                 "u_time": "MJD",
                 "time": "58456.51"
@@ -1845,7 +1845,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.71",
                 "u_time": "MJD",
                 "time": "58456.51"
@@ -1855,7 +1855,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "15.92",
                 "u_time": "MJD",
                 "time": "58456.51"
@@ -1865,7 +1865,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "16.79",
                 "u_time": "MJD",
                 "time": "58456.51"
@@ -1875,7 +1875,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.85",
                 "u_time": "MJD",
                 "time": "58456.51"
@@ -1885,7 +1885,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.15",
                 "u_time": "MJD",
                 "time": "58456.51"
@@ -2045,7 +2045,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.33",
                 "u_time": "MJD",
                 "time": "58459.74"
@@ -2055,7 +2055,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.74",
                 "u_time": "MJD",
                 "time": "58459.74"
@@ -2065,7 +2065,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "15.84",
                 "u_time": "MJD",
                 "time": "58459.74"
@@ -2075,7 +2075,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.02",
                 "u_time": "MJD",
                 "time": "58459.74"
@@ -2085,7 +2085,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "17.99",
                 "u_time": "MJD",
                 "time": "58459.74"
@@ -2095,7 +2095,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.32",
                 "u_time": "MJD",
                 "time": "58459.74"
@@ -2105,7 +2105,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.31",
                 "u_time": "MJD",
                 "time": "58460.02"
@@ -2115,7 +2115,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.73",
                 "u_time": "MJD",
                 "time": "58460.02"
@@ -2125,7 +2125,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "15.88",
                 "u_time": "MJD",
                 "time": "58460.02"
@@ -2135,7 +2135,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "16.92",
                 "u_time": "MJD",
                 "time": "58460.02"
@@ -2145,7 +2145,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "18.02",
                 "u_time": "MJD",
                 "time": "58460.02"
@@ -2155,7 +2155,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.21",
                 "u_time": "MJD",
                 "time": "58460.02"
@@ -2365,7 +2365,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.29",
                 "u_time": "MJD",
                 "time": "58465.01"
@@ -2375,7 +2375,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.62",
                 "u_time": "MJD",
                 "time": "58465.01"
@@ -2385,7 +2385,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "15.91",
                 "u_time": "MJD",
                 "time": "58465.01"
@@ -2395,7 +2395,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.21",
                 "u_time": "MJD",
                 "time": "58465.01"
@@ -2405,7 +2405,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "18.19",
                 "u_time": "MJD",
                 "time": "58465.01"
@@ -2415,7 +2415,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.36",
                 "u_time": "MJD",
                 "time": "58465.01"
@@ -2525,7 +2525,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.29",
                 "u_time": "MJD",
                 "time": "58467.45"
@@ -2535,7 +2535,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.62",
                 "u_time": "MJD",
                 "time": "58467.45"
@@ -2545,7 +2545,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "15.91",
                 "u_time": "MJD",
                 "time": "58467.45"
@@ -2555,7 +2555,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.21",
                 "u_time": "MJD",
                 "time": "58467.45"
@@ -2565,7 +2565,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "18.19",
                 "u_time": "MJD",
                 "time": "58467.45"
@@ -2575,7 +2575,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.48",
                 "u_time": "MJD",
                 "time": "58467.45"
@@ -2735,7 +2735,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.32",
                 "u_time": "MJD",
                 "time": "58474.02"
@@ -2745,7 +2745,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.92",
                 "u_time": "MJD",
                 "time": "58474.02"
@@ -2755,7 +2755,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.13",
                 "u_time": "MJD",
                 "time": "58474.02"
@@ -2765,7 +2765,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.13",
                 "u_time": "MJD",
                 "time": "58474.02"
@@ -2775,7 +2775,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "18.48",
                 "u_time": "MJD",
                 "time": "58474.02"
@@ -2785,7 +2785,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.53",
                 "u_time": "MJD",
                 "time": "58474.02"
@@ -2835,7 +2835,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.44",
                 "u_time": "MJD",
                 "time": "58476.75"
@@ -2845,7 +2845,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.88",
                 "u_time": "MJD",
                 "time": "58476.75"
@@ -2855,7 +2855,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.16",
                 "u_time": "MJD",
                 "time": "58476.75"
@@ -2865,7 +2865,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.4",
                 "u_time": "MJD",
                 "time": "58476.75"
@@ -2875,7 +2875,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "18.57",
                 "u_time": "MJD",
                 "time": "58476.75"
@@ -2885,7 +2885,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.94",
                 "u_time": "MJD",
                 "time": "58476.75"
@@ -3135,7 +3135,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.48",
                 "u_time": "MJD",
                 "time": "58482.52"
@@ -3145,7 +3145,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.79",
                 "u_time": "MJD",
                 "time": "58482.52"
@@ -3155,7 +3155,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.19",
                 "u_time": "MJD",
                 "time": "58482.52"
@@ -3165,7 +3165,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.52",
                 "u_time": "MJD",
                 "time": "58482.52"
@@ -3175,7 +3175,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "18.66",
                 "u_time": "MJD",
                 "time": "58482.52"
@@ -3185,7 +3185,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.97",
                 "u_time": "MJD",
                 "time": "58482.52"
@@ -3295,7 +3295,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.48",
                 "u_time": "MJD",
                 "time": "58485.25"
@@ -3305,7 +3305,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "16.86",
                 "u_time": "MJD",
                 "time": "58485.25"
@@ -3315,7 +3315,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.31",
                 "u_time": "MJD",
                 "time": "58485.25"
@@ -3325,7 +3325,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.75",
                 "u_time": "MJD",
                 "time": "58485.25"
@@ -3335,7 +3335,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "18.87",
                 "u_time": "MJD",
                 "time": "58485.25"
@@ -3345,7 +3345,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "18.94",
                 "u_time": "MJD",
                 "time": "58485.25"
@@ -3585,7 +3585,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.56",
                 "u_time": "MJD",
                 "time": "58491.77"
@@ -3595,7 +3595,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.0",
                 "u_time": "MJD",
                 "time": "58491.77"
@@ -3605,7 +3605,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.48",
                 "u_time": "MJD",
                 "time": "58491.77"
@@ -3615,7 +3615,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.92",
                 "u_time": "MJD",
                 "time": "58491.77"
@@ -3625,7 +3625,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "19.06",
                 "u_time": "MJD",
                 "time": "58491.77"
@@ -3635,7 +3635,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "19.29",
                 "u_time": "MJD",
                 "time": "58491.77"
@@ -3695,7 +3695,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.54",
                 "u_time": "MJD",
                 "time": "58496.35"
@@ -3705,7 +3705,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.16",
                 "u_time": "MJD",
                 "time": "58496.35"
@@ -3715,7 +3715,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.62",
                 "u_time": "MJD",
                 "time": "58496.35"
@@ -3725,7 +3725,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "17.78",
                 "u_time": "MJD",
                 "time": "58496.35"
@@ -3735,7 +3735,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "19.61",
                 "u_time": "MJD",
                 "time": "58496.35"
@@ -3745,7 +3745,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "19.42",
                 "u_time": "MJD",
                 "time": "58496.35"
@@ -4015,7 +4015,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.76",
                 "u_time": "MJD",
                 "time": "58504.78"
@@ -4025,7 +4025,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.36",
                 "u_time": "MJD",
                 "time": "58504.78"
@@ -4035,7 +4035,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "16.9",
                 "u_time": "MJD",
                 "time": "58504.78"
@@ -4045,7 +4045,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "18.27",
                 "u_time": "MJD",
                 "time": "58504.78"
@@ -4055,7 +4055,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "19.89",
                 "u_time": "MJD",
                 "time": "58504.78"
@@ -4065,7 +4065,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "19.69",
                 "u_time": "MJD",
                 "time": "58504.78"
@@ -4075,7 +4075,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.61",
                 "u_time": "MJD",
                 "time": "58508.44"
@@ -4085,7 +4085,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.4",
                 "u_time": "MJD",
                 "time": "58508.44"
@@ -4095,7 +4095,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "17.13",
                 "u_time": "MJD",
                 "time": "58508.44"
@@ -4105,7 +4105,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "18.62",
                 "u_time": "MJD",
                 "time": "58508.44"
@@ -4115,7 +4115,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "20.03",
                 "u_time": "MJD",
                 "time": "58508.44"
@@ -4125,7 +4125,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "19.77",
                 "u_time": "MJD",
                 "time": "58508.44"
@@ -4185,7 +4185,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.74",
                 "u_time": "MJD",
                 "time": "58512.4"
@@ -4195,7 +4195,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.52",
                 "u_time": "MJD",
                 "time": "58512.4"
@@ -4205,7 +4205,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "17.22",
                 "u_time": "MJD",
                 "time": "58512.4"
@@ -4215,7 +4215,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "18.95",
                 "u_time": "MJD",
                 "time": "58512.4"
@@ -4225,7 +4225,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "20.4",
                 "u_time": "MJD",
                 "time": "58512.4"
@@ -4235,7 +4235,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "19.78",
                 "u_time": "MJD",
                 "time": "58512.4"
@@ -4395,7 +4395,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "16.81",
                 "u_time": "MJD",
                 "time": "58516.26"
@@ -4405,7 +4405,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "17.57",
                 "u_time": "MJD",
                 "time": "58516.26"
@@ -4415,7 +4415,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "17.34",
                 "u_time": "MJD",
                 "time": "58516.26"
@@ -4425,7 +4425,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "19.02",
                 "u_time": "MJD",
                 "time": "58516.26"
@@ -4435,7 +4435,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "20.98",
                 "u_time": "MJD",
                 "time": "58516.26"
@@ -4445,7 +4445,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "20.32",
                 "u_time": "MJD",
                 "time": "58516.26"
@@ -4765,7 +4765,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "17.76",
                 "u_time": "MJD",
                 "time": "58559.69"
@@ -4775,7 +4775,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "18.84",
                 "u_time": "MJD",
                 "time": "58559.69"
@@ -4784,7 +4784,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "19.4",
                 "u_time": "MJD",
                 "time": "58559.69",
@@ -4795,7 +4795,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w1",
+                "band": "UVW1",
                 "magnitude": "20.4",
                 "u_time": "MJD",
                 "time": "58559.69"
@@ -4804,7 +4804,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "21.0",
                 "u_time": "MJD",
                 "time": "58559.69",
@@ -4814,7 +4814,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "20.9",
                 "u_time": "MJD",
                 "time": "58559.69",
@@ -4855,7 +4855,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "v",
+                "band": "V",
                 "magnitude": "17.6",
                 "u_time": "MJD",
                 "time": "58569.78"
@@ -4865,7 +4865,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "b",
+                "band": "B",
                 "magnitude": "18.73",
                 "u_time": "MJD",
                 "time": "58569.78"
@@ -4874,7 +4874,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "u",
+                "band": "U",
                 "magnitude": "18.9",
                 "u_time": "MJD",
                 "time": "58569.78",
@@ -4884,7 +4884,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "m2",
+                "band": "UVM2",
                 "magnitude": "20.7",
                 "u_time": "MJD",
                 "time": "58569.78",
@@ -4894,7 +4894,7 @@
                 "telescope": "Swift",
                 "source": "1",
                 "system": "Vega",
-                "band": "w2",
+                "band": "UVW2",
                 "magnitude": "20.4",
                 "u_time": "MJD",
                 "time": "58569.78",

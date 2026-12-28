@@ -1,0 +1,23 @@
+{
+	"SN2005kz":{
+		"name":"SN2005kz",
+		"sources":[
+			{
+				"bibcode":"2011ApJ...741...97D",
+				"alias":"1"
+			}
+		],
+		"alias":[
+			{
+				"value":"SN2005kz",
+				"source":"1"
+			}
+		],
+		"claimedtype":[
+			{
+				"value":"Ic BL",
+				"source":"1"
+			}
+		]
+	}
+}
