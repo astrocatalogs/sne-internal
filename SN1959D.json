@@ -7,9 +7,10 @@
 		"sources":[
 			{"bibcode":"1961ApJ...133..883A","alias":"1"},
 			{"bibcode":"1960PASP...72..208H","alias":"2"},
-			{"bibcode":"2002ApJ...573..306E","alias":"3"},
-			{"bibcode":"1978ApJ...220..467B","alias":"4"},
-			{"bibcode":"2020ApJ...901..119R","alias":"5"}
+			{"bibcode":"1960PASP...72..127W","alias":"3"},
+			{"bibcode":"2002ApJ...573..306E","alias":"4"},
+			{"bibcode":"1978ApJ...220..467B","alias":"5"},
+			{"bibcode":"2020ApJ...901..119R","alias":"6"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"36747.5","e_time":"1","band":"pg","magnitude":"13.0","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"2"},
@@ -62,6 +63,9 @@
 			{"u_time":"MJD","time":"36762.483","band":"U","system":"Vega","magnitude":"14.63","observer":"Arp","telescope":"200-inch","source":"1"},
 			{"u_time":"MJD","time":"36762.483","band":"B","system":"Vega","magnitude":"14.52","observer":"Arp","telescope":"200-inch","source":"1"},
 			{"u_time":"MJD","time":"36762.483","band":"V","system":"Vega","magnitude":"13.93","observer":"Arp","telescope":"200-inch","source":"1"},
+			{"u_time":"MJD","time":"36763.400","band":"U","system":"Vega","magnitude":"14.80","observer":"Walker","telescope":"36-inch","source":"1"},
+			{"u_time":"MJD","time":"36763.400","band":"B","system":"Vega","magnitude":"14.60","observer":"Walker","telescope":"36-inch","source":"1"},
+			{"u_time":"MJD","time":"36763.400","band":"V","system":"Vega","magnitude":"13.93","observer":"Walker","telescope":"36-inch","source":"1"},
 			{"u_time":"MJD","time":"36763.482","band":"U","system":"Vega","magnitude":"14.80","observer":"Arp","telescope":"200-inch","source":"1"},
 			{"u_time":"MJD","time":"36763.482","band":"B","system":"Vega","magnitude":"14.58","observer":"Arp","telescope":"200-inch","source":"1"},
 			{"u_time":"MJD","time":"36763.482","band":"V","system":"Vega","magnitude":"13.95","observer":"Arp","telescope":"200-inch","source":"1"},
@@ -85,6 +89,9 @@
 			{"u_time":"MJD","time":"36789.356","band":"B","system":"Vega","magnitude":"16.0","observer":"Perek","telescope":"48-inch","description":"transformed from the photographic magnitude","source":"1"},
 			{"u_time":"MJD","time":"36792.376","band":"pg","magnitude":"16.23","observer":"Perek","telescope":"48-inch","source":"1"},
 			{"u_time":"MJD","time":"36792.376","band":"B","system":"Vega","magnitude":"16.1","observer":"Perek","telescope":"48-inch","description":"transformed from the photographic magnitude","source":"1"},
+			{"u_time":"MJD","time":"36793.400","band":"U","system":"Vega","magnitude":"17.37","observer":"Walker","telescope":"36-inch","source":"1"},
+			{"u_time":"MJD","time":"36793.400","band":"B","system":"Vega","magnitude":"16.33","observer":"Walker","telescope":"36-inch","source":"1"},
+			{"u_time":"MJD","time":"36793.400","band":"V","system":"Vega","magnitude":"14.97","observer":"Walker","telescope":"36-inch","source":"1"},
 			{"u_time":"MJD","time":"36805.240","band":"V","system":"Vega","magnitude":"14.83","observer":"Humason","telescope":"48-inch","source":"1"},
 			{"u_time":"MJD","time":"36807.224","band":"pg","magnitude":"17.10","observer":"Humason","telescope":"48-inch","source":"1"},
 			{"u_time":"MJD","time":"36807.224","band":"B","system":"Vega","magnitude":"16.9","observer":"Humason","telescope":"48-inch","description":"transformed from the photographic magnitude","source":"1"},
@@ -92,6 +99,8 @@
 			{"u_time":"MJD","time":"36816.244","band":"U","system":"Vega","magnitude":"18.16","observer":"Sandage","telescope":"200-inch","source":"1"},
 			{"u_time":"MJD","time":"36816.244","band":"B","system":"Vega","magnitude":"17.17","observer":"Sandage","telescope":"200-inch","source":"1"},
 			{"u_time":"MJD","time":"36816.244","band":"V","system":"Vega","magnitude":"15.55","observer":"Sandage","telescope":"200-inch","source":"1"},
+			{"u_time":"MJD","time":"36818.4","band":"V","system":"Vega","magnitude":"16.46","telescope":"Crossley 36-inch","description":"uncertain","source":"3"},
+			{"u_time":"MJD","time":"36818.4","band":"B","system":"Vega","magnitude":"17.99","telescope":"Crossley 36-inch","description":"uncertain; from the color B-V","source":"3"},
 			{"u_time":"MJD","time":"36820.292","band":"pg","magnitude":"17.2","observer":"Plaut","telescope":"48-inch","source":"1"},
 			{"u_time":"MJD","time":"36820.292","band":"B","system":"Vega","magnitude":"17.1","observer":"Plaut","telescope":"48-inch","description":"transformed from the photographic magnitude","source":"1"},
 			{"u_time":"MJD","time":"36821.241","band":"U","system":"Vega","magnitude":"18.60","observer":"Sandage","telescope":"200-inch","source":"1"},
@@ -103,16 +112,16 @@
 			{"u_time":"MJD","time":"36841.138","band":"B","system":"Vega","magnitude":"19","observer":"Zwicky","telescope":"200-inch","description":"transformed from the photographic magnitude","source":"1"},
 			{"u_time":"MJD","time":"36849.303","band":"B","system":"Vega","magnitude":"19.11","observer":"Sandage","telescope":"200-inch","source":"1"},
 			{"u_time":"MJD","time":"36849.303","band":"V","system":"Vega","magnitude":"18.12","observer":"Sandage","telescope":"200-inch","source":"1"},
-			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"2.695","u_frequency":"GHz","fluxdensity":"6","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"4"},
-			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"8.085","u_frequency":"GHz","fluxdensity":"8","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"4"},
-			{"u_time":"MJD","time":"46296.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.058","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
-			{"u_time":"MJD","time":"46538.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.079","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
-			{"u_time":"MJD","time":"46653.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.042","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
-			{"u_time":"MJD","time":"51936.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"0.99E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.55E-15","e_lower_flux":"0.55E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"5"},
-			{"u_time":"MJD","time":"56964.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"7.40E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"5"},
-			{"u_time":"MJD","time":"57157.5","e_time":"105.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"2.19E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"5"},
-			{"u_time":"MJD","time":"57600","e_time":"87","energy":["0.3","8.0"],"u_energy":"keV","flux":"2.32E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"5"},
-			{"u_time":"MJD","time":"57913.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"8.36E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"5"}
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"2.695","u_frequency":"GHz","fluxdensity":"6","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"5"},
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"8.085","u_frequency":"GHz","fluxdensity":"8","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"5"},
+			{"u_time":"MJD","time":"46296.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.058","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
+			{"u_time":"MJD","time":"46538.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.079","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
+			{"u_time":"MJD","time":"46653.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.042","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
+			{"u_time":"MJD","time":"51936.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"0.99E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.55E-15","e_lower_flux":"0.55E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"6"},
+			{"u_time":"MJD","time":"56964.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"7.40E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"6"},
+			{"u_time":"MJD","time":"57157.5","e_time":"105.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"2.19E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"6"},
+			{"u_time":"MJD","time":"57600","e_time":"87","energy":["0.3","8.0"],"u_energy":"keV","flux":"2.32E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"6"},
+			{"u_time":"MJD","time":"57913.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"8.36E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"6"}
 		]
 	}
 }
