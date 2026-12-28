@@ -8,7 +8,8 @@
 			{"bibcode":"1961ApJ...133..883A","alias":"1"},
 			{"bibcode":"1960PASP...72..208H","alias":"2"},
 			{"bibcode":"2002ApJ...573..306E","alias":"3"},
-			{"bibcode":"1978ApJ...220..467B","alias":"4"}
+			{"bibcode":"1978ApJ...220..467B","alias":"4"},
+			{"bibcode":"2020ApJ...901..119R","alias":"5"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"36747.5","e_time":"1","band":"pg","magnitude":"13.0","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"2"},
@@ -106,7 +107,12 @@
 			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"8.085","u_frequency":"GHz","fluxdensity":"8","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"4"},
 			{"u_time":"MJD","time":"46296.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.058","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
 			{"u_time":"MJD","time":"46538.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.079","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
-			{"u_time":"MJD","time":"46653.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.042","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
+			{"u_time":"MJD","time":"46653.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.042","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"51936.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"0.99E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"0.55E-15","e_lower_flux":"0.55E-15","telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"5"},
+			{"u_time":"MJD","time":"56964.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"7.40E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"5"},
+			{"u_time":"MJD","time":"57157.5","e_time":"105.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"2.19E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"5"},
+			{"u_time":"MJD","time":"57600","e_time":"87","energy":["0.3","8.0"],"u_energy":"keV","flux":"2.32E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"5"},
+			{"u_time":"MJD","time":"57913.5","e_time":"0.5","energy":["0.3","8.0"],"u_energy":"keV","flux":"8.36E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"Chandra","instrument":"ACIS-S","description":"unabsorbed flux from a spectral model (0.61 keV thermal plasma)","source":"5"}
 		]
 	}
 }

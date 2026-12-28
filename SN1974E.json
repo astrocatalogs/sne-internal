@@ -2,10 +2,14 @@
 	"SN1974E":{
 		"name":"SN1974E",
 		"sources":[
-			{"bibcode":"1989ApJ...336..421W","alias":"1"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
+			{"bibcode":"1989ApJ...336..421W","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"45112.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"1"}
+			{"u_time":"MJD","time":"42145.9","e_time":"0.05","band":"visual","magnitude":"14.2","observer":"LK (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"42146.9","e_time":"0.05","band":"visual","magnitude":"14.3","observer":"LK (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"42147.9","e_time":"0.05","band":"visual","magnitude":"14.2","observer":"LK (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"45112.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"2"}
 		]
 	}
 }
