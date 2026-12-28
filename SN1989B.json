@@ -21,7 +21,8 @@
 			{"bibcode":"1989IAUC.4772....3H","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04772.html","alias":"14"},
 			{"bibcode":"1989IAUC.4816....4M","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04816.html","alias":"15"},
 			{"bibcode":"1989IAUC.4738....2T","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04738.html","alias":"16"},
-			{"bibcode":"1989IAUC.4763....3R","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04763.html","alias":"17"}
+			{"bibcode":"1989IAUC.4763....3R","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04763.html","alias":"17"},
+			{"name":"The Astronomer Electronic Circulars","url":"https://web.archive.org/web/2016/http://www.theastronomer.org/tacirc/","alias":"18"}
 		],
 		"alias":[
 			{
@@ -1559,6 +1560,7 @@
 			{"u_time":"MJD","time":"47561.9","e_time":"0.05","band":"visual","magnitude":"12.8","observer":"HSB (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"47561.99","band":"visual","magnitude":"13.0","upperlimit":true,"observer":"PSL (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"47562.03","band":"visual","magnitude":"12.2","observer":"S. Korth","source":"7"},
+			{"u_time":"MJD","time":"47562.09","band":"visual","magnitude":"12.1","observer":"J. D. Greenwood","description":"Electronic Circular 259","source":"18"},
 			{"u_time":"MJD","time":"47562.23","band":"visual","magnitude":"12.2","observer":"KRB (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"47562.867","band":"visual","magnitude":"12.1","observer":"MMI (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"47562.984","band":"visual","magnitude":"11.9","observer":"MMI (AAVSO)","source":"2"},

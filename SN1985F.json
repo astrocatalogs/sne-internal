@@ -1,11 +1,27 @@
 {
 	"SN1985F":{
 		"name":"SN1985F",
+		"errors":[
+			{"value":"1986AJ.....91..691F","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
-			{"name":"IAU Circular No. 4042","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04042.html","alias":"1"}
+			{"bibcode":"1986AJ.....92.1341F","alias":"1"},
+			{"name":"IAU Circular No. 4042","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04042.html","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"46124.52","magnitude":"16","observer":"A. V. Filippenko and W. L. W. Sargent","description":"band not stated; approximate","source":"1"}
+			{"u_time":"MJD","time":"46124.52","magnitude":"16","observer":"A. V. Filippenko and W. L. W. Sargent","description":"band not stated; approximate","source":"2"},
+			{"u_time":"MJD","time":"46124.534","band":"g","magnitude":"16.28","e_magnitude":"0.1","telescope":"Palomar 5.08 m","description":"Thuan-Gunn system, galaxy subtracted; from a spectrum, systematic effects dominate the error","source":"1"},
+			{"u_time":"MJD","time":"46142.39","band":"g","magnitude":"17.08","e_magnitude":"0.3","telescope":"Lick 3.05 m","description":"Thuan-Gunn system, galaxy subtracted; from spectra of March 17 and 19, systematic effects dominate the error","source":"1"},
+			{"u_time":"MJD","time":"46142.5","e_time":"0.5","frequency":"1.5","u_frequency":"GHz","fluxdensity":"0.18","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"46142.5","e_time":"0.5","frequency":"4.9","u_frequency":"GHz","fluxdensity":"0.18","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit","source":"1"},
+			{"u_time":"MJD","time":"46147.297","band":"g","magnitude":"16.70","e_magnitude":"0.02","telescope":"Palomar 5.08 m","description":"Thuan-Gunn system, galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"46164.292","band":"g","magnitude":"17.15","e_magnitude":"0.06","telescope":"Palomar 1.52 m","description":"Thuan-Gunn system, galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"46168.483","band":"g","magnitude":"17.00","e_magnitude":"0.07","telescope":"Palomar 1.52 m","description":"Thuan-Gunn system, galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"46171.452","band":"g","magnitude":"17.19","e_magnitude":"0.10","telescope":"Palomar 1.52 m","description":"Thuan-Gunn system, galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"46229.222","band":"g","magnitude":"17.91","e_magnitude":"0.08","telescope":"Palomar 1.52 m","description":"Thuan-Gunn system, galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"46243.240","band":"g","magnitude":"18.19","e_magnitude":"0.15","telescope":"Palomar 5.08 m","description":"Thuan-Gunn system, galaxy subtracted; from a spectrum, systematic effects dominate the error","source":"1"},
+			{"u_time":"MJD","time":"46273.185","band":"g","magnitude":"18.33","e_magnitude":"0.23","telescope":"Palomar 1.52 m","description":"Thuan-Gunn system, galaxy subtracted","source":"1"},
+			{"u_time":"MJD","time":"46315.149","band":"g","magnitude":"20.56","e_magnitude":"0.91","telescope":"Palomar 1.52 m","description":"Thuan-Gunn system, galaxy subtracted","source":"1"}
 		]
 	}
 }
