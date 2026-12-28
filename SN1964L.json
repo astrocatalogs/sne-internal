@@ -1,0 +1,12 @@
+{
+	"SN1964L":{
+		"name":"SN1964L",
+		"sources":[
+			{"bibcode":"1978ApJ...220..467B","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"1"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"6","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"1"}
+		]
+	}
+}

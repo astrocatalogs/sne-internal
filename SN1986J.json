@@ -13,10 +13,14 @@
 			{"bibcode":"1986IAUC.4248....1V","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04248.html","alias":"4"},
 			{"bibcode":"1987AJ.....94...61R","alias":"5"},
 			{"bibcode":"1990ApJ...364..611W","alias":"6"},
-			{"bibcode":"2002ApJ...581.1132B","alias":"7"}
+			{"bibcode":"2002ApJ...581.1132B","alias":"7"},
+			{"bibcode":"1989ApJ...341..883S","alias":"8"}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"41940.5","e_time":"76.5","frequency":"5.0","u_frequency":"GHz","fluxdensity":"2.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"WSRT","description":"from Allen et al. 1978; observed in July and November 1973","source":"8"},
+			{"u_time":"MJD","time":"42610","e_time":"46","frequency":"1.415","u_frequency":"GHz","fluxdensity":"10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"WSRT","description":"from Allen et al. 1978; observed in June and August 1975","source":"8"},
 			{"u_time":"MJD","time":"43791.4","e_time":"0.3","band":"pg","magnitude":"18","upperlimit":true,"telescope":"Palomar 1.2 m Schmidt","description":"plate of van der Kruit (1981), limit quoted by Rupen et al. (1987)","source":"5"},
+			{"u_time":"MJD","time":"44024.5","e_time":"30.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"3","u_fluxdensity":"mJy","upperlimit":true,"description":"observed in May and June 1979","source":"8"},
 			{"u_time":"MJD","time":"45703.5","e_time":"0.5","band":"r","magnitude":"18.3","observer":"J. Gunn","source":"2"},
 			{"u_time":"MJD","time":"45706.3","e_time":"0.2","band":"g","magnitude":"21.1","e_magnitude":"0.5","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"5"},
 			{"u_time":"MJD","time":"45706.3","e_time":"0.2","band":"r","magnitude":"18.4","e_magnitude":"0.1","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"5"},
@@ -109,6 +113,7 @@
 			{"u_time":"MJD","time":"47395.5","e_time":"0.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"83.5","u_fluxdensity":"mJy","e_fluxdensity":"4.2","telescope":"VLA","source":"6"},
 			{"u_time":"MJD","time":"47395.5","e_time":"0.5","frequency":"14.940","u_frequency":"GHz","fluxdensity":"41.9","u_fluxdensity":"mJy","e_fluxdensity":"2.2","telescope":"VLA","source":"6"},
 			{"u_time":"MJD","time":"47395.5","e_time":"0.5","frequency":"22.460","u_frequency":"GHz","fluxdensity":"40.2","u_fluxdensity":"mJy","e_fluxdensity":"6.9","telescope":"VLA","source":"6"},
+			{"u_time":"MJD","time":"47401.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"69","u_fluxdensity":"mJy","e_fluxdensity":"2","telescope":"VLA","source":"8"},
 			{"u_time":"MJD","time":"47420.5","e_time":"0.5","frequency":"1.490","u_frequency":"GHz","fluxdensity":"92.3","u_fluxdensity":"mJy","e_fluxdensity":"10.8","telescope":"VLA","source":"6"},
 			{"u_time":"MJD","time":"47420.5","e_time":"0.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"78.0","u_fluxdensity":"mJy","e_fluxdensity":"3.9","telescope":"VLA","source":"6"},
 			{"u_time":"MJD","time":"47420.5","e_time":"0.5","frequency":"14.940","u_frequency":"GHz","fluxdensity":"30.4","u_fluxdensity":"mJy","e_fluxdensity":"1.6","telescope":"VLA","source":"6"},

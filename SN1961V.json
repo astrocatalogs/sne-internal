@@ -16,7 +16,8 @@
 			{"bibcode":"1986PASP...98..464K","alias":"3"},
 			{"bibcode":"1967IBVS..196....1B","alias":"4"},
 			{"bibcode":"1970PASP...82..894B","alias":"5"},
-			{"bibcode":"2001AJ....122..283S","alias":"6"}
+			{"bibcode":"2001AJ....122..283S","alias":"6"},
+			{"bibcode":"1978ApJ...220..467B","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"28816.5","e_time":"0.5","band":"pg","magnitude":"18.2","telescope":"Mount Wilson 100-inch","source":"1"},
@@ -148,6 +149,8 @@
 			{"u_time":"MJD","time":"40150.5","e_time":"0.5","band":"pg","magnitude":"21.0","e_magnitude":"0.5","telescope":"Palomar 200-inch","source":"5"},
 			{"u_time":"MJD","time":"40150.5","e_time":"0.5","band":"pv","magnitude":"20.0","e_magnitude":"0.5","telescope":"Palomar 200-inch","source":"5"},
 			{"u_time":"MJD","time":"40651.5","e_time":"0.5","band":"pg","magnitude":"21.7","e_magnitude":"0.5","telescope":"Palomar 200-inch","source":"5"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"7"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"6","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"7"},
 			{"u_time":"MJD","time":"46019.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.229","u_fluxdensity":"mJy","e_fluxdensity":"0.020","telescope":"VLA","description":"peak flux density","source":"6"},
 			{"u_time":"MJD","time":"46655.5","e_time":"0.5","frequency":"4.89","u_frequency":"GHz","fluxdensity":"0.135","u_fluxdensity":"mJy","e_fluxdensity":"0.013","telescope":"VLA","description":"peak flux density","source":"6"},
 			{"u_time":"MJD","time":"51435.5","e_time":"0.5","frequency":"1.67","u_frequency":"GHz","fluxdensity":"0.147","u_fluxdensity":"mJy","e_fluxdensity":"0.026","telescope":"VLA","description":"peak flux density","source":"6"},

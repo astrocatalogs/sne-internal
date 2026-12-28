@@ -10,6 +10,13 @@
 			{"value":"Transient Name Server","kind":"name","extra":"dec"},
 			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
 			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
+		"sources":[
+			{"bibcode":"1978ApJ...220..467B","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"2.695","u_frequency":"GHz","fluxdensity":"30","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"1"},
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"8.085","u_frequency":"GHz","fluxdensity":"15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"1"}
 		]
 	}
 }

@@ -1,7 +1,8 @@
 {
   "SN1965L":{
     "sources":[ { "bibcode":"1971MmSAI..42..145C" },
-			{"bibcode":"1965IBVS..113....2L","alias":"2"}
+			{"bibcode":"1965IBVS..113....2L","alias":"2"},
+			{"bibcode":"1978ApJ...220..467B","alias":"3"}
 		],
     "photometry":[
       { "u_time":"MJD", "time":"39037.145", "band":"B", "magnitude":"15.95" },
@@ -13,7 +14,8 @@
       { "u_time":"MJD", "time":"39205.071", "band":"B", "magnitude":"19.20" },
       { "u_time":"MJD", "time":"39206.022", "band":"B", "magnitude":"19.20" },
 			{"u_time":"MJD","time":"39057.1","band":"pg","magnitude":"16.0","telescope":"Sonneberg 400-mm astrograph","source":"2"},
-			{"u_time":"MJD","time":"39059.1","band":"pg","magnitude":"16.2","telescope":"Sonneberg 400-mm astrograph","source":"2"}
+			{"u_time":"MJD","time":"39059.1","band":"pg","magnitude":"16.2","telescope":"Sonneberg 400-mm astrograph","source":"2"},
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"2.695","u_frequency":"GHz","fluxdensity":"5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"3"}
     ]
   }
 }

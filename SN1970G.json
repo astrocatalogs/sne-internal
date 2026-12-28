@@ -10,7 +10,8 @@
 			{"name":"IAU Circular No. 2282","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02282.html","alias":"3"},
 			{"bibcode":"1986ApJ...301..790W","alias":"4"},
 			{"bibcode":"2001ApJ...559L.139S","alias":"5"},
-			{"bibcode":"2002ApJ...573..306E","alias":"6"}
+			{"bibcode":"2002ApJ...573..306E","alias":"6"},
+			{"bibcode":"1978ApJ...220..467B","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"40797.5","e_time":"0.5","band":"pg","magnitude":"11","observer":"M. Lovas","source":"1"},
@@ -26,6 +27,7 @@
 			{"u_time":"MJD","time":"41941","e_time":"15","frequency":"0.61","u_frequency":"GHz","fluxdensity":"4.4","u_fluxdensity":"mJy","e_fluxdensity":"2.2","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
 			{"u_time":"MJD","time":"42032.5","e_time":"15.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"5.9","u_fluxdensity":"mJy","e_fluxdensity":"1.6","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
 			{"u_time":"MJD","time":"42122.5","e_time":"15.5","frequency":"0.61","u_frequency":"GHz","fluxdensity":"5.4","u_fluxdensity":"mJy","e_fluxdensity":"2.2","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"42306","e_time":"15","frequency":"8.085","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"7"},
 			{"u_time":"MJD","time":"42336.5","e_time":"15.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"0.6","u_fluxdensity":"mJy","e_fluxdensity":"1.3","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
 			{"u_time":"MJD","time":"42428.5","e_time":"15.5","frequency":"0.61","u_frequency":"GHz","fluxdensity":"2.4","u_fluxdensity":"mJy","e_fluxdensity":"2.2","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
 			{"u_time":"MJD","time":"45015","e_time":"14","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from Sramek 1983; date given to the month","source":"4"},

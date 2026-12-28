@@ -6,7 +6,8 @@
 		],
 		"sources":[
 			{"name":"IAU Circular No. 2476","url":"http://www.cbat.eps.harvard.edu/iauc/02400/02476.html","alias":"1"},
-			{"bibcode":"1973A&A....29...57B","alias":"2"}
+			{"bibcode":"1973A&A....29...57B","alias":"2"},
+			{"bibcode":"1978ApJ...220..467B","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"41656.00","band":"pv","magnitude":"16.50","description":"galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
@@ -46,7 +47,9 @@
 			{"u_time":"MJD","time":"41746.90","band":"B","system":"Vega","magnitude":"17.20","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
 			{"u_time":"MJD","time":"41750.00","band":"B","system":"Vega","magnitude":"17.85","description":"galactic extinction of 0.06 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
 			{"u_time":"MJD","time":"41761.80","band":"V","system":"Vega","magnitude":"17.65","description":"uncertain; galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
-			{"u_time":"MJD","time":"41762.90","band":"V","system":"Vega","magnitude":"18.40","description":"uncertain; galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"}
+			{"u_time":"MJD","time":"41762.90","band":"V","system":"Vega","magnitude":"18.40","description":"uncertain; galactic extinction of 0.05 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"3"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"9","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"3"}
 		]
 	}
 }

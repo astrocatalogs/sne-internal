@@ -7,7 +7,8 @@
 		"sources":[
 			{"bibcode":"1961ApJ...133..883A","alias":"1"},
 			{"bibcode":"1960PASP...72..208H","alias":"2"},
-			{"bibcode":"2002ApJ...573..306E","alias":"3"}
+			{"bibcode":"2002ApJ...573..306E","alias":"3"},
+			{"bibcode":"1978ApJ...220..467B","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"36747.5","e_time":"1","band":"pg","magnitude":"13.0","telescope":"Palomar 48-inch Schmidt","description":"approximate","source":"2"},
@@ -101,6 +102,8 @@
 			{"u_time":"MJD","time":"36841.138","band":"B","system":"Vega","magnitude":"19","observer":"Zwicky","telescope":"200-inch","description":"transformed from the photographic magnitude","source":"1"},
 			{"u_time":"MJD","time":"36849.303","band":"B","system":"Vega","magnitude":"19.11","observer":"Sandage","telescope":"200-inch","source":"1"},
 			{"u_time":"MJD","time":"36849.303","band":"V","system":"Vega","magnitude":"18.12","observer":"Sandage","telescope":"200-inch","source":"1"},
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"2.695","u_frequency":"GHz","fluxdensity":"6","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"8.085","u_frequency":"GHz","fluxdensity":"8","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"4"},
 			{"u_time":"MJD","time":"46296.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.058","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
 			{"u_time":"MJD","time":"46538.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.079","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
 			{"u_time":"MJD","time":"46653.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.042","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}

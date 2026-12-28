@@ -1,7 +1,8 @@
 {
   "SN1936A":{
     "sources":[ { "bibcode":"1936PASP...48..226B" },
-			{"bibcode":"1939BHarO.910....1H","alias":"2"}
+			{"bibcode":"1939BHarO.910....1H","alias":"2"},
+			{"bibcode":"1978ApJ...220..467B","alias":"3"}
 		],
     "photometry":[
       { "u_time":"MJD", "time":"28168.5", "magnitude":"17.0",
@@ -27,7 +28,9 @@
 				"band":"pg", "instrument":"100-inch" },
 			{"u_time":"MJD","time":"28188.2","e_time":"0.3","band":"pg","magnitude":"14.7","telescope":"3-inch Ross-Fecker","description":"uncertain","source":"2"},
 			{"u_time":"MJD","time":"28197.2","e_time":"0.3","band":"pg","magnitude":"14.6","telescope":"3-inch Ross-Fecker","source":"2"},
-			{"u_time":"MJD","time":"28197.2","e_time":"0.3","band":"pg","magnitude":"14.8","telescope":"24-inch Bruce","source":"2"}
+			{"u_time":"MJD","time":"28197.2","e_time":"0.3","band":"pg","magnitude":"14.8","telescope":"24-inch Bruce","source":"2"},
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"2.695","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"3"},
+			{"u_time":"MJD","time":"41788","e_time":"15","frequency":"8.085","u_frequency":"GHz","fluxdensity":"5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; date given to the month","source":"3"}
     ]
   }
 }

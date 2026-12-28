@@ -4,7 +4,8 @@
 		"sources":[
 			{
 				"bibcode":"1965stst.conf..367Z"
-			}
+			},
+			{"bibcode":"1978ApJ...220..467B","alias":"2"}
 		],
 		"alias":[
 			{
@@ -24,7 +25,9 @@
 			{"time":"37392.73637", "magnitude":"14.41075", "u_time":"MJD"},
 			{"time":"37394.80058", "magnitude":"14.51183", "u_time":"MJD"},
 			{"time":"37395.69957", "magnitude":"14.61935", "u_time":"MJD"},
-			{"time":"37396.91990", "magnitude":"15.09462", "u_time":"MJD"}
+			{"time":"37396.91990", "magnitude":"15.09462", "u_time":"MJD"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"2"},
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"6","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"2"}
 		]
 	}
 }
