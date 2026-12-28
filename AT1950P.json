@@ -3,7 +3,9 @@
 		"name":"AT1950P",
 		"sources":[
 			{"name":"Transient Name Server","url":"https://www.wis-tns.org/object/1950P","alias":"1"},
-			{"bibcode":"2026TNSTR5509....1T","alias":"2"}
+			{"bibcode":"2026TNSTR5509....1T","alias":"2"},
+			{"name":"Digitized Sky Survey (ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"3"},
+			{"name":"Digitized Sky Survey (SkyView)","url":"https://skyview.gsfc.nasa.gov","alias":"4"}
 		],
 		"alias":[
 			{"value":"AT1950P","source":"1,2"},
@@ -32,7 +34,9 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"33382.200","band":"B","magnitude":"18.7","upperlimit":true,"description":"last non-detection: Harvard photographic plate MC36773: nothing at this position, limit about B = 18.7","source":"1,2"},
-			{"u_time":"MJD","time":"33439.220","band":"B","magnitude":"19.4","e_magnitude":"0.25","telescope":"Palomar 48-inch Schmidt","description":"Blue POSS-I plate XO218 (48-inch Oschin Schmidt telescope, Palomar), approximate B magnitude","source":"1,2"}
+			{"u_time":"MJD","time":"33439.220","band":"B","magnitude":"19.4","e_magnitude":"0.25","telescope":"Palomar 48-inch Schmidt","description":"Blue POSS-I plate XO218 (48-inch Oschin Schmidt telescope, Palomar), approximate B magnitude","source":"1,2"},
+			{"u_time":"MJD","time":"33451.248","band":"R","system":"Vega","magnitude":"18.4","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-I red plate XE219; measured on the digitized scan against ATLAS-REFCAT2 and Pan-STARRS stars","source":"3"},
+			{"u_time":"MJD","time":"33451.276","band":"B","system":"Vega","magnitude":"19.6","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-I blue plate XO219; measured on the digitized scan against ATLAS-REFCAT2 stars","source":"4"}
 		]
 	}
 }
