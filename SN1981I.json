@@ -13,10 +13,14 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
 		],
 		"sources":[
-			{"bibcode":"1981IAUC.3627....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03627.html","alias":"1"}
+			{"bibcode":"1981IAUC.3627....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03627.html","alias":"1"},
+			{"bibcode":"1981IAUC.3628....2A","url":"http://www.cbat.eps.harvard.edu/iauc/03600/03628.html","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"44826.38","band":"pg","magnitude":"15.0","observer":"J. Maza","source":"1"}
+			{"u_time":"MJD","time":"44826.38","band":"pg","magnitude":"15.0","observer":"J. Maza","source":"1"},
+			{"u_time":"MJD","time":"44829.4","band":"V","system":"Vega","magnitude":"16.18","observer":"L. Alday, J. Graham and A. Landolt","telescope":"Cerro Tololo","description":"preliminary","source":"2"},
+			{"u_time":"MJD","time":"44829.4","band":"B","system":"Vega","magnitude":"16.60","observer":"L. Alday, J. Graham and A. Landolt","telescope":"Cerro Tololo","description":"preliminary; from the color B-V","source":"2"},
+			{"u_time":"MJD","time":"44829.4","band":"U","system":"Vega","magnitude":"16.78","observer":"L. Alday, J. Graham and A. Landolt","telescope":"Cerro Tololo","description":"preliminary; from the color U-B","source":"2"}
 		]
 	}
 }

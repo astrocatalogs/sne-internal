@@ -1,0 +1,17 @@
+{
+	"SN1984R":{
+		"name":"SN1984R",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1984IAUC.4021....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04021.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"46036.826","band":"visual","magnitude":"13","observer":"K. Ikeya","source":"1"},
+			{"u_time":"MJD","time":"46037.778","band":"visual","magnitude":"13","observer":"K. Ikeya","source":"1"},
+			{"u_time":"MJD","time":"46038.781","band":"visual","magnitude":"13","observer":"K. Ikeya","source":"1"},
+			{"u_time":"MJD","time":"46042.819","band":"visual","magnitude":"13","observer":"K. Ikeya","source":"1"}
+		]
+	}
+}

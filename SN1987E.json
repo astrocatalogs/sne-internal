@@ -11,6 +11,10 @@
 				"alias":"2"
 			}
 		],
+		"photometry":[
+			{"u_time":"MJD","time":"46909.183","band":"V","system":"Vega","magnitude":"15.7","telescope":"European Southern Observatory","source":"1"},
+			{"u_time":"MJD","time":"46909.183","band":"B","system":"Vega","magnitude":"17.05","telescope":"European Southern Observatory","description":"from the color B-V","source":"1"}
+		],
 		"alias":[
 			{
 				"value":"SN1987E"

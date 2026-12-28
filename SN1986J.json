@@ -1,24 +1,29 @@
 {
 	"SN1986J":{
 		"name":"SN1986J",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2008ApJ...684.1170M"
 			},
 			{"bibcode":"1986IAUC.4258....1G","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04258.html","alias":"2"},
 			{"bibcode":"1986IAUC.4262....3C","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04262.html","alias":"3"},
-			{"bibcode":"1987AJ.....94...61R","alias":"4"}
+			{"bibcode":"1986IAUC.4248....1V","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04248.html","alias":"4"},
+			{"bibcode":"1987AJ.....94...61R","alias":"5"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"43791.4","e_time":"0.3","band":"pg","magnitude":"18","upperlimit":true,"telescope":"Palomar 1.2 m Schmidt","description":"plate of van der Kruit (1981), limit quoted by Rupen et al. (1987)","source":"4"},
+			{"u_time":"MJD","time":"43791.4","e_time":"0.3","band":"pg","magnitude":"18","upperlimit":true,"telescope":"Palomar 1.2 m Schmidt","description":"plate of van der Kruit (1981), limit quoted by Rupen et al. (1987)","source":"5"},
 			{"u_time":"MJD","time":"45703.5","e_time":"0.5","band":"r","magnitude":"18.3","observer":"J. Gunn","source":"2"},
-			{"u_time":"MJD","time":"45706.3","e_time":"0.2","band":"g","magnitude":"21.1","e_magnitude":"0.5","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"4"},
-			{"u_time":"MJD","time":"45706.3","e_time":"0.2","band":"r","magnitude":"18.4","e_magnitude":"0.1","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"4"},
-			{"u_time":"MJD","time":"45706.3","e_time":"0.2","band":"i","magnitude":"19.7","e_magnitude":"0.5","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"4"},
+			{"u_time":"MJD","time":"45706.3","e_time":"0.2","band":"g","magnitude":"21.1","e_magnitude":"0.5","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"5"},
+			{"u_time":"MJD","time":"45706.3","e_time":"0.2","band":"r","magnitude":"18.4","e_magnitude":"0.1","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"5"},
+			{"u_time":"MJD","time":"45706.3","e_time":"0.2","band":"i","magnitude":"19.7","e_magnitude":"0.5","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"5"},
 			{"u_time":"MJD","time":"46443.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18.0","upperlimit":true,"observer":"E. Cappellaro and M. Turatto","description":"last of 34 plates since 1977 Jan. 13","source":"3"},
-			{"u_time":"MJD","time":"46676.4","e_time":"0.5","band":"g","magnitude":"22","upperlimit":true,"telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"4"},
-			{"u_time":"MJD","time":"46676.4","e_time":"0.5","band":"r","magnitude":"19.5","e_magnitude":"0.2","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"4"},
-			{"u_time":"MJD","time":"46676.4","e_time":"0.5","band":"i","magnitude":"20.2","e_magnitude":"0.5","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"4"},
+			{"u_time":"MJD","time":"46664.5","e_time":"0.5","band":"K","system":"Vega","magnitude":"14","observer":"G. Neugebauer and K. Matthews","telescope":"Palomar 5 m","description":"from a flux of about 1.5 mJy; uncertain","source":"4"},
+			{"u_time":"MJD","time":"46676.4","e_time":"0.5","band":"g","magnitude":"22","upperlimit":true,"telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"5"},
+			{"u_time":"MJD","time":"46676.4","e_time":"0.5","band":"r","magnitude":"19.5","e_magnitude":"0.2","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"5"},
+			{"u_time":"MJD","time":"46676.4","e_time":"0.5","band":"i","magnitude":"20.2","e_magnitude":"0.5","telescope":"Palomar 5 m","description":"Thuan-Gunn system, approximate because of strong emission lines","source":"5"},
 			{"u_time":"MJD","time":"46679.5","e_time":"0.5","band":"r","magnitude":"19.4","observer":"J. Gunn","source":"2"},
 			{"u_time":"MJD","time":"46679.5","e_time":"0.5","band":"i","magnitude":"20.6","observer":"J. Gunn","source":"2"},
 			{"u_time":"MJD","time":"46679.5","e_time":"0.5","band":"g","magnitude":"20.5","upperlimit":true,"observer":"J. Gunn","source":"2"}

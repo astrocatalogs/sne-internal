@@ -5,11 +5,15 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1988IAUC.4651....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04651.html","alias":"1"}
+			{"bibcode":"1988IAUC.4651....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04651.html","alias":"1"},
+			{"bibcode":"1988IAUC.4655....1F","url":"http://www.cbat.eps.harvard.edu/iauc/04600/04655.html","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47397.06","band":"pg","magnitude":"19","observer":"C. Pollas","description":"approximate","source":"1"},
-			{"u_time":"MJD","time":"47411.04","band":"pg","magnitude":"20","observer":"C. Pollas","description":"approximate","source":"1"}
+			{"u_time":"MJD","time":"47411.04","band":"pg","magnitude":"20","observer":"C. Pollas","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"47420.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"19.7","observer":"M. Turatto and E. Cappellaro","telescope":"Asiago 1.82 m","source":"2"},
+			{"u_time":"MJD","time":"47420.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.9","observer":"M. Turatto and E. Cappellaro","telescope":"Asiago 1.82 m","description":"from the color V-R","source":"2"},
+			{"u_time":"MJD","time":"47420.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"18.5","observer":"M. Turatto and E. Cappellaro","telescope":"Asiago 1.82 m","description":"from the color R-I","source":"2"}
 		]
 	}
 }

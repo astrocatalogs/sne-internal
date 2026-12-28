@@ -1,0 +1,14 @@
+{
+	"SN1979A":{
+		"name":"SN1979A",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1979IAUC.3322....1K","url":"http://www.cbat.eps.harvard.edu/iauc/03300/03322.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"43898.97","band":"pv","magnitude":"15.0","observer":"G. N. Kimeridze","source":"1"}
+		]
+	}
+}
