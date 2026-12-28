@@ -10,7 +10,8 @@
 			{"bibcode":"1987IAUC.4514....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04514.html","alias":"3"},
 			{"bibcode":"1987IAUC.4516....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04516.html","alias":"4"},
 			{"bibcode":"1988IAUC.4525....1B","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04525.html","alias":"5"},
-			{"bibcode":"1988IAUC.4543....4L","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04543.html","alias":"6"}
+			{"bibcode":"1988IAUC.4543....4L","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04543.html","alias":"6"},
+			{"bibcode":"2006ApJ...646..369P","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47143.45","band":"visual","magnitude":"13.8","observer":"R. Evans and T. Cragg","source":"2"},
@@ -42,7 +43,8 @@
 			{"u_time":"MJD","time":"47172.4","e_time":"0.05","band":"visual","magnitude":"14.6","observer":"CR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"47173.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"14.8","observer":"S. H. Lucas","description":"blue-sensitive film","source":"6"},
 			{"u_time":"MJD","time":"47175.4","e_time":"0.05","band":"visual","magnitude":"14.9","observer":"CR (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"47180.4","e_time":"0.05","band":"visual","magnitude":"15.2","observer":"CR (AAVSO)","source":"1"}
+			{"u_time":"MJD","time":"47180.4","e_time":"0.05","band":"visual","magnitude":"15.2","observer":"CR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"47640.5","e_time":"0.5","frequency":"4.8","u_frequency":"GHz","fluxdensity":"0.18","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"7"}
 		]
 	}
 }

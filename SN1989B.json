@@ -26,7 +26,8 @@
 			{"bibcode":"1989IAUC.4816....4M","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04816.html","alias":"16"},
 			{"bibcode":"1989IAUC.4738....2T","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04738.html","alias":"17"},
 			{"bibcode":"1989IAUC.4763....3R","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04763.html","alias":"18"},
-			{"name":"The Astronomer Electronic Circulars","url":"https://web.archive.org/web/2016/http://www.theastronomer.org/tacirc/","alias":"19"}
+			{"bibcode":"2006ApJ...646..369P","alias":"19"},
+			{"name":"The Astronomer Electronic Circulars","url":"https://web.archive.org/web/2016/http://www.theastronomer.org/tacirc/","alias":"20"}
 		],
 		"alias":[
 			{
@@ -1564,7 +1565,7 @@
 			{"u_time":"MJD","time":"47561.9","e_time":"0.05","band":"visual","magnitude":"12.8","observer":"HSB (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"47561.99","band":"visual","magnitude":"13.0","upperlimit":true,"observer":"PSL (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"47562.03","band":"visual","magnitude":"12.2","observer":"S. Korth","source":"7"},
-			{"u_time":"MJD","time":"47562.09","band":"visual","magnitude":"12.1","observer":"J. D. Greenwood","description":"Electronic Circular 259","source":"19"},
+			{"u_time":"MJD","time":"47562.09","band":"visual","magnitude":"12.1","observer":"J. D. Greenwood","description":"Electronic Circular 259","source":"20"},
 			{"u_time":"MJD","time":"47562.23","band":"visual","magnitude":"12.2","observer":"KRB (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"47562.867","band":"visual","magnitude":"12.1","observer":"MMI (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"47562.984","band":"visual","magnitude":"11.9","observer":"MMI (AAVSO)","source":"2"},
@@ -1852,7 +1853,9 @@
 			{"u_time":"MJD","time":"47653.25","band":"visual","magnitude":"15.5","observer":"B. Archinal","source":"16"},
 			{"u_time":"MJD","time":"47654.1","band":"visual","magnitude":"15.7","observer":"T. Martinez","source":"16"},
 			{"u_time":"MJD","time":"47679.3","e_time":"0.05","band":"visual","magnitude":"14.7","upperlimit":true,"observer":"RR (AAVSO)","source":"2"},
-			{"u_time":"MJD","time":"47684.09","band":"visual","magnitude":"16.0","observer":"R. Bunge","source":"16"}
+			{"u_time":"MJD","time":"47684.09","band":"visual","magnitude":"16.0","observer":"R. Bunge","source":"16"},
+			{"u_time":"MJD","time":"48094.5","e_time":"0.5","frequency":"8.4","u_frequency":"GHz","fluxdensity":"0.12","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"19"},
+			{"u_time":"MJD","time":"49285.5","e_time":"0.5","frequency":"8.4","u_frequency":"GHz","fluxdensity":"0.12","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"19"}
 		]
 	}
 }

@@ -2,12 +2,14 @@
 	"SN1968B":{
 		"name":"SN1968B",
 		"sources":[
-			{"bibcode":"1969PASP...81..224Z","alias":"1"}
+			{"bibcode":"1996AJ....111.2047B","alias":"1"},
+			{"bibcode":"1969PASP...81..224Z","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"39890.5","e_time":"1","band":"pg","magnitude":"20.5","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","source":"1"},
-			{"u_time":"MJD","time":"39891.5","e_time":"1","band":"pg","magnitude":"19.1","telescope":"Palomar 48-inch Schmidt","source":"1"},
-			{"u_time":"MJD","time":"39913.5","e_time":"1","band":"pg","magnitude":"17.4","telescope":"Palomar 48-inch Schmidt","source":"1"}
+			{"u_time":"MJD","time":"39890.5","e_time":"1","band":"pg","magnitude":"20.5","upperlimit":true,"telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"39891.5","e_time":"1","band":"pg","magnitude":"19.1","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"39913.5","e_time":"1","band":"pg","magnitude":"17.4","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"48980.5","e_time":"0.5","band":"F555W","magnitude":"24.4","upperlimit":true,"telescope":"HST","instrument":"WFPC","description":"limit from the faintest objects near the nominal position","source":"1"}
 		]
 	}
 }

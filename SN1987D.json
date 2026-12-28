@@ -11,7 +11,8 @@
 			{"bibcode":"1987IAUC.4375....2K","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04375.html","alias":"3"},
 			{"bibcode":"1987IAUC.4376....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04300/04376.html","alias":"4"},
 			{"bibcode":"1987IAUC.4412....4V","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04412.html","alias":"5"},
-			{"bibcode":"1987PASP...99.1167S","alias":"6"}
+			{"bibcode":"2006ApJ...646..369P","alias":"6"},
+			{"bibcode":"1987PASP...99.1167S","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46887.5","e_time":"0.5","band":"pg","magnitude":"17","upperlimit":true,"observer":"N. Metlova","source":"2"},
@@ -22,16 +23,17 @@
 			{"u_time":"MJD","time":"46908.88","band":"pv","magnitude":"13.4","observer":"A. Young","source":"4"},
 			{"u_time":"MJD","time":"46910.25","magnitude":"15","observer":"J. Mould and R. Day","description":"band not stated","source":"3"},
 			{"u_time":"MJD","time":"46910.87","band":"visual","magnitude":"13.4","observer":"G. M. Hurst","source":"4"},
-			{"u_time":"MJD","time":"46911.291","band":"r","magnitude":"14.16","telescope":"Palomar 200-inch","description":"Gunn system","source":"6"},
-			{"u_time":"MJD","time":"46913.289","band":"r","magnitude":"14.18","telescope":"Palomar 200-inch","description":"Gunn system","source":"6"},
+			{"u_time":"MJD","time":"46911.291","band":"r","magnitude":"14.16","telescope":"Palomar 200-inch","description":"Gunn system","source":"7"},
+			{"u_time":"MJD","time":"46913.289","band":"r","magnitude":"14.18","telescope":"Palomar 200-inch","description":"Gunn system","source":"7"},
 			{"u_time":"MJD","time":"46915.85","band":"visual","magnitude":"13.3","observer":"M. Verdenet","source":"5"},
 			{"u_time":"MJD","time":"46916.86","band":"visual","magnitude":"13.4","observer":"M. Verdenet","source":"5"},
-			{"u_time":"MJD","time":"46917.236","band":"r","magnitude":"14.42","telescope":"Palomar 200-inch","description":"Gunn system","source":"6"},
-			{"u_time":"MJD","time":"46919.265","band":"r","magnitude":"14.60","telescope":"Palomar 200-inch","description":"Gunn system","source":"6"},
-			{"u_time":"MJD","time":"46920.208","band":"g","magnitude":"14.02","telescope":"Palomar 200-inch","description":"Gunn system","source":"6"},
-			{"u_time":"MJD","time":"46920.208","band":"r","magnitude":"14.66","telescope":"Palomar 200-inch","description":"Gunn system","source":"6"},
+			{"u_time":"MJD","time":"46917.236","band":"r","magnitude":"14.42","telescope":"Palomar 200-inch","description":"Gunn system","source":"7"},
+			{"u_time":"MJD","time":"46919.265","band":"r","magnitude":"14.60","telescope":"Palomar 200-inch","description":"Gunn system","source":"7"},
+			{"u_time":"MJD","time":"46920.208","band":"g","magnitude":"14.02","telescope":"Palomar 200-inch","description":"Gunn system","source":"7"},
+			{"u_time":"MJD","time":"46920.208","band":"r","magnitude":"14.66","telescope":"Palomar 200-inch","description":"Gunn system","source":"7"},
 			{"u_time":"MJD","time":"46921.878","band":"visual","magnitude":"14.3","observer":"KRT (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"46931.89","band":"visual","magnitude":"14.5","observer":"M. Verdenet","source":"5"}
+			{"u_time":"MJD","time":"46931.89","band":"visual","magnitude":"14.5","observer":"M. Verdenet","source":"5"},
+			{"u_time":"MJD","time":"47310.5","e_time":"0.5","frequency":"4.8","u_frequency":"GHz","fluxdensity":"0.78","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"6"}
 		]
 	}
 }

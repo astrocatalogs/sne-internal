@@ -5,10 +5,15 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1985IAUC.4031....3W","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04031.html","alias":"1"}
+			{"bibcode":"1985IAUC.4031....3W","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04031.html","alias":"1"},
+			{"bibcode":"2006ApJ...646..369P","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"46090.09","band":"pg","magnitude":"14.5","observer":"T. Schildknecht","source":"1"}
+			{"u_time":"MJD","time":"46090.09","band":"pg","magnitude":"14.5","observer":"T. Schildknecht","source":"1"},
+			{"u_time":"MJD","time":"46596.5","e_time":"0.5","frequency":"1.4","u_frequency":"GHz","fluxdensity":"0.72","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"2"},
+			{"u_time":"MJD","time":"46596.5","e_time":"0.5","frequency":"4.8","u_frequency":"GHz","fluxdensity":"0.42","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"2"},
+			{"u_time":"MJD","time":"47091.5","e_time":"0.5","frequency":"1.4","u_frequency":"GHz","fluxdensity":"0.78","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"2"},
+			{"u_time":"MJD","time":"47091.5","e_time":"0.5","frequency":"4.8","u_frequency":"GHz","fluxdensity":"0.27","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"2"}
 		]
 	}
 }

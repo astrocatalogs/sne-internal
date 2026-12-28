@@ -3,11 +3,12 @@
 		"name":"SN1961H",
 		"sources":[
 			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
-			{"bibcode":"1961JRASC..55..173V","alias":"2"}
+			{"bibcode":"1996AJ....111.2047B","alias":"2"},
+			{"bibcode":"1961JRASC..55..173V","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"37435.2","e_time":"0.05","band":"visual","magnitude":"11.7","observer":"CR (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"37439.1","e_time":"0.3","band":"visual","magnitude":"11","telescope":"David Dunlap 74-inch","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"37439.1","e_time":"0.3","band":"visual","magnitude":"11","telescope":"David Dunlap 74-inch","description":"approximate","source":"3"},
 			{"u_time":"MJD","time":"37442.2","e_time":"0.05","band":"visual","magnitude":"12.0","observer":"CR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"37449.1","e_time":"0.05","band":"visual","magnitude":"11.9","observer":"SJ (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"37449.2","e_time":"0.05","band":"visual","magnitude":"12.7","observer":"RLJ (AAVSO)","source":"1"},
@@ -84,7 +85,8 @@
 			{"u_time":"MJD","time":"37495.3","e_time":"0.05","band":"visual","magnitude":"12.5","observer":"TB (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"37496.1","e_time":"0.05","band":"visual","magnitude":"12.9","observer":"HR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"37496.1","e_time":"0.05","band":"visual","magnitude":"13.0","observer":"P (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"37500.2","e_time":"0.05","band":"visual","magnitude":"13.7","observer":"HR (AAVSO)","source":"1"}
+			{"u_time":"MJD","time":"37500.2","e_time":"0.05","band":"visual","magnitude":"13.7","observer":"HR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48845.5","e_time":"0.5","band":"F555W","magnitude":"22.7","upperlimit":true,"telescope":"HST","instrument":"WFPC","description":"limit from the faintest objects near the nominal position","source":"2"}
 		]
 	}
 }
