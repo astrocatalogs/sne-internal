@@ -27,7 +27,7 @@
 			{"value":"LEDA 1073810","source":"1,2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"46504.596","band":"R","magnitude":"19.1","description":"POSS-II Red photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 20.8; TNS names the Palomar 48-inch Schmidt, where the object was not observable at this time","source":"1,2"},
+			{"u_time":"MJD","time":"46504.596","band":"R","magnitude":"19.1","telescope":"UK Schmidt Telescope","description":"POSS-II Red photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 20.8; TNS names the Palomar 48-inch Schmidt, but the plate header (survey field ER785) gives the UK Schmidt","source":"1,2"},
 			{"u_time":"MJD","time":"46521.539","band":"I","magnitude":"19.2","description":"POSS-II Infrared photographic plate taken with the 48-inch Palomar Schmidt camera; plate limit 19.5; TNS names the Palomar 48-inch Schmidt, where the object was not observable at this time","source":"1,2"}
 		]
 	}

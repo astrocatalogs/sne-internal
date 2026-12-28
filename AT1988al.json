@@ -30,7 +30,7 @@
 		"photometry":[
 			{"u_time":"MJD","time":"47240.55","band":"B","system":"Vega","magnitude":"14.5","upperlimit":true,"telescope":"Harvard plate dsb02490","description":"no star at the position; plate limit from APASS B","source":"3"},
 			{"u_time":"MJD","time":"47266.50","band":"B","system":"Vega","magnitude":"15.3","upperlimit":true,"telescope":"Harvard plate dsb02535","description":"no star at the position; plate limit from APASS B","source":"3"},
-			{"u_time":"MJD","time":"47271.527","band":"R","magnitude":"15","description":"POSS-II Red photographic plate taken with the 48-inch Palomar Schmidt camera; TNS names the Palomar 48-inch Schmidt, where the object was not observable at this time","source":"1,2"},
+			{"u_time":"MJD","time":"47271.527","band":"R","magnitude":"15","telescope":"UK Schmidt Telescope","description":"POSS-II Red photographic plate taken with the 48-inch Palomar Schmidt camera; TNS names the Palomar 48-inch Schmidt, but the plate header (survey field ER859) gives the UK Schmidt","source":"1,2"},
 			{"u_time":"MJD","time":"47272.47","band":"B","system":"Vega","magnitude":"14.5","upperlimit":true,"telescope":"Harvard plate dsb02550","description":"no star at the position; plate limit from APASS B","source":"3"},
 			{"u_time":"MJD","time":"47288.39","band":"B","system":"Vega","magnitude":"14.5","upperlimit":true,"telescope":"Harvard plate dsb02567","description":"no star at the position; plate limit from APASS B","source":"3"},
 			{"u_time":"MJD","time":"47302.37","band":"B","system":"Vega","magnitude":"14.8","upperlimit":true,"telescope":"Harvard plate dsb02578","description":"no star at the position; plate limit from APASS B","source":"3"},

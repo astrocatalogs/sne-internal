@@ -21,7 +21,7 @@
 			{"value":"+43:04:24.17","u_value":"degrees","source":"1,2"}
 		],
 		"discoverdate":[
-			{"value":"1950/06/07","source":"1,2"}
+			{"value":"1950/06/08","source":"1,2"}
 		],
 		"discoverer":[
 			{"value":"Erwan Tous","source":"1,2"}
@@ -34,7 +34,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"33382.200","band":"B","magnitude":"18.7","upperlimit":true,"description":"last non-detection: Harvard photographic plate MC36773: nothing at this position, limit about B = 18.7","source":"1,2"},
-			{"u_time":"MJD","time":"33439.220","band":"B","magnitude":"19.4","e_magnitude":"0.25","telescope":"Palomar 48-inch Schmidt","description":"Blue POSS-I plate XO218 (48-inch Oschin Schmidt telescope, Palomar), approximate B magnitude","source":"1,2"},
+			{"u_time":"MJD","time":"33440.220","band":"B","magnitude":"19.4","e_magnitude":"0.25","telescope":"Palomar 48-inch Schmidt","description":"Blue POSS-I plate XO218 (48-inch Oschin Schmidt telescope, Palomar), approximate B magnitude; TNS gives the date as 1950 June 7, the plate was taken on June 8 UT","source":"1,2"},
 			{"u_time":"MJD","time":"33451.248","band":"R","system":"Vega","magnitude":"18.4","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-I red plate XE219; measured on the digitized scan against ATLAS-REFCAT2 and Pan-STARRS stars","source":"3"},
 			{"u_time":"MJD","time":"33451.276","band":"B","system":"Vega","magnitude":"19.6","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-I blue plate XO219; measured on the digitized scan against ATLAS-REFCAT2 stars","source":"4"}
 		]
