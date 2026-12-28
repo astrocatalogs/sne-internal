@@ -23,3 +23,41 @@ Here's an example file for SN1937A:
     ]
   }
 }
+```
+
+## Sources wanted
+
+Papers and data on supernovae of 1900 to 1989 that we could not get or may not republish. Each holds photometry that this repository lacks, or probably does. When one has been read and its data added, delete its entry.
+
+### Free in a browser
+
+- **Pearce 1983**, PhD thesis, Keele, "Infra-red astronomy of supernovae" (https://eprints.keele.ac.uk/7106/): probably the infrared magnitudes of SN 1982E, 1982R and others that Graham et al. 1983 summarize.
+- **Graham 1985**, PhD thesis, Imperial College London, "Dust in supernovae and supernova remnants" (in the college's repository, Spiral): perhaps more infrared magnitudes.
+- **Fesen 1998**, AJ 115, 1107: late optical magnitudes of SN 1985L. **Van Dyk et al. 1998**, AJ 115, 1103: its radio emission. Both at https://iopscience.iop.org.
+- **Shapley 1939**, PNAS 25, 569 (https://doi.org/10.1073/pnas.25.11.569), at PubMed Central: three supernovae in NGC 3184.
+
+### Journals, some by subscription
+
+- **Schaefer 1998**, ApJ 509, 80 (https://doi.org/10.1086/306467): SN 1974G.
+- **Schlegel & Kirshner 1998**, New Astronomy 3, 125: SN 1987C.
+- **Hao, Bao & Liu 1982**, Chinese Astronomy and Astrophysics 6, 172 (https://doi.org/10.1016/0275-1062(82)90052-2): photographic observations of SN 1979C.
+- **Osmer et al. 1972** (https://doi.org/10.1038/physci238021a0) and **Wamsteker et al. 1973** (https://doi.org/10.1038/physci241007b0), Nature Physical Science: SN 1972E.
+- **Graham et al. 1983**, Nature (https://doi.org/10.1038/304709a0): an infrared echo from a supernova.
+- **Hawkins 1980**, Nature (https://doi.org/10.1038/286467a0).
+- **Nørgaard-Nielsen et al. 1989**, Nature (https://doi.org/10.1038/339523a0): SN 1988U.
+- **McCall et al. 1984**, MNRAS 210, 839 (https://doi.org/10.1093/mnras/210.4.839): spectropolarimetry of SN 1983G, perhaps with magnitudes.
+- **Canizares et al. 1982**, ApJ 258, L83 (https://doi.org/10.1086/183836): erratum to the X-ray detection of SN 1980K.
+- **Sadler & Campbell-Wilson 1997**, PASA 14, 159: limits at 843 MHz for southern supernovae.
+
+### Observatory publications and journals in Russian
+
+- **Shakhbazyan 1973**, Astrofizika 9, 260 (https://doi.org/10.1007/BF01007194): the supernova in NGC 3656.
+- **Shakhbazyan 1987**, Astrofizika 27, 609: SN 1959B in NGC 4921.
+- **Shahbazian 1960**, Soobshcheniya of the Byurakan Observatory 28, 33: the Coma supernova of 1959 before its discovery.
+- **Tsvetkov 1982**, Pis'ma v Astronomicheskij Zhurnal 8, 219: SN 1981B. Also volume 15, 301 (1989).
+- **Astronomicheskij Tsirkulyar** 570, 590, 648, 679, 723, 768, 906, 1035, 1143, 1292, 1460, 1499 and 1554: short notes with magnitudes.
+- **Contributi dell'Osservatorio di Asiago** 135, 142, 171 and 174: photometry of the 1960s.
+
+### Permission needed
+
+- **VSOLJ**, the Variable Star Observers League in Japan (http://vsolj.cetus-net.org/database.html): about 130 observations of SN 1989B, 1988A, 1972E and others. Its terms do not allow the data to be passed on without permission.
