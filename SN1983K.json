@@ -9,21 +9,24 @@
 			}
 		],
 		"sources":[
-			{"bibcode":"1983IAUC.3827....2M","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03827.html","alias":"1"},
-			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"},
-			{"bibcode":"2002ApJ...573..306E","alias":"3"},
-			{"bibcode":"1996AJ....111.1271V","alias":"4"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
+			{"bibcode":"1983IAUC.3827....2M","url":"http://www.cbat.eps.harvard.edu/iauc/03800/03827.html","alias":"2"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"3"},
+			{"bibcode":"2002ApJ...573..306E","alias":"4"},
+			{"bibcode":"1996AJ....111.1271V","alias":"5"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"45488.37","band":"B","system":"Vega","magnitude":"14.9","upperlimit":true,"description":"Harvard plate dsb01041, no star at the position; plate limit from APASS B","source":"2"},
-			{"u_time":"MJD","time":"45488.42","band":"B","system":"Vega","magnitude":"14.9","upperlimit":true,"description":"Harvard plate dsb01043, no star at the position; plate limit from APASS B","source":"2"},
-			{"u_time":"MJD","time":"45491.12","band":"pg","magnitude":"17","source":"1"},
-			{"u_time":"MJD","time":"45495.12","band":"pg","magnitude":"14","source":"1"},
-			{"u_time":"MJD","time":"45496.10","band":"B","system":"Vega","magnitude":"13.29","e_magnitude":"0.17","description":"Harvard plate dnb03604, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"2"},
-			{"u_time":"MJD","time":"45520.35","band":"B","system":"Vega","magnitude":"12.91","e_magnitude":"0.15","description":"Harvard plate dsb01071, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"2"},
-			{"u_time":"MJD","time":"47010.5","e_time":"0.5","frequency":"4.835","u_frequency":"GHz","fluxdensity":"0.052","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
-			{"u_time":"MJD","time":"49008.5","e_time":"0.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.18","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
-			{"u_time":"MJD","time":"49008.5","e_time":"0.5","frequency":"1.435","u_frequency":"GHz","fluxdensity":"0.24","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"}
+			{"u_time":"MJD","time":"45488.37","band":"B","system":"Vega","magnitude":"14.9","upperlimit":true,"description":"Harvard plate dsb01041, no star at the position; plate limit from APASS B","source":"3"},
+			{"u_time":"MJD","time":"45488.42","band":"B","system":"Vega","magnitude":"14.9","upperlimit":true,"description":"Harvard plate dsb01043, no star at the position; plate limit from APASS B","source":"3"},
+			{"u_time":"MJD","time":"45491.12","band":"pg","magnitude":"17","source":"2"},
+			{"u_time":"MJD","time":"45495.12","band":"pg","magnitude":"14","source":"2"},
+			{"u_time":"MJD","time":"45496.10","band":"B","system":"Vega","magnitude":"13.29","e_magnitude":"0.17","description":"Harvard plate dnb03604, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"3"},
+			{"u_time":"MJD","time":"45497.93","band":"visual","magnitude":"12.5","observer":"HUR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"45499.93","band":"visual","magnitude":"13.0","observer":"HUR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"45520.35","band":"B","system":"Vega","magnitude":"12.91","e_magnitude":"0.15","description":"Harvard plate dsb01071, aperture photometry calibrated with APASS B; host galaxy light in the aperture negligible (below 2 percent)","source":"3"},
+			{"u_time":"MJD","time":"47010.5","e_time":"0.5","frequency":"4.835","u_frequency":"GHz","fluxdensity":"0.052","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
+			{"u_time":"MJD","time":"49008.5","e_time":"0.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.18","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"5"},
+			{"u_time":"MJD","time":"49008.5","e_time":"0.5","frequency":"1.435","u_frequency":"GHz","fluxdensity":"0.24","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"5"}
 		]
 	}
 }
