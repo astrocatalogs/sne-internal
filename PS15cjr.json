@@ -1,0 +1,30 @@
+{
+	"PS15cjr":{
+		"name":"PS15cjr",
+		"sources":[
+			{
+				"bibcode":"2015ATel.8183....1J",
+				"alias":"1"
+			}
+		],
+		"alias":[
+			{
+				"value":"PS15cjr",
+				"source":"1"
+			}
+		],
+		"errors":[
+			{
+				"value":"Pan-STARRS 3Pi",
+				"kind":"name",
+				"extra":"claimedtype"
+			}
+		],
+		"claimedtype":[
+			{
+				"value":"IIb",
+				"source":"1"
+			}
+		]
+	}
+}
