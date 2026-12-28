@@ -5,10 +5,14 @@
 			{"name":"AAVSO International Database","url":"https://www.aavso.org/aavso-international-database-aid","alias":"1"},
 			{"bibcode":"1973A&A....22..317D","alias":"2"},
 			{"bibcode":"1973A&A....26..105D","alias":"3"},
-			{"bibcode":"1985ApJ...296..379E","alias":"4"},
-			{"bibcode":"1989ApJ...336..421W","alias":"5"}
+			{"bibcode":"1972A&A....17..146V","alias":"4"},
+			{"bibcode":"1985ApJ...296..379E","alias":"5"},
+			{"bibcode":"1989ApJ...336..421W","alias":"6"}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"41091.93981","band":"pg","magnitude":"13.00","e_magnitude":"0.13","telescope":"Leiden 0.33 m","description":"exposure of 30 minutes on plate 12118","source":"4"},
+			{"u_time":"MJD","time":"41091.95678","band":"pg","magnitude":"12.75","e_magnitude":"0.13","telescope":"Leiden 0.33 m","description":"exposure of 15 minutes on plate 12118","source":"4"},
+			{"u_time":"MJD","time":"41091.96491","band":"pg","magnitude":"12.85","e_magnitude":"0.13","telescope":"Leiden 0.33 m","description":"exposure of 7.5 minutes on plate 12118","source":"4"},
 			{"u_time":"MJD","time":"41104.1","e_time":"0.05","band":"visual","magnitude":"11.6","observer":"LK (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41106.9","e_time":"0.05","band":"visual","magnitude":"11.4","observer":"HEE (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41106.97","band":"visual","magnitude":"11.6","observer":"DRG (AAVSO)","source":"1"},
@@ -63,7 +67,7 @@
 			{"u_time":"MJD","time":"41130.1","e_time":"0.05","band":"visual","magnitude":"13.5","observer":"FD (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41130.2","e_time":"0.05","band":"visual","magnitude":"14.5","observer":"P (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41132.2","e_time":"0.05","band":"visual","magnitude":"14.5","observer":"P (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"41132.3","band":"K","system":"Vega","magnitude":"13.06","e_magnitude":"0.14","telescope":"Palomar 5 m","source":"4"},
+			{"u_time":"MJD","time":"41132.3","band":"K","system":"Vega","magnitude":"13.06","e_magnitude":"0.14","telescope":"Palomar 5 m","source":"5"},
 			{"u_time":"MJD","time":"41135.1","e_time":"0.05","band":"visual","magnitude":"14.3","observer":"LX (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41135.1","e_time":"0.05","band":"visual","magnitude":"13.0","upperlimit":true,"observer":"SC (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41135.2","e_time":"0.05","band":"visual","magnitude":"13.7","observer":"GLF (AAVSO)","source":"1"},
@@ -91,7 +95,7 @@
 			{"u_time":"MJD","time":"41153.2","e_time":"0.05","band":"visual","magnitude":"14.5","observer":"HR (AAVSO) and P (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41154.2","e_time":"0.05","band":"visual","magnitude":"14.0","upperlimit":true,"observer":"HR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41154.2","e_time":"0.05","band":"visual","magnitude":"14.5","observer":"P (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"41156.3","band":"K","system":"Vega","magnitude":"14.46","e_magnitude":"0.35","telescope":"Palomar 5 m","source":"4"},
+			{"u_time":"MJD","time":"41156.3","band":"K","system":"Vega","magnitude":"14.46","e_magnitude":"0.35","telescope":"Palomar 5 m","source":"5"},
 			{"u_time":"MJD","time":"41159.2","e_time":"0.05","band":"visual","magnitude":"14.6","observer":"HR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41159.2","e_time":"0.05","band":"visual","magnitude":"14.7","observer":"P (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41160.14","band":"visual","magnitude":"15.2","observer":"SCE (AAVSO)","source":"1"},
@@ -117,7 +121,7 @@
 			{"u_time":"MJD","time":"41424.2","e_time":"0.05","band":"visual","magnitude":"14.6","observer":"MUR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41466.1","e_time":"0.05","band":"visual","magnitude":"9.3","observer":"HK (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"41479.2","e_time":"0.05","band":"visual","magnitude":"14.1","upperlimit":true,"observer":"MUR (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"45099.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"5"}
+			{"u_time":"MJD","time":"45099.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"6"}
 		]
 	}
 }
