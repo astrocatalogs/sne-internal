@@ -2,7 +2,9 @@
 	"SN1987K":{
 		"name":"SN1987K",
 		"errors":[
-			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"ra"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"}
 		],
 		"sources":[
 			{"bibcode":"1987IAUC.4426....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04400/04426.html","alias":"1"},

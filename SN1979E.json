@@ -2,7 +2,13 @@
 	"SN1979E":{
 		"name":"SN1979E",
 		"errors":[
-			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
 		],
 		"sources":[
 			{"bibcode":"1979IAUC.3395....1M","url":"http://www.cbat.eps.harvard.edu/iauc/03300/03395.html","alias":"1"}

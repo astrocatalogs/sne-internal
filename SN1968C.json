@@ -1,6 +1,14 @@
 {
 	"SN1968C":{
 		"name":"SN1968C",
+		"errors":[
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"ra"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"}
+		],
 		"sources":[
 			{"bibcode":"1969PASP...81..224Z","alias":"1"}
 		],

@@ -1,6 +1,18 @@
 {
 	"SN1975B":{
 		"name":"SN1975B",
+		"errors":[
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"CBAT SN","kind":"name","extra":"ra"},
+			{"value":"CBAT SN","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
 		"sources":[
 			{"bibcode":"1975IAUC.2755....1L","url":"http://www.cbat.eps.harvard.edu/iauc/02700/02755.html","alias":"1"}
 		],

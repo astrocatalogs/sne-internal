@@ -2,7 +2,9 @@
 	"SN1963E":{
 		"name":"SN1963E",
 		"errors":[
-			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"ra"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"}
 		],
 		"sources":[
 			{"bibcode":"1964PASP...76..325Z","alias":"1"}

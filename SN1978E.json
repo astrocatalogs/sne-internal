@@ -1,6 +1,16 @@
 {
 	"SN1978E":{
 		"name":"SN1978E",
+		"errors":[
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
 		"sources":[
 			{"bibcode":"1978IAUC.3297....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03200/03297.html","alias":"1"},
 			{"bibcode":"1978IAUC.3302....3W","url":"http://www.cbat.eps.harvard.edu/iauc/03300/03302.html","alias":"2"}

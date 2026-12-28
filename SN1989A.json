@@ -2,7 +2,11 @@
 	"SN1989A":{
 		"name":"SN1989A",
 		"errors":[
-			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
 		],
 		"sources":[
 			{"bibcode":"1989IAUC.4721....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04721.html","alias":"1"},

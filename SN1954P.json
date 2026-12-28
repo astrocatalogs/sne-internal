@@ -2,7 +2,13 @@
 	"SN1954P":{
 		"name":"SN1954P",
 		"errors":[
-			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"ra"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"}
 		],
 		"sources":[
 			{"bibcode":"1973PASP...85..427K","alias":"1"}

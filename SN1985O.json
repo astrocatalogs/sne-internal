@@ -1,6 +1,14 @@
 {
 	"SN1985O":{
 		"name":"SN1985O",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"ra"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"}
+		],
 		"sources":[
 			{"bibcode":"1985IAUC.4108....1S","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04108.html","alias":"1"}
 		],

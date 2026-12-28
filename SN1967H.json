@@ -1,6 +1,12 @@
 {
 	"SN1967H":{
 		"name":"SN1967H",
+		"errors":[
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"}
+		],
 		"sources":[
 			{"bibcode":"1968PASP...80..462Z","alias":"1"}
 		],

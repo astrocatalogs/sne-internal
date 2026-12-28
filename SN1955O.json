@@ -1,6 +1,10 @@
 {
 	"SN1955O":{
 		"name":"SN1955O",
+		"errors":[
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"ra"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"}
+		],
 		"sources":[
 			{"bibcode":"1975PASP...87..401K","alias":"1"}
 		],
