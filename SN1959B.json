@@ -5,10 +5,13 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1960PASP...72..208H","alias":"1"}
+			{"name":"APPLAUSE Data Release 4","url":"https://doi.org/10.17876/plate/dr.4","alias":"1"},
+			{"bibcode":"1960PASP...72..208H","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"36692.5","e_time":"1","band":"pg","magnitude":"18.5","telescope":"Palomar 48-inch Schmidt","source":"1"}
+			{"u_time":"MJD","time":"36692.5","e_time":"1","band":"pg","magnitude":"18.5","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"36693.938","band":"B","system":"Vega","magnitude":"19.62","e_magnitude":"0.30","telescope":"Hamburg Great Schmidt","description":"plate GS01821, source catalog calibrated with Gaia DR3 stars, mean of two scans","source":"1"},
+			{"u_time":"MJD","time":"36694.891","band":"B","system":"Vega","magnitude":"19.42","e_magnitude":"0.30","telescope":"Hamburg Great Schmidt","description":"plate GS01823, source catalog calibrated with Gaia DR3 stars, mean of two scans","source":"1"}
 		]
 	}
 }

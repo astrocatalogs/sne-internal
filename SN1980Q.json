@@ -1,0 +1,17 @@
+{
+	"SN1980Q":{
+		"name":"SN1980Q",
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"}
+		],
+		"ra":[
+			{"value":"15:01:21.40","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+01:45:36.2","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"44318.687","band":"B_J","magnitude":"17.09","e_magnitude":"0.12","telescope":"UK Schmidt","description":"plate J 5779, aperture photometry calibrated with Gaia DR3 stars","source":"1"}
+		]
+	}
+}

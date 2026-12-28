@@ -2,10 +2,18 @@
 	"SN1954J":{
 		"name":"SN1954J",
 		"sources":[
-			{"bibcode":"1972PASP...84..844K","alias":"1"}
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
+			{"bibcode":"1972PASP...84..844K","alias":"2"}
+		],
+		"ra":[
+			{"value":"07:36:55.32","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+65:37:52.7","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"35039.5","e_time":"1","band":"pg","magnitude":"16.0","telescope":"Palomar 48-inch Schmidt","source":"1"}
+			{"u_time":"MJD","time":"35039.5","e_time":"1","band":"pg","magnitude":"16.0","telescope":"Palomar 48-inch Schmidt","source":"2"},
+			{"u_time":"MJD","time":"35136.390","band":"R","system":"Vega","magnitude":"16.19","e_magnitude":"0.13","telescope":"Palomar Schmidt","description":"plate E1330, aperture photometry calibrated with Gaia DR3 stars","source":"1"}
 		]
 	}
 }

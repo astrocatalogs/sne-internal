@@ -1,0 +1,20 @@
+{
+	"SN1953L":{
+		"name":"SN1953L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"}
+		],
+		"ra":[
+			{"value":"05:15:46.66","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+71:27:40.9","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34664.491","band":"R","system":"Vega","magnitude":"14.95","e_magnitude":"0.20","telescope":"Palomar Schmidt","description":"plate E866, aperture photometry calibrated with Gaia DR3 stars","source":"1"}
+		]
+	}
+}

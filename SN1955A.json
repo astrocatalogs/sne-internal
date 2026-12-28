@@ -2,13 +2,27 @@
 	"SN1955A":{
 		"name":"SN1955A",
 		"errors":[
-			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"}
 		],
 		"sources":[
-			{"bibcode":"1965PASP...77..456Z","alias":"1"}
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
+			{"bibcode":"1965PASP...77..456Z","alias":"2"}
+		],
+		"ra":[
+			{"value":"12:11:15.92","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+50:29:48.0","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"35211.5","e_time":"1","band":"pg","magnitude":"16.0","telescope":"Palomar 48-inch Schmidt","description":"given as \"<16.0\"","source":"1"}
+			{"u_time":"MJD","time":"35211.5","e_time":"1","band":"pg","magnitude":"16.0","telescope":"Palomar 48-inch Schmidt","description":"given as \"<16.0\"","source":"2"},
+			{"u_time":"MJD","time":"35212.281","band":"R","system":"Vega","magnitude":"15.57","e_magnitude":"0.10","telescope":"Palomar Schmidt","description":"plate E1389, aperture photometry calibrated with Gaia DR3 stars","source":"1"}
 		]
 	}
 }

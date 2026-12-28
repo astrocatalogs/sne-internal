@@ -1,0 +1,17 @@
+{
+	"SN1953J":{
+		"name":"SN1953J",
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"}
+		],
+		"ra":[
+			{"value":"00:44:55.64","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+16:56:12.2","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"34742.106","band":"R","system":"Vega","magnitude":"17.97","e_magnitude":"0.15","telescope":"Palomar Schmidt","description":"plate E930, aperture photometry calibrated with Gaia DR3 stars; light at the position on a later survey plate subtracted","source":"1"}
+		]
+	}
+}

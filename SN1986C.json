@@ -2,13 +2,27 @@
 	"SN1986C":{
 		"name":"SN1986C",
 		"errors":[
-			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"ra"},
+			{"value":"Transient Name Server","kind":"name","extra":"dec"},
+			{"value":"Latest Supernovae","kind":"name","extra":"dec"},
+			{"value":"1993BICDS..42...17T","kind":"bibcode","extra":"dec"}
 		],
 		"sources":[
-			{"bibcode":"1986IAUC.4191....3L","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04191.html","alias":"1"}
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
+			{"bibcode":"1986IAUC.4191....3L","url":"http://www.cbat.eps.harvard.edu/iauc/04100/04191.html","alias":"2"}
+		],
+		"ra":[
+			{"value":"11:43:44.33","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+19:59:07.8","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"46494.2","band":"B","system":"Vega","magnitude":"18","observer":"B. Leibundgut and B. Binggeli","description":"approximate","source":"1"}
+			{"u_time":"MJD","time":"46493.5","e_time":"0.5","band":"B_J","magnitude":"18.39","e_magnitude":"0.10","telescope":"Palomar Schmidt","description":"plate SJ00374, aperture photometry calibrated with Gaia DR3 stars","source":"1"},
+			{"u_time":"MJD","time":"46494.2","band":"B","system":"Vega","magnitude":"18","observer":"B. Leibundgut and B. Binggeli","description":"approximate","source":"2"}
 		]
 	}
 }

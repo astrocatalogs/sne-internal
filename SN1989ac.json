@@ -1,0 +1,18 @@
+{
+	"SN1989ac":{
+		"name":"SN1989ac",
+		"sources":[
+			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"}
+		],
+		"ra":[
+			{"value":"02:25:13.20","u_value":"hours","source":"1"}
+		],
+		"dec":[
+			{"value":"+45:26:55.9","u_value":"degrees","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47769.5","e_time":"0.5","band":"B_J","magnitude":"17.17","e_magnitude":"0.10","telescope":"Palomar Schmidt","description":"plate SJ02659, aperture photometry calibrated with Gaia DR3 stars","source":"1"},
+			{"u_time":"MJD","time":"47773.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.35","e_magnitude":"0.10","telescope":"Palomar Schmidt","description":"plate SF02684, aperture photometry calibrated with Gaia DR3 stars; light at the position on a later survey plate subtracted","source":"1"}
+		]
+	}
+}
