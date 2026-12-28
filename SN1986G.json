@@ -8,7 +8,8 @@
 			{"bibcode":"1986IAUC.4254....3E","url":"http://www.cbat.eps.harvard.edu/iauc/04200/04254.html","alias":"4"},
 			{"bibcode":"1990AJ....100..771T","alias":"5"},
 			{"bibcode":"1992A&A...259...63C","alias":"6"},
-			{"bibcode":"1987ApJ...315L.129F","alias":"7"}
+			{"bibcode":"1987ApJ...315L.129F","alias":"7"},
+			{"bibcode":"2002ApJ...573..306E","alias":"8"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46535.55","band":"visual","magnitude":"16.0","upperlimit":true,"observer":"R. Evans","source":"4"},
@@ -24,6 +25,8 @@
 			{"u_time":"MJD","time":"46555.5","e_time":"0.5","band":"J","system":"Vega","magnitude":"10.08","observer":"R. S. Stobie","source":"1"},
 			{"u_time":"MJD","time":"46555.5","e_time":"0.5","band":"H","system":"Vega","magnitude":"9.95","observer":"R. S. Stobie","source":"1"},
 			{"u_time":"MJD","time":"46555.5","e_time":"0.5","band":"K","system":"Vega","magnitude":"9.89","observer":"R. S. Stobie","source":"1"},
+			{"u_time":"MJD","time":"46555.5","e_time":"0.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.96","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"8"},
+			{"u_time":"MJD","time":"46555.5","e_time":"0.5","frequency":"14.94","u_frequency":"GHz","fluxdensity":"0.69","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"8"},
 			{"u_time":"MJD","time":"46555.9","band":"V","telescope":"IUE","instrument":"FES","magnitude":"12.2","observer":"R. Kirshner","description":"Fine Error Sensor magnitude, effective wavelength about 520 nm","source":"2"},
 			{"u_time":"MJD","time":"46555.9","band":"J","system":"Vega","magnitude":"10.10","e_magnitude":"0.03","telescope":"SAAO 0.8 m","description":"computed from the published H magnitude and colors; host galaxy subtracted","source":"7"},
 			{"u_time":"MJD","time":"46555.9","band":"H","system":"Vega","magnitude":"9.96","e_magnitude":"0.03","telescope":"SAAO 0.8 m","description":"computed from the published H magnitude and colors; host galaxy subtracted","source":"7"},

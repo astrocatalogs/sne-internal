@@ -3,7 +3,8 @@
 		"name":"SN1954J",
 		"sources":[
 			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
-			{"bibcode":"1972PASP...84..844K","alias":"2"}
+			{"bibcode":"1972PASP...84..844K","alias":"2"},
+			{"bibcode":"2002ApJ...573..306E","alias":"3"}
 		],
 		"ra":[
 			{"value":"07:36:55.32","u_value":"hours","source":"1"}
@@ -13,7 +14,8 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"35039.5","e_time":"1","band":"pg","magnitude":"16.0","telescope":"Palomar 48-inch Schmidt","source":"2"},
-			{"u_time":"MJD","time":"35136.390","band":"R","system":"Vega","magnitude":"14.79","e_magnitude":"0.37","telescope":"Palomar Schmidt","description":"plate E1330, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; brighter than the comparison stars, so extrapolated","source":"1"}
+			{"u_time":"MJD","time":"35136.390","band":"R","system":"Vega","magnitude":"14.79","e_magnitude":"0.37","telescope":"Palomar Schmidt","description":"plate E1330, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; brighter than the comparison stars, so extrapolated","source":"1"},
+			{"u_time":"MJD","time":"46296.5","e_time":"0.5","frequency":"1.515","u_frequency":"GHz","fluxdensity":"0.35","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
 		]
 	}
 }

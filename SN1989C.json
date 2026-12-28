@@ -7,13 +7,16 @@
 		"sources":[
 			{"bibcode":"1989IAUC.4730....1W","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04730.html","alias":"1"},
 			{"bibcode":"1989IAUC.4742....2P","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04742.html","alias":"2"},
-			{"bibcode":"1989IAUC.4761....2G","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04761.html","alias":"3"}
+			{"bibcode":"1989IAUC.4761....2G","url":"http://www.cbat.eps.harvard.edu/iauc/04700/04761.html","alias":"3"},
+			{"bibcode":"1996AJ....111.1271V","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47560.5","e_time":"0.5","band":"pg","magnitude":"14.5","observer":"P. Wild","source":"1"},
 			{"u_time":"MJD","time":"47568.06","band":"V","system":"Vega","magnitude":"15.55","observer":"C. Buil et al.","source":"2"},
 			{"u_time":"MJD","time":"47568.06","band":"R","system":"Vega","magnitude":"16.09","observer":"C. Buil et al.","source":"2"},
-			{"u_time":"MJD","time":"47598.5","band":"V","system":"Vega","magnitude":"15.50","e_magnitude":"0.12","observer":"C. M. Gaskell and A. P. Koratkar","source":"3"}
+			{"u_time":"MJD","time":"47598.5","band":"V","system":"Vega","magnitude":"15.50","e_magnitude":"0.12","observer":"C. M. Gaskell and A. P. Koratkar","source":"3"},
+			{"u_time":"MJD","time":"49008.5","e_time":"0.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
+			{"u_time":"MJD","time":"49008.5","e_time":"0.5","frequency":"1.435","u_frequency":"GHz","fluxdensity":"0.24","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"}
 		]
 	}
 }

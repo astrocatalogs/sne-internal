@@ -14,12 +14,14 @@
 		],
 		"sources":[
 			{"bibcode":"1978IAUC.3242....1K","url":"http://www.cbat.eps.harvard.edu/iauc/03200/03242.html","alias":"1"},
-			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"}
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"},
+			{"bibcode":"1989ApJ...336..421W","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"43664.11","band":"B","system":"Vega","magnitude":"14.4","upperlimit":true,"description":"Harvard plate dnb02075, no star at the position; plate limit from APASS B","source":"2"},
 			{"u_time":"MJD","time":"43669.15","band":"B","system":"Vega","magnitude":"14.5","upperlimit":true,"description":"Harvard plate dnb02079, no star at the position; plate limit from APASS B","source":"2"},
-			{"u_time":"MJD","time":"43692.2493","band":"pg","magnitude":"14","observer":"P. J. Young and D. Ritchie","source":"1"}
+			{"u_time":"MJD","time":"43692.2493","band":"pg","magnitude":"14","observer":"P. J. Young and D. Ritchie","source":"1"},
+			{"u_time":"MJD","time":"45099.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"3"}
 		]
 	}
 }

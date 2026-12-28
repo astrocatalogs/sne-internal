@@ -6,11 +6,13 @@
 		],
 		"sources":[
 			{"bibcode":"1973MmSAI..44...65B","alias":"1"},
-			{"name":"IAU Circular No. 2287","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02287.html","alias":"2"}
+			{"name":"IAU Circular No. 2287","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02287.html","alias":"2"},
+			{"bibcode":"1989ApJ...336..421W","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"40890.14","band":"pg","magnitude":"15.50","description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
-			{"u_time":"MJD","time":"41001.90","band":"B","system":"Vega","magnitude":"17.50","upperlimit":true,"description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"}
+			{"u_time":"MJD","time":"41001.90","band":"B","system":"Vega","magnitude":"17.50","upperlimit":true,"description":"galactic extinction of 0.04 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
+			{"u_time":"MJD","time":"45112.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"3"}
 		]
 	}
 }

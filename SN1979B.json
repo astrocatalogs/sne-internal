@@ -3,11 +3,13 @@
 		"name":"SN1979B",
 		"sources":[
 			{"bibcode":"1982A&A...116...43B","alias":"1"},
-			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"}
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"},
+			{"bibcode":"1989ApJ...336..421W","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"43925.97","band":"B","system":"Vega","magnitude":"18.50","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"1"},
-			{"u_time":"MJD","time":"43955.14","band":"B","system":"Vega","magnitude":"12.70","e_magnitude":"0.24","description":"Harvard plate dnb02285, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 16.5) subtracted with a modern template image","source":"2"}
+			{"u_time":"MJD","time":"43955.14","band":"B","system":"Vega","magnitude":"12.70","e_magnitude":"0.24","description":"Harvard plate dnb02285, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 16.5) subtracted with a modern template image","source":"2"},
+			{"u_time":"MJD","time":"45099.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"3"}
 		]
 	}
 }

@@ -10,7 +10,8 @@
 			{"name":"IAU Circular No. 2350","url":"http://www.cbat.eps.harvard.edu/iauc/02300/02350.html","alias":"3"},
 			{"name":"Lyuty, V.M.: 1976, Astr. Tsirk. No. 906","alias":"4"},
 			{"bibcode":"1973MmSAI..44...65B","alias":"5"},
-			{"bibcode":"1985ApJ...296..379E","alias":"6"}
+			{"bibcode":"1985ApJ...296..379E","alias":"6"},
+			{"bibcode":"1989ApJ...336..421W","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"41119.00","band":"V","system":"Vega","magnitude":"16.00","upperlimit":true,"description":"galactic extinction of 0.18 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"1"},
@@ -41,7 +42,8 @@
 			{"u_time":"MJD","time":"41181.90","band":"V","system":"Vega","magnitude":"15.30","description":"galactic extinction of 0.18 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"5"},
 			{"u_time":"MJD","time":"41214.80","band":"B","system":"Vega","magnitude":"16.80","description":"galactic extinction of 0.24 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"5"},
 			{"u_time":"MJD","time":"41233.80","band":"B","system":"Vega","magnitude":"17.50","upperlimit":true,"description":"galactic extinction of 0.24 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"5"},
-			{"u_time":"MJD","time":"41233.80","band":"V","system":"Vega","magnitude":"17.00","upperlimit":true,"description":"galactic extinction of 0.18 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"5"}
+			{"u_time":"MJD","time":"41233.80","band":"V","system":"Vega","magnitude":"17.00","upperlimit":true,"description":"galactic extinction of 0.18 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"5"},
+			{"u_time":"MJD","time":"45112.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"7"}
 		]
 	}
 }

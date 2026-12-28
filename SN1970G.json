@@ -7,7 +7,10 @@
 		"sources":[
 			{"name":"IAU Circular No. 2269","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02269.html","alias":"1"},
 			{"name":"IAU Circular No. 2271","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02271.html","alias":"2"},
-			{"name":"IAU Circular No. 2282","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02282.html","alias":"3"}
+			{"name":"IAU Circular No. 2282","url":"http://www.cbat.eps.harvard.edu/iauc/02200/02282.html","alias":"3"},
+			{"bibcode":"1986ApJ...301..790W","alias":"4"},
+			{"bibcode":"2001ApJ...559L.139S","alias":"5"},
+			{"bibcode":"2002ApJ...573..306E","alias":"6"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"40797.5","e_time":"0.5","band":"pg","magnitude":"11","observer":"M. Lovas","source":"1"},
@@ -16,7 +19,20 @@
 			{"u_time":"MJD","time":"40802.88","band":"visual","magnitude":"11.4","observer":"K. Locher","source":"2"},
 			{"u_time":"MJD","time":"40803.88","band":"visual","magnitude":"11.0","observer":"K. Locher","source":"2"},
 			{"u_time":"MJD","time":"40824.5","e_time":"0.5","band":"pg","magnitude":"13.0","observer":"B. Wedel","telescope":"Bamberg 30-cm refractor, Wilhelm Foerster Observatory","source":"3"},
-			{"u_time":"MJD","time":"40836.5","e_time":"0.5","band":"pg","magnitude":"13.2","observer":"B. Wedel","telescope":"Bamberg 30-cm refractor, Wilhelm Foerster Observatory","source":"3"}
+			{"u_time":"MJD","time":"40836.5","e_time":"0.5","band":"pg","magnitude":"13.2","observer":"B. Wedel","telescope":"Bamberg 30-cm refractor, Wilhelm Foerster Observatory","source":"3"},
+			{"u_time":"MJD","time":"40936.5","e_time":"15.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"0","u_fluxdensity":"mJy","e_fluxdensity":"1.4","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"41301.5","e_time":"15.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"5.3","u_fluxdensity":"mJy","e_fluxdensity":"1.4","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"41849","e_time":"15","frequency":"1.415","u_frequency":"GHz","fluxdensity":"2.7","u_fluxdensity":"mJy","e_fluxdensity":"2.9","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"41941","e_time":"15","frequency":"0.61","u_frequency":"GHz","fluxdensity":"4.4","u_fluxdensity":"mJy","e_fluxdensity":"2.2","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"42032.5","e_time":"15.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"5.9","u_fluxdensity":"mJy","e_fluxdensity":"1.6","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"42122.5","e_time":"15.5","frequency":"0.61","u_frequency":"GHz","fluxdensity":"5.4","u_fluxdensity":"mJy","e_fluxdensity":"2.2","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"42336.5","e_time":"15.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"0.6","u_fluxdensity":"mJy","e_fluxdensity":"1.3","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"42428.5","e_time":"15.5","frequency":"0.61","u_frequency":"GHz","fluxdensity":"2.4","u_fluxdensity":"mJy","e_fluxdensity":"2.2","telescope":"WSRT","description":"from Allen et al. 1976, less the H II region NGC 5455; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"45015","e_time":"14","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from Sramek 1983; date given to the month","source":"4"},
+			{"u_time":"MJD","time":"48012.5","e_time":"0.5","frequency":"1.490","u_frequency":"GHz","fluxdensity":"0.18","u_fluxdensity":"mJy","e_fluxdensity":"0.017","telescope":"VLA","source":"5"},
+			{"u_time":"MJD","time":"48210.5","e_time":"0.5","frequency":"8.415","u_frequency":"GHz","fluxdensity":"0.076","u_fluxdensity":"mJy","e_fluxdensity":"0.01","telescope":"VLA","source":"6"},
+			{"u_time":"MJD","time":"51867","e_time":"15","frequency":"1.425","u_frequency":"GHz","fluxdensity":"0.16","u_fluxdensity":"mJy","e_fluxdensity":"0.015","telescope":"VLA","description":"from observations on 4 and 6 November and 3 December 2000","source":"5"},
+			{"u_time":"MJD","time":"51940.5","e_time":"21.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.12","u_fluxdensity":"mJy","e_fluxdensity":"0.020","telescope":"VLA","description":"from observations on 10 January and 5 and 21 February 2001","source":"5"}
 		]
 	}
 }

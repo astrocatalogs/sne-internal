@@ -16,7 +16,8 @@
 			{"bibcode":"1984IAUC.4001....3M","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04001.html","alias":"4"},
 			{"bibcode":"1984IAUC.4003....2G","url":"http://www.cbat.eps.harvard.edu/iauc/04000/04003.html","alias":"5"},
 			{"bibcode":"1989AJ.....98..577S","alias":"6"},
-			{"bibcode":"1985ApJ...296..379E","alias":"7"}
+			{"bibcode":"1985ApJ...296..379E","alias":"7"},
+			{"bibcode":"1986ApJ...300L..55P","alias":"8"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"45909.8","band":"visual","magnitude":"15.0","upperlimit":true,"observer":"R. Evans","description":"not detected under excellent conditions","source":"3"},
@@ -29,6 +30,7 @@
 			{"u_time":"MJD","time":"45959.2","band":"H","system":"Vega","magnitude":"13.07","e_magnitude":"0.09","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction <2%)","source":"7"},
 			{"u_time":"MJD","time":"45959.2","band":"K","system":"Vega","magnitude":"12.87","e_magnitude":"0.08","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction <2%)","source":"7"},
 			{"u_time":"MJD","time":"45965.69","band":"visual","magnitude":"15.0","observer":"R. H. McNaught","source":"4"},
+			{"u_time":"MJD","time":"45975.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.7","u_fluxdensity":"mJy","e_fluxdensity":"0.18","telescope":"VLA","source":"8"},
 			{"u_time":"MJD","time":"45979.2","band":"J","system":"Vega","magnitude":"13.63","e_magnitude":"0.04","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction <2%)","source":"7"},
 			{"u_time":"MJD","time":"45979.2","band":"H","system":"Vega","magnitude":"13.32","e_magnitude":"0.04","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction <2%)","source":"7"},
 			{"u_time":"MJD","time":"45979.2","band":"K","system":"Vega","magnitude":"13.20","e_magnitude":"0.04","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction <2%)","source":"7"},
@@ -41,9 +43,13 @@
 			{"u_time":"MJD","time":"46009.1","band":"J","system":"Vega","magnitude":"14.42","e_magnitude":"0.04","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction <2%)","source":"7"},
 			{"u_time":"MJD","time":"46009.1","band":"H","system":"Vega","magnitude":"13.91","e_magnitude":"0.04","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction <2%)","source":"7"},
 			{"u_time":"MJD","time":"46009.1","band":"K","system":"Vega","magnitude":"13.97","e_magnitude":"0.04","telescope":"Palomar 5 m","description":"host galaxy subtracted (correction <2%)","source":"7"},
+			{"u_time":"MJD","time":"46034.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"1.01","u_fluxdensity":"mJy","e_fluxdensity":"0.10","telescope":"VLA","source":"8"},
+			{"u_time":"MJD","time":"46034.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.24","u_fluxdensity":"mJy","e_fluxdensity":"0.07","telescope":"VLA","source":"8"},
 			{"u_time":"MJD","time":"46050.1","band":"J","system":"Vega","magnitude":"15.62","e_magnitude":"0.09","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"7"},
 			{"u_time":"MJD","time":"46050.1","band":"H","system":"Vega","magnitude":"14.88","e_magnitude":"0.05","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"7"},
 			{"u_time":"MJD","time":"46050.1","band":"K","system":"Vega","magnitude":"15.05","e_magnitude":"0.04","telescope":"CTIO 4 m","description":"host galaxy subtracted (correction <2%)","source":"7"},
+			{"u_time":"MJD","time":"46051.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.28","u_fluxdensity":"mJy","e_fluxdensity":"0.07","telescope":"VLA","source":"8"},
+			{"u_time":"MJD","time":"46120.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.30","u_fluxdensity":"mJy","e_fluxdensity":"0.08","telescope":"VLA","source":"8"},
 			{"u_time":"MJD","time":"46448.166","band":"V","system":"Vega","magnitude":"19.11","telescope":"Mount Hopkins 0.6-m","source":"6"}
 		]
 	}

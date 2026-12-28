@@ -2,10 +2,12 @@
 	"SN1980D":{
 		"name":"SN1980D",
 		"sources":[
-			{"bibcode":"1980IAUC.3462....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03400/03462.html","alias":"1"}
+			{"bibcode":"1980IAUC.3462....1W","url":"http://www.cbat.eps.harvard.edu/iauc/03400/03462.html","alias":"1"},
+			{"bibcode":"2002ApJ...573..306E","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"44315.5","e_time":"0.5","band":"pv","magnitude":"15.0","observer":"P. Wild","source":"1"}
+			{"u_time":"MJD","time":"44315.5","e_time":"0.5","band":"pv","magnitude":"15.0","observer":"P. Wild","source":"1"},
+			{"u_time":"MJD","time":"47010.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.094","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"}
 		]
 	}
 }

@@ -6,12 +6,14 @@
 		],
 		"sources":[
 			{"bibcode":"1988IAUC.4563....1P","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04563.html","alias":"1"},
-			{"bibcode":"1988IAUC.4566....2C","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04566.html","alias":"2"}
+			{"bibcode":"1988IAUC.4566....2C","url":"http://www.cbat.eps.harvard.edu/iauc/04500/04566.html","alias":"2"},
+			{"bibcode":"1996AJ....111.1271V","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47227.85","magnitude":"19","observer":"C. Pollas","description":"band not stated; approximate; IIIa-J plate","source":"1"},
 			{"u_time":"MJD","time":"47231.91","magnitude":"19","observer":"C. Pollas","description":"band not stated; approximate; IIIa-J plate","source":"1"},
-			{"u_time":"MJD","time":"47236.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"19.1","observer":"E. Cappellaro and M. Turatto","source":"2"}
+			{"u_time":"MJD","time":"47236.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"19.1","observer":"E. Cappellaro and M. Turatto","source":"2"},
+			{"u_time":"MJD","time":"49008.5","e_time":"0.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.12","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
 		]
 	}
 }

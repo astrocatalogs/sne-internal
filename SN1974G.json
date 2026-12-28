@@ -5,7 +5,8 @@
 			{"bibcode":"1975JBAA...85..352H","alias":"1"},
 			{"bibcode":"1977Ap&SS..48..421W","alias":"2"},
 			{"bibcode":"1995JAVSO..23..127B","alias":"3"},
-			{"bibcode":"1974MitVS...6..155H","alias":"4"}
+			{"bibcode":"1974MitVS...6..155H","alias":"4"},
+			{"bibcode":"1989ApJ...336..421W","alias":"5"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"42163.87","band":"visual","magnitude":"12.2","observer":"ODH","source":"4"},
@@ -103,7 +104,8 @@
 			{"u_time":"MJD","time":"42212.0","e_time":"0.5","band":"visual","magnitude":"14.8","upperlimit":true,"observer":"I. D. Howarth","source":"4"},
 			{"u_time":"MJD","time":"42212.1","e_time":"0.3","band":"visual","magnitude":"14.69","e_magnitude":"0.10","description":"mean of visual estimates by members of the British Astronomical Association, read from Figure 1","source":"1"},
 			{"u_time":"MJD","time":"42404.5","e_time":"0.5","band":"pv","magnitude":"16","upperlimit":true,"observer":"W. E. Pennell","source":"1"},
-			{"u_time":"MJD","time":"42600.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"22.0","e_magnitude":"0.5","upperlimit":true,"telescope":"Royal Greenwich Observatory 1-m","description":"unfiltered electronograph","source":"2"}
+			{"u_time":"MJD","time":"42600.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"22.0","e_magnitude":"0.5","upperlimit":true,"telescope":"Royal Greenwich Observatory 1-m","description":"unfiltered electronograph","source":"2"},
+			{"u_time":"MJD","time":"45090.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"5"}
 		]
 	}
 }

@@ -2,10 +2,15 @@
 	"SN1968L":{
 		"name":"SN1968L",
 		"sources":[
-			{"bibcode":"1974MNRAS.167...13W","alias":"1"}
+			{"bibcode":"1974MNRAS.167...13W","alias":"1"},
+			{"bibcode":"2002ApJ...573..306E","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"40067.5","e_time":"0.5","band":"visual","magnitude":"12.2","telescope":"Radcliffe 1.9 m","description":"about as bright as a comparison star of V 12.18","source":"1"}
+			{"u_time":"MJD","time":"40067.5","e_time":"0.5","band":"visual","magnitude":"12.2","telescope":"Radcliffe 1.9 m","description":"about as bright as a comparison star of V 12.18","source":"1"},
+			{"u_time":"MJD","time":"45683.5","e_time":"0.5","frequency":"1.446","u_frequency":"GHz","fluxdensity":"0.57","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"45772.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.16","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"48178.5","e_time":"0.5","frequency":"4.848","u_frequency":"GHz","fluxdensity":"0.084","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"48625.5","e_time":"0.5","frequency":"1.515","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"}
 		]
 	}
 }

@@ -10,7 +10,8 @@
 			{"bibcode":"1955MmSAI..26..185P","alias":"3"},
 			{"bibcode":"1955ZA.....35..205W","alias":"4"},
 			{"bibcode":"1960PASP...72...97W","alias":"5"},
-			{"name":"IAU Circular No. 1464","url":"http://www.cbat.eps.harvard.edu/iauc/01400/01464.html","alias":"6"}
+			{"name":"IAU Circular No. 1464","url":"http://www.cbat.eps.harvard.edu/iauc/01400/01464.html","alias":"6"},
+			{"bibcode":"2002ApJ...573..306E","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"34813.49","band":"B","system":"Vega","magnitude":"12.85","upperlimit":true,"telescope":"Harvard AI series","instrument":"Photographic plate ai44287","source":"1,2"},
@@ -79,7 +80,8 @@
 			{"u_time":"MJD","time":"35100.10","band":"pg","magnitude":"16.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
 			{"u_time":"MJD","time":"35101.07","band":"pg","magnitude":"16.20","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
 			{"u_time":"MJD","time":"35152.40","band":"pg","magnitude":"17.08","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"5"},
-			{"u_time":"MJD","time":"35184.95","band":"pg","magnitude":"17.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"}
+			{"u_time":"MJD","time":"35184.95","band":"pg","magnitude":"17.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
+			{"u_time":"MJD","time":"46553.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.068","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"}
 		]
 	}
 }

@@ -8,7 +8,8 @@
 			{"name":"Digitized Sky Survey (images from the ESO archive)","url":"https://archive.eso.org/dss/dss","alias":"1"},
 			{"bibcode":"1989IAUC.4871....1M","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04871.html","alias":"2"},
 			{"bibcode":"1989IAUC.4873....1K","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04873.html","alias":"3"},
-			{"bibcode":"1989IAUC.4888....2T","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04888.html","alias":"4"}
+			{"bibcode":"1989IAUC.4888....2T","url":"http://www.cbat.eps.harvard.edu/iauc/04800/04888.html","alias":"4"},
+			{"bibcode":"1996AJ....111.1271V","alias":"5"}
 		],
 		"ra":[
 			{"value":"03:59:32.50","u_value":"hours","source":"1"}
@@ -25,7 +26,8 @@
 			{"u_time":"MJD","time":"47826.12","band":"R","system":"Vega","magnitude":"17.33","observer":"M. Turatto et al.","source":"4"},
 			{"u_time":"MJD","time":"47827.08","band":"B","system":"Vega","magnitude":"18.97","observer":"M. Turatto et al.","source":"4"},
 			{"u_time":"MJD","time":"47827.10","band":"V","system":"Vega","magnitude":"17.92","observer":"M. Turatto et al.","source":"4"},
-			{"u_time":"MJD","time":"47827.12","band":"R","system":"Vega","magnitude":"17.37","observer":"M. Turatto et al.","source":"4"}
+			{"u_time":"MJD","time":"47827.12","band":"R","system":"Vega","magnitude":"17.37","observer":"M. Turatto et al.","source":"4"},
+			{"u_time":"MJD","time":"49475.5","e_time":"0.5","frequency":"8.440","u_frequency":"GHz","fluxdensity":"0.18","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"5"}
 		]
 	}
 }

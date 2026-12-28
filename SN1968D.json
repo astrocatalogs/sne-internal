@@ -1,0 +1,12 @@
+{
+	"SN1968D":{
+		"name":"SN1968D",
+		"sources":[
+			{"bibcode":"1995ApJ...443L..77H","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49456.5","e_time":"12.5","frequency":"1.425","u_frequency":"GHz","fluxdensity":"0.62","u_fluxdensity":"mJy","e_fluxdensity":"0.04","telescope":"VLA","description":"from observations on 2, 21 and 26 April 1994","source":"1"},
+			{"u_time":"MJD","time":"49468.5","e_time":"0.5","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.20","u_fluxdensity":"mJy","e_fluxdensity":"0.03","telescope":"VLA","source":"1"}
+		]
+	}
+}

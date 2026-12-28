@@ -1,0 +1,17 @@
+{
+	"SN1950B":{
+		"name":"SN1950B",
+		"sources":[
+			{"bibcode":"2002ApJ...573..306E","alias":"1"},
+			{"bibcode":"2006AJ....131..889S","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"45683.5","e_time":"0.5","frequency":"1.446","u_frequency":"GHz","fluxdensity":"0.7","u_fluxdensity":"mJy","e_fluxdensity":"0.08","telescope":"VLA","source":"1"},
+			{"u_time":"MJD","time":"45772.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.36","u_fluxdensity":"mJy","e_fluxdensity":"0.04","telescope":"VLA","source":"1"},
+			{"u_time":"MJD","time":"48178.5","e_time":"0.5","frequency":"4.848","u_frequency":"GHz","fluxdensity":"0.49","u_fluxdensity":"mJy","e_fluxdensity":"0.04","telescope":"VLA","description":"new reduction of archival data","source":"2"},
+			{"u_time":"MJD","time":"48625.5","e_time":"0.5","frequency":"1.515","u_frequency":"GHz","fluxdensity":"0.52","u_fluxdensity":"mJy","e_fluxdensity":"0.05","telescope":"VLA","description":"new reduction of archival data","source":"2"},
+			{"u_time":"MJD","time":"50978.5","e_time":"1.5","frequency":"1.450","u_frequency":"GHz","fluxdensity":"0.50","u_fluxdensity":"mJy","e_fluxdensity":"0.05","telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"51118","e_time":"1","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.47","u_fluxdensity":"mJy","e_fluxdensity":"0.04","telescope":"VLA","source":"2"}
+		]
+	}
+}

@@ -5,7 +5,9 @@
 			{
 				"bibcode":"1936PASP...48..320L"
 			},
-			{"bibcode":"1939BHarO.910....1H","alias":"2"}
+			{"bibcode":"1939BHarO.910....1H","alias":"2"},
+			{"bibcode":"2002ApJ...573..306E","alias":"3"},
+			{"bibcode":"2006AJ....131..889S","alias":"4"}
 		],
 		"alias":[
 			{
@@ -59,7 +61,13 @@
 			{"time":"23600.97856", "magnitude":"15.69840", "band":"pg", "u_time":"MJD"},
 			{"u_time":"MJD","time":"23516.2","e_time":"0.3","band":"pg","magnitude":"14.0","upperlimit":true,"telescope":"8-inch Bache","source":"2"},
 			{"u_time":"MJD","time":"23533.2","e_time":"0.3","band":"pg","magnitude":"13.5","upperlimit":true,"telescope":"8-inch Bache","source":"2"},
-			{"u_time":"MJD","time":"23576.2","e_time":"0.3","band":"pg","magnitude":"15.7","telescope":"24-inch Bruce","source":"2"}
+			{"u_time":"MJD","time":"23576.2","e_time":"0.3","band":"pg","magnitude":"15.7","telescope":"24-inch Bruce","source":"2"},
+			{"u_time":"MJD","time":"45683.5","e_time":"0.5","frequency":"1.446","u_frequency":"GHz","fluxdensity":"0.57","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"45772.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"0.19","u_fluxdensity":"mJy","e_fluxdensity":"0.05","telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"48178.5","e_time":"0.5","frequency":"4.848","u_frequency":"GHz","fluxdensity":"0.21","u_fluxdensity":"mJy","e_fluxdensity":"0.03","telescope":"VLA","description":"new reduction of archival data","source":"4"},
+			{"u_time":"MJD","time":"48625.5","e_time":"0.5","frequency":"1.515","u_frequency":"GHz","fluxdensity":"0.17","u_fluxdensity":"mJy","e_fluxdensity":"0.05","telescope":"VLA","description":"new reduction of archival data","source":"4"},
+			{"u_time":"MJD","time":"50978.5","e_time":"1.5","frequency":"1.450","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
+			{"u_time":"MJD","time":"51118","e_time":"1","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.21","u_fluxdensity":"mJy","e_fluxdensity":"0.04","telescope":"VLA","source":"4"}
 		]
 	}
 }

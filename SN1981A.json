@@ -3,13 +3,15 @@
 		"name":"SN1981A",
 		"sources":[
 			{"bibcode":"1981IAUC.3578....2C","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03578.html","alias":"1"},
-			{"bibcode":"1981IAUC.3580....4L","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03580.html","alias":"2"}
+			{"bibcode":"1981IAUC.3580....4L","url":"http://www.cbat.eps.harvard.edu/iauc/03500/03580.html","alias":"2"},
+			{"bibcode":"1989ApJ...336..421W","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"44659.5","e_time":"0.5","band":"visual","magnitude":"14.5","observer":"T. Cragg","source":"1"},
 			{"u_time":"MJD","time":"44663.5","e_time":"0.5","band":"visual","magnitude":"13.0","observer":"T. Cragg","source":"1"},
 			{"u_time":"MJD","time":"44665.5","band":"visual","magnitude":"13.5","observer":"T. Cragg","description":"approximate","source":"2"},
-			{"u_time":"MJD","time":"44667.4","band":"visual","magnitude":"13.5","observer":"T. Cragg","description":"approximate","source":"2"}
+			{"u_time":"MJD","time":"44667.4","band":"visual","magnitude":"13.5","observer":"T. Cragg","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"45112.5","e_time":"0.5","frequency":"4.885","u_frequency":"GHz","fluxdensity":"0.5","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"3"}
 		]
 	}
 }

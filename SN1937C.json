@@ -7,7 +7,8 @@
 		"sources":[
 			{"bibcode":"1937AN....263S.379.","alias":"1"},
 			{"bibcode":"1939BHarO.910....1H","alias":"2"},
-			{"bibcode":"1995AJ....110.2885P","alias":"3"}
+			{"bibcode":"1995AJ....110.2885P","alias":"3"},
+			{"bibcode":"2002ApJ...573..306E","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"28654.2","e_time":"0.3","band":"pg","magnitude":"15.2","upperlimit":true,"telescope":"3-inch Ross-Lundin","source":"2"},
@@ -154,7 +155,8 @@
 			{"u_time":"MJD","time":"29012.222","band":"V","system":"Vega","magnitude":"15.06","e_magnitude":"0.07","telescope":"Palomar 18-inch Schmidt","description":"remeasured on Baade and Zwicky's films; transformed from m_pv","source":"3"},
 			{"u_time":"MJD","time":"29027.188","band":"B","system":"Vega","magnitude":"15.50","e_magnitude":"0.05","telescope":"Palomar 18-inch Schmidt","description":"remeasured on Baade and Zwicky's films; transformed from m_pg","source":"3"},
 			{"u_time":"MJD","time":"29048.201","band":"B","system":"Vega","magnitude":"15.74","e_magnitude":"0.09","telescope":"Palomar 18-inch Schmidt","description":"remeasured on Baade and Zwicky's films; transformed from m_pg","source":"3"},
-			{"u_time":"MJD","time":"29103.222","band":"B","system":"Vega","magnitude":"16.60","e_magnitude":"0.15","telescope":"Palomar 18-inch Schmidt","description":"remeasured on Baade and Zwicky's films; transformed from m_pg","source":"3"}
+			{"u_time":"MJD","time":"29103.222","band":"B","system":"Vega","magnitude":"16.60","e_magnitude":"0.15","telescope":"Palomar 18-inch Schmidt","description":"remeasured on Baade and Zwicky's films; transformed from m_pg","source":"3"},
+			{"u_time":"MJD","time":"46552.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"}
 		]
 	}
 }

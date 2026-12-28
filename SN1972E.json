@@ -10,7 +10,8 @@
 			{"bibcode":"1972ApJ...177L..59L","alias":"3"},
 			{"name":"Cadonau & Leibundgut 1990, printed catalogue","url":"https://ui.adsabs.harvard.edu/abs/1990A%26AS...82..145C","alias":"4"},
 			{"bibcode":"1973PASP...85..427K","alias":"5"},
-			{"bibcode":"1985ApJ...296..379E","alias":"6"}
+			{"bibcode":"1985ApJ...296..379E","alias":"6"},
+			{"bibcode":"2002ApJ...573..306E","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"41395.00","band":"pg","magnitude":"14.00","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"4"},
@@ -87,7 +88,9 @@
 			{"u_time":"MJD","time":"41526.50","band":"pg","magnitude":"10.50","description":"galactic extinction of 0.13 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
 			{"u_time":"MJD","time":"41529.50","band":"pg","magnitude":"10.50","description":"galactic extinction of 0.13 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
 			{"u_time":"MJD","time":"41536.50","band":"pg","magnitude":"10.60","description":"galactic extinction of 0.13 mag that Cadonau and Leibundgut (1990) had removed is added back","source":"2"},
-			{"u_time":"MJD","time":"41706.6","band":"K","system":"Vega","magnitude":"12.18","e_magnitude":"0.33","telescope":"Palomar 5 m","source":"6"}
+			{"u_time":"MJD","time":"41706.6","band":"K","system":"Vega","magnitude":"12.18","e_magnitude":"0.33","telescope":"Palomar 5 m","source":"6"},
+			{"u_time":"MJD","time":"44723.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.9","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"},
+			{"u_time":"MJD","time":"46050.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"7"}
 		]
 	}
 }

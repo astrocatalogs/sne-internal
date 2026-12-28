@@ -13,7 +13,8 @@
 			{"bibcode":"1983PZ.....22...39T","alias":"3"},
 			{"bibcode":"1973MmSAI..44...65B","alias":"4"},
 			{"name":"IAU Circular No. 2332","url":"http://www.cbat.eps.harvard.edu/iauc/02300/02332.html","alias":"5"},
-			{"name":"Information Bulletin on Variable Stars No. 1046 (Fomin & Urasin 1975)","url":"https://ibvs.konkoly.hu/pub/ibvs/1001/1046.pdf","alias":"6"}
+			{"name":"Information Bulletin on Variable Stars No. 1046 (Fomin & Urasin 1975)","url":"https://ibvs.konkoly.hu/pub/ibvs/1001/1046.pdf","alias":"6"},
+			{"bibcode":"1989ApJ...336..421W","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"41035.10","band":"B","system":"Vega","magnitude":"18.00","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
@@ -67,7 +68,8 @@
 			{"u_time":"MJD","time":"41119.00","band":"B","system":"Vega","magnitude":"17.50","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
 			{"u_time":"MJD","time":"41122.90","band":"B","system":"Vega","magnitude":"17.50","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"4"},
 			{"u_time":"MJD","time":"41362.00","band":"V","system":"Vega","magnitude":"17.80","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"4"},
-			{"u_time":"MJD","time":"41363.00","band":"B","system":"Vega","magnitude":"18.00","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"4"}
+			{"u_time":"MJD","time":"41363.00","band":"B","system":"Vega","magnitude":"18.00","upperlimit":true,"description":"limit from the printed catalogue of Cadonau and Leibundgut (1990)","source":"4"},
+			{"u_time":"MJD","time":"45092.5","e_time":"0.5","frequency":"4.873","u_frequency":"GHz","fluxdensity":"1.0","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"10 sigma limit","source":"7"}
 		]
 	}
 }
