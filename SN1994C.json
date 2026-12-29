@@ -1,0 +1,14 @@
+{
+	"SN1994C":{
+		"name":"SN1994C",
+		"sources":[
+			{"bibcode":"1998ApJ...504..935R","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49425.3","band":"B","system":"Vega","magnitude":"19.95","e_magnitude":"0.06","source":"1"},
+			{"u_time":"MJD","time":"49425.3","band":"V","system":"Vega","magnitude":"18.94","e_magnitude":"0.05","source":"1"},
+			{"u_time":"MJD","time":"49425.3","band":"R","system":"Vega","magnitude":"18.51","e_magnitude":"0.02","source":"1"},
+			{"u_time":"MJD","time":"49425.3","band":"I","system":"Vega","magnitude":"18.15","e_magnitude":"0.08","source":"1"}
+		]
+	}
+}

@@ -5,10 +5,19 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1999IAUC.7097....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07097.html","alias":"1"}
+			{"bibcode":"1999IAUC.7097....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07097.html","alias":"1"},
+			{"bibcode":"2006ApJ...642....1C","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"51191.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"23.3","telescope":"CTIO 4m","source":"1"}
+			{"u_time":"MJD","time":"51191.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"23.3","telescope":"CTIO 4m","source":"1"},
+			{"u_time":"MJD","time":"51191.850","band":"R","system":"Vega","magnitude":"23.150","e_magnitude":"0.028","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"51196.810","band":"R","system":"Vega","magnitude":"23.139","e_magnitude":"0.046","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"51198.810","band":"B45","magnitude":"23.268","e_magnitude":"0.122","telescope":"CTIO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51207.860","band":"V45","magnitude":"23.458","e_magnitude":"0.502","telescope":"CTIO 1.5m","description":"high-z filter V45 (V at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51219.060","band":"R","system":"Vega","magnitude":"24.755","e_magnitude":"0.068","telescope":"Keck 2","description":"the filter differs from the standard one","source":"2"},
+			{"u_time":"MJD","time":"51219.060","band":"I","system":"Vega","magnitude":"24.544","e_magnitude":"0.265","telescope":"Keck 2","description":"the filter differs from the standard one","source":"2"},
+			{"u_time":"MJD","time":"51225.010","band":"R","system":"Vega","magnitude":"25.006","e_magnitude":"0.125","telescope":"UH 2.2m","source":"2"},
+			{"u_time":"MJD","time":"51225.010","band":"I","system":"Vega","magnitude":"24.272","e_magnitude":"0.434","telescope":"UH 2.2m","source":"2"}
 		]
 	}
 }

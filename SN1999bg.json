@@ -22,7 +22,8 @@
 			{"bibcode":"1999IAUC.7135....1L","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07135.html","alias":"1"},
 			{"bibcode":"1999IAUC.7143....5Y","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07143.html","alias":"2"},
 			{"bibcode":"1999IAUC.7156....2H","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07156.html","alias":"3"},
-			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"4"}
+			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"4"},
+			{"bibcode":"2006AJ....131.1163S","alias":"5"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51237.4","magnitude":"18.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
@@ -31,6 +32,9 @@
 			{"u_time":"MJD","time":"51280.880","band":"V","system":"Vega","magnitude":"15.83","observer":"D. Hanzl","source":"2"},
 			{"u_time":"MJD","time":"51287.030","band":"V","system":"Vega","magnitude":"15.85","observer":"D. Hanzl","source":"3"},
 			{"u_time":"MJD","time":"51287.049","band":"R","system":"Vega","magnitude":"15.43","observer":"D. Hanzl","source":"3"},
+			{"u_time":"MJD","time":"51288.2869","band":"J","system":"Vega","magnitude":"14.812","e_magnitude":"0.038","telescope":"2MASS","source":"5"},
+			{"u_time":"MJD","time":"51288.2869","band":"H","system":"Vega","magnitude":"14.606","e_magnitude":"0.063","telescope":"2MASS","source":"5"},
+			{"u_time":"MJD","time":"51288.2869","band":"Ks","magnitude":"14.318","e_magnitude":"0.090","telescope":"2MASS","source":"5"},
 			{"u_time":"MJD","time":"51297.808","band":"R","system":"Vega","magnitude":"15.4","observer":"D. Hanzl","source":"3"},
 			{"u_time":"MJD","time":"51298.030","band":"V","system":"Vega","magnitude":"15.85","e_magnitude":"0.14","observer":"D. Hanzl","source":"3"},
 			{"u_time":"MJD","time":"51323.999","band":"R","system":"Vega","magnitude":"15.6","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"4"}

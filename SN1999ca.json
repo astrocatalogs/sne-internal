@@ -5,10 +5,14 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1999IAUC.7158....1W","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07158.html","alias":"1"}
+			{"bibcode":"1999IAUC.7158....1W","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07158.html","alias":"1"},
+			{"bibcode":"2006AJ....131.1163S","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"51270.5","e_time":"0.5","magnitude":"19","upperlimit":true,"telescope":"Perth-Lowell 0.61m","description":"band not stated","source":"1"}
+			{"u_time":"MJD","time":"51270.5","e_time":"0.5","magnitude":"19","upperlimit":true,"telescope":"Perth-Lowell 0.61m","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51300.9918","band":"J","system":"Vega","magnitude":"14.916","e_magnitude":"0.045","telescope":"2MASS","source":"2"},
+			{"u_time":"MJD","time":"51300.9918","band":"H","system":"Vega","magnitude":"14.769","e_magnitude":"0.068","telescope":"2MASS","source":"2"},
+			{"u_time":"MJD","time":"51300.9918","band":"Ks","magnitude":"14.634","e_magnitude":"0.102","telescope":"2MASS","source":"2"}
 		]
 	}
 }

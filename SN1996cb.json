@@ -5,23 +5,30 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1996IAUC.6524....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06524.html","alias":"1"},
-			{"bibcode":"1996IAUC.6527....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06527.html","alias":"2"},
-			{"bibcode":"1997IAUC.6529....2E","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06529.html","alias":"3"},
-			{"bibcode":"2002PASP..114..403L","alias":"4"},
-			{"bibcode":"2021ApJ...908...75B","alias":"5"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1996IAUC.6524....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06524.html","alias":"2"},
+			{"bibcode":"1996IAUC.6527....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06527.html","alias":"3"},
+			{"bibcode":"1997IAUC.6529....2E","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06529.html","alias":"4"},
+			{"bibcode":"2002PASP..114..403L","alias":"5"},
+			{"bibcode":"2021ApJ...908...75B","alias":"6"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50416.5","e_time":"0.5","magnitude":"19.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; uncertain; unfiltered CCD","source":"2"},
-			{"u_time":"MJD","time":"50432.707","magnitude":"16.5","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"50435.92","magnitude":"15.9","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"2"},
-			{"u_time":"MJD","time":"50436.77","magnitude":"15.6","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"2"},
-			{"u_time":"MJD","time":"50450.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.99","u_fluxdensity":"mJy","e_fluxdensity":"0.13","telescope":"VLA","description":"configuration A","source":"5"},
-			{"u_time":"MJD","time":"50451.7","band":"visual","magnitude":"14","observer":"R. Evans","description":"approximate","source":"3"},
-			{"u_time":"MJD","time":"50465.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.26","u_fluxdensity":"mJy","e_fluxdensity":"0.06","telescope":"VLA","description":"configuration A","source":"5"},
-			{"u_time":"MJD","time":"51953.18","band":"V","system":"Vega","magnitude":"23.61","e_magnitude":"0.07","telescope":"HST","instrument":"WFPC2","description":"measured in F555W","source":"4"},
-			{"u_time":"MJD","time":"52029.93","band":"I","system":"Vega","magnitude":"21.88","e_magnitude":"0.05","telescope":"HST","instrument":"WFPC2","description":"measured in F814W","source":"4"},
-			{"u_time":"MJD","time":"52042.65","band":"I","system":"Vega","magnitude":"21.95","e_magnitude":"0.04","telescope":"HST","instrument":"WFPC2","description":"measured in F814W","source":"4"}
+			{"u_time":"MJD","time":"50416.5","e_time":"0.5","magnitude":"19.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; uncertain; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50432.707","magnitude":"16.5","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50435.92","magnitude":"15.9","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50436.77","magnitude":"15.6","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50444.994","magnitude":"14.2","observer":"VMT (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50450.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.99","u_fluxdensity":"mJy","e_fluxdensity":"0.13","telescope":"VLA","description":"configuration A","source":"6"},
+			{"u_time":"MJD","time":"50451.7","band":"visual","magnitude":"14","observer":"R. Evans","description":"approximate","source":"4"},
+			{"u_time":"MJD","time":"50453.3897","band":"V","system":"Vega","magnitude":"13.64","observer":"EM (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50463.2215","magnitude":"15.10","observer":"JLT (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50465.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.26","u_fluxdensity":"mJy","e_fluxdensity":"0.06","telescope":"VLA","description":"configuration A","source":"6"},
+			{"u_time":"MJD","time":"50466.1958","magnitude":"15.3","observer":"JLT (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50476.1437","magnitude":"15.36","observer":"JLT (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50523.0756","magnitude":"16.3","observer":"JLT (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51953.18","band":"V","system":"Vega","magnitude":"23.61","e_magnitude":"0.07","telescope":"HST","instrument":"WFPC2","description":"measured in F555W","source":"5"},
+			{"u_time":"MJD","time":"52029.93","band":"I","system":"Vega","magnitude":"21.88","e_magnitude":"0.05","telescope":"HST","instrument":"WFPC2","description":"measured in F814W","source":"5"},
+			{"u_time":"MJD","time":"52042.65","band":"I","system":"Vega","magnitude":"21.95","e_magnitude":"0.04","telescope":"HST","instrument":"WFPC2","description":"measured in F814W","source":"5"}
 		]
 	}
 }

@@ -5,12 +5,16 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1997IAUC.6766....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06766.html","alias":"1"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1997IAUC.6766....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06766.html","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50746.5","e_time":"0.5","magnitude":"18.5","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"50752.84","band":"R","system":"Vega","magnitude":"15.8","telescope":"BAO 0.60m","source":"1"},
-			{"u_time":"MJD","time":"50753.67","band":"R","system":"Vega","magnitude":"15.6","telescope":"BAO 0.60m","source":"1"}
+			{"u_time":"MJD","time":"50746.5","e_time":"0.5","magnitude":"18.5","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50752.84","band":"R","system":"Vega","magnitude":"15.8","telescope":"BAO 0.60m","source":"2"},
+			{"u_time":"MJD","time":"50753.67","band":"R","system":"Vega","magnitude":"15.6","telescope":"BAO 0.60m","source":"2"},
+			{"u_time":"MJD","time":"50756.0284","magnitude":"14.4","observer":"JLT (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50761.969","band":"visual","magnitude":"14.8","observer":"PYG (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50773.969","band":"visual","magnitude":"14.8","observer":"PYG (AAVSO)","source":"1"}
 		]
 	}
 }

@@ -5,10 +5,33 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1999IAUC.7097....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07097.html","alias":"1"}
+			{"bibcode":"1999IAUC.7097....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07097.html","alias":"1"},
+			{"bibcode":"2006ApJ...642....1C","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"51192.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"23.1","telescope":"CTIO 4m","source":"1"}
+			{"u_time":"MJD","time":"51192.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"23.1","telescope":"CTIO 4m","source":"1"},
+			{"u_time":"MJD","time":"51192.730","band":"I","system":"Vega","magnitude":"23.038","e_magnitude":"0.038","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"51197.770","band":"B45","magnitude":"22.783","e_magnitude":"0.035","telescope":"APO 3.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51198.730","band":"B45","magnitude":"22.736","e_magnitude":"0.050","telescope":"CTIO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51199.800","band":"V45","magnitude":"22.535","e_magnitude":"0.051","telescope":"ESO 3.6m","description":"high-z filter V45 (V at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51199.830","band":"B45","magnitude":"22.654","e_magnitude":"0.027","telescope":"ESO 3.6m","description":"high-z filter B45 (B at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51210.360","band":"F675W","system":"Vega","magnitude":"22.420","e_magnitude":"0.023","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"51210.380","band":"F814W","system":"Vega","magnitude":"22.320","e_magnitude":"0.026","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"51216.410","band":"F675W","system":"Vega","magnitude":"22.650","e_magnitude":"0.026","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"51216.430","band":"F814W","system":"Vega","magnitude":"22.470","e_magnitude":"0.027","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"51219.020","band":"R","system":"Vega","magnitude":"22.871","e_magnitude":"0.021","telescope":"Keck 1","description":"the filter differs from the standard one","source":"2"},
+			{"u_time":"MJD","time":"51219.020","band":"I","system":"Vega","magnitude":"22.702","e_magnitude":"0.035","telescope":"Keck 1","description":"the filter differs from the standard one","source":"2"},
+			{"u_time":"MJD","time":"51219.750","band":"V45","magnitude":"22.595","e_magnitude":"0.055","telescope":"APO 3.5m","description":"high-z filter V45 (V at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51223.530","band":"F675W","system":"Vega","magnitude":"23.050","e_magnitude":"0.100","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"51223.550","band":"F814W","system":"Vega","magnitude":"22.660","e_magnitude":"0.062","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"51224.900","band":"R","system":"Vega","magnitude":"23.179","e_magnitude":"0.053","telescope":"UH 2.2m","source":"2"},
+			{"u_time":"MJD","time":"51224.930","band":"I","system":"Vega","magnitude":"22.704","e_magnitude":"0.074","telescope":"UH 2.2m","source":"2"},
+			{"u_time":"MJD","time":"51230.870","band":"F675W","system":"Vega","magnitude":"23.470","e_magnitude":"0.044","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"51230.920","band":"F814W","system":"Vega","magnitude":"23.030","e_magnitude":"0.033","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"51237.510","band":"F675W","system":"Vega","magnitude":"23.970","e_magnitude":"0.054","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"51237.520","band":"F814W","system":"Vega","magnitude":"23.380","e_magnitude":"0.041","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"51244.490","band":"F675W","system":"Vega","magnitude":"24.440","e_magnitude":"0.074","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"51244.510","band":"F814W","system":"Vega","magnitude":"23.610","e_magnitude":"0.047","telescope":"HST","instrument":"WFPC2","source":"2"}
 		]
 	}
 }

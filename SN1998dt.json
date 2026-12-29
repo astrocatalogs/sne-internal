@@ -5,12 +5,15 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1998IAUC.7006....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07006.html","alias":"1"}
+			{"bibcode":"1998IAUC.7006....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07006.html","alias":"1"},
+			{"bibcode":"2006AJ....131.1163S","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51048.4","magnitude":"19.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
 			{"u_time":"MJD","time":"51057.4","magnitude":"17.7","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"51058.5","magnitude":"17.3","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+			{"u_time":"MJD","time":"51058.5","magnitude":"17.3","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51091.3315","band":"J","system":"Vega","magnitude":"16.529","e_magnitude":"0.115","telescope":"2MASS","source":"2"},
+			{"u_time":"MJD","time":"51091.3315","band":"Ks","magnitude":"15.666","e_magnitude":"0.248","telescope":"2MASS","source":"2"}
 		]
 	}
 }

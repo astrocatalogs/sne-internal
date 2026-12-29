@@ -2,10 +2,19 @@
 	"SN1995F":{
 		"name":"SN1995F",
 		"sources":[
-			{"bibcode":"1995IAUC.6165....2V","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06165.html","alias":"1"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1995IAUC.6165....2V","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06165.html","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"49754.918","magnitude":"14.3","observer":"A. Vagnozzi, G. Piermarini and V. Russo","description":"band not stated; unfiltered CCD","source":"1"}
+			{"u_time":"MJD","time":"49754.918","magnitude":"14.3","observer":"A. Vagnozzi, G. Piermarini and V. Russo","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"49777.791","band":"visual","magnitude":"15.4","observer":"VMT (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"49777.828","band":"visual","magnitude":"15.4","observer":"BOS (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"49778.0","e_time":"0.05","band":"visual","magnitude":"14.8","observer":"SNO (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"49778.0","e_time":"0.05","band":"visual","magnitude":"15.0","observer":"VNZ (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"49791.2","e_time":"0.05","magnitude":"15.3","observer":"PMA (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"49792.2","e_time":"0.05","magnitude":"15.1","observer":"PMA (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"49798.4","e_time":"0.05","magnitude":"15.6","observer":"PMA (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"49808.0","e_time":"0.05","band":"visual","magnitude":"15.5","observer":"VNZ (AAVSO)","source":"1"}
 		]
 	}
 }

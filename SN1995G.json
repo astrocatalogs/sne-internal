@@ -5,10 +5,14 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1995IAUC.6138....2E","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06138.html","alias":"1"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1995IAUC.6138....2E","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06138.html","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"49771.5","band":"visual","magnitude":"15.5","observer":"R. Evans","source":"1"}
+			{"u_time":"MJD","time":"49771.5","band":"visual","magnitude":"15.5","observer":"R. Evans","source":"2"},
+			{"u_time":"MJD","time":"49778.0","e_time":"0.05","band":"visual","magnitude":"15.2","observer":"SNO (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"49778.0","e_time":"0.05","band":"visual","magnitude":"15.5","observer":"VNZ (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"49799.813","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"HSB (AAVSO)","source":"1"}
 		]
 	}
 }

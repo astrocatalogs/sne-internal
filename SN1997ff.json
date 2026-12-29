@@ -6,18 +6,22 @@
 		],
 		"sources":[
 			{"bibcode":"2001ApJ...560...49R","alias":"1"},
-			{"bibcode":"1998IAUC.6810....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06810.html","alias":"2"}
+			{"bibcode":"1998IAUC.6810....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06810.html","alias":"2"},
+			{"bibcode":"1999ApJ...521...30G","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50035.00","band":"F814W","magnitude":"27.3","upperlimit":true,"telescope":"HST","instrument":"WFPC2","description":"Vega magnitude; estimated from the first Hubble Deep Field images","source":"1"},
 			{"u_time":"MJD","time":"50576.00","band":"F814W","magnitude":"26.0","upperlimit":true,"telescope":"HST","instrument":"WFPC2","description":"Vega magnitude; estimated from archive images","source":"1"},
 			{"u_time":"MJD","time":"50805.83","band":"F814W","magnitude":"26.94","e_magnitude":"0.15","telescope":"HST","instrument":"WFPC2","description":"Vega magnitude; from Gilliland et al. 1999","source":"1"},
 			{"u_time":"MJD","time":"50805.83","band":"I","system":"Vega","magnitude":"26.77","e_magnitude":"0.14","telescope":"HST","instrument":"WFPC2","description":"F814W magnitude referred to I","source":"2"},
+			{"u_time":"MJD","time":"50805.83","band":"I","system":"Vega","magnitude":"26.97","e_magnitude":"0.15","telescope":"HST","instrument":"WFPC2","description":"F814W observations converted to I","source":"3"},
 			{"u_time":"MJD","time":"50807.78","band":"F814W","magnitude":"27.09","e_magnitude":"0.15","telescope":"HST","instrument":"WFPC2","description":"Vega magnitude; from Gilliland et al. 1999","source":"1"},
 			{"u_time":"MJD","time":"50807.78","band":"I","system":"Vega","magnitude":"27.20","e_magnitude":"0.21","telescope":"HST","instrument":"WFPC2","description":"F814W magnitude referred to I","source":"2"},
+			{"u_time":"MJD","time":"50807.78","band":"I","system":"Vega","magnitude":"27.12","e_magnitude":"0.15","telescope":"HST","instrument":"WFPC2","description":"F814W observations converted to I","source":"3"},
 			{"u_time":"MJD","time":"50808.00","band":"F160W","magnitude":"23.49","e_magnitude":"0.20","telescope":"HST","instrument":"NICMOS","description":"Vega magnitude; slightly too faint, because the template image of day 177 has light of the supernova","source":"1"},
 			{"u_time":"MJD","time":"50808.74","band":"F814W","magnitude":"26.92","e_magnitude":"0.13","telescope":"HST","instrument":"WFPC2","description":"Vega magnitude; from Gilliland et al. 1999","source":"1"},
 			{"u_time":"MJD","time":"50808.74","band":"I","system":"Vega","magnitude":"26.85","e_magnitude":"0.15","telescope":"HST","instrument":"WFPC2","description":"F814W magnitude referred to I","source":"2"},
+			{"u_time":"MJD","time":"50808.74","band":"I","system":"Vega","magnitude":"26.95","e_magnitude":"0.13","telescope":"HST","instrument":"WFPC2","description":"F814W observations converted to I","source":"3"},
 			{"u_time":"MJD","time":"50815.00","band":"F160W","magnitude":"23.56","e_magnitude":"0.15","telescope":"HST","instrument":"NICMOS","description":"Vega magnitude; slightly too faint, because the template image of day 177 has light of the supernova","source":"1"},
 			{"u_time":"MJD","time":"50819.00","band":"F110W","magnitude":"23.3","upperlimit":true,"telescope":"HST","instrument":"NICMOS","description":"Vega magnitude; slightly too faint, because the template image of day 177 has light of the supernova","source":"1"},
 			{"u_time":"MJD","time":"50833.50","band":"F160W","magnitude":"23.84","e_magnitude":"0.20","telescope":"HST","instrument":"NICMOS","description":"Vega magnitude; slightly too faint, because the template image of day 177 has light of the supernova","source":"1"},

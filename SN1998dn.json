@@ -6,10 +6,14 @@
 		],
 		"sources":[
 			{"bibcode":"1998IAUC.6994....1C","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06994.html","alias":"1"},
-			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+			{"bibcode":"2021ApJ...908...75B","alias":"2"},
+			{"bibcode":"2006AJ....131.1163S","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51044.76","magnitude":"15.8","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51108.1858","band":"J","system":"Vega","magnitude":"15.345","e_magnitude":"0.041","telescope":"2MASS","source":"3"},
+			{"u_time":"MJD","time":"51108.1858","band":"H","system":"Vega","magnitude":"15.184","e_magnitude":"0.068","telescope":"2MASS","source":"3"},
+			{"u_time":"MJD","time":"51108.1858","band":"Ks","magnitude":"15.041","e_magnitude":"0.119","telescope":"2MASS","source":"3"},
 			{"u_time":"MJD","time":"51346.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.117","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"2"},
 			{"u_time":"MJD","time":"51834.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.188","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"2"}
 		]

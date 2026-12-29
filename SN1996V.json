@@ -2,10 +2,15 @@
 	"SN1996V":{
 		"name":"SN1996V",
 		"sources":[
-			{"bibcode":"1996IAUC.6376....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06376.html","alias":"1"}
+			{"bibcode":"1996IAUC.6376....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06376.html","alias":"1"},
+			{"bibcode":"1998ApJ...504..935R","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50183.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.5","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"1"}
+			{"u_time":"MJD","time":"50183.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.5","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"1"},
+			{"u_time":"MJD","time":"50184.2","band":"B","system":"Vega","magnitude":"16.97","e_magnitude":"0.03","source":"2"},
+			{"u_time":"MJD","time":"50184.2","band":"V","system":"Vega","magnitude":"16.62","e_magnitude":"0.03","source":"2"},
+			{"u_time":"MJD","time":"50184.2","band":"R","system":"Vega","magnitude":"16.69","e_magnitude":"0.03","source":"2"},
+			{"u_time":"MJD","time":"50184.2","band":"I","system":"Vega","magnitude":"17.08","e_magnitude":"0.04","source":"2"}
 		]
 	}
 }

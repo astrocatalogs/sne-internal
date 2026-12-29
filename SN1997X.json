@@ -5,14 +5,20 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1997IAUC.6552....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06552.html","alias":"1"},
-			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1997IAUC.6552....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06552.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50480.76","magnitude":"13.6","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"50480.816","magnitude":"13.5","observer":"R. Kushida","description":"band not stated; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"50485.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"1.256","u_fluxdensity":"mJy","e_fluxdensity":"0.151","telescope":"VLA","source":"2"},
-			{"u_time":"MJD","time":"52929.76","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.123","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"}
+			{"u_time":"MJD","time":"50480.76","magnitude":"13.6","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50480.816","magnitude":"13.5","observer":"R. Kushida","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50485.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"1.256","u_fluxdensity":"mJy","e_fluxdensity":"0.151","telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"50486.0","e_time":"0.05","band":"visual","magnitude":"13.4","observer":"SBT (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50488.1236","band":"visual","magnitude":"14.3","observer":"PUJ (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50489.2604","band":"visual","magnitude":"14.6","observer":"GRI (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50495.2292","band":"visual","magnitude":"14.6","observer":"PUJ (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50497.359","band":"visual","magnitude":"13.8","upperlimit":true,"observer":"HAV (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"52929.76","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.123","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
 		]
 	}
 }

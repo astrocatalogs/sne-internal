@@ -5,12 +5,16 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1998IAUC.6810....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06810.html","alias":"1"}
+			{"bibcode":"1998IAUC.6810....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06810.html","alias":"1"},
+			{"bibcode":"1999ApJ...521...30G","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50805.83","band":"I","system":"Vega","magnitude":"25.93","e_magnitude":"0.07","telescope":"HST","instrument":"WFPC2","description":"F814W","source":"1"},
+			{"u_time":"MJD","time":"50805.83","band":"I","system":"Vega","magnitude":"25.90","e_magnitude":"0.06","telescope":"HST","instrument":"WFPC2","description":"F814W observations converted to I","source":"2"},
 			{"u_time":"MJD","time":"50807.78","band":"I","system":"Vega","magnitude":"26.04","e_magnitude":"0.07","telescope":"HST","instrument":"WFPC2","description":"F814W","source":"1"},
-			{"u_time":"MJD","time":"50808.74","band":"I","system":"Vega","magnitude":"26.02","e_magnitude":"0.07","telescope":"HST","instrument":"WFPC2","description":"F814W","source":"1"}
+			{"u_time":"MJD","time":"50807.78","band":"I","system":"Vega","magnitude":"26.16","e_magnitude":"0.08","telescope":"HST","instrument":"WFPC2","description":"F814W observations converted to I","source":"2"},
+			{"u_time":"MJD","time":"50808.74","band":"I","system":"Vega","magnitude":"26.02","e_magnitude":"0.07","telescope":"HST","instrument":"WFPC2","description":"F814W","source":"1"},
+			{"u_time":"MJD","time":"50808.74","band":"I","system":"Vega","magnitude":"26.03","e_magnitude":"0.06","telescope":"HST","instrument":"WFPC2","description":"F814W observations converted to I","source":"2"}
 		]
 	}
 }

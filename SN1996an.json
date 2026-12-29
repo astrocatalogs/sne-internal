@@ -5,14 +5,18 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1996IAUC.6442....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06442.html","alias":"1"},
-			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1996IAUC.6442....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06442.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50291.772","magnitude":"14","observer":"M. Aoki","description":"band not stated; CCD","source":"1"},
-			{"u_time":"MJD","time":"50312.5","e_time":"0.5","frequency":"8.60","u_frequency":"GHz","fluxdensity":"0.279","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration D; from the web pages of K. Weiler","source":"2"},
-			{"u_time":"MJD","time":"50361.5","e_time":"0.5","frequency":"14.00","u_frequency":"GHz","fluxdensity":"1.029","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration AD; from the web pages of K. Weiler","source":"2"},
-			{"u_time":"MJD","time":"50361.5","e_time":"0.5","frequency":"8.60","u_frequency":"GHz","fluxdensity":"0.45","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration AD; from the web pages of K. Weiler","source":"2"}
+			{"u_time":"MJD","time":"50291.772","magnitude":"14","observer":"M. Aoki","description":"band not stated; CCD","source":"2"},
+			{"u_time":"MJD","time":"50300.124","magnitude":"14.3","observer":"VMT (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50312.5","e_time":"0.5","frequency":"8.60","u_frequency":"GHz","fluxdensity":"0.279","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration D; from the web pages of K. Weiler","source":"3"},
+			{"u_time":"MJD","time":"50313.21","band":"V","system":"Vega","magnitude":"15.4","observer":"BJO (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50360.12","band":"V","system":"Vega","magnitude":"16.3","observer":"BJO (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50361.5","e_time":"0.5","frequency":"14.00","u_frequency":"GHz","fluxdensity":"1.029","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration AD; from the web pages of K. Weiler","source":"3"},
+			{"u_time":"MJD","time":"50361.5","e_time":"0.5","frequency":"8.60","u_frequency":"GHz","fluxdensity":"0.45","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration AD; from the web pages of K. Weiler","source":"3"}
 		]
 	}
 }

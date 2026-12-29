@@ -7,7 +7,8 @@
 			{"bibcode":"1999IAUC.7141....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07141.html","alias":"3"},
 			{"bibcode":"2021ApJ...908...75B","alias":"4"},
 			{"bibcode":"1997A&A...324L..29H","alias":"5"},
-			{"bibcode":"2002ApJ...575.1007G","alias":"6"}
+			{"bibcode":"2002ApJ...575.1007G","alias":"6"},
+			{"bibcode":"2006AJ....131.1163S","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50141.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"14.7","e_magnitude":"0.5","telescope":"Hamburg Schmidt","description":"from an objective prism spectrum","source":"1"},
@@ -15,6 +16,9 @@
 			{"u_time":"MJD","time":"50490.0","band":"B","system":"Vega","magnitude":"16.1","telescope":"Calar Alto 1.2m","description":"supernova and galaxy together","source":"5"},
 			{"u_time":"MJD","time":"50509.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"16.2","telescope":"Calar Alto 2.2m","description":"supernova and galaxy together","source":"5"},
 			{"u_time":"MJD","time":"50714.5","e_time":"0.5","frequency":"4.80","u_frequency":"GHz","fluxdensity":"0.125","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"4"},
+			{"u_time":"MJD","time":"50836.3913","band":"J","system":"Vega","magnitude":"14.972","e_magnitude":"0.038","telescope":"2MASS","source":"7"},
+			{"u_time":"MJD","time":"50836.3913","band":"H","system":"Vega","magnitude":"13.577","e_magnitude":"0.030","telescope":"2MASS","source":"7"},
+			{"u_time":"MJD","time":"50836.3913","band":"Ks","magnitude":"12.502","e_magnitude":"0.026","telescope":"2MASS","source":"7"},
 			{"u_time":"MJD","time":"50854.5","e_time":"0.5","frequency":"8.60","u_frequency":"GHz","fluxdensity":"0.251","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"4"},
 			{"u_time":"MJD","time":"50973.5","e_time":"0.5","frequency":"8.60","u_frequency":"GHz","fluxdensity":"0.193","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"4"},
 			{"u_time":"MJD","time":"51138.4","band":"B","system":"Vega","magnitude":"20.02","telescope":"WIYN 3.5m","source":"2"},

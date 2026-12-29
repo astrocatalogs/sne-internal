@@ -5,10 +5,14 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1991IAUC.5338....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05338.html","alias":"1"}
+			{"bibcode":"1991IAUC.5338....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05338.html","alias":"1"},
+			{"bibcode":"1996AJ....111.1271V","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48503.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"1"}
+			{"u_time":"MJD","time":"48503.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"1"},
+			{"u_time":"MJD","time":"49010.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limits","source":"2"},
+			{"u_time":"MJD","time":"49148.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limits","source":"2"},
+			{"u_time":"MJD","time":"49452.5","e_time":"0.5","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.095","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limits; observed at 3.6 cm; converted back from the limit given for 6 cm (0.14 mJy, spectral index -0.7)","source":"2"}
 		]
 	}
 }
