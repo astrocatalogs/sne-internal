@@ -1,6 +1,9 @@
 {
 	"SN1997bs":{
 		"name":"SN1997bs",
+		"errors":[
+			{"value":"2000PASP..112.1532V","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2000PASP..112.1532V",
@@ -511,7 +514,7 @@
 			{
 				"time":"50605.24",
 				"band":"R",
-				"e_magnitude":"0.11",
+				"e_magnitude":"0.03",
 				"magnitude":"17.89",
 				"u_time":"MJD",
 				"source":"1"

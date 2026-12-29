@@ -1,6 +1,9 @@
 {
 	"SN1992H":{
 		"name":"SN1992H",
+		"errors":[
+			{"value":"1996AJ....111.1286C","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"1996AJ....111.1286C",

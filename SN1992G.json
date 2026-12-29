@@ -1,6 +1,9 @@
 {
 	"SN1992G":{
 		"name":"SN1992G",
+		"errors":[
+			{"value":"1993AJ....106.1101F","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"1993AJ....106.1101F",
@@ -34,7 +37,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48672.5",
+				"time":"48673.24",
 				"band":"R",
 				"magnitude":"13.65",
 				"u_time":"MJD",
@@ -71,7 +74,7 @@
 			{
 				"time":"48674.27",
 				"band":"V",
-				"magnitude":"13.65",
+				"magnitude":"13.56",
 				"u_time":"MJD",
 				"source":"1"
 			},
@@ -244,7 +247,7 @@
 			{
 				"time":"48694.18",
 				"band":"V",
-				"magnitude":"14.82",
+				"magnitude":"14.52",
 				"u_time":"MJD",
 				"source":"1"
 			},

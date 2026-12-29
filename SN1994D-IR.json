@@ -46,7 +46,7 @@
 			},
 			{
 				"time":"49522.1",
-				"band":"J",
+				"band":"K'",
 				"e_magnitude":"0.15",
 				"instrument":"Gemini Camera",
 				"magnitude":"15.7",
@@ -56,7 +56,7 @@
 			},
 			{
 				"time":"49522.1",
-				"band":"J",
+				"band":"H",
 				"e_magnitude":"0.2",
 				"instrument":"Gemini Camera",
 				"magnitude":"16.1",

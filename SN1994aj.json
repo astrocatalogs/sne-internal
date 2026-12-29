@@ -1,6 +1,9 @@
 {
 	"SN1994aj":{
 		"name":"SN1994aj",
+		"errors":[
+			{"value":"1998MNRAS.294..448B","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"1998MNRAS.294..448B",

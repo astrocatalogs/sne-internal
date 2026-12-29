@@ -35,7 +35,7 @@
 			{
 				"time":"50947.09",
 				"band":"B",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"12.434",
 				"u_time":"MJD",
 				"source":"1"
@@ -43,7 +43,7 @@
 			{
 				"time":"50947.09",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.696",
 				"u_time":"MJD",
 				"source":"1"
@@ -51,7 +51,7 @@
 			{
 				"time":"50947.09",
 				"band":"R",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"11.862",
 				"u_time":"MJD",
 				"source":"1"
@@ -59,7 +59,7 @@
 			{
 				"time":"50947.09",
 				"band":"U",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"12.000",
 				"u_time":"MJD",
 				"source":"1"
@@ -67,7 +67,7 @@
 			{
 				"time":"50947.09",
 				"band":"V",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"12.183",
 				"u_time":"MJD",
 				"source":"1"
@@ -75,7 +75,7 @@
 			{
 				"time":"50948.06",
 				"band":"B",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"12.353",
 				"u_time":"MJD",
 				"source":"1"
@@ -83,7 +83,7 @@
 			{
 				"time":"50948.06",
 				"band":"I",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"11.662",
 				"u_time":"MJD",
 				"source":"1"
@@ -91,7 +91,7 @@
 			{
 				"time":"50948.06",
 				"band":"R",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"11.807",
 				"u_time":"MJD",
 				"source":"1"
@@ -99,7 +99,7 @@
 			{
 				"time":"50948.06",
 				"band":"U",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.940",
 				"u_time":"MJD",
 				"source":"1"
@@ -107,7 +107,7 @@
 			{
 				"time":"50948.06",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"12.092",
 				"u_time":"MJD",
 				"source":"1"
@@ -115,7 +115,7 @@
 			{
 				"time":"50949.05",
 				"band":"B",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"12.299",
 				"u_time":"MJD",
 				"source":"1"
@@ -123,7 +123,7 @@
 			{
 				"time":"50949.05",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.667",
 				"u_time":"MJD",
 				"source":"1"
@@ -131,7 +131,7 @@
 			{
 				"time":"50949.05",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.774",
 				"u_time":"MJD",
 				"source":"1"
@@ -139,7 +139,7 @@
 			{
 				"time":"50949.05",
 				"band":"U",
-				"e_magnitude":"0.19",
+				"e_magnitude":"0.019",
 				"magnitude":"11.947",
 				"u_time":"MJD",
 				"source":"1"
@@ -147,7 +147,7 @@
 			{
 				"time":"50949.05",
 				"band":"V",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"12.024",
 				"u_time":"MJD",
 				"source":"1"
@@ -155,7 +155,7 @@
 			{
 				"time":"50950.08",
 				"band":"B",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.241",
 				"u_time":"MJD",
 				"source":"1"
@@ -163,7 +163,7 @@
 			{
 				"time":"50950.08",
 				"band":"I",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"11.667",
 				"u_time":"MJD",
 				"source":"1"
@@ -171,7 +171,7 @@
 			{
 				"time":"50950.08",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.747",
 				"u_time":"MJD",
 				"source":"1"
@@ -179,7 +179,7 @@
 			{
 				"time":"50950.08",
 				"band":"U",
-				"e_magnitude":"0.18",
+				"e_magnitude":"0.018",
 				"magnitude":"11.916",
 				"u_time":"MJD",
 				"source":"1"
@@ -187,7 +187,7 @@
 			{
 				"time":"50950.08",
 				"band":"V",
-				"e_magnitude":"0.03",
+				"e_magnitude":"0.003",
 				"magnitude":"11.960",
 				"u_time":"MJD",
 				"source":"1"
@@ -195,7 +195,7 @@
 			{
 				"time":"50951.03",
 				"band":"B",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"12.207",
 				"u_time":"MJD",
 				"source":"1"
@@ -203,7 +203,7 @@
 			{
 				"time":"50951.03",
 				"band":"I",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"11.686",
 				"u_time":"MJD",
 				"source":"1"
@@ -211,7 +211,7 @@
 			{
 				"time":"50951.03",
 				"band":"R",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"11.729",
 				"u_time":"MJD",
 				"source":"1"
@@ -219,7 +219,7 @@
 			{
 				"time":"50951.03",
 				"band":"U",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.913",
 				"u_time":"MJD",
 				"source":"1"
@@ -227,7 +227,7 @@
 			{
 				"time":"50951.03",
 				"band":"V",
-				"e_magnitude":"0.03",
+				"e_magnitude":"0.003",
 				"magnitude":"11.921",
 				"u_time":"MJD",
 				"source":"1"
@@ -235,7 +235,7 @@
 			{
 				"time":"50951.05",
 				"band":"B",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"12.218",
 				"u_time":"MJD",
 				"source":"1"
@@ -243,7 +243,7 @@
 			{
 				"time":"50951.05",
 				"band":"I",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"11.689",
 				"u_time":"MJD",
 				"source":"1"
@@ -251,7 +251,7 @@
 			{
 				"time":"50951.05",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.735",
 				"u_time":"MJD",
 				"source":"1"
@@ -259,7 +259,7 @@
 			{
 				"time":"50951.05",
 				"band":"U",
-				"e_magnitude":"0.22",
+				"e_magnitude":"0.022",
 				"magnitude":"11.908",
 				"u_time":"MJD",
 				"source":"1"
@@ -267,7 +267,7 @@
 			{
 				"time":"50951.05",
 				"band":"V",
-				"e_magnitude":"0.03",
+				"e_magnitude":"0.003",
 				"magnitude":"11.926",
 				"u_time":"MJD",
 				"source":"1"
@@ -275,7 +275,7 @@
 			{
 				"time":"50952.98",
 				"band":"B",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.202",
 				"u_time":"MJD",
 				"source":"1"
@@ -283,7 +283,7 @@
 			{
 				"time":"50952.98",
 				"band":"I",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"11.718",
 				"u_time":"MJD",
 				"source":"1"
@@ -291,7 +291,7 @@
 			{
 				"time":"50952.98",
 				"band":"R",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"11.701",
 				"u_time":"MJD",
 				"source":"1"
@@ -299,7 +299,7 @@
 			{
 				"time":"50952.98",
 				"band":"U",
-				"e_magnitude":"0.16",
+				"e_magnitude":"0.016",
 				"magnitude":"11.973",
 				"u_time":"MJD",
 				"source":"1"
@@ -307,7 +307,7 @@
 			{
 				"time":"50952.98",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"11.880",
 				"u_time":"MJD",
 				"source":"1"
@@ -315,7 +315,7 @@
 			{
 				"time":"50954.03",
 				"band":"B",
-				"e_magnitude":"0.19",
+				"e_magnitude":"0.019",
 				"magnitude":"12.232",
 				"u_time":"MJD",
 				"source":"1"
@@ -323,7 +323,7 @@
 			{
 				"time":"50954.03",
 				"band":"I",
-				"e_magnitude":"0.45",
+				"e_magnitude":"0.045",
 				"magnitude":"11.747",
 				"u_time":"MJD",
 				"source":"1"
@@ -331,7 +331,7 @@
 			{
 				"time":"50954.03",
 				"band":"R",
-				"e_magnitude":"0.29",
+				"e_magnitude":"0.029",
 				"magnitude":"11.716",
 				"u_time":"MJD",
 				"source":"1"
@@ -339,7 +339,7 @@
 			{
 				"time":"50954.03",
 				"band":"U",
-				"e_magnitude":"0.48",
+				"e_magnitude":"0.048",
 				"magnitude":"12.034",
 				"u_time":"MJD",
 				"source":"1"
@@ -347,7 +347,7 @@
 			{
 				"time":"50954.03",
 				"band":"V",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"11.903",
 				"u_time":"MJD",
 				"source":"1"
@@ -355,7 +355,7 @@
 			{
 				"time":"50957.02",
 				"band":"I",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"11.815",
 				"u_time":"MJD",
 				"source":"1"
@@ -363,7 +363,7 @@
 			{
 				"time":"50958.97",
 				"band":"B",
-				"e_magnitude":"0.16",
+				"e_magnitude":"0.016",
 				"magnitude":"12.450",
 				"u_time":"MJD",
 				"source":"1"
@@ -371,7 +371,7 @@
 			{
 				"time":"50958.97",
 				"band":"I",
-				"e_magnitude":"0.19",
+				"e_magnitude":"0.019",
 				"magnitude":"11.982",
 				"u_time":"MJD",
 				"source":"1"
@@ -379,7 +379,7 @@
 			{
 				"time":"50958.97",
 				"band":"R",
-				"e_magnitude":"0.17",
+				"e_magnitude":"0.017",
 				"magnitude":"11.855",
 				"u_time":"MJD",
 				"source":"1"
@@ -387,7 +387,7 @@
 			{
 				"time":"50958.97",
 				"band":"U",
-				"e_magnitude":"0.46",
+				"e_magnitude":"0.046",
 				"magnitude":"12.444",
 				"u_time":"MJD",
 				"source":"1"
@@ -395,7 +395,7 @@
 			{
 				"time":"50958.97",
 				"band":"V",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"11.998",
 				"u_time":"MJD",
 				"source":"1"
@@ -403,7 +403,7 @@
 			{
 				"time":"50959.96",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.087",
 				"u_time":"MJD",
 				"source":"1"
@@ -411,7 +411,7 @@
 			{
 				"time":"50959.96",
 				"band":"R",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"11.959",
 				"u_time":"MJD",
 				"source":"1"
@@ -419,7 +419,7 @@
 			{
 				"time":"50959.96",
 				"band":"U",
-				"e_magnitude":"0.30",
+				"e_magnitude":"0.03",
 				"magnitude":"12.542",
 				"u_time":"MJD",
 				"source":"1"
@@ -427,7 +427,7 @@
 			{
 				"time":"50959.96",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.075",
 				"u_time":"MJD",
 				"source":"1"
@@ -435,7 +435,7 @@
 			{
 				"time":"50963.95",
 				"band":"B",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"12.872",
 				"u_time":"MJD",
 				"source":"1"
@@ -443,7 +443,7 @@
 			{
 				"time":"50963.95",
 				"band":"I",
-				"e_magnitude":"0.17",
+				"e_magnitude":"0.017",
 				"magnitude":"12.349",
 				"u_time":"MJD",
 				"source":"1"
@@ -451,7 +451,7 @@
 			{
 				"time":"50963.95",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.279",
 				"u_time":"MJD",
 				"source":"1"
@@ -459,7 +459,7 @@
 			{
 				"time":"50963.95",
 				"band":"U",
-				"e_magnitude":"0.24",
+				"e_magnitude":"0.024",
 				"magnitude":"12.950",
 				"u_time":"MJD",
 				"source":"1"
@@ -467,7 +467,7 @@
 			{
 				"time":"50963.95",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.323",
 				"u_time":"MJD",
 				"source":"1"
@@ -475,7 +475,7 @@
 			{
 				"time":"50965.00",
 				"band":"B",
-				"e_magnitude":"0.11",
+				"e_magnitude":"0.011",
 				"magnitude":"12.972",
 				"u_time":"MJD",
 				"source":"1"
@@ -483,7 +483,7 @@
 			{
 				"time":"50965.00",
 				"band":"I",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"12.380",
 				"u_time":"MJD",
 				"source":"1"
@@ -491,7 +491,7 @@
 			{
 				"time":"50965.00",
 				"band":"R",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"12.346",
 				"u_time":"MJD",
 				"source":"1"
@@ -499,7 +499,7 @@
 			{
 				"time":"50965.00",
 				"band":"U",
-				"e_magnitude":"0.25",
+				"e_magnitude":"0.025",
 				"magnitude":"13.066",
 				"u_time":"MJD",
 				"source":"1"
@@ -507,7 +507,7 @@
 			{
 				"time":"50965.00",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.390",
 				"u_time":"MJD",
 				"source":"1"
@@ -515,7 +515,7 @@
 			{
 				"time":"50967.96",
 				"band":"B",
-				"e_magnitude":"0.12",
+				"e_magnitude":"0.012",
 				"magnitude":"13.316",
 				"u_time":"MJD",
 				"source":"1"
@@ -523,7 +523,7 @@
 			{
 				"time":"50967.96",
 				"band":"I",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"12.341",
 				"u_time":"MJD",
 				"source":"1"
@@ -531,7 +531,7 @@
 			{
 				"time":"50967.96",
 				"band":"R",
-				"e_magnitude":"0.13",
+				"e_magnitude":"0.013",
 				"magnitude":"12.432",
 				"u_time":"MJD",
 				"source":"1"
@@ -539,7 +539,7 @@
 			{
 				"time":"50967.96",
 				"band":"U",
-				"e_magnitude":"0.27",
+				"e_magnitude":"0.027",
 				"magnitude":"13.509",
 				"u_time":"MJD",
 				"source":"1"
@@ -547,7 +547,7 @@
 			{
 				"time":"50967.96",
 				"band":"V",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"12.570",
 				"u_time":"MJD",
 				"source":"1"
@@ -555,7 +555,7 @@
 			{
 				"time":"50970.96",
 				"band":"I",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"12.286",
 				"u_time":"MJD",
 				"source":"1"
@@ -563,7 +563,7 @@
 			{
 				"time":"50970.96",
 				"band":"R",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"12.453",
 				"u_time":"MJD",
 				"source":"1"
@@ -571,7 +571,7 @@
 			{
 				"time":"50970.96",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.711",
 				"u_time":"MJD",
 				"source":"1"
@@ -579,7 +579,7 @@
 			{
 				"time":"50972.00",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.242",
 				"u_time":"MJD",
 				"source":"1"
@@ -587,7 +587,7 @@
 			{
 				"time":"50972.00",
 				"band":"R",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.450",
 				"u_time":"MJD",
 				"source":"1"
@@ -595,7 +595,7 @@
 			{
 				"time":"50972.00",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"12.751",
 				"u_time":"MJD",
 				"source":"1"
@@ -603,7 +603,7 @@
 			{
 				"time":"50974.98",
 				"band":"I",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"12.181",
 				"u_time":"MJD",
 				"source":"1"
@@ -611,7 +611,7 @@
 			{
 				"time":"50974.98",
 				"band":"R",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.487",
 				"u_time":"MJD",
 				"source":"1"
@@ -619,7 +619,7 @@
 			{
 				"time":"50974.98",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"12.919",
 				"u_time":"MJD",
 				"source":"1"
@@ -627,7 +627,7 @@
 			{
 				"time":"50977.99",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.124",
 				"u_time":"MJD",
 				"source":"1"
@@ -635,7 +635,7 @@
 			{
 				"time":"50977.99",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.551",
 				"u_time":"MJD",
 				"source":"1"
@@ -643,7 +643,7 @@
 			{
 				"time":"50977.99",
 				"band":"V",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"13.071",
 				"u_time":"MJD",
 				"source":"1"
@@ -651,7 +651,7 @@
 			{
 				"time":"50982.97",
 				"band":"B",
-				"e_magnitude":"0.11",
+				"e_magnitude":"0.011",
 				"magnitude":"14.825",
 				"u_time":"MJD",
 				"source":"1"
@@ -659,7 +659,7 @@
 			{
 				"time":"50982.97",
 				"band":"I",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"12.298",
 				"u_time":"MJD",
 				"source":"1"
@@ -667,7 +667,7 @@
 			{
 				"time":"50982.97",
 				"band":"R",
-				"e_magnitude":"0.24",
+				"e_magnitude":"0.024",
 				"magnitude":"12.861",
 				"u_time":"MJD",
 				"source":"1"
@@ -675,7 +675,7 @@
 			{
 				"time":"50982.97",
 				"band":"U",
-				"e_magnitude":"0.25",
+				"e_magnitude":"0.025",
 				"magnitude":"15.212",
 				"u_time":"MJD",
 				"source":"1"
@@ -683,7 +683,7 @@
 			{
 				"time":"50982.97",
 				"band":"V",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.426",
 				"u_time":"MJD",
 				"source":"1"
@@ -691,7 +691,7 @@
 			{
 				"time":"50983.98",
 				"band":"B",
-				"e_magnitude":"0.11",
+				"e_magnitude":"0.011",
 				"magnitude":"14.869",
 				"u_time":"MJD",
 				"source":"1"
@@ -699,7 +699,7 @@
 			{
 				"time":"50983.98",
 				"band":"I",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"12.374",
 				"u_time":"MJD",
 				"source":"1"
@@ -707,7 +707,7 @@
 			{
 				"time":"50983.98",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.938",
 				"u_time":"MJD",
 				"source":"1"
@@ -715,7 +715,7 @@
 			{
 				"time":"50983.98",
 				"band":"U",
-				"e_magnitude":"0.25",
+				"e_magnitude":"0.025",
 				"magnitude":"15.292",
 				"u_time":"MJD",
 				"source":"1"
@@ -723,7 +723,7 @@
 			{
 				"time":"50983.98",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.505",
 				"u_time":"MJD",
 				"source":"1"
@@ -731,7 +731,7 @@
 			{
 				"time":"50987.02",
 				"band":"B",
-				"e_magnitude":"0.19",
+				"e_magnitude":"0.019",
 				"magnitude":"15.010",
 				"u_time":"MJD",
 				"source":"1"
@@ -739,7 +739,7 @@
 			{
 				"time":"50987.02",
 				"band":"I",
-				"e_magnitude":"0.18",
+				"e_magnitude":"0.018",
 				"magnitude":"12.562",
 				"u_time":"MJD",
 				"source":"1"
@@ -747,7 +747,7 @@
 			{
 				"time":"50987.02",
 				"band":"R",
-				"e_magnitude":"0.19",
+				"e_magnitude":"0.019",
 				"magnitude":"13.153",
 				"u_time":"MJD",
 				"source":"1"
@@ -755,7 +755,7 @@
 			{
 				"time":"50987.02",
 				"band":"U",
-				"e_magnitude":"0.47",
+				"e_magnitude":"0.047",
 				"magnitude":"15.355",
 				"u_time":"MJD",
 				"source":"1"
@@ -763,7 +763,7 @@
 			{
 				"time":"50987.02",
 				"band":"V",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"13.679",
 				"u_time":"MJD",
 				"source":"1"
@@ -771,7 +771,7 @@
 			{
 				"time":"50987.95",
 				"band":"B",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"15.069",
 				"u_time":"MJD",
 				"source":"1"
@@ -779,7 +779,7 @@
 			{
 				"time":"50987.95",
 				"band":"I",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.696",
 				"u_time":"MJD",
 				"source":"1"
@@ -787,7 +787,7 @@
 			{
 				"time":"50987.95",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.208",
 				"u_time":"MJD",
 				"source":"1"
@@ -795,7 +795,7 @@
 			{
 				"time":"50987.95",
 				"band":"U",
-				"e_magnitude":"0.26",
+				"e_magnitude":"0.026",
 				"magnitude":"15.473",
 				"u_time":"MJD",
 				"source":"1"
@@ -803,7 +803,7 @@
 			{
 				"time":"50987.95",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"13.725",
 				"u_time":"MJD",
 				"source":"1"
@@ -811,7 +811,7 @@
 			{
 				"time":"50996.98",
 				"band":"B",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"15.291",
 				"u_time":"MJD",
 				"source":"1"
@@ -819,7 +819,7 @@
 			{
 				"time":"50996.98",
 				"band":"I",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"13.214",
 				"u_time":"MJD",
 				"source":"1"
@@ -827,7 +827,7 @@
 			{
 				"time":"50996.98",
 				"band":"R",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.608",
 				"u_time":"MJD",
 				"source":"1"
@@ -835,7 +835,7 @@
 			{
 				"time":"50996.98",
 				"band":"U",
-				"e_magnitude":"0.47",
+				"e_magnitude":"0.047",
 				"magnitude":"15.673",
 				"u_time":"MJD",
 				"source":"1"
@@ -843,7 +843,7 @@
 			{
 				"time":"50996.98",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"14.041",
 				"u_time":"MJD",
 				"source":"1"
@@ -851,7 +851,7 @@
 			{
 				"time":"50997.00",
 				"band":"B",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"15.315",
 				"u_time":"MJD",
 				"source":"1"
@@ -859,7 +859,7 @@
 			{
 				"time":"50997.00",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.214",
 				"u_time":"MJD",
 				"source":"1"
@@ -867,7 +867,7 @@
 			{
 				"time":"50997.00",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.612",
 				"u_time":"MJD",
 				"source":"1"
@@ -875,7 +875,7 @@
 			{
 				"time":"50997.00",
 				"band":"U",
-				"e_magnitude":"0.48",
+				"e_magnitude":"0.048",
 				"magnitude":"15.645",
 				"u_time":"MJD",
 				"source":"1"
@@ -883,7 +883,7 @@
 			{
 				"time":"50997.00",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"14.051",
 				"u_time":"MJD",
 				"source":"1"
@@ -891,7 +891,7 @@
 			{
 				"time":"50997.96",
 				"band":"B",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"15.326",
 				"u_time":"MJD",
 				"source":"1"
@@ -899,7 +899,7 @@
 			{
 				"time":"50997.96",
 				"band":"I",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"13.263",
 				"u_time":"MJD",
 				"source":"1"
@@ -907,7 +907,7 @@
 			{
 				"time":"50997.96",
 				"band":"R",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"13.637",
 				"u_time":"MJD",
 				"source":"1"
@@ -915,7 +915,7 @@
 			{
 				"time":"50997.96",
 				"band":"U",
-				"e_magnitude":"0.44",
+				"e_magnitude":"0.044",
 				"magnitude":"15.677",
 				"u_time":"MJD",
 				"source":"1"
@@ -923,7 +923,7 @@
 			{
 				"time":"50997.96",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"14.071",
 				"u_time":"MJD",
 				"source":"1"
@@ -931,7 +931,7 @@
 			{
 				"time":"50998.98",
 				"band":"B",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"15.346",
 				"u_time":"MJD",
 				"source":"1"
@@ -939,7 +939,7 @@
 			{
 				"time":"50998.98",
 				"band":"I",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"13.320",
 				"u_time":"MJD",
 				"source":"1"
@@ -947,7 +947,7 @@
 			{
 				"time":"50998.98",
 				"band":"R",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"13.684",
 				"u_time":"MJD",
 				"source":"1"
@@ -955,7 +955,7 @@
 			{
 				"time":"50998.98",
 				"band":"U",
-				"e_magnitude":"0.29",
+				"e_magnitude":"0.029",
 				"magnitude":"15.698",
 				"u_time":"MJD",
 				"source":"1"
@@ -963,7 +963,7 @@
 			{
 				"time":"50998.98",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"14.102",
 				"u_time":"MJD",
 				"source":"1"
@@ -971,7 +971,7 @@
 			{
 				"time":"50999.98",
 				"band":"B",
-				"e_magnitude":"0.14",
+				"e_magnitude":"0.014",
 				"magnitude":"15.345",
 				"u_time":"MJD",
 				"source":"1"
@@ -979,7 +979,7 @@
 			{
 				"time":"50999.98",
 				"band":"I",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.356",
 				"u_time":"MJD",
 				"source":"1"
@@ -987,7 +987,7 @@
 			{
 				"time":"50999.98",
 				"band":"R",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.713",
 				"u_time":"MJD",
 				"source":"1"
@@ -995,7 +995,7 @@
 			{
 				"time":"50999.98",
 				"band":"U",
-				"e_magnitude":"0.50",
+				"e_magnitude":"0.05",
 				"magnitude":"15.678",
 				"u_time":"MJD",
 				"source":"1"
@@ -1003,7 +1003,7 @@
 			{
 				"time":"50999.98",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"14.121",
 				"u_time":"MJD",
 				"source":"1"
@@ -1011,7 +1011,7 @@
 			{
 				"time":"51001.97",
 				"band":"B",
-				"e_magnitude":"0.14",
+				"e_magnitude":"0.014",
 				"magnitude":"15.383",
 				"u_time":"MJD",
 				"source":"1"
@@ -1019,7 +1019,7 @@
 			{
 				"time":"51001.97",
 				"band":"I",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.461",
 				"u_time":"MJD",
 				"source":"1"
@@ -1027,7 +1027,7 @@
 			{
 				"time":"51001.97",
 				"band":"R",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.785",
 				"u_time":"MJD",
 				"source":"1"
@@ -1035,7 +1035,7 @@
 			{
 				"time":"51001.97",
 				"band":"U",
-				"e_magnitude":"0.51",
+				"e_magnitude":"0.051",
 				"magnitude":"15.790",
 				"u_time":"MJD",
 				"source":"1"
@@ -1043,7 +1043,7 @@
 			{
 				"time":"51001.97",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"14.189",
 				"u_time":"MJD",
 				"source":"1"
@@ -1051,7 +1051,7 @@
 			{
 				"time":"51003.00",
 				"band":"B",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"15.404",
 				"u_time":"MJD",
 				"source":"1"
@@ -1059,7 +1059,7 @@
 			{
 				"time":"51003.00",
 				"band":"I",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.521",
 				"u_time":"MJD",
 				"source":"1"
@@ -1067,7 +1067,7 @@
 			{
 				"time":"51003.00",
 				"band":"R",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.810",
 				"u_time":"MJD",
 				"source":"1"
@@ -1075,7 +1075,7 @@
 			{
 				"time":"51003.00",
 				"band":"U",
-				"e_magnitude":"0.54",
+				"e_magnitude":"0.054",
 				"magnitude":"15.813",
 				"u_time":"MJD",
 				"source":"1"
@@ -1083,7 +1083,7 @@
 			{
 				"time":"51003.00",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"14.200",
 				"u_time":"MJD",
 				"source":"1"
@@ -1091,7 +1091,7 @@
 			{
 				"time":"51003.96",
 				"band":"B",
-				"e_magnitude":"0.14",
+				"e_magnitude":"0.014",
 				"magnitude":"15.410",
 				"u_time":"MJD",
 				"source":"1"
@@ -1099,7 +1099,7 @@
 			{
 				"time":"51003.96",
 				"band":"I",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.562",
 				"u_time":"MJD",
 				"source":"1"
@@ -1107,7 +1107,7 @@
 			{
 				"time":"51003.96",
 				"band":"R",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"13.839",
 				"u_time":"MJD",
 				"source":"1"
@@ -1115,7 +1115,7 @@
 			{
 				"time":"51003.96",
 				"band":"U",
-				"e_magnitude":"0.49",
+				"e_magnitude":"0.049",
 				"magnitude":"15.780",
 				"u_time":"MJD",
 				"source":"1"
@@ -1123,7 +1123,7 @@
 			{
 				"time":"51003.96",
 				"band":"V",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"14.222",
 				"u_time":"MJD",
 				"source":"1"
@@ -1131,7 +1131,7 @@
 			{
 				"time":"51004.95",
 				"band":"B",
-				"e_magnitude":"0.14",
+				"e_magnitude":"0.014",
 				"magnitude":"15.436",
 				"u_time":"MJD",
 				"source":"1"
@@ -1139,7 +1139,7 @@
 			{
 				"time":"51004.95",
 				"band":"I",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"13.607",
 				"u_time":"MJD",
 				"source":"1"
@@ -1147,7 +1147,7 @@
 			{
 				"time":"51004.95",
 				"band":"R",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"13.884",
 				"u_time":"MJD",
 				"source":"1"
@@ -1155,7 +1155,7 @@
 			{
 				"time":"51004.95",
 				"band":"U",
-				"e_magnitude":"0.51",
+				"e_magnitude":"0.051",
 				"magnitude":"15.802",
 				"u_time":"MJD",
 				"source":"1"
@@ -1163,7 +1163,7 @@
 			{
 				"time":"51004.95",
 				"band":"V",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"14.257",
 				"u_time":"MJD",
 				"source":"1"
@@ -1171,7 +1171,7 @@
 			{
 				"time":"51005.96",
 				"band":"B",
-				"e_magnitude":"0.14",
+				"e_magnitude":"0.014",
 				"magnitude":"15.444",
 				"u_time":"MJD",
 				"source":"1"
@@ -1179,7 +1179,7 @@
 			{
 				"time":"51005.96",
 				"band":"I",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.654",
 				"u_time":"MJD",
 				"source":"1"
@@ -1187,7 +1187,7 @@
 			{
 				"time":"51005.96",
 				"band":"R",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.910",
 				"u_time":"MJD",
 				"source":"1"
@@ -1195,7 +1195,7 @@
 			{
 				"time":"51005.96",
 				"band":"U",
-				"e_magnitude":"0.29",
+				"e_magnitude":"0.029",
 				"magnitude":"15.833",
 				"u_time":"MJD",
 				"source":"1"
@@ -1203,7 +1203,7 @@
 			{
 				"time":"51005.96",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"14.285",
 				"u_time":"MJD",
 				"source":"1"
@@ -1211,7 +1211,7 @@
 			{
 				"time":"51006.95",
 				"band":"B",
-				"e_magnitude":"0.13",
+				"e_magnitude":"0.013",
 				"magnitude":"15.467",
 				"u_time":"MJD",
 				"source":"1"
@@ -1219,7 +1219,7 @@
 			{
 				"time":"51006.95",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.700",
 				"u_time":"MJD",
 				"source":"1"
@@ -1227,7 +1227,7 @@
 			{
 				"time":"51006.95",
 				"band":"R",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.953",
 				"u_time":"MJD",
 				"source":"1"
@@ -1235,7 +1235,7 @@
 			{
 				"time":"51006.95",
 				"band":"U",
-				"e_magnitude":"0.46",
+				"e_magnitude":"0.046",
 				"magnitude":"15.828",
 				"u_time":"MJD",
 				"source":"1"
@@ -1243,7 +1243,7 @@
 			{
 				"time":"51006.95",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"14.321",
 				"u_time":"MJD",
 				"source":"1"
@@ -1251,7 +1251,7 @@
 			{
 				"time":"51007.95",
 				"band":"B",
-				"e_magnitude":"0.13",
+				"e_magnitude":"0.013",
 				"magnitude":"15.486",
 				"u_time":"MJD",
 				"source":"1"
@@ -1259,7 +1259,7 @@
 			{
 				"time":"51007.95",
 				"band":"I",
-				"e_magnitude":"0.11",
+				"e_magnitude":"0.011",
 				"magnitude":"13.762",
 				"u_time":"MJD",
 				"source":"1"
@@ -1267,7 +1267,7 @@
 			{
 				"time":"51007.95",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.984",
 				"u_time":"MJD",
 				"source":"1"
@@ -1275,7 +1275,7 @@
 			{
 				"time":"51007.95",
 				"band":"U",
-				"e_magnitude":"0.47",
+				"e_magnitude":"0.047",
 				"magnitude":"15.864",
 				"u_time":"MJD",
 				"source":"1"
@@ -1283,7 +1283,7 @@
 			{
 				"time":"51007.95",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"14.349",
 				"u_time":"MJD",
 				"source":"1"

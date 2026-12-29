@@ -1,6 +1,9 @@
 {
 	"SN1990B":{
 		"name":"SN1990B",
+		"errors":[
+			{"value":"2001ApJ...553..886C","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2001ApJ...553..886C",
