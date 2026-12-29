@@ -2,11 +2,13 @@
 	"SN1995J":{
 		"name":"SN1995J",
 		"sources":[
-			{"bibcode":"1995IAUC.6157....1J","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06157.html","alias":"1"}
+			{"bibcode":"1995IAUC.6157....1J","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06157.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"49811.455","magnitude":"16.5","observer":"W. Johnson","description":"band not stated; approximate; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"49814.2","band":"R","system":"Vega","magnitude":"16.4","e_magnitude":"0.1","telescope":"Whipple Observatory 1.2m","source":"1"}
+			{"u_time":"MJD","time":"49814.2","band":"R","system":"Vega","magnitude":"16.4","e_magnitude":"0.1","telescope":"Whipple Observatory 1.2m","source":"1"},
+			{"u_time":"MJD","time":"49832.23","band":"Bj","magnitude":"17.1","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ095, measured on the digitized scan against Pan-STARRS stars","source":"2"}
 		]
 	}
 }

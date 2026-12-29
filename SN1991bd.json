@@ -6,11 +6,14 @@
 		],
 		"sources":[
 			{"bibcode":"1991IAUC.5367....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05367.html","alias":"1"},
-			{"bibcode":"1991IAUC.5370....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05370.html","alias":"2"}
+			{"bibcode":"1991IAUC.5370....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05370.html","alias":"2"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"48541.7","band":"V","system":"Vega","magnitude":"17","telescope":"UK Schmidt","description":"approximate","source":"1"},
-			{"u_time":"MJD","time":"48544.5","e_time":"0.5","magnitude":"16.5","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"2"}
+			{"u_time":"MJD","time":"48543.43","band":"Bj","magnitude":"17.4","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ835, measured on the digitized scan against Pan-STARRS stars","source":"3"},
+			{"u_time":"MJD","time":"48544.5","e_time":"0.5","magnitude":"16.5","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"2"},
+			{"u_time":"MJD","time":"48561.37","band":"I","system":"Vega","magnitude":"16.2","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI835, measured on the digitized scan against Pan-STARRS stars","source":"3"}
 		]
 	}
 }

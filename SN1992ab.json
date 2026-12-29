@@ -1,0 +1,11 @@
+{
+	"SN1992ab":{
+		"name":"SN1992ab",
+		"sources":[
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48799.31","band":"R","system":"Vega","magnitude":"16.6","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP660, measured on the digitized scan against Pan-STARRS stars","source":"1"}
+		]
+	}
+}

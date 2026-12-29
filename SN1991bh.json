@@ -2,9 +2,11 @@
 	"SN1991bh":{
 		"name":"SN1991bh",
 		"sources":[
-			{
-				"bibcode":"2011PhDT.......384S"
-			}
+			{"bibcode":"2011PhDT.......384S","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48596.23","band":"Bj","magnitude":"19.2","e_magnitude":"0.4","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ615, measured on the digitized scan against Pan-STARRS stars; light of the host galaxy may be included","source":"2"}
 		],
 		"redshift":[
 			{

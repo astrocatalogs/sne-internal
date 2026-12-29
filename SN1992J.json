@@ -2,10 +2,12 @@
 	"SN1992J":{
 		"name":"SN1992J",
 		"sources":[
-			{"bibcode":"1992IAUC.5467....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05467.html","alias":"1"}
+			{"bibcode":"1992IAUC.5467....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05467.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48686.3","band":"V","system":"Vega","magnitude":"18.35","observer":"K. Janes","telescope":"CTIO 0.9m","source":"1"}
+			{"u_time":"MJD","time":"48686.3","band":"V","system":"Vega","magnitude":"18.35","observer":"K. Janes","telescope":"CTIO 0.9m","source":"1"},
+			{"u_time":"MJD","time":"48711.49","band":"R","system":"Vega","magnitude":"19.4","e_magnitude":"0.2","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS500, measured on the digitized scan against Pan-STARRS stars","source":"2"}
 		]
 	}
 }

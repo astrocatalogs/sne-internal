@@ -2,10 +2,12 @@
 	"SN1991ag":{
 		"name":"SN1991ag",
 		"sources":[
-			{"bibcode":"1991IAUC.5287....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05287.html","alias":"1"}
+			{"bibcode":"1991IAUC.5287....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05287.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48416.19","band":"pg","magnitude":"15","telescope":"CTIO Curtis Schmidt","description":"approximate; unfiltered IIa-O plate","source":"1"}
+			{"u_time":"MJD","time":"48416.19","band":"pg","magnitude":"15","telescope":"CTIO Curtis Schmidt","description":"approximate; unfiltered IIa-O plate","source":"1"},
+			{"u_time":"MJD","time":"48498.49","band":"R","system":"Vega","magnitude":"17.8","e_magnitude":"0.2","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS185, measured on the digitized scan against USNO-B stars","source":"2"}
 		]
 	}
 }

@@ -1,0 +1,12 @@
+{
+	"AT1996cs":{
+		"name":"AT1996cs",
+		"sources":[
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50127.38","band":"Bj","magnitude":"15.4","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ504, measured on the digitized scan against Pan-STARRS stars","source":"1"},
+			{"u_time":"MJD","time":"50218.21","band":"R","system":"Vega","magnitude":"17.9","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP504, measured on the digitized scan against Pan-STARRS stars","source":"1"}
+		]
+	}
+}

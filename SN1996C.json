@@ -7,21 +7,24 @@
 		"sources":[
 			{"bibcode":"1996IAUC.6317....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06317.html","alias":"1"},
 			{"bibcode":"1996IAUC.6325....2S","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06325.html","alias":"2"},
-			{"bibcode":"1996IBVS.4312....1B","alias":"3"}
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"3"},
+			{"bibcode":"1996IBVS.4312....1B","alias":"4"}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"50127.47","band":"I","system":"Vega","magnitude":"16.7","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI221, measured on the digitized scan against Pan-STARRS stars","source":"3"},
 			{"u_time":"MJD","time":"50128.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"approximate; IV-N plate","source":"1"},
 			{"u_time":"MJD","time":"50130.5","band":"V","system":"Vega","magnitude":"16","telescope":"Whipple Observatory 1.2m","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"50136.52","band":"Bj","magnitude":"16.7","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ221, measured on the digitized scan against Pan-STARRS stars","source":"3"},
 			{"u_time":"MJD","time":"50137.47","band":"V","system":"Vega","magnitude":"16.4","telescope":"DAO 1.82m","description":"preliminary","source":"2"},
-			{"u_time":"MJD","time":"50137.47","band":"V","system":"Vega","magnitude":"16.87","e_magnitude":"0.01","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted","source":"3"},
-			{"u_time":"MJD","time":"50137.47","band":"B","system":"Vega","magnitude":"16.95","e_magnitude":"0.02","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted; from the color B-V","source":"3"},
+			{"u_time":"MJD","time":"50137.47","band":"V","system":"Vega","magnitude":"16.87","e_magnitude":"0.01","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted","source":"4"},
+			{"u_time":"MJD","time":"50137.47","band":"B","system":"Vega","magnitude":"16.95","e_magnitude":"0.02","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted; from the color B-V","source":"4"},
 			{"u_time":"MJD","time":"50138.40","band":"V","system":"Vega","magnitude":"16.4","telescope":"DAO 1.82m","description":"preliminary","source":"2"},
-			{"u_time":"MJD","time":"50138.40","band":"V","system":"Vega","magnitude":"16.91","e_magnitude":"0.02","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted","source":"3"},
-			{"u_time":"MJD","time":"50138.40","band":"B","system":"Vega","magnitude":"17.05","e_magnitude":"0.04","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted; from the color B-V","source":"3"},
-			{"u_time":"MJD","time":"50143.39","band":"V","system":"Vega","magnitude":"17.21","e_magnitude":"0.01","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted","source":"3"},
-			{"u_time":"MJD","time":"50143.39","band":"B","system":"Vega","magnitude":"17.54","e_magnitude":"0.02","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted; from the color B-V","source":"3"},
-			{"u_time":"MJD","time":"50156.40","band":"V","system":"Vega","magnitude":"18.09","e_magnitude":"0.01","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted","source":"3"},
-			{"u_time":"MJD","time":"50156.40","band":"B","system":"Vega","magnitude":"18.90","e_magnitude":"0.05","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted; from the color B-V","source":"3"}
+			{"u_time":"MJD","time":"50138.40","band":"V","system":"Vega","magnitude":"16.91","e_magnitude":"0.02","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted","source":"4"},
+			{"u_time":"MJD","time":"50138.40","band":"B","system":"Vega","magnitude":"17.05","e_magnitude":"0.04","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted; from the color B-V","source":"4"},
+			{"u_time":"MJD","time":"50143.39","band":"V","system":"Vega","magnitude":"17.21","e_magnitude":"0.01","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted","source":"4"},
+			{"u_time":"MJD","time":"50143.39","band":"B","system":"Vega","magnitude":"17.54","e_magnitude":"0.02","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted; from the color B-V","source":"4"},
+			{"u_time":"MJD","time":"50156.40","band":"V","system":"Vega","magnitude":"18.09","e_magnitude":"0.01","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted","source":"4"},
+			{"u_time":"MJD","time":"50156.40","band":"B","system":"Vega","magnitude":"18.90","e_magnitude":"0.05","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted; from the color B-V","source":"4"}
 		]
 	}
 }

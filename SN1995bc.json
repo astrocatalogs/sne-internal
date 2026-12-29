@@ -1,0 +1,11 @@
+{
+	"SN1995bc":{
+		"name":"SN1995bc",
+		"sources":[
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50051.51","band":"Bj","magnitude":"18.5","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ316, measured on the digitized scan against Pan-STARRS stars","source":"1"}
+		]
+	}
+}

@@ -8,9 +8,11 @@
 			{"bibcode":"1995IAUC.6221....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06221.html","alias":"1"},
 			{"bibcode":"1995IAUC.6222....2C","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06222.html","alias":"2"},
 			{"bibcode":"1995IAUC.6227....2J","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06227.html","alias":"3"},
-			{"bibcode":"1995IAUC.6237....3G","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06237.html","alias":"4"}
+			{"bibcode":"1995IAUC.6237....3G","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06237.html","alias":"4"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"5"}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"49957.38","band":"I","system":"Vega","magnitude":"16.2","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI352, measured on the digitized scan against Pan-STARRS stars","source":"5"},
 			{"u_time":"MJD","time":"49957.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"approximate; IV-N plate","source":"1"},
 			{"u_time":"MJD","time":"49961.945","band":"V","system":"Vega","magnitude":"18","observer":"M. Cavagna","source":"2"},
 			{"u_time":"MJD","time":"49964.947","band":"R","system":"Vega","magnitude":"15.5","observer":"E. Jung","source":"3"},

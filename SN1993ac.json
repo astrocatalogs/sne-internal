@@ -2,9 +2,11 @@
 	"SN1993ac":{
 		"name":"SN1993ac",
 		"sources":[
-			{"bibcode":"1993IAUC.5879....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05879.html","alias":"1"}
+			{"bibcode":"1993IAUC.5879....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05879.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"49273.48","band":"Bj","magnitude":"18.5","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ086, measured on the digitized scan against Pan-STARRS stars","source":"2"},
 			{"u_time":"MJD","time":"49273.5","e_time":"0.5","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; IIIa-J plate","source":"1"}
 		]
 	}
