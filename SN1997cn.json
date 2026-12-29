@@ -5,11 +5,13 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1997IAUC.6661....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06661.html","alias":"1"}
+			{"bibcode":"1997IAUC.6661....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06661.html","alias":"1"},
+			{"bibcode":"1998AJ....116.2431T","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50568.5","e_time":"0.5","magnitude":"18.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"50582.6","magnitude":"15.8","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+			{"u_time":"MJD","time":"50582.6","magnitude":"15.8","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50846.5","band":"V","system":"Vega","magnitude":"23.0","upperlimit":true,"telescope":"ESO 3.6m","instrument":"EFOSC2","source":"2"}
 		]
 	}
 }

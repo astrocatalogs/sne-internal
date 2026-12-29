@@ -5,10 +5,13 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1997IAUC.6537....1D","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06537.html","alias":"1"}
+			{"bibcode":"1997IAUC.6537....1D","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06537.html","alias":"1"},
+			{"bibcode":"2001MNRAS.322..361B","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50463.05","band":"R","system":"Vega","magnitude":"16.3","telescope":"ESO 0.9m Dutch","source":"1"}
+			{"u_time":"MJD","time":"50463.05","band":"R","system":"Vega","magnitude":"16.3","telescope":"ESO 0.9m Dutch","source":"1"},
+			{"u_time":"MJD","time":"50493.10","band":"B","system":"Vega","magnitude":"21.6","upperlimit":true,"telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"51140.65","band":"R","system":"Vega","magnitude":"23.8","upperlimit":true,"telescope":"ESO 3.6m","instrument":"EFOSC2","source":"2"}
 		]
 	}
 }

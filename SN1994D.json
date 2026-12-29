@@ -14,7 +14,8 @@
 			{"bibcode":"2003ApJ...596..323B","alias":"7"},
 			{"bibcode":"1999AJ....118.2331V","alias":"8"},
 			{"bibcode":"1995AstL...21..606T","alias":"9"},
-			{"bibcode":"1995A&A...294L...9W","alias":"10"}
+			{"bibcode":"1995A&A...294L...9W","alias":"10"},
+			{"bibcode":"1995AJ....109.2121R","alias":"11"}
 		],
 		"alias":[
 			{
@@ -401,6 +402,7 @@
 				"upperlimit":true,
 				"source":"1"
 			},
+			{"u_time":"MJD","time":"49412.27","band":"R","system":"Vega","magnitude":"18.5","upperlimit":true,"telescope":"Leuschner 0.76m","source":"11"},
 			{"u_time":"MJD","time":"49412.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17","upperlimit":true,"telescope":"Leuschner 0.76m","source":"2"},
 			{"u_time":"MJD","time":"49420.932","band":"visual","magnitude":"13.3","observer":"H. Dahle","source":"3"},
 			{"u_time":"MJD","time":"49421.885","band":"visual","magnitude":"12.9","observer":"O. Midtskogen","source":"3"},
