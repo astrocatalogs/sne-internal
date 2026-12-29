@@ -1,0 +1,17 @@
+{
+	"SN1990L":{
+		"name":"SN1990L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990IAUC.5040....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05040.html","alias":"1"},
+			{"bibcode":"1990IAUC.5028....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05028.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48009.5","e_time":"0.5","magnitude":"17.5","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"1"},
+			{"u_time":"MJD","time":"48029.5","e_time":"0.5","magnitude":"19","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"2"},
+			{"u_time":"MJD","time":"48045.15","band":"V","system":"Vega","magnitude":"19.5","e_magnitude":"0.1","telescope":"KPNO 0.91m","description":"Harris V","source":"2"}
+		]
+	}
+}

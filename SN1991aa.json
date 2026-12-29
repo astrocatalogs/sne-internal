@@ -1,0 +1,17 @@
+{
+	"SN1991aa":{
+		"name":"SN1991aa",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1991IAUC.5263....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05263.html","alias":"1"},
+			{"bibcode":"1991IAUC.5267....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05267.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48383.50","band":"R","system":"Vega","magnitude":"16","telescope":"UK Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"48386.1","band":"V","system":"Vega","magnitude":"15.0","telescope":"ESO 3.6m","instrument":"EFOSC","description":"from a flux calibrated spectrum","source":"2"},
+			{"u_time":"MJD","time":"48386.1","band":"B","system":"Vega","magnitude":"15.0","telescope":"ESO 3.6m","instrument":"EFOSC","description":"from a flux calibrated spectrum","source":"2"}
+		]
+	}
+}

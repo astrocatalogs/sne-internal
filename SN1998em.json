@@ -1,0 +1,15 @@
+{
+	"SN1998em":{
+		"name":"SN1998em",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.7041....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07041.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51099.96","band":"B","system":"Vega","magnitude":"19","upperlimit":true,"telescope":"Cerro El Roble Maksutov","source":"1"},
+			{"u_time":"MJD","time":"51112.96","band":"B","system":"Vega","magnitude":"16.5","telescope":"Cerro El Roble Maksutov","description":"approximate","source":"1"}
+		]
+	}
+}

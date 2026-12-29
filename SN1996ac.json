@@ -1,0 +1,15 @@
+{
+	"SN1996ac":{
+		"name":"SN1996ac",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6406....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06406.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50212.5","band":"U","system":"Vega","magnitude":"16.5","telescope":"UK Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"50224.4","band":"U","system":"Vega","magnitude":"17.5","telescope":"UK Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

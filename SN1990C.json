@@ -2,7 +2,16 @@
 	"SN1990C":{
 		"name":"SN1990C",
 		"sources":[
-			{"bibcode":"1990IAUC.4950....2P"}
+			{"bibcode":"1990IAUC.4950....2P","alias":"1"}
+		],
+		"discoverer":[
+			{"value":"Christian Pollas","source":"1"}
+		],
+		"discoverdate":[
+			{"value":"1990/01/20","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47911.97","magnitude":"19.5","telescope":"CERGA 0.9m Schmidt","description":"band not stated; unfiltered IIIa-J plate","source":"1"}
 		],
 		"alias":[
 			{

@@ -1,0 +1,12 @@
+{
+	"SN1997df":{
+		"name":"SN1997df",
+		"sources":[
+			{"bibcode":"1997IAUC.6745....2C","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06745.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50663.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"21","upperlimit":true,"telescope":"MSSSO 1.27m","source":"1"},
+			{"u_time":"MJD","time":"50675.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"19","telescope":"MSSSO 1.27m","source":"1"}
+		]
+	}
+}

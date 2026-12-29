@@ -1,0 +1,17 @@
+{
+	"SN1997B":{
+		"name":"SN1997B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6535....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06535.html","alias":"1"},
+			{"bibcode":"2006ApJ...638..930S","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50461.91","magnitude":"16.5","observer":"A. Gabrijelcic","description":"band not stated; approximate; CCD","source":"1"},
+			{"u_time":"MJD","time":"50462.03","band":"R","system":"Vega","magnitude":"16.6","observer":"S. Benetti","telescope":"ESO 3.6m","instrument":"EFOSC1","source":"1"},
+			{"u_time":"MJD","time":"52927.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.099","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma","source":"2"}
+		]
+	}
+}

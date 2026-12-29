@@ -1,11 +1,19 @@
 {
 	"SN1992G":{
 		"name":"SN1992G",
+		"errors":[
+			{"value":"1993AJ....106.1101F","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"1993AJ....106.1101F",
 				"alias":"1"
-			}
+			},
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"2"},
+			{"bibcode":"1992IAUC.5452....1K","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05452.html","alias":"3"},
+			{"bibcode":"1992IAUC.5458....1I","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05458.html","alias":"4"},
+			{"bibcode":"1992IAUC.5470....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05470.html","alias":"5"},
+			{"bibcode":"2003ApJ...596..323B","alias":"6"}
 		],
 		"alias":[
 			{
@@ -29,7 +37,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48672.5",
+				"time":"48673.24",
 				"band":"R",
 				"magnitude":"13.65",
 				"u_time":"MJD",
@@ -66,7 +74,7 @@
 			{
 				"time":"48674.27",
 				"band":"V",
-				"magnitude":"13.65",
+				"magnitude":"13.56",
 				"u_time":"MJD",
 				"source":"1"
 			},
@@ -239,7 +247,7 @@
 			{
 				"time":"48694.18",
 				"band":"V",
-				"magnitude":"14.82",
+				"magnitude":"14.52",
 				"u_time":"MJD",
 				"source":"1"
 			},
@@ -908,7 +916,80 @@
 				"magnitude":"17.50",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"48659.5","e_time":"0.5","band":"visual","magnitude":"13","upperlimit":true,"observer":"R. Kushida","source":"3"},
+			{"u_time":"MJD","time":"48661.60","band":"pv","magnitude":"14","observer":"S. Sasaki","description":"approximate; T-Max 400 film","source":"3"},
+			{"u_time":"MJD","time":"48665.75","magnitude":"14","observer":"S. Sasaki","description":"band not stated; approximate; T-Max 400 film","source":"3"},
+			{"u_time":"MJD","time":"48666.54","magnitude":"13.5","observer":"Y. and R. Kushida","description":"band not stated; approximate","source":"3"},
+			{"u_time":"MJD","time":"48668.677","band":"pv","magnitude":"13.9","source":"4"},
+			{"u_time":"MJD","time":"48672.91","band":"visual","magnitude":"13.0","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48673.85","band":"visual","magnitude":"12.7","observer":"P. Pujol","source":"4"},
+			{"u_time":"MJD","time":"48673.91","band":"visual","magnitude":"12.8","observer":"RZD (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48674.88","band":"visual","magnitude":"13.0","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48674.90","band":"visual","magnitude":"12.7","observer":"P. Pujol","source":"4"},
+			{"u_time":"MJD","time":"48674.905","magnitude":"13.7","observer":"BAX (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"48674.93","band":"visual","magnitude":"12.8","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48674.957","band":"visual","magnitude":"13.2","observer":"M. Villi and G. Cortini","source":"4"},
+			{"u_time":"MJD","time":"48675.85","band":"visual","magnitude":"13.2","observer":"DAH (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48675.93","band":"visual","magnitude":"12.7","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48675.95","band":"visual","magnitude":"12.8","observer":"J. Ripero","source":"4"},
+			{"u_time":"MJD","time":"48676.2674","band":"visual","magnitude":"13.5","observer":"KSP (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48676.8","e_time":"0.05","band":"visual","magnitude":"13.8","observer":"PPS (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48677.87","band":"visual","magnitude":"13.4","observer":"DAH (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48677.95","band":"visual","magnitude":"13.5","observer":"A. Mizser","source":"5"},
+			{"u_time":"MJD","time":"48678.068","band":"visual","magnitude":"13.7","observer":"KRB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48678.7","e_time":"0.05","band":"visual","magnitude":"13.4","observer":"SPQ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48678.8","e_time":"0.05","band":"visual","magnitude":"13.8","observer":"PPS (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48678.87","band":"visual","magnitude":"12.9","observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48678.89","band":"visual","magnitude":"12.8","observer":"LTZ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48678.91","band":"visual","magnitude":"12.8","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48679.9","e_time":"0.05","band":"visual","magnitude":"13.4","observer":"MZS (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48679.91","band":"visual","magnitude":"13.0","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48679.97","band":"visual","magnitude":"13.0","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48680.0","e_time":"0.05","band":"visual","magnitude":"13.2","observer":"RZD (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48680.88","band":"visual","magnitude":"12.9","observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48680.9","e_time":"0.05","band":"visual","magnitude":"13.8","observer":"MRX (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48681.101","band":"visual","magnitude":"13.7","observer":"KRB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48681.795","band":"visual","magnitude":"13.8","observer":"BAX (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48681.795","band":"visual","magnitude":"13.9","observer":"M. Tombelli","source":"5"},
+			{"u_time":"MJD","time":"48681.88","band":"visual","magnitude":"12.9","observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48682.98","band":"visual","magnitude":"13.1","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48683.48","band":"visual","magnitude":"13.1","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48684.06","band":"visual","magnitude":"13.9","observer":"DAH (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48684.92","band":"visual","magnitude":"14.2","observer":"DAH (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48684.9708","band":"visual","magnitude":"13.52","observer":"PYG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48685.0486","band":"visual","magnitude":"13.52","observer":"PYG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48685.8","e_time":"0.05","band":"visual","magnitude":"14.0","observer":"PPS (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48687.0138","band":"visual","magnitude":"13.59","observer":"PYG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48687.3292","band":"visual","magnitude":"14.0","observer":"KSP (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48687.42","band":"visual","magnitude":"13.3","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48687.9","e_time":"0.05","band":"visual","magnitude":"13.9","observer":"MRX (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48688.41","band":"visual","magnitude":"13.8","observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48688.47","band":"visual","magnitude":"13.3","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48688.806","band":"visual","magnitude":"14.0","observer":"S. Korth","source":"5"},
+			{"u_time":"MJD","time":"48688.8777","band":"visual","magnitude":"14.1","observer":"PYG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48689.0208","band":"visual","magnitude":"14.1","observer":"PYG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48689.37","band":"visual","magnitude":"13.3","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48689.41","band":"visual","magnitude":"13.8","observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48689.84028","band":"visual","magnitude":"13.8","observer":"MOBM (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48689.9236","band":"visual","magnitude":"14.45","observer":"PYG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48690.34","band":"visual","magnitude":"13.5","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48691.39","band":"visual","magnitude":"13.6","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48691.8506","band":"visual","magnitude":"13.9","upperlimit":true,"observer":"HUR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48693.41","band":"visual","magnitude":"13.5","upperlimit":true,"observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48695.64","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48701.41","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48702.42","band":"visual","magnitude":"15.0","upperlimit":true,"observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48703.41","band":"visual","magnitude":"14.0","upperlimit":true,"observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48703.43","band":"visual","magnitude":"13.5","upperlimit":true,"observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48704.43","band":"visual","magnitude":"14.0","upperlimit":true,"observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48710.48","band":"visual","magnitude":"16.0","observer":"RZD (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48712.9618","band":"visual","magnitude":"14.74","observer":"PYG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48716.0041","band":"visual","magnitude":"15.35","observer":"PYG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48717.9618","band":"visual","magnitude":"15.57","observer":"PYG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48720.9444","band":"visual","magnitude":"14.86","upperlimit":true,"observer":"PYG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48732.8","e_time":"0.05","band":"visual","magnitude":"15.8","observer":"SNO (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49859.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"23.1E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"corrected for Galactic absorption","source":"6"}
 		]
 	}
 }

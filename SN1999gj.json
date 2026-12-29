@@ -1,0 +1,17 @@
+{
+	"SN1999gj":{
+		"name":"SN1999gj",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7330....1H","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07330.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51499.20","magnitude":"17.5","observer":"M. Armstrong","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51514.14","magnitude":"18.0","observer":"M. Armstrong","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51520.16","magnitude":"18.0","observer":"M. Armstrong","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51521.5","band":"V","system":"Vega","magnitude":"19.0","telescope":"Whipple Observatory 1.2m","description":"approximate","source":"1"}
+		]
+	}
+}

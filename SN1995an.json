@@ -1,0 +1,19 @@
+{
+	"SN1995an":{
+		"name":"SN1995an",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6262....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06262.html","alias":"1"},
+			{"bibcode":"1995IAUC.6268....3T","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06268.html","alias":"2"},
+			{"bibcode":"1995IAUC.6278....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06278.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50017.5","e_time":"0.5","magnitude":"17.5","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"1"},
+			{"u_time":"MJD","time":"50041.97","magnitude":"16.7","description":"band not stated; CCD","source":"2"},
+			{"u_time":"MJD","time":"50070.93","band":"V","system":"Vega","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"3"},
+			{"u_time":"MJD","time":"50072.96","band":"V","system":"Vega","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"3"}
+		]
+	}
+}

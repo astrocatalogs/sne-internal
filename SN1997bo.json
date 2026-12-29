@@ -1,0 +1,21 @@
+{
+	"SN1997bo":{
+		"name":"SN1997bo",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6615....2L","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06615.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50489.5","e_time":"0.5","magnitude":"17.5","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50494.5","e_time":"0.5","magnitude":"18.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50508.5","e_time":"0.5","magnitude":"15.7","e_magnitude":"0.2","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50512.5","e_time":"0.5","magnitude":"15.8","e_magnitude":"0.2","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50522.5","e_time":"0.5","magnitude":"15.9","e_magnitude":"0.2","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50534.5","e_time":"0.5","magnitude":"16.0","e_magnitude":"0.2","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50541.5","e_time":"0.5","magnitude":"16.1","e_magnitude":"0.2","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50542.5","e_time":"0.5","magnitude":"16.1","e_magnitude":"0.2","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

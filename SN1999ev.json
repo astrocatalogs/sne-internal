@@ -1,0 +1,12 @@
+{
+	"SN1999ev":{
+		"name":"SN1999ev",
+		"sources":[
+			{"bibcode":"1999IAUC.7306....1H","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07306.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51489.225","magnitude":"14.4","observer":"T. Boles","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51491.211","magnitude":"14.5","observer":"M. Armstrong","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"SN1991bk":{
+		"name":"SN1991bk",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5473....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05473.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48361.0","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate; Tech Pan film","source":"1"},
+			{"u_time":"MJD","time":"48365.9","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate; Tech Pan film","source":"1"},
+			{"u_time":"MJD","time":"48382.9","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate; Tech Pan film","source":"1"},
+			{"u_time":"MJD","time":"48693.1","magnitude":"20.5","upperlimit":true,"telescope":"CERGA 0.9m Schmidt","description":"band not stated; Tech Pan film","source":"1"}
+		]
+	}
+}

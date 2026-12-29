@@ -1,0 +1,14 @@
+{
+	"SN1992ax":{
+		"name":"SN1992ax",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5607....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05607.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48868.5","e_time":"0.5","magnitude":"18.5","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"1"}
+		]
+	}
+}

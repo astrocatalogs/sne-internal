@@ -1,0 +1,11 @@
+{
+	"AT1992bw":{
+		"name":"AT1992bw",
+		"sources":[
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48842.44","band":"Bj","magnitude":"19.55","e_magnitude":"0.35","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ607, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

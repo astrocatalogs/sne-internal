@@ -1,11 +1,15 @@
 {
 	"SN1994aj":{
 		"name":"SN1994aj",
+		"errors":[
+			{"value":"1998MNRAS.294..448B","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"1998MNRAS.294..448B",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1994IAUC.6121....3P","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06121.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -341,7 +345,10 @@
 				"telescope":"ESO NTT",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"49698.16","magnitude":"18","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate","source":"2"},
+			{"u_time":"MJD","time":"49700.3","band":"V","system":"Vega","magnitude":"18.32","e_magnitude":"0.02","observer":"R. Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"49700.3","band":"B","system":"Vega","magnitude":"18.65","observer":"R. Aviles","telescope":"CTIO 0.9m","description":"from the color B-V","source":"2"}
 		]
 	}
 }

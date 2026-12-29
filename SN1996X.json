@@ -1,11 +1,16 @@
 {
 	"SN1996X":{
 		"name":"SN1996X",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2001MNRAS.321..254S",
 				"alias":"1"
-			}
+			},
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"2"},
+			{"bibcode":"1996IAUC.6380....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06380.html","alias":"3"}
 		],
 		"alias":[
 			{
@@ -1459,7 +1464,19 @@
 				"telescope":"HST + WFPC2",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"50185.5","band":"visual","magnitude":"13","observer":"R. Evans","description":"approximate","source":"3"},
+			{"u_time":"MJD","time":"50188.2569","band":"visual","magnitude":"13.6","observer":"SNE (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50189.6","e_time":"0.05","band":"visual","magnitude":"13.5","observer":"CR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50189.93","band":"visual","magnitude":"13.7","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50191.2","e_time":"0.05","band":"V","system":"Vega","magnitude":"13.4","observer":"BJO (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50192.0","e_time":"0.05","band":"visual","magnitude":"13.1","observer":"SNO (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50192.96","band":"visual","magnitude":"13.6","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50193.0","e_time":"0.05","band":"visual","magnitude":"13.4","observer":"SKI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50193.9792","band":"visual","magnitude":"13.6","observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50195.2257","band":"visual","magnitude":"13.1","observer":"SNE (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50197.0","e_time":"0.05","band":"visual","magnitude":"13.2","observer":"SNO (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50211.5","e_time":"0.05","band":"visual","magnitude":"14.1","observer":"CR (AAVSO)","source":"2"}
 		]
 	}
 }

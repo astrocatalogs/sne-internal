@@ -1,0 +1,13 @@
+{
+	"SN1994ab":{
+		"name":"SN1994ab",
+		"sources":[
+			{"bibcode":"1994IAUC.6089....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06089.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49608.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"17","telescope":"UK Schmidt","source":"1"},
+			{"u_time":"MJD","time":"49608.55","band":"I","system":"Vega","magnitude":"17.06","e_magnitude":"0.24","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate IS464, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
+		]
+	}
+}

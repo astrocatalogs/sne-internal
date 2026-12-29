@@ -1,11 +1,16 @@
 {
 	"SN1992H":{
 		"name":"SN1992H",
+		"errors":[
+			{"value":"1996AJ....111.1286C","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"1996AJ....111.1286C",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1992IAUC.5555....4W","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05555.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
 		],
 		"alias":[
 			{
@@ -563,7 +568,10 @@
 				"telescope":"McDonald 210cm",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"48789.14","band":"visual","magnitude":"16.8","observer":"W. Wren","source":"2"},
+			{"u_time":"MJD","time":"49059.24","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.084","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration A","source":"3"},
+			{"u_time":"MJD","time":"49975.84","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.269","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
 		]
 	}
 }

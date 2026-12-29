@@ -2,9 +2,10 @@
 	"SN1995V":{
 		"name":"SN1995V",
 		"sources":[
-			{
-				"bibcode":"1998MNRAS.299..150F"
-			}
+			{"bibcode":"1998MNRAS.299..150F","alias":"1"},
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"2"},
+			{"bibcode":"1995IAUC.6197....2E","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06197.html","alias":"3"},
+			{"bibcode":"1995IAUC.6203....2B","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06203.html","alias":"4"}
 		],
 		"alias":[
 			{
@@ -16,7 +17,33 @@
 			{"time":"49945.97872", "magnitude":"16.45596", "band":"B", "u_time":"MJD"},
 			{"time":"49956.87889", "magnitude":"16.70120", "band":"B", "u_time":"MJD"},
 			{"time":"49994.80851", "magnitude":"17.19670", "band":"B", "u_time":"MJD"},
-			{"time":"50006.88707", "magnitude":"17.47197", "band":"B", "u_time":"MJD"}
+			{"time":"50006.88707", "magnitude":"17.47197", "band":"B", "u_time":"MJD"},
+			{"u_time":"MJD","time":"49930.8","magnitude":"15.0","telescope":"Siding Spring 2.3m","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"49932.1","e_time":"0.05","magnitude":"16.0","observer":"RZD (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"49933.47","band":"V","system":"Vega","magnitude":"15.68","e_magnitude":"0.09","description":"preliminary","source":"4"},
+			{"u_time":"MJD","time":"49933.47","band":"I","system":"Vega","magnitude":"14.15","description":"from the color V-I; preliminary","source":"4"},
+			{"u_time":"MJD","time":"49934.14","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"DAM (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49934.17","magnitude":"15.3","observer":"RZD (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"49935.15","band":"visual","magnitude":"15.5","observer":"SQV (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49935.1563","band":"visual","magnitude":"15.5","observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49936.16","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49946.2","band":"V","system":"Vega","magnitude":"15.86","telescope":"INT","instrument":"IDS","description":"magnitudes derived from spectra; fluxes certain to 15 percent only on August 17","source":"1"},
+			{"u_time":"MJD","time":"49949.5","e_time":"0.05","magnitude":"15.3","observer":"RR (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"49952.02","magnitude":"15.5","observer":"BJO (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"49954.0","e_time":"0.05","band":"visual","magnitude":"15.7","upperlimit":true,"observer":"SNO (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49955.1042","band":"visual","magnitude":"16.2","observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49955.115","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"DAM (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49956.1","e_time":"0.05","band":"visual","magnitude":"15.9","upperlimit":true,"observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49956.104","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"DAM (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49956.3","e_time":"0.05","band":"visual","magnitude":"15.6","observer":"BMK (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49957.2","band":"V","system":"Vega","magnitude":"15.80","telescope":"INT","instrument":"IDS","description":"magnitudes derived from spectra; fluxes certain to 15 percent only on August 17","source":"1"},
+			{"u_time":"MJD","time":"49958.5","e_time":"0.05","magnitude":"15.5","observer":"RR (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"49958.99","magnitude":"15.6","observer":"BJO (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"49959.0","e_time":"0.05","band":"visual","magnitude":"15.0","observer":"SBT (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49980.97","magnitude":"15.6","observer":"BJO (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"49985.03","magnitude":"15.5","observer":"BJO (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"49994.1","band":"V","system":"Vega","magnitude":"15.84","telescope":"INT","instrument":"IDS","description":"magnitudes derived from spectra; fluxes certain to 15 percent only on August 17","source":"1"},
+			{"u_time":"MJD","time":"50006.1","band":"V","system":"Vega","magnitude":"16.24","telescope":"INT","instrument":"IDS","description":"magnitudes derived from spectra; fluxes certain to 15 percent only on August 17","source":"1"}
 		]
 	}
 }

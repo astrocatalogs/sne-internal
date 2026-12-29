@@ -1,0 +1,17 @@
+{
+	"SN1991au":{
+		"name":"SN1991au",
+		"sources":[
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
+		],
+		"dec":[
+			{"value":"+63:30:37.9","u_value":"degrees","source":"1"}
+		],
+		"ra":[
+			{"value":"20:41:11.30","u_value":"hours","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48499.23","band":"R","system":"Vega","magnitude":"19.06","e_magnitude":"0.31","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP106, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

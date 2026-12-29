@@ -1,0 +1,18 @@
+{
+	"SN1998bm":{
+		"name":"SN1998bm",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6882....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06882.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50924.2","magnitude":"17.6","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50925.2","magnitude":"17.4","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50929.919","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.18","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration A","source":"2"},
+			{"u_time":"MJD","time":"51480.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.139","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"}
+		]
+	}
+}

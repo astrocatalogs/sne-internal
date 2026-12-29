@@ -5,7 +5,9 @@
 			{
 				"bibcode":"1993AJ....105.2236S",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1990IAUC.4965....1P","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04965.html","alias":"2"},
+			{"bibcode":"1990IAUC.4977....1B","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04977.html","alias":"3"}
 		],
 		"alias":[
 			{
@@ -15,7 +17,7 @@
 		],
 		"photometry":[
 			{
-				"time":"47932.6",
+				"time":"47932.1",
 				"band":"R",
 				"magnitude":"16.20",
 				"telescope":"Berkeley Auto",
@@ -24,7 +26,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47937.6",
+				"time":"47937.1",
 				"band":"R",
 				"e_magnitude":"0.20",
 				"magnitude":"15.30",
@@ -33,7 +35,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47938.6",
+				"time":"47938.1",
 				"band":"B",
 				"e_magnitude":"0.02",
 				"magnitude":"16.18",
@@ -42,7 +44,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47938.6",
+				"time":"47938.1",
 				"band":"R",
 				"e_magnitude":"0.03",
 				"magnitude":"15.35",
@@ -51,7 +53,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47939.6",
+				"time":"47939.1",
 				"band":"B",
 				"e_magnitude":"0.03",
 				"magnitude":"16.12",
@@ -60,7 +62,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47939.6",
+				"time":"47939.1",
 				"band":"B",
 				"e_magnitude":"0.02",
 				"magnitude":"16.14",
@@ -69,7 +71,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47939.6",
+				"time":"47939.1",
 				"band":"I",
 				"e_magnitude":"0.04",
 				"magnitude":"14.84",
@@ -78,7 +80,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47939.6",
+				"time":"47939.1",
 				"band":"R",
 				"e_magnitude":"0.04",
 				"magnitude":"15.24",
@@ -87,7 +89,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47939.6",
+				"time":"47939.1",
 				"band":"R",
 				"e_magnitude":"0.03",
 				"magnitude":"15.25",
@@ -96,7 +98,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47939.6",
+				"time":"47939.1",
 				"band":"V",
 				"e_magnitude":"0.02",
 				"magnitude":"15.70",
@@ -105,7 +107,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47939.6",
+				"time":"47939.1",
 				"band":"V",
 				"e_magnitude":"0.03",
 				"magnitude":"15.70",
@@ -114,16 +116,16 @@
 				"source":"1"
 			},
 			{
-				"time":"47940.6",
+				"time":"47940.1",
 				"band":"B",
 				"e_magnitude":"0.04",
-				"magnitude":"16.02",
+				"magnitude":"16.12",
 				"telescope":"KPNO .91m",
 				"u_time":"MJD",
 				"source":"1"
 			},
 			{
-				"time":"47940.6",
+				"time":"47940.1",
 				"band":"B",
 				"e_magnitude":"0.02",
 				"magnitude":"16.12",
@@ -132,7 +134,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47940.6",
+				"time":"47940.1",
 				"band":"I",
 				"e_magnitude":"0.05",
 				"magnitude":"14.80",
@@ -141,7 +143,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47940.6",
+				"time":"47940.1",
 				"band":"R",
 				"e_magnitude":"0.03",
 				"magnitude":"15.17",
@@ -150,7 +152,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47940.6",
+				"time":"47940.1",
 				"band":"R",
 				"e_magnitude":"0.05",
 				"magnitude":"15.23",
@@ -159,7 +161,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47940.6",
+				"time":"47940.1",
 				"band":"V",
 				"e_magnitude":"0.04",
 				"magnitude":"15.67",
@@ -168,7 +170,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47940.6",
+				"time":"47940.1",
 				"band":"V",
 				"e_magnitude":"0.02",
 				"magnitude":"15.68",
@@ -177,7 +179,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47943.6",
+				"time":"47943.1",
 				"band":"R",
 				"e_magnitude":"0.04",
 				"magnitude":"15.05",
@@ -186,7 +188,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47943.6",
+				"time":"47943.1",
 				"band":"V",
 				"e_magnitude":"0.04",
 				"magnitude":"15.61",
@@ -195,7 +197,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47944.6",
+				"time":"47944.1",
 				"band":"B",
 				"e_magnitude":"0.04",
 				"magnitude":"16.08",
@@ -204,7 +206,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47944.6",
+				"time":"47944.1",
 				"band":"R",
 				"e_magnitude":"0.04",
 				"magnitude":"15.05",
@@ -213,7 +215,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47944.6",
+				"time":"47944.1",
 				"band":"V",
 				"e_magnitude":"0.03",
 				"magnitude":"15.55",
@@ -222,7 +224,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47947.3",
+				"time":"47946.8",
 				"band":"B",
 				"e_magnitude":"0.03",
 				"magnitude":"16.10",
@@ -231,7 +233,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47947.3",
+				"time":"47946.8",
 				"band":"I",
 				"e_magnitude":"0.03",
 				"magnitude":"14.59",
@@ -240,7 +242,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47947.3",
+				"time":"47946.8",
 				"band":"R",
 				"e_magnitude":"0.04",
 				"magnitude":"15.02",
@@ -249,7 +251,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47947.3",
+				"time":"47946.8",
 				"band":"V",
 				"e_magnitude":"0.03",
 				"magnitude":"15.60",
@@ -258,7 +260,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47948.3",
+				"time":"47947.8",
 				"band":"B",
 				"e_magnitude":"0.03",
 				"magnitude":"16.10",
@@ -267,7 +269,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47948.3",
+				"time":"47947.8",
 				"band":"I",
 				"e_magnitude":"0.04",
 				"magnitude":"14.61",
@@ -276,7 +278,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47948.3",
+				"time":"47947.8",
 				"band":"R",
 				"e_magnitude":"0.04",
 				"magnitude":"15.03",
@@ -285,7 +287,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47948.3",
+				"time":"47947.8",
 				"band":"V",
 				"e_magnitude":"0.03",
 				"magnitude":"15.56",
@@ -294,7 +296,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47950.3",
+				"time":"47949.8",
 				"band":"B",
 				"e_magnitude":"0.03",
 				"magnitude":"16.11",
@@ -303,7 +305,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47950.3",
+				"time":"47949.8",
 				"band":"I",
 				"e_magnitude":"0.03",
 				"magnitude":"14.58",
@@ -312,7 +314,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47950.3",
+				"time":"47949.8",
 				"band":"R",
 				"e_magnitude":"0.03",
 				"magnitude":"15.02",
@@ -321,7 +323,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47950.3",
+				"time":"47949.8",
 				"band":"V",
 				"e_magnitude":"0.02",
 				"magnitude":"15.61",
@@ -330,7 +332,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47951.3",
+				"time":"47950.8",
 				"band":"B",
 				"e_magnitude":"0.04",
 				"magnitude":"16.10",
@@ -339,7 +341,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47951.3",
+				"time":"47950.8",
 				"band":"I",
 				"e_magnitude":"0.05",
 				"magnitude":"14.62",
@@ -348,7 +350,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47951.3",
+				"time":"47950.8",
 				"band":"R",
 				"e_magnitude":"0.04",
 				"magnitude":"15.02",
@@ -357,7 +359,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47951.3",
+				"time":"47950.8",
 				"band":"V",
 				"e_magnitude":"0.03",
 				"magnitude":"15.59",
@@ -366,7 +368,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47952.3",
+				"time":"47951.8",
 				"band":"B",
 				"e_magnitude":"0.03",
 				"magnitude":"16.19",
@@ -375,7 +377,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47952.3",
+				"time":"47951.8",
 				"band":"I",
 				"e_magnitude":"0.03",
 				"magnitude":"14.57",
@@ -384,7 +386,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47952.3",
+				"time":"47951.8",
 				"band":"R",
 				"e_magnitude":"0.03",
 				"magnitude":"15.00",
@@ -393,7 +395,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47952.3",
+				"time":"47951.8",
 				"band":"V",
 				"e_magnitude":"0.02",
 				"magnitude":"15.58",
@@ -402,7 +404,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47953.3",
+				"time":"47952.8",
 				"band":"B",
 				"e_magnitude":"0.03",
 				"magnitude":"16.18",
@@ -411,7 +413,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47953.3",
+				"time":"47952.8",
 				"band":"I",
 				"e_magnitude":"0.03",
 				"magnitude":"14.57",
@@ -420,7 +422,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47953.3",
+				"time":"47952.8",
 				"band":"R",
 				"e_magnitude":"0.03",
 				"magnitude":"14.98",
@@ -429,7 +431,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47953.3",
+				"time":"47952.8",
 				"band":"V",
 				"e_magnitude":"0.02",
 				"magnitude":"15.57",
@@ -438,7 +440,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47954.3",
+				"time":"47953.8",
 				"band":"B",
 				"e_magnitude":"0.02",
 				"magnitude":"16.21",
@@ -447,7 +449,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47954.3",
+				"time":"47953.8",
 				"band":"I",
 				"e_magnitude":"0.03",
 				"magnitude":"14.54",
@@ -456,7 +458,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47954.3",
+				"time":"47953.8",
 				"band":"R",
 				"e_magnitude":"0.03",
 				"magnitude":"14.97",
@@ -465,7 +467,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47954.3",
+				"time":"47953.8",
 				"band":"V",
 				"e_magnitude":"0.02",
 				"magnitude":"15.55",
@@ -474,7 +476,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47955.6",
+				"time":"47955.1",
 				"band":"B",
 				"e_magnitude":"0.01",
 				"magnitude":"16.24",
@@ -483,7 +485,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47958.3",
+				"time":"47957.8",
 				"band":"I",
 				"e_magnitude":"0.03",
 				"magnitude":"14.44",
@@ -492,7 +494,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47958.3",
+				"time":"47957.8",
 				"band":"R",
 				"e_magnitude":"0.03",
 				"magnitude":"14.89",
@@ -501,7 +503,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47958.3",
+				"time":"47957.8",
 				"band":"V",
 				"e_magnitude":"0.02",
 				"magnitude":"15.51",
@@ -510,7 +512,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47959.3",
+				"time":"47958.8",
 				"band":"B",
 				"e_magnitude":"0.03",
 				"magnitude":"16.32",
@@ -519,7 +521,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47959.3",
+				"time":"47958.8",
 				"band":"I",
 				"e_magnitude":"0.03",
 				"magnitude":"14.45",
@@ -528,7 +530,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47959.3",
+				"time":"47958.8",
 				"band":"R",
 				"e_magnitude":"0.03",
 				"magnitude":"14.91",
@@ -537,7 +539,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47959.3",
+				"time":"47958.8",
 				"band":"V",
 				"e_magnitude":"0.02",
 				"magnitude":"15.52",
@@ -546,7 +548,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47959.6",
+				"time":"47959.1",
 				"band":"B",
 				"e_magnitude":"0.04",
 				"magnitude":"16.39",
@@ -555,7 +557,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47960.3",
+				"time":"47959.8",
 				"band":"R",
 				"e_magnitude":"0.06",
 				"magnitude":"14.90",
@@ -564,7 +566,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47973.3",
+				"time":"47972.8",
 				"band":"I",
 				"e_magnitude":"0.04",
 				"magnitude":"14.52",
@@ -573,7 +575,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47973.3",
+				"time":"47972.8",
 				"band":"R",
 				"e_magnitude":"0.03",
 				"magnitude":"15.01",
@@ -582,7 +584,7 @@
 				"source":"1"
 			},
 			{
-				"time":"47973.3",
+				"time":"47972.8",
 				"band":"V",
 				"e_magnitude":"0.04",
 				"magnitude":"15.79",
@@ -591,7 +593,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48063.9",
+				"time":"48063.4",
 				"band":"I",
 				"e_magnitude":"0.03",
 				"magnitude":"15.63",
@@ -600,7 +602,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48063.9",
+				"time":"48063.4",
 				"band":"R",
 				"e_magnitude":"0.03",
 				"magnitude":"16.25",
@@ -609,7 +611,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48063.9",
+				"time":"48063.4",
 				"band":"V",
 				"e_magnitude":"0.08",
 				"magnitude":"17.47",
@@ -618,7 +620,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48067.9",
+				"time":"48067.4",
 				"band":"B",
 				"e_magnitude":"0.16",
 				"magnitude":"19.40",
@@ -627,7 +629,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48067.9",
+				"time":"48067.4",
 				"band":"I",
 				"e_magnitude":"0.04",
 				"magnitude":"15.91",
@@ -636,7 +638,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48067.9",
+				"time":"48067.4",
 				"band":"R",
 				"e_magnitude":"0.04",
 				"magnitude":"16.51",
@@ -645,7 +647,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48067.9",
+				"time":"48067.4",
 				"band":"V",
 				"e_magnitude":"0.08",
 				"magnitude":"17.80",
@@ -654,7 +656,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48071.9",
+				"time":"48071.4",
 				"band":"B",
 				"e_magnitude":"0.18",
 				"magnitude":"19.81",
@@ -663,7 +665,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48071.9",
+				"time":"48071.4",
 				"band":"I",
 				"e_magnitude":"0.07",
 				"magnitude":"16.07",
@@ -672,7 +674,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48071.9",
+				"time":"48071.4",
 				"band":"R",
 				"e_magnitude":"0.08",
 				"magnitude":"16.80",
@@ -681,7 +683,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48071.9",
+				"time":"48071.4",
 				"band":"V",
 				"e_magnitude":"0.17",
 				"magnitude":"18.27",
@@ -690,7 +692,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48076.9",
+				"time":"48076.4",
 				"band":"B",
 				"e_magnitude":"0.21",
 				"magnitude":"20.41",
@@ -699,7 +701,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48076.9",
+				"time":"48076.4",
 				"band":"I",
 				"e_magnitude":"0.06",
 				"magnitude":"16.64",
@@ -708,7 +710,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48076.9",
+				"time":"48076.4",
 				"band":"R",
 				"e_magnitude":"0.07",
 				"magnitude":"17.36",
@@ -717,7 +719,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48076.9",
+				"time":"48076.4",
 				"band":"V",
 				"e_magnitude":"0.08",
 				"magnitude":"18.76",
@@ -726,7 +728,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48084.9",
+				"time":"48084.4",
 				"band":"I",
 				"e_magnitude":"0.07",
 				"magnitude":"16.67",
@@ -735,7 +737,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48084.9",
+				"time":"48084.4",
 				"band":"R",
 				"e_magnitude":"0.08",
 				"magnitude":"17.44",
@@ -744,7 +746,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48084.9",
+				"time":"48084.4",
 				"band":"V",
 				"e_magnitude":"0.11",
 				"magnitude":"18.90",
@@ -753,7 +755,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48104.9",
+				"time":"48104.4",
 				"band":"B",
 				"e_magnitude":"0.22",
 				"magnitude":"20.56",
@@ -762,7 +764,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48104.9",
+				"time":"48104.4",
 				"band":"V",
 				"e_magnitude":"0.12",
 				"magnitude":"19.01",
@@ -771,7 +773,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48115.9",
+				"time":"48115.4",
 				"band":"I",
 				"e_magnitude":"0.09",
 				"magnitude":"16.99",
@@ -780,7 +782,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48115.9",
+				"time":"48115.4",
 				"band":"V",
 				"e_magnitude":"0.16",
 				"magnitude":"19.30",
@@ -789,7 +791,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48127.9",
+				"time":"48127.4",
 				"band":"I",
 				"e_magnitude":"0.09",
 				"magnitude":"17.04",
@@ -798,7 +800,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48127.9",
+				"time":"48127.4",
 				"band":"R",
 				"e_magnitude":"0.09",
 				"magnitude":"17.90",
@@ -807,7 +809,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48127.9",
+				"time":"48127.4",
 				"band":"V",
 				"e_magnitude":"0.13",
 				"magnitude":"19.28",
@@ -816,7 +818,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48149.8",
+				"time":"48149.3",
 				"band":"I",
 				"e_magnitude":"0.09",
 				"magnitude":"17.18",
@@ -825,7 +827,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48149.8",
+				"time":"48149.3",
 				"band":"R",
 				"e_magnitude":"0.11",
 				"magnitude":"18.20",
@@ -834,7 +836,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48149.8",
+				"time":"48149.3",
 				"band":"V",
 				"e_magnitude":"0.14",
 				"magnitude":"19.33",
@@ -843,7 +845,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48174.7",
+				"time":"48174.2",
 				"band":"I",
 				"e_magnitude":"0.14",
 				"magnitude":"17.51",
@@ -852,7 +854,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48174.7",
+				"time":"48174.2",
 				"band":"R",
 				"e_magnitude":"0.16",
 				"magnitude":"18.25",
@@ -861,7 +863,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48178.7",
+				"time":"48178.2",
 				"band":"I",
 				"e_magnitude":"0.08",
 				"magnitude":"17.54",
@@ -870,7 +872,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48178.7",
+				"time":"48178.2",
 				"band":"R",
 				"e_magnitude":"0.10",
 				"magnitude":"18.17",
@@ -879,7 +881,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48184.8",
+				"time":"48184.3",
 				"band":"I",
 				"e_magnitude":"0.09",
 				"magnitude":"17.63",
@@ -888,7 +890,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48184.8",
+				"time":"48184.3",
 				"band":"R",
 				"e_magnitude":"0.12",
 				"magnitude":"18.39",
@@ -897,7 +899,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48184.8",
+				"time":"48184.3",
 				"band":"V",
 				"e_magnitude":"0.19",
 				"magnitude":"19.87",
@@ -906,7 +908,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48188.8",
+				"time":"48188.3",
 				"band":"B",
 				"e_magnitude":"0.30",
 				"magnitude":"21.10",
@@ -915,7 +917,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48188.8",
+				"time":"48188.3",
 				"band":"I",
 				"e_magnitude":"0.08",
 				"magnitude":"17.61",
@@ -924,7 +926,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48188.8",
+				"time":"48188.3",
 				"band":"I",
 				"e_magnitude":"0.08",
 				"magnitude":"17.69",
@@ -933,7 +935,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48188.8",
+				"time":"48188.3",
 				"band":"R",
 				"e_magnitude":"0.10",
 				"magnitude":"18.56",
@@ -942,7 +944,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48188.8",
+				"time":"48188.3",
 				"band":"R",
 				"e_magnitude":"0.13",
 				"magnitude":"18.58",
@@ -951,7 +953,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48188.8",
+				"time":"48188.3",
 				"band":"V",
 				"e_magnitude":"0.14",
 				"magnitude":"19.82",
@@ -960,7 +962,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48188.8",
+				"time":"48188.3",
 				"band":"V",
 				"e_magnitude":"0.13",
 				"magnitude":"19.84",
@@ -969,7 +971,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48204.8",
+				"time":"48204.3",
 				"band":"I",
 				"e_magnitude":"0.12",
 				"magnitude":"17.89",
@@ -978,7 +980,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48204.8",
+				"time":"48204.3",
 				"band":"R",
 				"e_magnitude":"0.13",
 				"magnitude":"18.72",
@@ -987,7 +989,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48236.7",
+				"time":"48236.2",
 				"band":"I",
 				"e_magnitude":"0.13",
 				"magnitude":"18.08",
@@ -996,7 +998,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48236.7",
+				"time":"48236.2",
 				"band":"R",
 				"e_magnitude":"0.15",
 				"magnitude":"18.73",
@@ -1005,7 +1007,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48236.7",
+				"time":"48236.2",
 				"band":"V",
 				"e_magnitude":"0.28",
 				"magnitude":"20.17",
@@ -1014,7 +1016,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48244.7",
+				"time":"48244.2",
 				"band":"I",
 				"e_magnitude":"0.12",
 				"magnitude":"18.27",
@@ -1023,7 +1025,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48244.7",
+				"time":"48244.2",
 				"band":"R",
 				"e_magnitude":"0.13",
 				"magnitude":"18.94",
@@ -1032,7 +1034,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48244.7",
+				"time":"48244.2",
 				"band":"V",
 				"e_magnitude":"0.18",
 				"magnitude":"20.39",
@@ -1041,7 +1043,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48266.6",
+				"time":"48266.1",
 				"band":"R",
 				"e_magnitude":"0.16",
 				"magnitude":"19.10",
@@ -1050,7 +1052,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48272.6",
+				"time":"48272.1",
 				"band":"I",
 				"e_magnitude":"0.15",
 				"magnitude":"18.37",
@@ -1059,7 +1061,7 @@
 				"source":"1"
 			},
 			{
-				"time":"48272.6",
+				"time":"48272.1",
 				"band":"R",
 				"e_magnitude":"0.15",
 				"magnitude":"19.00",
@@ -1068,14 +1070,26 @@
 				"source":"1"
 			},
 			{
-				"time":"48509",
+				"time":"48508.5",
 				"band":"R",
 				"magnitude":"20.8",
 				"telescope":"KPNO 2.1m",
 				"u_time":"MJD",
 				"upperlimit":true,
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"47932.5","e_time":"0.5","magnitude":"19","upperlimit":true,"description":"band not stated; 95 percent confidence limit","source":"2"},
+			{"u_time":"MJD","time":"47937.145","magnitude":"16.7","e_magnitude":"0.5","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"47938.1","band":"J","system":"Vega","magnitude":"14.56","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47938.1","band":"H","system":"Vega","magnitude":"14.44","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47939.1","band":"J","system":"Vega","magnitude":"14.42","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47939.1","band":"H","system":"Vega","magnitude":"14.26","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47943.1","band":"J","system":"Vega","magnitude":"14.14","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47943.1","band":"H","system":"Vega","magnitude":"14.21","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47945.76","band":"R","system":"Vega","magnitude":"15.10","source":"3"},
+			{"u_time":"MJD","time":"47945.77","band":"V","system":"Vega","magnitude":"15.70","source":"3"},
+			{"u_time":"MJD","time":"47965.1","band":"J","system":"Vega","magnitude":"13.57","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47965.1","band":"H","system":"Vega","magnitude":"13.44","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"}
 		]
 	}
 }

@@ -1,0 +1,24 @@
+{
+	"SN1993G":{
+		"name":"SN1993G",
+		"sources":[
+			{"bibcode":"1993IAUC.5718....1T","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05718.html","alias":"1"},
+			{"bibcode":"1993IAUC.5719....3F","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05719.html","alias":"2"},
+			{"bibcode":"1993IAUC.5722....2B","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05722.html","alias":"3"},
+			{"bibcode":"1993IAUC.5752....3S","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05752.html","alias":"4"},
+			{"bibcode":"2021ApJ...908...75B","alias":"5"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"6"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49029.8","magnitude":"15.6","upperlimit":true,"observer":"S. Pesci","description":"band not stated","source":"3"},
+			{"u_time":"MJD","time":"49037.8","magnitude":"15.6","upperlimit":true,"observer":"S. Pesci","description":"band not stated","source":"3"},
+			{"u_time":"MJD","time":"49052.26","band":"R","system":"Vega","magnitude":"16.6","e_magnitude":"0.2","telescope":"Leuschner 0.5m BAIT","source":"1"},
+			{"u_time":"MJD","time":"49056.16","band":"V","system":"Vega","magnitude":"16.7","e_magnitude":"0.1","telescope":"Van Vleck 0.6m","source":"2"},
+			{"u_time":"MJD","time":"49062.42","band":"V","system":"Vega","magnitude":"17.2","e_magnitude":"0.2","telescope":"Climenhaga 0.5m","source":"3"},
+			{"u_time":"MJD","time":"49065.16","magnitude":"16.7","telescope":"Alfred 0.8m","description":"band not stated; unfiltered CCD, calibrated with the assumed magnitude 16.6 of the galaxy core","source":"4"},
+			{"u_time":"MJD","time":"49072.16","magnitude":"17.0","telescope":"Alfred 0.8m","description":"band not stated; unfiltered CCD, calibrated with the assumed magnitude 16.6 of the galaxy core","source":"4"},
+			{"u_time":"MJD","time":"49099.19","band":"R","system":"Vega","magnitude":"16.52","e_magnitude":"0.20","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP129, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"6"},
+			{"u_time":"MJD","time":"49401.319","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.112","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"5"}
+		]
+	}
+}

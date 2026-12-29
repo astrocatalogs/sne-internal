@@ -1,0 +1,18 @@
+{
+	"SN1997dt":{
+		"name":"SN1997dt",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1997IAUC.6775....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06775.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50766.5","e_time":"0.5","magnitude":"18.5","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50773.48","magnitude":"15.4","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50774.44","magnitude":"15.3","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50802.7708","band":"visual","magnitude":"14.8","upperlimit":true,"observer":"PUJ (AAVSO)","source":"1"}
+		]
+	}
+}

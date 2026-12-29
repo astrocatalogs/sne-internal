@@ -1,0 +1,17 @@
+{
+	"SN1994af":{
+		"name":"SN1994af",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1994IAUC.6110....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06110.html","alias":"1"},
+			{"bibcode":"1994IAUC.6111....3P","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06111.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49683.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18","telescope":"UK Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"49687.24","band":"R","system":"Vega","magnitude":"18.04","observer":"F. Patat","telescope":"ESO 0.9m Dutch","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"49688.16","band":"R","system":"Vega","magnitude":"18.14","observer":"F. Patat","telescope":"ESO 0.9m Dutch","description":"approximate","source":"2"}
+		]
+	}
+}

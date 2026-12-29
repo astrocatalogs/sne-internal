@@ -1,0 +1,20 @@
+{
+	"SN1992L":{
+		"name":"SN1992L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5469....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05469.html","alias":"1"},
+			{"bibcode":"2009MNRAS.399..683J","alias":"2"},
+			{"name":"NASA/IPAC Extragalactic Database (NED)","url":"https://ned.ipac.caltech.edu/","alias":"3"}
+		],
+		"redshift":[
+			{"value":"0.02965","e_value":"0.00015","kind":"host","source":"2,3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48684.5","band":"R","system":"Vega","magnitude":"20","telescope":"UK Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"48687.4","band":"R","system":"Vega","magnitude":"20","telescope":"UK Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"SN1999Z":{
+		"name":"SN1999Z",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7106....2S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07106.html","alias":"1"},
+			{"bibcode":"1999IAUC.7144....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07144.html","alias":"2"},
+			{"bibcode":"1999IAUC.7185....4S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07185.html","alias":"3"},
+			{"bibcode":"1999IAUC.7107....2J","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07107.html","alias":"4"},
+			{"bibcode":"2002ApJ...575.1007G","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51217.437","magnitude":"16.2","telescope":"Tenagra 0.35m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51218.3","band":"V","system":"Vega","magnitude":"17.4","observer":"P. Zhao","telescope":"Whipple Observatory 1.2m","description":"approximate","source":"4"},
+			{"u_time":"MJD","time":"51256.910","band":"V","system":"Vega","magnitude":"17.3","e_magnitude":"0.3","observer":"L. Kiss and B. Csak","telescope":"Piszkesteto","source":"2"},
+			{"u_time":"MJD","time":"51323.916","band":"R","system":"Vega","magnitude":"16.8","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"3"},
+			{"u_time":"MJD","time":"51514.5","e_time":"0.5","band":"J","system":"Vega","magnitude":"17.71","e_magnitude":"0.05","telescope":"MDM","source":"5"},
+			{"u_time":"MJD","time":"51514.5","e_time":"0.5","band":"K","system":"Vega","magnitude":"16.49","e_magnitude":"0.05","telescope":"MDM","source":"5"},
+			{"u_time":"MJD","time":"51683.5","e_time":"0.5","band":"J","system":"Vega","magnitude":"18.25","e_magnitude":"0.08","telescope":"MDM","source":"5"},
+			{"u_time":"MJD","time":"51683.5","e_time":"0.5","band":"K","system":"Vega","magnitude":"16.07","e_magnitude":"0.07","telescope":"MDM","source":"5"},
+			{"u_time":"MJD","time":"51872.5","e_time":"0.5","band":"J","system":"Vega","magnitude":"20.11","upperlimit":true,"telescope":"MDM","source":"5"},
+			{"u_time":"MJD","time":"51872.5","e_time":"0.5","band":"H","system":"Vega","magnitude":"19.55","e_magnitude":"0.23","telescope":"MDM","source":"5"},
+			{"u_time":"MJD","time":"51872.5","e_time":"0.5","band":"K","system":"Vega","magnitude":"16.84","e_magnitude":"0.06","telescope":"MDM","source":"5"}
+		]
+	}
+}

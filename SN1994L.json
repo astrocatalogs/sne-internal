@@ -1,0 +1,14 @@
+{
+	"SN1994L":{
+		"name":"SN1994L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1994IAUC.5975....1B","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05975.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49450.7","band":"visual","magnitude":"14.7","observer":"N. J. Brown","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"SN1997eg":{
+		"name":"SN1997eg",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6790....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06790.html","alias":"1"},
+			{"bibcode":"1998IAUC.6917....4M","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06917.html","alias":"2"},
+			{"bibcode":"1998IAUC.6823....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06823.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50786.85","magnitude":"15.6","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50851.15","magnitude":"15.1","observer":"L. Boschini","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50949.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"16","telescope":"Palomar 1.2m Schmidt","description":"IV-N plate","source":"2"}
+		]
+	}
+}

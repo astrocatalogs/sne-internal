@@ -1,0 +1,17 @@
+{
+	"SN1993C":{
+		"name":"SN1993C",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1993IAUC.5699....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05699.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49014.04","magnitude":"18","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate; Tech Pan film","source":"1"},
+			{"u_time":"MJD","time":"49014.92","band":"B","system":"Vega","magnitude":"18.7","telescope":"Asiago 1.82m","source":"1"},
+			{"u_time":"MJD","time":"49014.92","band":"V","system":"Vega","magnitude":"17.7","telescope":"Asiago 1.82m","source":"1"},
+			{"u_time":"MJD","time":"49014.92","band":"R","system":"Vega","magnitude":"17.4","telescope":"Asiago 1.82m","source":"1"}
+		]
+	}
+}

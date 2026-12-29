@@ -1,0 +1,14 @@
+{
+	"SN1997bv":{
+		"name":"SN1997bv",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6633....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06633.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50541.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"24","telescope":"CTIO 4m","source":"1"}
+		]
+	}
+}

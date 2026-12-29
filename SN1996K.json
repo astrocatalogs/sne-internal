@@ -1,0 +1,46 @@
+{
+	"SN1996K":{
+		"name":"SN1996K",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998AJ....116.1009R","alias":"1"},
+			{"bibcode":"1996IAUC.6332....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06332.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50128.0","band":"B45","magnitude":"23.74","e_magnitude":"0.04","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50133.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"23","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"50135.0","band":"B45","magnitude":"22.49","e_magnitude":"0.07","telescope":"ESO 3.6m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50135.0","band":"B45","magnitude":"22.52","e_magnitude":"0.07","telescope":"ESO 3.6m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50135.2","band":"B45","magnitude":"22.56","e_magnitude":"0.03","telescope":"ESO 3.6m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50135.2","band":"V45","magnitude":"22.48","e_magnitude":"0.06","telescope":"ESO 3.6m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50136.1","band":"B45","magnitude":"22.48","e_magnitude":"0.05","telescope":"ESO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50136.1","band":"V45","magnitude":"22.26","e_magnitude":"0.16","telescope":"ESO 1.5m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50138.1","band":"B45","magnitude":"22.15","e_magnitude":"0.10","telescope":"ESO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50138.1","band":"V45","magnitude":"22.47","e_magnitude":"0.11","telescope":"ESO 1.5m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50138.2","band":"B45","magnitude":"22.18","e_magnitude":"0.07","telescope":"ESO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50139.1","band":"B45","magnitude":"22.37","e_magnitude":"0.05","telescope":"ESO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50139.1","band":"V45","magnitude":"22.42","e_magnitude":"0.13","telescope":"ESO 1.5m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50140.3","band":"B35","magnitude":"22.23","e_magnitude":"0.10","telescope":"ESO 1.5m","description":"high-z filter B35 (B at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50140.3","band":"V35","magnitude":"22.06","e_magnitude":"0.11","telescope":"ESO 1.5m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50157.0","band":"B45","magnitude":"22.83","e_magnitude":"0.07","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50157.0","band":"B35","magnitude":"22.93","e_magnitude":"0.12","telescope":"CTIO 4m","description":"high-z filter B35 (B at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50157.0","band":"V35","magnitude":"22.61","e_magnitude":"0.19","telescope":"CTIO 4m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50157.0","band":"B45","magnitude":"22.81","e_magnitude":"0.09","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50157.0","band":"B35","magnitude":"22.86","e_magnitude":"0.10","telescope":"CTIO 4m","description":"high-z filter B35 (B at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50157.0","band":"V35","magnitude":"22.45","e_magnitude":"0.10","telescope":"CTIO 4m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50161.2","band":"B45","magnitude":"23.20","e_magnitude":"0.16","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50161.2","band":"V45","magnitude":"22.45","e_magnitude":"0.13","telescope":"CTIO 4m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50161.2","band":"B35","magnitude":"23.17","e_magnitude":"0.17","telescope":"CTIO 4m","description":"high-z filter B35 (B at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50161.2","band":"V35","magnitude":"22.69","e_magnitude":"0.15","telescope":"CTIO 4m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50162.1","band":"B45","magnitude":"23.17","e_magnitude":"0.06","telescope":"WIYN","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50162.1","band":"V45","magnitude":"22.79","e_magnitude":"0.12","telescope":"WIYN","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50165.1","band":"B35","magnitude":"23.58","e_magnitude":"0.16","telescope":"CTIO 1.5m","description":"high-z filter B35 (B at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50165.1","band":"V35","magnitude":"23.17","e_magnitude":"0.14","telescope":"CTIO 1.5m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50168.0","band":"V35","magnitude":"23.20","e_magnitude":"0.19","telescope":"CTIO 1.5m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50169.2","band":"B45","magnitude":"24.05","e_magnitude":"0.26","telescope":"MDM","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50169.2","band":"B35","magnitude":"24.42","e_magnitude":"0.25","telescope":"MDM","description":"high-z filter B35 (B at redshift 0.35)","source":"1"}
+		]
+	}
+}

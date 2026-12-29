@@ -1,0 +1,15 @@
+{
+	"SN1999gt":{
+		"name":"SN1999gt",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2000IAUC.7346....2C","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07346.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51525.20","band":"V","system":"Vega","magnitude":"23.5","upperlimit":true,"telescope":"ESO/MPI 2.2m","instrument":"WFI","source":"1"},
+			{"u_time":"MJD","time":"51541.17","band":"V","system":"Vega","magnitude":"22.1","telescope":"ESO/MPI 2.2m","instrument":"WFI","source":"1"}
+		]
+	}
+}

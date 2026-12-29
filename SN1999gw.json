@@ -1,0 +1,17 @@
+{
+	"SN1999gw":{
+		"name":"SN1999gw",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2002A&A...389...84M","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51528.5","e_time":"0.5","band":"Ks","magnitude":"17.45","e_magnitude":"0.20","telescope":"TNG","instrument":"ARNICA","source":"1"},
+			{"u_time":"MJD","time":"51569.5","e_time":"0.5","band":"Ks","magnitude":"18.41","e_magnitude":"0.30","telescope":"TNG","instrument":"ARNICA","source":"1"},
+			{"u_time":"MJD","time":"51586.5","e_time":"0.5","band":"Ks","magnitude":"18.6","upperlimit":true,"telescope":"TNG","instrument":"ARNICA","source":"1"},
+			{"u_time":"MJD","time":"51948.5","e_time":"0.5","band":"Ks","magnitude":"18.6","upperlimit":true,"telescope":"TNG","instrument":"NICS","source":"1"}
+		]
+	}
+}

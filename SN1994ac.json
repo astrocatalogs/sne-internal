@@ -1,0 +1,14 @@
+{
+	"SN1994ac":{
+		"name":"SN1994ac",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1994IAUC.6089....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06089.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49606.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.5","telescope":"UK Schmidt","source":"1"}
+		]
+	}
+}

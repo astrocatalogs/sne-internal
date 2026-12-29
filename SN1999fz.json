@@ -1,0 +1,14 @@
+{
+	"SN1999fz":{
+		"name":"SN1999fz",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7314....1P","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07314.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51500.40","magnitude":"15.2","telescope":"Puckett 0.60m","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

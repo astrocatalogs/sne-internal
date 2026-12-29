@@ -1,0 +1,15 @@
+{
+	"SN1994G":{
+		"name":"SN1994G",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1994IAUC.5956....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05956.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49368.5","e_time":"0.5","magnitude":"24","upperlimit":true,"description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"49396.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"21.8","telescope":"KPNO 4m","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"SN1998dl":{
+		"name":"SN1998dl",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6992....1K","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06992.html","alias":"1"},
+			{"bibcode":"1998IAUC.7005....3B","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07005.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51027.5","magnitude":"16.0","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51034.5","magnitude":"15.9","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51045.5","magnitude":"16.0","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51056.07","magnitude":"15.1","observer":"L. Boschini","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51062.63","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.112","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration A; from the web pages of K. Weiler","source":"3"},
+			{"u_time":"MJD","time":"51346.5","e_time":"0.5","frequency":"8.60","u_frequency":"GHz","fluxdensity":"0.141","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"3"}
+		]
+	}
+}

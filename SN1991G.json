@@ -5,7 +5,12 @@
 			{
 				"bibcode":"1995AJ....110.2868B",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1991IAUC.5188....2M","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05188.html","alias":"2"},
+			{"bibcode":"1991IAUC.5213....3S","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05213.html","alias":"3"},
+			{"bibcode":"2021ApJ...908...75B","alias":"4"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"5"},
+			{"bibcode":"2003ApJ...596..323B","alias":"6"}
 		],
 		"alias":[
 			{
@@ -803,7 +808,13 @@
 				"telescope":"KPNO 2.1m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"48296.46","band":"R","system":"Vega","magnitude":"15.83","e_magnitude":"0.33","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP217, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; brighter than the comparison stars, so extrapolated","source":"5"},
+			{"u_time":"MJD","time":"48297.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"2"},
+			{"u_time":"MJD","time":"48324.95","band":"pg","magnitude":"16.0","observer":"D. Tsvetkov","source":"3"},
+			{"u_time":"MJD","time":"48912.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.487","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration A","source":"4"},
+			{"u_time":"MJD","time":"49700.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"26.7E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"corrected for Galactic absorption","source":"6"},
+			{"u_time":"MJD","time":"50705.88","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.069","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"}
 		]
 	}
 }

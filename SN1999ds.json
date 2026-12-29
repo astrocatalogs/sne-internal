@@ -1,0 +1,14 @@
+{
+	"SN1999ds":{
+		"name":"SN1999ds",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7258....1A","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07258.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51428.06","band":"g'","magnitude":"22.4","telescope":"INT 2.5m","source":"1"}
+		]
+	}
+}

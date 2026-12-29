@@ -2,9 +2,11 @@
 	"SN1992as":{
 		"name":"SN1992as",
 		"sources":[
-			{
-				"name":"Mario Hamuy"
-			}
+			{"name":"Mario Hamuy","alias":"1"},
+			{"bibcode":"1992IAUC.5575....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05575.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48835.146","band":"pg","magnitude":"18.5","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"2"}
 		],
 		"errors":[
 			{
@@ -36,7 +38,8 @@
 				"value":"Latest Supernovae",
 				"kind":"name",
 				"extra":"dec"
-			}
+			},
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"ra":[
 			{

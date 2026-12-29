@@ -5,7 +5,9 @@
 			{
 				"bibcode":"2005MNRAS.360..950P",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1998IAUC.6805....2W","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06805.html","alias":"2"},
+			{"bibcode":"1998IAUC.6823....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06823.html","alias":"3"}
 		],
 		"alias":[
 			{
@@ -428,7 +430,9 @@
 				"u_time":"MJD",
 				"upperlimit":true,
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"50800.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.5","upperlimit":true,"telescope":"Perth-Lowell 0.61m","source":"2"},
+			{"u_time":"MJD","time":"50851.01","magnitude":"16.7","observer":"L. Boschini","description":"band not stated; unfiltered CCD","source":"3"}
 		]
 	}
 }

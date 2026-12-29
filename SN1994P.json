@@ -1,0 +1,15 @@
+{
+	"SN1994P":{
+		"name":"SN1994P",
+		"sources":[
+			{"bibcode":"1994IAUC.5989....1S","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05989.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49486.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"18.2","telescope":"Lick 1m Nickel","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"49495.14","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.108","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration A","source":"2"},
+			{"u_time":"MJD","time":"49562.06","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.061","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"49975.84","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.235","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"}
+		]
+	}
+}

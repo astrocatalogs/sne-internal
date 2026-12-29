@@ -1,0 +1,17 @@
+{
+	"SN1996M":{
+		"name":"SN1996M",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6347....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06347.html","alias":"1"},
+			{"bibcode":"2005yCat.2263....0D","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50126.3377","band":"I","system":"Vega","magnitude":"16.80","e_magnitude":"0.10","telescope":"ESO 1m","description":"DENIS survey","source":"2"},
+			{"u_time":"MJD","time":"50161.7","band":"R","system":"Vega","magnitude":"18","telescope":"UK Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"50163.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"18.2","telescope":"Whipple Observatory 1.2m","description":"approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"SN1993N":{
+		"name":"SN1993N",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1993IAUC.5784....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05784.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49092.20","band":"Bj","magnitude":"17.89","e_magnitude":"0.37","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ638, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"49092.5","e_time":"0.5","magnitude":"17.5","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"1"},
+			{"u_time":"MJD","time":"49113.1","band":"V","system":"Vega","magnitude":"18.6","telescope":"Danish 1.5m","description":"preliminary","source":"1"},
+			{"u_time":"MJD","time":"49113.1","band":"B","system":"Vega","magnitude":"19.1","telescope":"Danish 1.5m","description":"from the color B-V; preliminary","source":"1"},
+			{"u_time":"MJD","time":"49113.1","band":"R","system":"Vega","magnitude":"17.9","telescope":"Danish 1.5m","description":"from the color V-R; preliminary","source":"1"},
+			{"u_time":"MJD","time":"49401.319","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.11","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"50471.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.186","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"2"}
+		]
+	}
+}

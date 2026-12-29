@@ -1,0 +1,14 @@
+{
+	"SN1997cr":{
+		"name":"SN1997cr",
+		"sources":[
+			{"bibcode":"1997IAUC.6679....1C","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06679.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50600.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.4","telescope":"MSSSO 1.27m","source":"1"},
+			{"u_time":"MJD","time":"50600.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20.4","telescope":"MSSSO 1.27m","source":"1"},
+			{"u_time":"MJD","time":"50606.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.4","telescope":"MSSSO 1.27m","source":"1"},
+			{"u_time":"MJD","time":"50606.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20.4","telescope":"MSSSO 1.27m","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1991bi":{
+		"name":"SN1991bi",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1991IAUC.5404....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05404.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48603.2","band":"Bj","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","source":"1"}
+		]
+	}
+}

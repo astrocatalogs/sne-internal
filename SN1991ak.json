@@ -1,0 +1,15 @@
+{
+	"SN1991ak":{
+		"name":"SN1991ak",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1991IAUC.5309....1W","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05309.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48452.9","band":"pg","magnitude":"15.5","observer":"P. Wild","telescope":"Zimmerwald 0.4m Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"48454.9","band":"pg","magnitude":"15.5","observer":"P. Wild","telescope":"Zimmerwald 0.4m Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,27 @@
+{
+	"SN1999dq":{
+		"name":"SN1999dq",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1999IAUC.7247....2L","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07247.html","alias":"2"},
+			{"bibcode":"1999IAUC.7264....2Y","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07264.html","alias":"3"},
+			{"bibcode":"1999IAUC.7275....4K","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07275.html","alias":"4"},
+			{"bibcode":"1999IAUC.7304....4S","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07304.html","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51414.5","magnitude":"19.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51417.5","magnitude":"17.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51423.5","magnitude":"16.3","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51424.4","magnitude":"16.0","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51425.719","magnitude":"15.2","observer":"S. Yoshida and K. Kadota","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"51431.0","e_time":"0.05","band":"visual","magnitude":"14.2","observer":"TOZ (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51431.130","band":"V","system":"Vega","magnitude":"14.28","e_magnitude":"0.02","observer":"D. Hanzl","source":"3"},
+			{"u_time":"MJD","time":"51432.076","magnitude":"15.2","observer":"E. Prosperi","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"51444.87","magnitude":"14.7","e_magnitude":"0.2","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51472.989","band":"R","system":"Vega","magnitude":"16.2","e_magnitude":"0.3","telescope":"Piszkesteto","source":"5"}
+		]
+	}
+}

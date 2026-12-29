@@ -1,0 +1,13 @@
+{
+	"SN1997T":{
+		"name":"SN1997T",
+		"sources":[
+			{"bibcode":"1997IAUC.6543....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06543.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50467.53","band":"Bj","magnitude":"17.55","e_magnitude":"0.35","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ020, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
+			{"u_time":"MJD","time":"50470.619","magnitude":"17.6","observer":"R. Kushida","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

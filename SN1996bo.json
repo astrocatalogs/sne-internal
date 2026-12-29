@@ -1,11 +1,18 @@
 {
 	"SN1996bo":{
 		"name":"SN1996bo",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"2"},
+			{"bibcode":"1996IAUC.6498....2H","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06498.html","alias":"3"},
+			{"bibcode":"1996IAUC.6499....2S","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06499.html","alias":"4"},
+			{"bibcode":"1996IAUC.6497....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06497.html","alias":"5"}
 		],
 		"alias":[
 			{
@@ -85,7 +92,19 @@
 				"telescope":"Dutch 0.91m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"50374.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.5","telescope":"BAO 0.60m","description":"approximate","source":"5"},
+			{"u_time":"MJD","time":"50379.468","band":"R","system":"Vega","magnitude":"16.5","observer":"G. J. Garradd","description":"approximate","source":"5"},
+			{"u_time":"MJD","time":"50380.14","band":"V","system":"Vega","magnitude":"16.00","telescope":"ESO 0.9m Dutch","source":"5"},
+			{"u_time":"MJD","time":"50380.14","band":"R","system":"Vega","magnitude":"15.73","telescope":"ESO 0.9m Dutch","source":"5"},
+			{"u_time":"MJD","time":"50380.65","magnitude":"15","description":"band not stated; approximate; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50386.49","band":"I","system":"Vega","magnitude":"16.3","observer":"H. Fukushima, N. Yamamoto and I. Sato","source":"4"},
+			{"u_time":"MJD","time":"50388.94","band":"visual","magnitude":"15.0","upperlimit":true,"observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50391.8","e_time":"0.05","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"HSB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50395.0","e_time":"0.05","band":"visual","magnitude":"16.0","observer":"SNO (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50396.0","e_time":"0.05","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"SKI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50397.0","e_time":"0.05","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"SKI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50416.8104","band":"V","system":"Vega","magnitude":"15.7","observer":"BJO (AAVSO)","source":"2"}
 		]
 	}
 }

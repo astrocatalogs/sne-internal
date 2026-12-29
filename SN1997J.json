@@ -1,0 +1,14 @@
+{
+	"SN1997J":{
+		"name":"SN1997J",
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1997IAUC.6540....1K","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06540.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50453.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"23.4","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"50457.374472","band":"R","system":"Vega","magnitude":"23.21","e_magnitude":"0.09","observer":"SCK (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50458.334462","band":"R","system":"Vega","magnitude":"23.17","e_magnitude":"0.09","observer":"SCK (AAVSO)","source":"1"}
+		]
+	}
+}

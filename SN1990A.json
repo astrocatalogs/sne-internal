@@ -1,0 +1,12 @@
+{
+	"SN1990A":{
+		"name":"SN1990A",
+		"sources":[
+			{"bibcode":"1990IAUC.4938....1P","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04938.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47892.01","magnitude":"19.5","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate; IIIa-F emulsion with RG 610 filter","source":"1"},
+			{"u_time":"MJD","time":"47893.95","magnitude":"18","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate; plate without filter","source":"1"}
+		]
+	}
+}

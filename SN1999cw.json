@@ -1,0 +1,15 @@
+{
+	"SN1999cw":{
+		"name":"SN1999cw",
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51367.4","e_time":"0.05","magnitude":"14.46","observer":"KRK (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51369.3924","band":"visual","magnitude":"14.2","observer":"KRB (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51371.5","e_time":"0.05","magnitude":"14.74","observer":"KRK (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51375.5","e_time":"0.05","magnitude":"14.87","observer":"KRK (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51388.5","e_time":"0.05","magnitude":"15.11","observer":"KRK (AAVSO)","description":"band not stated","source":"1"}
+		]
+	}
+}

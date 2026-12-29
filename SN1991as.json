@@ -1,10 +1,23 @@
 {
 	"SN1991as":{
 		"name":"SN1991as",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
-			{
-				"bibcode":"2011PhDT.......384S"
-			}
+			{"bibcode":"2011PhDT.......384S","alias":"1"},
+			{"bibcode":"1991IAUC.5336....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05336.html","alias":"2"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"3"}
+		],
+		"dec":[
+			{"value":"+08:10:33.9","u_value":"degrees","source":"3"}
+		],
+		"ra":[
+			{"value":"22:48:40.99","u_value":"hours","source":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48486.35","band":"Bj","magnitude":"17.89","e_magnitude":"0.36","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ747, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"48487.5","e_time":"0.5","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"2"}
 		],
 		"redshift":[
 			{

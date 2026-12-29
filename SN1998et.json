@@ -1,0 +1,16 @@
+{
+	"SN1998et":{
+		"name":"SN1998et",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.7054....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07054.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51133.42","band":"R","system":"Vega","magnitude":"18.22","e_magnitude":"0.28","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP122, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
+			{"u_time":"MJD","time":"51134.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"1"}
+		]
+	}
+}

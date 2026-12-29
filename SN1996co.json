@@ -1,0 +1,16 @@
+{
+	"SN1996co":{
+		"name":"SN1996co",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.7029....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07029.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50436.47","band":"Bj","magnitude":"20.11","e_magnitude":"0.32","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ127, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; fainter than the comparison stars, so extrapolated","source":"2"},
+			{"u_time":"MJD","time":"50437.5","e_time":"0.5","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"band not stated","source":"1"}
+		]
+	}
+}

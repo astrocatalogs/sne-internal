@@ -1,0 +1,22 @@
+{
+	"SN1992T":{
+		"name":"SN1992T",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5496....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05496.html","alias":"1"},
+			{"bibcode":"1992IAUC.5500....2H","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05500.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48715.5","e_time":"0.5","band":"pg","magnitude":"20","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"48721.201","band":"pg","magnitude":"18","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"48725.2","band":"V","system":"Vega","magnitude":"18.69","observer":"Y.-C. Kim","telescope":"CTIO 0.9m","source":"1"},
+			{"u_time":"MJD","time":"48725.2","band":"B","system":"Vega","magnitude":"19.41","observer":"Y.-C. Kim","telescope":"CTIO 0.9m","source":"1"},
+			{"u_time":"MJD","time":"48726.2","band":"V","system":"Vega","magnitude":"18.56","e_magnitude":"0.05","observer":"Y.-C. Kim","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48726.2","band":"B","system":"Vega","magnitude":"19.39","observer":"Y.-C. Kim","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48727.2","band":"V","system":"Vega","magnitude":"18.60","e_magnitude":"0.05","observer":"Y.-C. Kim","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48727.2","band":"B","system":"Vega","magnitude":"19.45","observer":"Y.-C. Kim","telescope":"CTIO 0.9m","source":"2"}
+		]
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"SN1999bh":{
+		"name":"SN1999bh",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7135....2L","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07135.html","alias":"1"},
+			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51249.2","magnitude":"19.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51261.2","magnitude":"17.5","telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51266.2","magnitude":"16.8","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51323.936","band":"R","system":"Vega","magnitude":"18.6","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"2"}
+		]
+	}
+}

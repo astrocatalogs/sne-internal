@@ -1,0 +1,23 @@
+{
+	"SN1998dq":{
+		"name":"SN1998dq",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1998IAUC.6998....1W","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06998.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51048.4","band":"visual","magnitude":"14.3","observer":"B. White","source":"2"},
+			{"u_time":"MJD","time":"51050.79","band":"visual","magnitude":"14.1","observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51052.76","band":"visual","magnitude":"13.9","observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51052.83","band":"visual","magnitude":"13.9","observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51053.83","band":"visual","magnitude":"13.9","observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51054.74","band":"visual","magnitude":"13.8","observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51055.74","band":"visual","magnitude":"13.8","observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51068.5201","band":"visual","magnitude":"14.6","observer":"NLX (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51080.5007","band":"visual","magnitude":"15.0","upperlimit":true,"observer":"NLX (AAVSO)","source":"1"}
+		]
+	}
+}

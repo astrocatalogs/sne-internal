@@ -1,0 +1,14 @@
+{
+	"SN1995O":{
+		"name":"SN1995O",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6172....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06172.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49840.13","band":"R","system":"Vega","magnitude":"22","telescope":"WHT 4.2m","description":"approximate","source":"1"}
+		]
+	}
+}

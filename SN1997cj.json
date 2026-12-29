@@ -1,0 +1,36 @@
+{
+	"SN1997cj":{
+		"name":"SN1997cj",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6646....1T","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06646.html","alias":"1"},
+			{"bibcode":"1998ApJ...493L..53G","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50542.3","band":"V","system":"Vega","magnitude":"25.6","upperlimit":true,"telescope":"CFHT","kcorrected":true,"description":"K-corrected to the rest frame from I","source":"2"},
+			{"u_time":"MJD","time":"50567.3","band":"V","system":"Vega","magnitude":"24.03","e_magnitude":"0.08","telescope":"CFHT","kcorrected":true,"description":"K-corrected to the rest frame from I","source":"2"},
+			{"u_time":"MJD","time":"50567.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"22.8","source":"1"},
+			{"u_time":"MJD","time":"50568.3","band":"V","system":"Vega","magnitude":"23.73","e_magnitude":"0.08","telescope":"CFHT","kcorrected":true,"description":"K-corrected to the rest frame from I","source":"2"},
+			{"u_time":"MJD","time":"50570.2","band":"B","system":"Vega","magnitude":"23.44","e_magnitude":"0.10","telescope":"MDM","kcorrected":true,"description":"K-corrected to the rest frame from B45 and V45","source":"2"},
+			{"u_time":"MJD","time":"50570.2","band":"V","system":"Vega","magnitude":"23.71","e_magnitude":"0.13","telescope":"MDM","kcorrected":true,"description":"K-corrected to the rest frame from B45 and V45","source":"2"},
+			{"u_time":"MJD","time":"50573.3","band":"B","system":"Vega","magnitude":"23.40","e_magnitude":"0.08","telescope":"MDM","kcorrected":true,"description":"K-corrected to the rest frame from B45 and V45","source":"2"},
+			{"u_time":"MJD","time":"50573.3","band":"V","system":"Vega","magnitude":"23.51","e_magnitude":"0.08","telescope":"MDM","kcorrected":true,"description":"K-corrected to the rest frame from B45 and V45","source":"2"},
+			{"u_time":"MJD","time":"50577.3","band":"B","system":"Vega","magnitude":"23.27","e_magnitude":"0.14","telescope":"KPNO 2.1m","kcorrected":true,"description":"K-corrected to the rest frame from B45 and V45","source":"2"},
+			{"u_time":"MJD","time":"50577.3","band":"V","system":"Vega","magnitude":"23.31","e_magnitude":"0.19","telescope":"KPNO 2.1m","kcorrected":true,"description":"K-corrected to the rest frame from B45 and V45","source":"2"},
+			{"u_time":"MJD","time":"50592.9","band":"B","system":"Vega","magnitude":"23.67","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F675W and F814W","source":"2"},
+			{"u_time":"MJD","time":"50592.9","band":"V","system":"Vega","magnitude":"23.41","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F675W and F814W","source":"2"},
+			{"u_time":"MJD","time":"50594.2","band":"B","system":"Vega","magnitude":"23.98","e_magnitude":"0.15","telescope":"WIYN","kcorrected":true,"description":"K-corrected to the rest frame from R and I","source":"2"},
+			{"u_time":"MJD","time":"50594.2","band":"V","system":"Vega","magnitude":"23.53","e_magnitude":"0.15","telescope":"WIYN","kcorrected":true,"description":"K-corrected to the rest frame from R and I","source":"2"},
+			{"u_time":"MJD","time":"50595.7","band":"B","system":"Vega","magnitude":"23.85","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F675W and F814W","source":"2"},
+			{"u_time":"MJD","time":"50595.7","band":"V","system":"Vega","magnitude":"23.58","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F675W and F814W","source":"2"},
+			{"u_time":"MJD","time":"50602.6","band":"B","system":"Vega","magnitude":"24.36","e_magnitude":"0.04","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F675W and F814W","source":"2"},
+			{"u_time":"MJD","time":"50602.6","band":"V","system":"Vega","magnitude":"23.82","e_magnitude":"0.04","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F675W and F814W","source":"2"},
+			{"u_time":"MJD","time":"50605.6","band":"B","system":"Vega","magnitude":"24.57","e_magnitude":"0.05","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F675W and F814W","source":"2"},
+			{"u_time":"MJD","time":"50605.6","band":"V","system":"Vega","magnitude":"23.92","e_magnitude":"0.04","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F675W and F814W","source":"2"},
+			{"u_time":"MJD","time":"50612.8","band":"B","system":"Vega","magnitude":"25.11","e_magnitude":"0.08","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F675W and F814W","source":"2"},
+			{"u_time":"MJD","time":"50612.8","band":"V","system":"Vega","magnitude":"24.23","e_magnitude":"0.05","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F675W and F814W","source":"2"}
+		]
+	}
+}

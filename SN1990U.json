@@ -1,0 +1,21 @@
+{
+	"SN1990U":{
+		"name":"SN1990U",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990IAUC.5063....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05063.html","alias":"1"},
+			{"bibcode":"1990IAUC.5069....1F","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05069.html","alias":"2"},
+			{"bibcode":"2006ApJ...638..930S","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48070.5","e_time":"0.5","magnitude":"17.5","upperlimit":true,"description":"band not stated; 90 percent confidence limit","source":"1"},
+			{"u_time":"MJD","time":"48099.379","magnitude":"16","e_magnitude":"0.5","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"48101.35","band":"R","system":"Vega","magnitude":"15.9","e_magnitude":"0.2","telescope":"Lick 1m Nickel","description":"superposed on an H II region","source":"2"},
+			{"u_time":"MJD","time":"48101.35","band":"I","system":"Vega","magnitude":"16.0","e_magnitude":"0.2","telescope":"Lick 1m Nickel","description":"superposed on an H II region","source":"2"},
+			{"u_time":"MJD","time":"48101.35","band":"g","magnitude":"16.3","e_magnitude":"0.2","telescope":"Lick 1m Nickel","description":"superposed on an H II region","source":"2"},
+			{"u_time":"MJD","time":"52929.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.132","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma","source":"3"}
+		]
+	}
+}

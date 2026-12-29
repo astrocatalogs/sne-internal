@@ -1,0 +1,15 @@
+{
+	"SN1992U":{
+		"name":"SN1992U",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5499....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05499.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48715.5","e_time":"0.5","band":"pg","magnitude":"20","upperlimit":true,"telescope":"CTIO Curtis Schmidt","source":"1"},
+			{"u_time":"MJD","time":"48721.359","band":"pg","magnitude":"18.5","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"SN1999S":{
+		"name":"SN1999S",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7097....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07097.html","alias":"1"},
+			{"bibcode":"2006ApJ...642....1C","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51192.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"23.8","telescope":"CTIO 4m","source":"1"},
+			{"u_time":"MJD","time":"51192.770","band":"I","system":"Vega","magnitude":"23.421","e_magnitude":"0.033","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"51198.700","band":"B45","magnitude":"22.563","e_magnitude":"0.028","telescope":"CTIO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51206.820","band":"B45","magnitude":"22.122","e_magnitude":"0.016","telescope":"CTIO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51206.820","band":"V45","magnitude":"22.326","e_magnitude":"0.061","telescope":"CTIO 1.5m","description":"high-z filter V45 (V at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51219.040","band":"R","system":"Vega","magnitude":"22.281","e_magnitude":"0.014","telescope":"Keck 2","description":"the filter differs from the standard one","source":"2"},
+			{"u_time":"MJD","time":"51219.040","band":"I","system":"Vega","magnitude":"22.241","e_magnitude":"0.010","telescope":"Keck 2","description":"the filter differs from the standard one","source":"2"},
+			{"u_time":"MJD","time":"51224.750","band":"B45","magnitude":"22.509","e_magnitude":"0.028","telescope":"APO 3.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51225.880","band":"R","system":"Vega","magnitude":"22.650","e_magnitude":"0.030","telescope":"UH 2.2m","source":"2"},
+			{"u_time":"MJD","time":"51225.910","band":"I","system":"Vega","magnitude":"22.428","e_magnitude":"0.016","telescope":"UH 2.2m","source":"2"}
+		]
+	}
+}

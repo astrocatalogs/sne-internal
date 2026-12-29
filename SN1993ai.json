@@ -1,0 +1,17 @@
+{
+	"SN1993ai":{
+		"name":"SN1993ai",
+		"sources":[
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
+		],
+		"dec":[
+			{"value":"+51:22:56.7","u_value":"degrees","source":"1"}
+		],
+		"ra":[
+			{"value":"06:33:16.70","u_value":"hours","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49331.33","band":"Bj","magnitude":"18.98","e_magnitude":"0.43","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ206, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

@@ -1,8 +1,18 @@
 {
 	"SN1998Y":{
 		"name":"SN1998Y",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"distinctfrom":[
-			"SN2000C"
+			{"value":"SN2000C"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6850....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06850.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50888.2","magnitude":"18.3","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50890.2","magnitude":"18.4","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"}
 		]
 	}
 }

@@ -6,7 +6,15 @@
 				"value":"Latest Supernovae",
 				"kind":"name",
 				"extra":"dec"
-			}
+			},
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6817....1W","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06817.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50822.5","e_time":"0.5","magnitude":"19","upperlimit":true,"telescope":"Perth-Lowell 0.61m","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50842.7","band":"R","system":"Vega","magnitude":"16.5","telescope":"Perth-Lowell 0.61m","description":"approximate","source":"1"}
 		]
 	}
 }

@@ -1,0 +1,13 @@
+{
+	"SN1997A":{
+		"name":"SN1997A",
+		"sources":[
+			{"bibcode":"1997IAUC.6531....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06531.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50431.2","band":"V","system":"Vega","magnitude":"20.5","upperlimit":true,"telescope":"CTIO Curtis Schmidt","source":"1"},
+			{"u_time":"MJD","time":"50456.1","band":"B","system":"Vega","magnitude":"18.52","telescope":"CTIO 0.9m","source":"1"},
+			{"u_time":"MJD","time":"50456.1","band":"V","system":"Vega","magnitude":"18.55","telescope":"CTIO 0.9m","source":"1"}
+		]
+	}
+}

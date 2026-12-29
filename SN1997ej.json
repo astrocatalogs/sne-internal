@@ -1,0 +1,11 @@
+{
+	"SN1997ej":{
+		"name":"SN1997ej",
+		"sources":[
+			{"bibcode":"1997IAUC.6801....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06801.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50779.22","magnitude":"19.5","upperlimit":true,"telescope":"Cerro El Roble Maksutov","description":"band not stated; T-Max film","source":"1"}
+		]
+	}
+}

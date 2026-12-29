@@ -1,0 +1,14 @@
+{
+	"SN1999I":{
+		"name":"SN1999I",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7092....1K","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07092.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51193.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"21.5","telescope":"ESO 1m Marly","description":"uncertain","source":"1"}
+		]
+	}
+}

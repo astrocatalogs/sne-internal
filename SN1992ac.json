@@ -2,7 +2,14 @@
 	"SN1992ac":{
 		"name":"SN1992ac",
 		"distinctfrom":[
-			"SN1992R"
+			{"value":"SN1992R"}
+		],
+		"sources":[
+			{"bibcode":"1993AJ....106..245G","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48800.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"19.2","e_magnitude":"0.2","telescope":"Jacobus Kapteyn Telescope","source":"1"},
+			{"u_time":"MJD","time":"48800.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.6","e_magnitude":"0.2","telescope":"Jacobus Kapteyn Telescope","source":"1"}
 		]
 	}
 }

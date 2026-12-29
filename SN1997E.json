@@ -1,0 +1,14 @@
+{
+	"SN1997E":{
+		"name":"SN1997E",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6538....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06538.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50462.530","magnitude":"15.7","observer":"R. Kushida","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

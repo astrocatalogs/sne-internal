@@ -2,7 +2,28 @@
 	"SN1993U":{
 		"name":"SN1993U",
 		"sources":[
-			{"bibcode":"1993IAUC.5829....1F","url":"http://www.cbat.eps.harvard.edu/iauc/05800/05829.html","alias":"1"}
+			{"bibcode":"1993IAUC.5829....1F","url":"http://www.cbat.eps.harvard.edu/iauc/05800/05829.html","alias":"1"},
+			{"bibcode":"1993IAUC.5818....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05818.html","alias":"2"},
+			{"bibcode":"1993IAUC.5829....2F","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05829.html","alias":"3"}
+		],
+		"redshift":[
+			{"value":"0.591","source":"3"}
+		],
+		"discoverer":[
+			{"value":"Christian Pollas","source":"2"},
+			{"value":"D. Albanese","source":"2"}
+		],
+		"discoverdate":[
+			{"value":"1993/06/16","source":"2"}
+		],
+		"dec":[
+			{"value":"+50:34:38.6","source":"2"}
+		],
+		"ra":[
+			{"value":"15:25:14.93","source":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49154.9","band":"Bj","magnitude":"19.5","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"2"}
 		],
 		"claimedtype":[
 			{"value":"QSO","source":"1"}

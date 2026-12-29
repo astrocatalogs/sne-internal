@@ -1,11 +1,15 @@
 {
 	"SN1999aw":{
 		"name":"SN1999aw",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2002AJ....124.2905S",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1999IAUC.7130....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07130.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -1023,7 +1027,8 @@
 				"telescope":"VLT/ISAAC",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"51246.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17.6","telescope":"KPNO 0.9m","source":"2"}
 		]
 	}
 }

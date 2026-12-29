@@ -1,0 +1,22 @@
+{
+	"SN1998ce":{
+		"name":"SN1998ce",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6912....1W","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06912.html","alias":"1"},
+			{"bibcode":"1998IAUC.6917....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06917.html","alias":"2"},
+			{"bibcode":"1998IAUC.6922....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06922.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50932.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"19","upperlimit":true,"telescope":"Cerro El Roble Maksutov","source":"2"},
+			{"u_time":"MJD","time":"50936.5","e_time":"0.5","magnitude":"19","upperlimit":true,"telescope":"Perth-Lowell 0.61m","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50952.50","band":"R","system":"Vega","magnitude":"16","telescope":"Perth-Lowell 0.61m","description":"approximate; through thin cloud","source":"1"},
+			{"u_time":"MJD","time":"50952.99","band":"B","system":"Vega","magnitude":"16.5","telescope":"Cerro El Roble Maksutov","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"50962.01","band":"B","system":"Vega","magnitude":"15.9","observer":"F. Patat","telescope":"ESO 3.6m","instrument":"EFOSC2","description":"approximate; nonphotometric","source":"3"},
+			{"u_time":"MJD","time":"50962.01","band":"V","system":"Vega","magnitude":"15.6","observer":"F. Patat","telescope":"ESO 3.6m","instrument":"EFOSC2","description":"approximate; nonphotometric","source":"3"},
+			{"u_time":"MJD","time":"50962.01","band":"R","system":"Vega","magnitude":"15.3","observer":"F. Patat","telescope":"ESO 3.6m","instrument":"EFOSC2","description":"approximate; nonphotometric","source":"3"}
+		]
+	}
+}

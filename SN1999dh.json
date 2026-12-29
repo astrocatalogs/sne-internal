@@ -1,0 +1,15 @@
+{
+	"SN1999dh":{
+		"name":"SN1999dh",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7229....2M","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07229.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51382.5","magnitude":"15.4","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51383.5","magnitude":"15.6","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+		]
+	}
+}

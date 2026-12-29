@@ -1,0 +1,17 @@
+{
+	"SN1997dg":{
+		"name":"SN1997dg",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6749....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06749.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50695.5","e_time":"0.5","magnitude":"19.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50718.72","magnitude":"16.7","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50719.60","magnitude":"16.4","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50720.4","band":"R","system":"Vega","magnitude":"16.9","telescope":"Whipple Observatory 1.2m","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"SN1995af":{
+		"name":"SN1995af",
+		"sources":[
+			{"bibcode":"1995IAUC.6242....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06242.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49934.10","band":"B","system":"Vega","magnitude":"20.0","upperlimit":true,"telescope":"CERGA 0.9m Schmidt","source":"1"},
+			{"u_time":"MJD","time":"49961.07","band":"V","system":"Vega","magnitude":"20.5","telescope":"CERGA 0.9m Schmidt","source":"1"},
+			{"u_time":"MJD","time":"49980.95","band":"V","system":"Vega","magnitude":"21.7","telescope":"CERGA 0.9m Schmidt","source":"1"}
+		]
+	}
+}

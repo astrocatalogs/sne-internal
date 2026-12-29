@@ -1,0 +1,30 @@
+{
+	"SN1990M":{
+		"name":"SN1990M",
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1990IAUC.5034....1S","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05034.html","alias":"2"},
+			{"bibcode":"1990IAUC.5043....3P","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05043.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48058.984","band":"V","system":"Vega","magnitude":"13.37","e_magnitude":"0.1","telescope":"CTIO 0.9m","description":"approximate because of the bright background","source":"2"},
+			{"u_time":"MJD","time":"48058.984","band":"B","system":"Vega","magnitude":"13.61","telescope":"CTIO 0.9m","description":"approximate because of the bright background","source":"2"},
+			{"u_time":"MJD","time":"48059.27","band":"visual","magnitude":"13.2","observer":"A. Hale","source":"2"},
+			{"u_time":"MJD","time":"48059.917","band":"visual","magnitude":"13.0","observer":"KRT (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48060.95","band":"visual","magnitude":"12.8","observer":"A. Pereira","description":"S Vir AAVSO chart","source":"3"},
+			{"u_time":"MJD","time":"48061.896","band":"visual","magnitude":"13.2","observer":"BAX (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48063.81","band":"visual","magnitude":"12.6","observer":"R. Bunge","description":"RR Vir AAVSO chart","source":"3"},
+			{"u_time":"MJD","time":"48064.90","band":"visual","magnitude":"12.8","observer":"A. Boattini","source":"3"},
+			{"u_time":"MJD","time":"48064.931","band":"visual","magnitude":"13.3","observer":"KRT (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48065.93","band":"visual","magnitude":"13.1","observer":"A. Pereira","source":"3"},
+			{"u_time":"MJD","time":"48065.937","band":"visual","magnitude":"13.4","observer":"BAX (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48066.144","band":"visual","magnitude":"13.4","observer":"WEI (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48067.89","band":"visual","magnitude":"13.8","observer":"A. Boattini","description":"uncertain","source":"3"},
+			{"u_time":"MJD","time":"48067.917","band":"visual","magnitude":"13.4","observer":"KRT (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48068.1","e_time":"0.05","band":"visual","magnitude":"14.1","upperlimit":true,"observer":"SCE (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48068.9","e_time":"0.05","band":"visual","magnitude":"13.5","observer":"MRX (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48071.92","band":"visual","magnitude":"14.6","observer":"TMB (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48084.2","e_time":"0.05","band":"visual","magnitude":"14.5","observer":"RR (AAVSO)","source":"1"}
+		]
+	}
+}

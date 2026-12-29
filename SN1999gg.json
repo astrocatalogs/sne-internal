@@ -1,0 +1,14 @@
+{
+	"SN1999gg":{
+		"name":"SN1999gg",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7326....1H","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07326.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51488.965","magnitude":"16.8","observer":"T. Boles","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+		]
+	}
+}

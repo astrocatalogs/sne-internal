@@ -1,0 +1,18 @@
+{
+	"SN1997db":{
+		"name":"SN1997db",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6711....2O","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06711.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50662.30","band":"V","system":"Vega","magnitude":"16.9","telescope":"Tenagra 0.35m","source":"1"},
+			{"u_time":"MJD","time":"50854.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.06","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"2"},
+			{"u_time":"MJD","time":"51346.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.111","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"2"},
+			{"u_time":"MJD","time":"51834.23","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.145","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration A","source":"2"}
+		]
+	}
+}

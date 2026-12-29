@@ -1,0 +1,26 @@
+{
+	"SN1999fh":{
+		"name":"SN1999fh",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2003ApJ...594....1T","alias":"1"},
+			{"bibcode":"1999IAUC.7312....1T","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07312.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51454.51","band":"I","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"CFHT 3.6m","instrument":"CFHT12K","source":"1"},
+			{"u_time":"MJD","time":"51455.47","band":"R","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"CFHT 3.6m","instrument":"CFHT12K","source":"1"},
+			{"u_time":"MJD","time":"51485.36","band":"I","system":"Vega","magnitude":"22.40","e_magnitude":"0.07","telescope":"CFHT 3.6m","instrument":"CFHT12K","source":"1"},
+			{"u_time":"MJD","time":"51485.5","e_time":"0.5","magnitude":"22.4","telescope":"CFHT 3.6m","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"51488.25","band":"R","system":"Vega","magnitude":"22.74","e_magnitude":"0.02","telescope":"UH8K mosaic","source":"1"},
+			{"u_time":"MJD","time":"51496.46","band":"I","system":"Vega","magnitude":"22.41","e_magnitude":"0.07","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51496.51","band":"R","system":"Vega","magnitude":"23.02","e_magnitude":"0.10","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51528.23","band":"R","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51570.27","band":"I","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"Keck 10m","instrument":"LRIS","source":"1"},
+			{"u_time":"MJD","time":"51570.29","band":"R","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"Keck 10m","instrument":"LRIS","source":"1"},
+			{"u_time":"MJD","time":"51875.29","band":"I","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"Keck 10m","instrument":"ESI","source":"1"},
+			{"u_time":"MJD","time":"51875.30","band":"R","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"Keck 10m","instrument":"ESI","source":"1"}
+		]
+	}
+}

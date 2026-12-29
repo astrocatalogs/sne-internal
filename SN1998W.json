@@ -1,0 +1,18 @@
+{
+	"SN1998W":{
+		"name":"SN1998W",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6843....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06843.html","alias":"1"},
+			{"bibcode":"1998IAUC.6853....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06853.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50838.5","e_time":"0.5","magnitude":"18.5","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50888.3","magnitude":"17.3","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50889.2","magnitude":"17.4","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50898.91","magnitude":"17.1","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"2"}
+		]
+	}
+}

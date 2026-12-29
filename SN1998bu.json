@@ -1,11 +1,29 @@
 {
 	"SN1998bu":{
 		"name":"SN1998bu",
+		"errors":[
+			{"value":"2000MNRAS.319..223H","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"1999AJ....117.1175S",
 				"alias":"1"
-			}
+			},
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"2"},
+			{"bibcode":"1998IAUC.6899....1V","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06899.html","alias":"3"},
+			{"bibcode":"1998IAUC.6902....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06902.html","alias":"4"},
+			{"bibcode":"1998IAUC.6905....1A","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06905.html","alias":"5"},
+			{"bibcode":"1998IAUC.6921....2E","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06921.html","alias":"6"},
+			{"bibcode":"1998IAUC.6926....1S","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06926.html","alias":"7"},
+			{"bibcode":"1999IAUC.7103....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07103.html","alias":"8"},
+			{"bibcode":"1999IAUC.7144....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07144.html","alias":"9"},
+			{"bibcode":"2000IAUC.7391....2C","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07391.html","alias":"10"},
+			{"bibcode":"1998IAUC.6907....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06907.html","alias":"11"},
+			{"bibcode":"1998IAUC.6937....3H","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06937.html","alias":"12"},
+			{"bibcode":"1998IAUC.6982....3B","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06982.html","alias":"13"},
+			{"bibcode":"2001ApJ...549L.215C","alias":"14"},
+			{"bibcode":"2004A&A...426..547S","alias":"15"},
+			{"bibcode":"2000MNRAS.319..223H","alias":"16"}
 		],
 		"alias":[
 			{
@@ -17,7 +35,7 @@
 			{
 				"time":"50947.09",
 				"band":"B",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"12.434",
 				"u_time":"MJD",
 				"source":"1"
@@ -25,7 +43,7 @@
 			{
 				"time":"50947.09",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.696",
 				"u_time":"MJD",
 				"source":"1"
@@ -33,7 +51,7 @@
 			{
 				"time":"50947.09",
 				"band":"R",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"11.862",
 				"u_time":"MJD",
 				"source":"1"
@@ -41,7 +59,7 @@
 			{
 				"time":"50947.09",
 				"band":"U",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"12.000",
 				"u_time":"MJD",
 				"source":"1"
@@ -49,7 +67,7 @@
 			{
 				"time":"50947.09",
 				"band":"V",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"12.183",
 				"u_time":"MJD",
 				"source":"1"
@@ -57,7 +75,7 @@
 			{
 				"time":"50948.06",
 				"band":"B",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"12.353",
 				"u_time":"MJD",
 				"source":"1"
@@ -65,7 +83,7 @@
 			{
 				"time":"50948.06",
 				"band":"I",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"11.662",
 				"u_time":"MJD",
 				"source":"1"
@@ -73,7 +91,7 @@
 			{
 				"time":"50948.06",
 				"band":"R",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"11.807",
 				"u_time":"MJD",
 				"source":"1"
@@ -81,7 +99,7 @@
 			{
 				"time":"50948.06",
 				"band":"U",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.940",
 				"u_time":"MJD",
 				"source":"1"
@@ -89,7 +107,7 @@
 			{
 				"time":"50948.06",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"12.092",
 				"u_time":"MJD",
 				"source":"1"
@@ -97,7 +115,7 @@
 			{
 				"time":"50949.05",
 				"band":"B",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"12.299",
 				"u_time":"MJD",
 				"source":"1"
@@ -105,7 +123,7 @@
 			{
 				"time":"50949.05",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.667",
 				"u_time":"MJD",
 				"source":"1"
@@ -113,7 +131,7 @@
 			{
 				"time":"50949.05",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.774",
 				"u_time":"MJD",
 				"source":"1"
@@ -121,7 +139,7 @@
 			{
 				"time":"50949.05",
 				"band":"U",
-				"e_magnitude":"0.19",
+				"e_magnitude":"0.019",
 				"magnitude":"11.947",
 				"u_time":"MJD",
 				"source":"1"
@@ -129,7 +147,7 @@
 			{
 				"time":"50949.05",
 				"band":"V",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"12.024",
 				"u_time":"MJD",
 				"source":"1"
@@ -137,7 +155,7 @@
 			{
 				"time":"50950.08",
 				"band":"B",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.241",
 				"u_time":"MJD",
 				"source":"1"
@@ -145,7 +163,7 @@
 			{
 				"time":"50950.08",
 				"band":"I",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"11.667",
 				"u_time":"MJD",
 				"source":"1"
@@ -153,7 +171,7 @@
 			{
 				"time":"50950.08",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.747",
 				"u_time":"MJD",
 				"source":"1"
@@ -161,7 +179,7 @@
 			{
 				"time":"50950.08",
 				"band":"U",
-				"e_magnitude":"0.18",
+				"e_magnitude":"0.018",
 				"magnitude":"11.916",
 				"u_time":"MJD",
 				"source":"1"
@@ -169,7 +187,7 @@
 			{
 				"time":"50950.08",
 				"band":"V",
-				"e_magnitude":"0.03",
+				"e_magnitude":"0.003",
 				"magnitude":"11.960",
 				"u_time":"MJD",
 				"source":"1"
@@ -177,7 +195,7 @@
 			{
 				"time":"50951.03",
 				"band":"B",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"12.207",
 				"u_time":"MJD",
 				"source":"1"
@@ -185,7 +203,7 @@
 			{
 				"time":"50951.03",
 				"band":"I",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"11.686",
 				"u_time":"MJD",
 				"source":"1"
@@ -193,7 +211,7 @@
 			{
 				"time":"50951.03",
 				"band":"R",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"11.729",
 				"u_time":"MJD",
 				"source":"1"
@@ -201,7 +219,7 @@
 			{
 				"time":"50951.03",
 				"band":"U",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.913",
 				"u_time":"MJD",
 				"source":"1"
@@ -209,7 +227,7 @@
 			{
 				"time":"50951.03",
 				"band":"V",
-				"e_magnitude":"0.03",
+				"e_magnitude":"0.003",
 				"magnitude":"11.921",
 				"u_time":"MJD",
 				"source":"1"
@@ -217,7 +235,7 @@
 			{
 				"time":"50951.05",
 				"band":"B",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"12.218",
 				"u_time":"MJD",
 				"source":"1"
@@ -225,7 +243,7 @@
 			{
 				"time":"50951.05",
 				"band":"I",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"11.689",
 				"u_time":"MJD",
 				"source":"1"
@@ -233,7 +251,7 @@
 			{
 				"time":"50951.05",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"11.735",
 				"u_time":"MJD",
 				"source":"1"
@@ -241,7 +259,7 @@
 			{
 				"time":"50951.05",
 				"band":"U",
-				"e_magnitude":"0.22",
+				"e_magnitude":"0.022",
 				"magnitude":"11.908",
 				"u_time":"MJD",
 				"source":"1"
@@ -249,7 +267,7 @@
 			{
 				"time":"50951.05",
 				"band":"V",
-				"e_magnitude":"0.03",
+				"e_magnitude":"0.003",
 				"magnitude":"11.926",
 				"u_time":"MJD",
 				"source":"1"
@@ -257,7 +275,7 @@
 			{
 				"time":"50952.98",
 				"band":"B",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.202",
 				"u_time":"MJD",
 				"source":"1"
@@ -265,7 +283,7 @@
 			{
 				"time":"50952.98",
 				"band":"I",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"11.718",
 				"u_time":"MJD",
 				"source":"1"
@@ -273,7 +291,7 @@
 			{
 				"time":"50952.98",
 				"band":"R",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"11.701",
 				"u_time":"MJD",
 				"source":"1"
@@ -281,7 +299,7 @@
 			{
 				"time":"50952.98",
 				"band":"U",
-				"e_magnitude":"0.16",
+				"e_magnitude":"0.016",
 				"magnitude":"11.973",
 				"u_time":"MJD",
 				"source":"1"
@@ -289,7 +307,7 @@
 			{
 				"time":"50952.98",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"11.880",
 				"u_time":"MJD",
 				"source":"1"
@@ -297,7 +315,7 @@
 			{
 				"time":"50954.03",
 				"band":"B",
-				"e_magnitude":"0.19",
+				"e_magnitude":"0.019",
 				"magnitude":"12.232",
 				"u_time":"MJD",
 				"source":"1"
@@ -305,7 +323,7 @@
 			{
 				"time":"50954.03",
 				"band":"I",
-				"e_magnitude":"0.45",
+				"e_magnitude":"0.045",
 				"magnitude":"11.747",
 				"u_time":"MJD",
 				"source":"1"
@@ -313,7 +331,7 @@
 			{
 				"time":"50954.03",
 				"band":"R",
-				"e_magnitude":"0.29",
+				"e_magnitude":"0.029",
 				"magnitude":"11.716",
 				"u_time":"MJD",
 				"source":"1"
@@ -321,7 +339,7 @@
 			{
 				"time":"50954.03",
 				"band":"U",
-				"e_magnitude":"0.48",
+				"e_magnitude":"0.048",
 				"magnitude":"12.034",
 				"u_time":"MJD",
 				"source":"1"
@@ -329,7 +347,7 @@
 			{
 				"time":"50954.03",
 				"band":"V",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"11.903",
 				"u_time":"MJD",
 				"source":"1"
@@ -337,7 +355,7 @@
 			{
 				"time":"50957.02",
 				"band":"I",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"11.815",
 				"u_time":"MJD",
 				"source":"1"
@@ -345,7 +363,7 @@
 			{
 				"time":"50958.97",
 				"band":"B",
-				"e_magnitude":"0.16",
+				"e_magnitude":"0.016",
 				"magnitude":"12.450",
 				"u_time":"MJD",
 				"source":"1"
@@ -353,7 +371,7 @@
 			{
 				"time":"50958.97",
 				"band":"I",
-				"e_magnitude":"0.19",
+				"e_magnitude":"0.019",
 				"magnitude":"11.982",
 				"u_time":"MJD",
 				"source":"1"
@@ -361,7 +379,7 @@
 			{
 				"time":"50958.97",
 				"band":"R",
-				"e_magnitude":"0.17",
+				"e_magnitude":"0.017",
 				"magnitude":"11.855",
 				"u_time":"MJD",
 				"source":"1"
@@ -369,7 +387,7 @@
 			{
 				"time":"50958.97",
 				"band":"U",
-				"e_magnitude":"0.46",
+				"e_magnitude":"0.046",
 				"magnitude":"12.444",
 				"u_time":"MJD",
 				"source":"1"
@@ -377,7 +395,7 @@
 			{
 				"time":"50958.97",
 				"band":"V",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"11.998",
 				"u_time":"MJD",
 				"source":"1"
@@ -385,7 +403,7 @@
 			{
 				"time":"50959.96",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.087",
 				"u_time":"MJD",
 				"source":"1"
@@ -393,7 +411,7 @@
 			{
 				"time":"50959.96",
 				"band":"R",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"11.959",
 				"u_time":"MJD",
 				"source":"1"
@@ -401,7 +419,7 @@
 			{
 				"time":"50959.96",
 				"band":"U",
-				"e_magnitude":"0.30",
+				"e_magnitude":"0.03",
 				"magnitude":"12.542",
 				"u_time":"MJD",
 				"source":"1"
@@ -409,7 +427,7 @@
 			{
 				"time":"50959.96",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.075",
 				"u_time":"MJD",
 				"source":"1"
@@ -417,7 +435,7 @@
 			{
 				"time":"50963.95",
 				"band":"B",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"12.872",
 				"u_time":"MJD",
 				"source":"1"
@@ -425,7 +443,7 @@
 			{
 				"time":"50963.95",
 				"band":"I",
-				"e_magnitude":"0.17",
+				"e_magnitude":"0.017",
 				"magnitude":"12.349",
 				"u_time":"MJD",
 				"source":"1"
@@ -433,7 +451,7 @@
 			{
 				"time":"50963.95",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.279",
 				"u_time":"MJD",
 				"source":"1"
@@ -441,7 +459,7 @@
 			{
 				"time":"50963.95",
 				"band":"U",
-				"e_magnitude":"0.24",
+				"e_magnitude":"0.024",
 				"magnitude":"12.950",
 				"u_time":"MJD",
 				"source":"1"
@@ -449,7 +467,7 @@
 			{
 				"time":"50963.95",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.323",
 				"u_time":"MJD",
 				"source":"1"
@@ -457,7 +475,7 @@
 			{
 				"time":"50965.00",
 				"band":"B",
-				"e_magnitude":"0.11",
+				"e_magnitude":"0.011",
 				"magnitude":"12.972",
 				"u_time":"MJD",
 				"source":"1"
@@ -465,7 +483,7 @@
 			{
 				"time":"50965.00",
 				"band":"I",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"12.380",
 				"u_time":"MJD",
 				"source":"1"
@@ -473,7 +491,7 @@
 			{
 				"time":"50965.00",
 				"band":"R",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"12.346",
 				"u_time":"MJD",
 				"source":"1"
@@ -481,7 +499,7 @@
 			{
 				"time":"50965.00",
 				"band":"U",
-				"e_magnitude":"0.25",
+				"e_magnitude":"0.025",
 				"magnitude":"13.066",
 				"u_time":"MJD",
 				"source":"1"
@@ -489,7 +507,7 @@
 			{
 				"time":"50965.00",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.390",
 				"u_time":"MJD",
 				"source":"1"
@@ -497,7 +515,7 @@
 			{
 				"time":"50967.96",
 				"band":"B",
-				"e_magnitude":"0.12",
+				"e_magnitude":"0.012",
 				"magnitude":"13.316",
 				"u_time":"MJD",
 				"source":"1"
@@ -505,7 +523,7 @@
 			{
 				"time":"50967.96",
 				"band":"I",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"12.341",
 				"u_time":"MJD",
 				"source":"1"
@@ -513,7 +531,7 @@
 			{
 				"time":"50967.96",
 				"band":"R",
-				"e_magnitude":"0.13",
+				"e_magnitude":"0.013",
 				"magnitude":"12.432",
 				"u_time":"MJD",
 				"source":"1"
@@ -521,7 +539,7 @@
 			{
 				"time":"50967.96",
 				"band":"U",
-				"e_magnitude":"0.27",
+				"e_magnitude":"0.027",
 				"magnitude":"13.509",
 				"u_time":"MJD",
 				"source":"1"
@@ -529,7 +547,7 @@
 			{
 				"time":"50967.96",
 				"band":"V",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"12.570",
 				"u_time":"MJD",
 				"source":"1"
@@ -537,7 +555,7 @@
 			{
 				"time":"50970.96",
 				"band":"I",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"12.286",
 				"u_time":"MJD",
 				"source":"1"
@@ -545,7 +563,7 @@
 			{
 				"time":"50970.96",
 				"band":"R",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"12.453",
 				"u_time":"MJD",
 				"source":"1"
@@ -553,7 +571,7 @@
 			{
 				"time":"50970.96",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.711",
 				"u_time":"MJD",
 				"source":"1"
@@ -561,7 +579,7 @@
 			{
 				"time":"50972.00",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.242",
 				"u_time":"MJD",
 				"source":"1"
@@ -569,7 +587,7 @@
 			{
 				"time":"50972.00",
 				"band":"R",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.450",
 				"u_time":"MJD",
 				"source":"1"
@@ -577,7 +595,7 @@
 			{
 				"time":"50972.00",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"12.751",
 				"u_time":"MJD",
 				"source":"1"
@@ -585,7 +603,7 @@
 			{
 				"time":"50974.98",
 				"band":"I",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"12.181",
 				"u_time":"MJD",
 				"source":"1"
@@ -593,7 +611,7 @@
 			{
 				"time":"50974.98",
 				"band":"R",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.487",
 				"u_time":"MJD",
 				"source":"1"
@@ -601,7 +619,7 @@
 			{
 				"time":"50974.98",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"12.919",
 				"u_time":"MJD",
 				"source":"1"
@@ -609,7 +627,7 @@
 			{
 				"time":"50977.99",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.124",
 				"u_time":"MJD",
 				"source":"1"
@@ -617,7 +635,7 @@
 			{
 				"time":"50977.99",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.551",
 				"u_time":"MJD",
 				"source":"1"
@@ -625,7 +643,7 @@
 			{
 				"time":"50977.99",
 				"band":"V",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"13.071",
 				"u_time":"MJD",
 				"source":"1"
@@ -633,7 +651,7 @@
 			{
 				"time":"50982.97",
 				"band":"B",
-				"e_magnitude":"0.11",
+				"e_magnitude":"0.011",
 				"magnitude":"14.825",
 				"u_time":"MJD",
 				"source":"1"
@@ -641,7 +659,7 @@
 			{
 				"time":"50982.97",
 				"band":"I",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"12.298",
 				"u_time":"MJD",
 				"source":"1"
@@ -649,7 +667,7 @@
 			{
 				"time":"50982.97",
 				"band":"R",
-				"e_magnitude":"0.24",
+				"e_magnitude":"0.024",
 				"magnitude":"12.861",
 				"u_time":"MJD",
 				"source":"1"
@@ -657,7 +675,7 @@
 			{
 				"time":"50982.97",
 				"band":"U",
-				"e_magnitude":"0.25",
+				"e_magnitude":"0.025",
 				"magnitude":"15.212",
 				"u_time":"MJD",
 				"source":"1"
@@ -665,7 +683,7 @@
 			{
 				"time":"50982.97",
 				"band":"V",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.426",
 				"u_time":"MJD",
 				"source":"1"
@@ -673,7 +691,7 @@
 			{
 				"time":"50983.98",
 				"band":"B",
-				"e_magnitude":"0.11",
+				"e_magnitude":"0.011",
 				"magnitude":"14.869",
 				"u_time":"MJD",
 				"source":"1"
@@ -681,7 +699,7 @@
 			{
 				"time":"50983.98",
 				"band":"I",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"12.374",
 				"u_time":"MJD",
 				"source":"1"
@@ -689,7 +707,7 @@
 			{
 				"time":"50983.98",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"12.938",
 				"u_time":"MJD",
 				"source":"1"
@@ -697,7 +715,7 @@
 			{
 				"time":"50983.98",
 				"band":"U",
-				"e_magnitude":"0.25",
+				"e_magnitude":"0.025",
 				"magnitude":"15.292",
 				"u_time":"MJD",
 				"source":"1"
@@ -705,7 +723,7 @@
 			{
 				"time":"50983.98",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.505",
 				"u_time":"MJD",
 				"source":"1"
@@ -713,7 +731,7 @@
 			{
 				"time":"50987.02",
 				"band":"B",
-				"e_magnitude":"0.19",
+				"e_magnitude":"0.019",
 				"magnitude":"15.010",
 				"u_time":"MJD",
 				"source":"1"
@@ -721,7 +739,7 @@
 			{
 				"time":"50987.02",
 				"band":"I",
-				"e_magnitude":"0.18",
+				"e_magnitude":"0.018",
 				"magnitude":"12.562",
 				"u_time":"MJD",
 				"source":"1"
@@ -729,7 +747,7 @@
 			{
 				"time":"50987.02",
 				"band":"R",
-				"e_magnitude":"0.19",
+				"e_magnitude":"0.019",
 				"magnitude":"13.153",
 				"u_time":"MJD",
 				"source":"1"
@@ -737,7 +755,7 @@
 			{
 				"time":"50987.02",
 				"band":"U",
-				"e_magnitude":"0.47",
+				"e_magnitude":"0.047",
 				"magnitude":"15.355",
 				"u_time":"MJD",
 				"source":"1"
@@ -745,7 +763,7 @@
 			{
 				"time":"50987.02",
 				"band":"V",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"13.679",
 				"u_time":"MJD",
 				"source":"1"
@@ -753,7 +771,7 @@
 			{
 				"time":"50987.95",
 				"band":"B",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"15.069",
 				"u_time":"MJD",
 				"source":"1"
@@ -761,7 +779,7 @@
 			{
 				"time":"50987.95",
 				"band":"I",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"12.696",
 				"u_time":"MJD",
 				"source":"1"
@@ -769,7 +787,7 @@
 			{
 				"time":"50987.95",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.208",
 				"u_time":"MJD",
 				"source":"1"
@@ -777,7 +795,7 @@
 			{
 				"time":"50987.95",
 				"band":"U",
-				"e_magnitude":"0.26",
+				"e_magnitude":"0.026",
 				"magnitude":"15.473",
 				"u_time":"MJD",
 				"source":"1"
@@ -785,7 +803,7 @@
 			{
 				"time":"50987.95",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"13.725",
 				"u_time":"MJD",
 				"source":"1"
@@ -793,7 +811,7 @@
 			{
 				"time":"50996.98",
 				"band":"B",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"15.291",
 				"u_time":"MJD",
 				"source":"1"
@@ -801,7 +819,7 @@
 			{
 				"time":"50996.98",
 				"band":"I",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"13.214",
 				"u_time":"MJD",
 				"source":"1"
@@ -809,7 +827,7 @@
 			{
 				"time":"50996.98",
 				"band":"R",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.608",
 				"u_time":"MJD",
 				"source":"1"
@@ -817,7 +835,7 @@
 			{
 				"time":"50996.98",
 				"band":"U",
-				"e_magnitude":"0.47",
+				"e_magnitude":"0.047",
 				"magnitude":"15.673",
 				"u_time":"MJD",
 				"source":"1"
@@ -825,7 +843,7 @@
 			{
 				"time":"50996.98",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"14.041",
 				"u_time":"MJD",
 				"source":"1"
@@ -833,7 +851,7 @@
 			{
 				"time":"50997.00",
 				"band":"B",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"15.315",
 				"u_time":"MJD",
 				"source":"1"
@@ -841,7 +859,7 @@
 			{
 				"time":"50997.00",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.214",
 				"u_time":"MJD",
 				"source":"1"
@@ -849,7 +867,7 @@
 			{
 				"time":"50997.00",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.612",
 				"u_time":"MJD",
 				"source":"1"
@@ -857,7 +875,7 @@
 			{
 				"time":"50997.00",
 				"band":"U",
-				"e_magnitude":"0.48",
+				"e_magnitude":"0.048",
 				"magnitude":"15.645",
 				"u_time":"MJD",
 				"source":"1"
@@ -865,7 +883,7 @@
 			{
 				"time":"50997.00",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"14.051",
 				"u_time":"MJD",
 				"source":"1"
@@ -873,7 +891,7 @@
 			{
 				"time":"50997.96",
 				"band":"B",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"15.326",
 				"u_time":"MJD",
 				"source":"1"
@@ -881,7 +899,7 @@
 			{
 				"time":"50997.96",
 				"band":"I",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"13.263",
 				"u_time":"MJD",
 				"source":"1"
@@ -889,7 +907,7 @@
 			{
 				"time":"50997.96",
 				"band":"R",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"13.637",
 				"u_time":"MJD",
 				"source":"1"
@@ -897,7 +915,7 @@
 			{
 				"time":"50997.96",
 				"band":"U",
-				"e_magnitude":"0.44",
+				"e_magnitude":"0.044",
 				"magnitude":"15.677",
 				"u_time":"MJD",
 				"source":"1"
@@ -905,7 +923,7 @@
 			{
 				"time":"50997.96",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"14.071",
 				"u_time":"MJD",
 				"source":"1"
@@ -913,7 +931,7 @@
 			{
 				"time":"50998.98",
 				"band":"B",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"15.346",
 				"u_time":"MJD",
 				"source":"1"
@@ -921,7 +939,7 @@
 			{
 				"time":"50998.98",
 				"band":"I",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"13.320",
 				"u_time":"MJD",
 				"source":"1"
@@ -929,7 +947,7 @@
 			{
 				"time":"50998.98",
 				"band":"R",
-				"e_magnitude":"0.05",
+				"e_magnitude":"0.005",
 				"magnitude":"13.684",
 				"u_time":"MJD",
 				"source":"1"
@@ -937,7 +955,7 @@
 			{
 				"time":"50998.98",
 				"band":"U",
-				"e_magnitude":"0.29",
+				"e_magnitude":"0.029",
 				"magnitude":"15.698",
 				"u_time":"MJD",
 				"source":"1"
@@ -945,7 +963,7 @@
 			{
 				"time":"50998.98",
 				"band":"V",
-				"e_magnitude":"0.04",
+				"e_magnitude":"0.004",
 				"magnitude":"14.102",
 				"u_time":"MJD",
 				"source":"1"
@@ -953,7 +971,7 @@
 			{
 				"time":"50999.98",
 				"band":"B",
-				"e_magnitude":"0.14",
+				"e_magnitude":"0.014",
 				"magnitude":"15.345",
 				"u_time":"MJD",
 				"source":"1"
@@ -961,7 +979,7 @@
 			{
 				"time":"50999.98",
 				"band":"I",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.356",
 				"u_time":"MJD",
 				"source":"1"
@@ -969,7 +987,7 @@
 			{
 				"time":"50999.98",
 				"band":"R",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.713",
 				"u_time":"MJD",
 				"source":"1"
@@ -977,7 +995,7 @@
 			{
 				"time":"50999.98",
 				"band":"U",
-				"e_magnitude":"0.50",
+				"e_magnitude":"0.05",
 				"magnitude":"15.678",
 				"u_time":"MJD",
 				"source":"1"
@@ -985,7 +1003,7 @@
 			{
 				"time":"50999.98",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"14.121",
 				"u_time":"MJD",
 				"source":"1"
@@ -993,7 +1011,7 @@
 			{
 				"time":"51001.97",
 				"band":"B",
-				"e_magnitude":"0.14",
+				"e_magnitude":"0.014",
 				"magnitude":"15.383",
 				"u_time":"MJD",
 				"source":"1"
@@ -1001,7 +1019,7 @@
 			{
 				"time":"51001.97",
 				"band":"I",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.461",
 				"u_time":"MJD",
 				"source":"1"
@@ -1009,7 +1027,7 @@
 			{
 				"time":"51001.97",
 				"band":"R",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.785",
 				"u_time":"MJD",
 				"source":"1"
@@ -1017,7 +1035,7 @@
 			{
 				"time":"51001.97",
 				"band":"U",
-				"e_magnitude":"0.51",
+				"e_magnitude":"0.051",
 				"magnitude":"15.790",
 				"u_time":"MJD",
 				"source":"1"
@@ -1025,7 +1043,7 @@
 			{
 				"time":"51001.97",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"14.189",
 				"u_time":"MJD",
 				"source":"1"
@@ -1033,7 +1051,7 @@
 			{
 				"time":"51003.00",
 				"band":"B",
-				"e_magnitude":"0.15",
+				"e_magnitude":"0.015",
 				"magnitude":"15.404",
 				"u_time":"MJD",
 				"source":"1"
@@ -1041,7 +1059,7 @@
 			{
 				"time":"51003.00",
 				"band":"I",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.521",
 				"u_time":"MJD",
 				"source":"1"
@@ -1049,7 +1067,7 @@
 			{
 				"time":"51003.00",
 				"band":"R",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.810",
 				"u_time":"MJD",
 				"source":"1"
@@ -1057,7 +1075,7 @@
 			{
 				"time":"51003.00",
 				"band":"U",
-				"e_magnitude":"0.54",
+				"e_magnitude":"0.054",
 				"magnitude":"15.813",
 				"u_time":"MJD",
 				"source":"1"
@@ -1065,7 +1083,7 @@
 			{
 				"time":"51003.00",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"14.200",
 				"u_time":"MJD",
 				"source":"1"
@@ -1073,7 +1091,7 @@
 			{
 				"time":"51003.96",
 				"band":"B",
-				"e_magnitude":"0.14",
+				"e_magnitude":"0.014",
 				"magnitude":"15.410",
 				"u_time":"MJD",
 				"source":"1"
@@ -1081,7 +1099,7 @@
 			{
 				"time":"51003.96",
 				"band":"I",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.562",
 				"u_time":"MJD",
 				"source":"1"
@@ -1089,7 +1107,7 @@
 			{
 				"time":"51003.96",
 				"band":"R",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"13.839",
 				"u_time":"MJD",
 				"source":"1"
@@ -1097,7 +1115,7 @@
 			{
 				"time":"51003.96",
 				"band":"U",
-				"e_magnitude":"0.49",
+				"e_magnitude":"0.049",
 				"magnitude":"15.780",
 				"u_time":"MJD",
 				"source":"1"
@@ -1105,7 +1123,7 @@
 			{
 				"time":"51003.96",
 				"band":"V",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"14.222",
 				"u_time":"MJD",
 				"source":"1"
@@ -1113,7 +1131,7 @@
 			{
 				"time":"51004.95",
 				"band":"B",
-				"e_magnitude":"0.14",
+				"e_magnitude":"0.014",
 				"magnitude":"15.436",
 				"u_time":"MJD",
 				"source":"1"
@@ -1121,7 +1139,7 @@
 			{
 				"time":"51004.95",
 				"band":"I",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"13.607",
 				"u_time":"MJD",
 				"source":"1"
@@ -1129,7 +1147,7 @@
 			{
 				"time":"51004.95",
 				"band":"R",
-				"e_magnitude":"0.10",
+				"e_magnitude":"0.01",
 				"magnitude":"13.884",
 				"u_time":"MJD",
 				"source":"1"
@@ -1137,7 +1155,7 @@
 			{
 				"time":"51004.95",
 				"band":"U",
-				"e_magnitude":"0.51",
+				"e_magnitude":"0.051",
 				"magnitude":"15.802",
 				"u_time":"MJD",
 				"source":"1"
@@ -1145,7 +1163,7 @@
 			{
 				"time":"51004.95",
 				"band":"V",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"14.257",
 				"u_time":"MJD",
 				"source":"1"
@@ -1153,7 +1171,7 @@
 			{
 				"time":"51005.96",
 				"band":"B",
-				"e_magnitude":"0.14",
+				"e_magnitude":"0.014",
 				"magnitude":"15.444",
 				"u_time":"MJD",
 				"source":"1"
@@ -1161,7 +1179,7 @@
 			{
 				"time":"51005.96",
 				"band":"I",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.654",
 				"u_time":"MJD",
 				"source":"1"
@@ -1169,7 +1187,7 @@
 			{
 				"time":"51005.96",
 				"band":"R",
-				"e_magnitude":"0.09",
+				"e_magnitude":"0.009",
 				"magnitude":"13.910",
 				"u_time":"MJD",
 				"source":"1"
@@ -1177,7 +1195,7 @@
 			{
 				"time":"51005.96",
 				"band":"U",
-				"e_magnitude":"0.29",
+				"e_magnitude":"0.029",
 				"magnitude":"15.833",
 				"u_time":"MJD",
 				"source":"1"
@@ -1185,7 +1203,7 @@
 			{
 				"time":"51005.96",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"14.285",
 				"u_time":"MJD",
 				"source":"1"
@@ -1193,7 +1211,7 @@
 			{
 				"time":"51006.95",
 				"band":"B",
-				"e_magnitude":"0.13",
+				"e_magnitude":"0.013",
 				"magnitude":"15.467",
 				"u_time":"MJD",
 				"source":"1"
@@ -1201,7 +1219,7 @@
 			{
 				"time":"51006.95",
 				"band":"I",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.700",
 				"u_time":"MJD",
 				"source":"1"
@@ -1209,7 +1227,7 @@
 			{
 				"time":"51006.95",
 				"band":"R",
-				"e_magnitude":"0.08",
+				"e_magnitude":"0.008",
 				"magnitude":"13.953",
 				"u_time":"MJD",
 				"source":"1"
@@ -1217,7 +1235,7 @@
 			{
 				"time":"51006.95",
 				"band":"U",
-				"e_magnitude":"0.46",
+				"e_magnitude":"0.046",
 				"magnitude":"15.828",
 				"u_time":"MJD",
 				"source":"1"
@@ -1225,7 +1243,7 @@
 			{
 				"time":"51006.95",
 				"band":"V",
-				"e_magnitude":"0.06",
+				"e_magnitude":"0.006",
 				"magnitude":"14.321",
 				"u_time":"MJD",
 				"source":"1"
@@ -1233,7 +1251,7 @@
 			{
 				"time":"51007.95",
 				"band":"B",
-				"e_magnitude":"0.13",
+				"e_magnitude":"0.013",
 				"magnitude":"15.486",
 				"u_time":"MJD",
 				"source":"1"
@@ -1241,7 +1259,7 @@
 			{
 				"time":"51007.95",
 				"band":"I",
-				"e_magnitude":"0.11",
+				"e_magnitude":"0.011",
 				"magnitude":"13.762",
 				"u_time":"MJD",
 				"source":"1"
@@ -1249,7 +1267,7 @@
 			{
 				"time":"51007.95",
 				"band":"R",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"13.984",
 				"u_time":"MJD",
 				"source":"1"
@@ -1257,7 +1275,7 @@
 			{
 				"time":"51007.95",
 				"band":"U",
-				"e_magnitude":"0.47",
+				"e_magnitude":"0.047",
 				"magnitude":"15.864",
 				"u_time":"MJD",
 				"source":"1"
@@ -1265,11 +1283,422 @@
 			{
 				"time":"51007.95",
 				"band":"V",
-				"e_magnitude":"0.07",
+				"e_magnitude":"0.007",
 				"magnitude":"14.349",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"50936.14","magnitude":"16.5","e_magnitude":"0.3","observer":"C. Faranda","description":"band not stated; unfiltered CCD, V-band comparison stars","source":"5"},
+			{"u_time":"MJD","time":"50942.9","magnitude":"13","observer":"M. Villi","description":"band not stated; approximate; CCD","source":"3"},
+			{"u_time":"MJD","time":"50943.33","band":"visual","magnitude":"12.25","e_magnitude":"0.25","observer":"B. A. Skiff","source":"3"},
+			{"u_time":"MJD","time":"50943.618","band":"V","system":"Vega","magnitude":"11.8","observer":"M. Aoki","description":"bad weather conditions","source":"3"},
+			{"u_time":"MJD","time":"50943.835","band":"V","system":"Vega","magnitude":"12.83","e_magnitude":"0.04","observer":"D. Hanzl","source":"6"},
+			{"u_time":"MJD","time":"50943.84","magnitude":"12.6","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"50944.14","band":"B","system":"Vega","magnitude":"13.1","telescope":"Yerkes 1m","source":"4"},
+			{"u_time":"MJD","time":"50944.14","band":"V","system":"Vega","magnitude":"12.7","telescope":"Yerkes 1m","source":"4"},
+			{"u_time":"MJD","time":"50944.14","band":"R","system":"Vega","magnitude":"12.3","telescope":"Yerkes 1m","source":"4"},
+			{"u_time":"MJD","time":"50944.14","band":"I","system":"Vega","magnitude":"12.2","telescope":"Yerkes 1m","source":"4"},
+			{"u_time":"MJD","time":"50944.305","band":"J","system":"Vega","magnitude":"11.77","e_magnitude":"0.05","observer":"Y. D. Mayya","telescope":"OAN 2.1m","instrument":"CAMILA","source":"11"},
+			{"u_time":"MJD","time":"50944.305","band":"H","system":"Vega","magnitude":"11.73","e_magnitude":"0.05","observer":"Y. D. Mayya","telescope":"OAN 2.1m","instrument":"CAMILA","source":"11"},
+			{"u_time":"MJD","time":"50944.305","band":"K","system":"Vega","magnitude":"11.81","e_magnitude":"0.05","observer":"Y. D. Mayya","telescope":"OAN 2.1m","instrument":"CAMILA","source":"11"},
+			{"u_time":"MJD","time":"50944.83","band":"visual","magnitude":"11.9","observer":"A. Baransky","source":"4"},
+			{"u_time":"MJD","time":"50944.861","band":"V","system":"Vega","magnitude":"12.59","e_magnitude":"0.02","observer":"D. Hanzl","source":"6"},
+			{"u_time":"MJD","time":"50944.88","band":"visual","magnitude":"12.0","observer":"K. Hornoch","source":"4"},
+			{"u_time":"MJD","time":"50944.94","band":"visual","magnitude":"12.1","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50945.0","e_time":"0.05","band":"visual","magnitude":"11.8","observer":"PPS (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50945.17","e_time":"0.02","band":"J","system":"Vega","magnitude":"11.67","e_magnitude":"0.05","observer":"Y. D. Mayya","telescope":"OAN 2.1m","instrument":"CAMILA","source":"11"},
+			{"u_time":"MJD","time":"50945.17","e_time":"0.02","band":"H","system":"Vega","magnitude":"11.66","e_magnitude":"0.05","observer":"Y. D. Mayya","telescope":"OAN 2.1m","instrument":"CAMILA","source":"11"},
+			{"u_time":"MJD","time":"50945.17","e_time":"0.02","band":"K","system":"Vega","magnitude":"11.67","e_magnitude":"0.05","observer":"Y. D. Mayya","telescope":"OAN 2.1m","instrument":"CAMILA","source":"11"},
+			{"u_time":"MJD","time":"50945.72","band":"visual","magnitude":"12.2","observer":"B. Monard","source":"4"},
+			{"u_time":"MJD","time":"50945.80","band":"visual","magnitude":"12.2","observer":"L. Kiss","source":"4"},
+			{"u_time":"MJD","time":"50945.82","band":"visual","magnitude":"12.0","observer":"A. Baransky","source":"4"},
+			{"u_time":"MJD","time":"50945.9167","band":"visual","magnitude":"12.0","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50945.92","band":"visual","magnitude":"12.2","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50946.0","e_time":"0.05","band":"visual","magnitude":"12.2","observer":"KIL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50946.0","e_time":"0.05","band":"visual","magnitude":"12.1","observer":"SGO (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50946.0","e_time":"0.05","band":"visual","magnitude":"12.3","observer":"TUB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50946.079","band":"visual","magnitude":"12.1","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50946.13","band":"visual","magnitude":"12.1","observer":"SC (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50946.22","band":"visual","magnitude":"12.1","observer":"C. E. Spratt","source":"5"},
+			{"u_time":"MJD","time":"50946.854","band":"visual","magnitude":"12.3","observer":"KHL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50946.8576","band":"visual","magnitude":"12.3","observer":"KHL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50946.86","band":"visual","magnitude":"12.2","observer":"A. Baransky","source":"5"},
+			{"u_time":"MJD","time":"50946.865","band":"visual","magnitude":"12.0","observer":"SJZ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50946.90","band":"visual","magnitude":"11.8","observer":"K. Hornoch","source":"5"},
+			{"u_time":"MJD","time":"50946.9063","band":"visual","magnitude":"12.0","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50946.93","band":"B","system":"Vega","magnitude":"12.502","e_magnitude":"0.028","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50946.93","band":"V","system":"Vega","magnitude":"12.199","e_magnitude":"0.014","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50946.93","band":"R","system":"Vega","magnitude":"11.848","e_magnitude":"0.016","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50946.93","band":"I","system":"Vega","magnitude":"11.727","e_magnitude":"0.02","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50947.0896","band":"visual","magnitude":"12.0","observer":"HAV (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50947.1201","band":"visual","magnitude":"11.7","observer":"SCE (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50947.132","band":"visual","magnitude":"11.9","observer":"LNZ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50947.18","e_time":"0.03","band":"J","system":"Vega","magnitude":"11.49","e_magnitude":"0.05","observer":"Y. D. Mayya","telescope":"OAN 2.1m","instrument":"CAMILA","source":"11"},
+			{"u_time":"MJD","time":"50947.18","e_time":"0.03","band":"H","system":"Vega","magnitude":"11.58","e_magnitude":"0.05","observer":"Y. D. Mayya","telescope":"OAN 2.1m","instrument":"CAMILA","source":"11"},
+			{"u_time":"MJD","time":"50947.18","e_time":"0.03","band":"K","system":"Vega","magnitude":"11.42","e_magnitude":"0.05","observer":"Y. D. Mayya","telescope":"OAN 2.1m","instrument":"CAMILA","source":"11"},
+			{"u_time":"MJD","time":"50947.3896","band":"visual","magnitude":"12.2","observer":"TJN (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50947.848","band":"V","system":"Vega","magnitude":"12.25","e_magnitude":"0.02","observer":"D. Hanzl","source":"6"},
+			{"u_time":"MJD","time":"50947.848","band":"B","system":"Vega","magnitude":"12.65","e_magnitude":"0.03","observer":"D. Hanzl","description":"from the color B-V","source":"6"},
+			{"u_time":"MJD","time":"50947.88","band":"B","system":"Vega","magnitude":"12.401","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50947.88","band":"R","system":"Vega","magnitude":"11.808","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50947.893","band":"visual","magnitude":"11.7","observer":"VDE (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50947.93","band":"B","system":"Vega","magnitude":"12.403","e_magnitude":"0.028","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50947.93","band":"V","system":"Vega","magnitude":"12.117","e_magnitude":"0.014","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50947.93","band":"R","system":"Vega","magnitude":"11.818","e_magnitude":"0.015","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50947.93","band":"I","system":"Vega","magnitude":"11.676","e_magnitude":"0.019","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50948.0","e_time":"0.05","band":"visual","magnitude":"11.8","observer":"BIV (AAVSO) and TPT (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50948.0","e_time":"0.05","band":"visual","magnitude":"12.0","observer":"KGO (AAVSO) and KIL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50948.0","e_time":"0.05","band":"visual","magnitude":"11.5","observer":"PPS (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50948.1687","band":"visual","magnitude":"12.0","observer":"WEI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50948.2","e_time":"0.05","band":"visual","magnitude":"11.8","observer":"RR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50948.4006","band":"visual","magnitude":"12.0","observer":"SJDA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50948.4333","band":"visual","magnitude":"12.1","observer":"TJN (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50948.8","e_time":"0.05","band":"visual","magnitude":"11.5","observer":"VET (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50948.87","band":"B","system":"Vega","magnitude":"12.340","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50948.87","band":"R","system":"Vega","magnitude":"11.760","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50948.90","band":"U","system":"Vega","magnitude":"11.99","e_magnitude":"0.2","telescope":"Nordic Optical Telescope","source":"16"},
+			{"u_time":"MJD","time":"50948.90","band":"B","system":"Vega","magnitude":"12.300","e_magnitude":"0.04","telescope":"Nordic Optical Telescope","source":"16"},
+			{"u_time":"MJD","time":"50948.90","band":"V","system":"Vega","magnitude":"12.070","e_magnitude":"0.03","telescope":"Nordic Optical Telescope","source":"16"},
+			{"u_time":"MJD","time":"50948.90","band":"R","system":"Vega","magnitude":"11.770","e_magnitude":"0.04","telescope":"Nordic Optical Telescope","source":"16"},
+			{"u_time":"MJD","time":"50948.90","band":"I","system":"Vega","magnitude":"11.660","e_magnitude":"0.05","telescope":"Nordic Optical Telescope","source":"16"},
+			{"u_time":"MJD","time":"50948.9201","band":"visual","magnitude":"12.0","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50948.93","band":"visual","magnitude":"11.4","observer":"RRP (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50948.948","band":"visual","magnitude":"12.0","observer":"ONJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50948.98","band":"visual","magnitude":"12.2","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.056","band":"visual","magnitude":"11.9","observer":"STI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.0799","band":"visual","magnitude":"12.1","observer":"TSC (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.083","band":"visual","magnitude":"12.1","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.0833","band":"visual","magnitude":"11.0","observer":"DPL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.0854","band":"visual","magnitude":"12.1","observer":"HAV (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.1","e_time":"0.05","band":"visual","magnitude":"11.8","observer":"RRB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.1167","band":"visual","magnitude":"12.4","observer":"MOW (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.3","e_time":"0.05","band":"visual","magnitude":"11.9","observer":"RR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.4284","band":"visual","magnitude":"11.6","observer":"SJDA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.5021","band":"visual","magnitude":"11.6","observer":"FMX (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.6","e_time":"0.05","band":"visual","magnitude":"11.9","observer":"MLF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.8333","band":"R","system":"Vega","magnitude":"11.9","observer":"PEF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.85","band":"visual","magnitude":"11.8","observer":"BXA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.883","magnitude":"12.1","observer":"G. Masi","description":"band not stated; unfiltered CCD","source":"13"},
+			{"u_time":"MJD","time":"50949.903","band":"visual","magnitude":"12.1","observer":"JRJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.91","band":"U","system":"Vega","magnitude":"11.99","e_magnitude":"0.2","telescope":"Nordic Optical Telescope","source":"16"},
+			{"u_time":"MJD","time":"50949.91","band":"B","system":"Vega","magnitude":"12.250","e_magnitude":"0.05","telescope":"Nordic Optical Telescope","source":"16"},
+			{"u_time":"MJD","time":"50949.91","band":"R","system":"Vega","magnitude":"11.770","e_magnitude":"0.05","telescope":"Nordic Optical Telescope","source":"16"},
+			{"u_time":"MJD","time":"50949.91","band":"I","system":"Vega","magnitude":"11.670","e_magnitude":"0.05","telescope":"Nordic Optical Telescope","source":"16"},
+			{"u_time":"MJD","time":"50949.92","band":"visual","magnitude":"12.2","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.92","band":"B","system":"Vega","magnitude":"12.276","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50949.92","band":"R","system":"Vega","magnitude":"11.727","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50949.9236","band":"R","system":"Vega","magnitude":"11.9","observer":"PEF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50949.98","band":"visual","magnitude":"12.0","observer":"MPR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.1","e_time":"0.05","band":"visual","magnitude":"11.9","observer":"PPL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.1132","band":"visual","magnitude":"11.9","observer":"WEI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.153","band":"visual","magnitude":"11.9","observer":"LBG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.19","band":"visual","magnitude":"11.8","observer":"SC (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.1972","band":"visual","magnitude":"11.9","observer":"MRV (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.31","band":"visual","magnitude":"11.6","observer":"DAH (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.4125","band":"visual","magnitude":"11.6","observer":"SJDA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.4618","band":"visual","magnitude":"11.9","observer":"SSU (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.7","e_time":"0.05","band":"visual","magnitude":"11.8","observer":"MLF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.87","band":"visual","magnitude":"11.9","observer":"BXA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.87","band":"B","system":"Vega","magnitude":"12.260","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50950.87","band":"R","system":"Vega","magnitude":"11.698","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50950.889","band":"visual","magnitude":"11.5","observer":"MYF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50950.9","e_time":"0.05","band":"visual","magnitude":"11.9","observer":"VFK (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.061","band":"visual","magnitude":"12.2","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.1","e_time":"0.05","band":"visual","magnitude":"11.7","observer":"HAB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.1097","band":"visual","magnitude":"11.8","observer":"GRI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.1104","band":"visual","magnitude":"11.8","observer":"SCE (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.135","band":"visual","magnitude":"11.8","observer":"BTB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.2","e_time":"0.05","band":"visual","magnitude":"11.8","observer":"RR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.4257","band":"visual","magnitude":"12.1","observer":"TJN (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.854","band":"visual","magnitude":"12.0","observer":"KHL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.8576","band":"visual","magnitude":"12.0","observer":"KHL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.86","band":"B","system":"Vega","magnitude":"12.239","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50951.86","band":"R","system":"Vega","magnitude":"11.704","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50951.87","band":"visual","magnitude":"11.4","observer":"VET (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.8785","band":"visual","magnitude":"12.0","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.8986","band":"visual","magnitude":"12.0","observer":"EPE (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.91","band":"visual","magnitude":"11.4","observer":"MYF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50951.97","band":"visual","magnitude":"11.7","observer":"MPR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.0833","band":"visual","magnitude":"12.0","observer":"TSC (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.088","band":"visual","magnitude":"12.2","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.2","e_time":"0.05","band":"visual","magnitude":"11.6","observer":"CKB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.4","e_time":"0.05","band":"visual","magnitude":"12.5","observer":"CR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.8521","band":"visual","magnitude":"11.8","observer":"KHL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.87","band":"B","system":"Vega","magnitude":"12.239","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50952.87","band":"R","system":"Vega","magnitude":"11.684","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50952.875","band":"visual","magnitude":"11.8","observer":"LEH (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.8764","band":"visual","magnitude":"12.1","observer":"VNL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.884","band":"visual","magnitude":"11.9","observer":"SJZ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.8889","band":"visual","magnitude":"12.0","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.9","e_time":"0.05","band":"visual","magnitude":"12.0","observer":"MRX (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.9","e_time":"0.05","band":"visual","magnitude":"11.9","observer":"VFK (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50952.9063","band":"visual","magnitude":"11.7","observer":"MUY (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50953.092","band":"visual","magnitude":"12.2","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50953.139","band":"visual","magnitude":"11.7","observer":"BTB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50953.4222","band":"visual","magnitude":"11.51","observer":"SJDA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50953.4306","band":"visual","magnitude":"12.0","observer":"TJN (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50953.857","band":"V","system":"Vega","magnitude":"12.01","e_magnitude":"0.04","observer":"D. Hanzl","source":"6"},
+			{"u_time":"MJD","time":"50953.857","band":"B","system":"Vega","magnitude":"12.49","e_magnitude":"0.06","observer":"D. Hanzl","description":"from the color B-V","source":"6"},
+			{"u_time":"MJD","time":"50953.87","band":"B","system":"Vega","magnitude":"12.250","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50953.87","band":"R","system":"Vega","magnitude":"11.682","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50953.9028","band":"visual","magnitude":"12.1","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50954.08","band":"visual","magnitude":"12.1","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50954.1","e_time":"0.05","band":"visual","magnitude":"11.7","observer":"HAB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50954.10","band":"I","system":"Vega","magnitude":"12.0","e_magnitude":"0.15","telescope":"Yerkes 1m","source":"6"},
+			{"u_time":"MJD","time":"50954.11","band":"R","system":"Vega","magnitude":"11.8","e_magnitude":"0.15","telescope":"Yerkes 1m","source":"6"},
+			{"u_time":"MJD","time":"50954.1194","band":"visual","magnitude":"11.8","observer":"BEB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50954.13","band":"B","system":"Vega","magnitude":"12.4","e_magnitude":"0.15","telescope":"Yerkes 1m","source":"6"},
+			{"u_time":"MJD","time":"50954.13","band":"V","system":"Vega","magnitude":"12.0","e_magnitude":"0.15","telescope":"Yerkes 1m","source":"6"},
+			{"u_time":"MJD","time":"50954.4847","band":"visual","magnitude":"11.9","observer":"SSU (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50954.86","band":"B","system":"Vega","magnitude":"12.265","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50954.86","band":"V","system":"Vega","magnitude":"11.881","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50954.86","band":"R","system":"Vega","magnitude":"11.713","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50954.86","band":"I","system":"Vega","magnitude":"11.827","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50954.8854","band":"visual","magnitude":"11.8","observer":"MUY (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50954.899","band":"visual","magnitude":"12.0","observer":"JRJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50954.9111","band":"visual","magnitude":"12.1","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50955.0","e_time":"0.05","band":"visual","magnitude":"11.7","observer":"BEQ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50955.0","e_time":"0.05","band":"visual","magnitude":"11.6","observer":"KIL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50955.0","e_time":"0.05","band":"visual","magnitude":"11.9","observer":"KOS (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50955.0819","band":"visual","magnitude":"11.4","observer":"DPL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50955.105","band":"visual","magnitude":"12.1","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50955.434","band":"visual","magnitude":"11.7","observer":"SJDA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50955.5382","band":"visual","magnitude":"11.9","observer":"SSU (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50955.8826","band":"visual","magnitude":"11.8","observer":"CSM (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50955.90","band":"B","system":"Vega","magnitude":"12.326","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50955.90","band":"V","system":"Vega","magnitude":"11.907","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50955.90","band":"R","system":"Vega","magnitude":"11.721","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50955.90","band":"I","system":"Vega","magnitude":"11.859","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50955.97","band":"visual","magnitude":"11.9","observer":"MPR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50956.0","e_time":"0.05","band":"visual","magnitude":"12.0","observer":"KIL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50956.0","e_time":"0.05","band":"visual","magnitude":"11.9","observer":"KOS (AAVSO) and SKI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50956.0","e_time":"0.05","band":"visual","magnitude":"12.1","observer":"OSV (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50956.06","band":"visual","magnitude":"12.1","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50956.1","e_time":"0.05","band":"visual","magnitude":"12.4","observer":"MOW (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50956.18","band":"B","system":"Vega","magnitude":"12.34","e_magnitude":"0.04","observer":"B. E. Schaefer","telescope":"WIYN 3.5m","source":"7"},
+			{"u_time":"MJD","time":"50956.18","band":"V","system":"Vega","magnitude":"11.92","e_magnitude":"0.03","observer":"B. E. Schaefer","telescope":"WIYN 3.5m","source":"7"},
+			{"u_time":"MJD","time":"50956.2","e_time":"0.05","band":"visual","magnitude":"12.3","observer":"CKB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50956.8611","band":"visual","magnitude":"11.9","observer":"KWO (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50956.89","band":"visual","magnitude":"12.1","observer":"BXA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50956.89","band":"U","system":"Vega","magnitude":"12.20","e_magnitude":"0.1","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50956.89","band":"B","system":"Vega","magnitude":"12.370","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50956.89","band":"V","system":"Vega","magnitude":"11.960","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50956.89","band":"R","system":"Vega","magnitude":"11.739","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50956.89","band":"I","system":"Vega","magnitude":"11.905","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50956.9","e_time":"0.05","band":"visual","magnitude":"11.8","observer":"VET (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50956.9241","magnitude":"12.10","observer":"DRG (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"50956.9313","band":"visual","magnitude":"12.1","observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50956.97","band":"visual","magnitude":"12.0","observer":"MPR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50957.0","e_time":"0.05","band":"visual","magnitude":"11.9","observer":"KIL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50957.0","e_time":"0.05","band":"visual","magnitude":"12.0","observer":"SKI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50957.091","band":"visual","magnitude":"11.4","observer":"SCE (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50957.0958","band":"visual","magnitude":"12.1","observer":"DPL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50957.097","band":"visual","magnitude":"12.2","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50957.2072","band":"visual","magnitude":"11.9","observer":"STR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50957.8","e_time":"0.05","band":"visual","magnitude":"11.7","observer":"VET (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50957.86","band":"U","system":"Vega","magnitude":"12.30","e_magnitude":"0.1","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50957.86","band":"B","system":"Vega","magnitude":"12.329","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50957.86","band":"V","system":"Vega","magnitude":"11.986","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50957.86","band":"R","system":"Vega","magnitude":"11.809","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50957.86","band":"I","system":"Vega","magnitude":"11.988","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50957.88","band":"B","system":"Vega","magnitude":"12.423","e_magnitude":"0.016","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50957.88","band":"V","system":"Vega","magnitude":"11.962","e_magnitude":"0.019","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50957.88","band":"R","system":"Vega","magnitude":"11.777","e_magnitude":"0.02","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50957.88","band":"I","system":"Vega","magnitude":"11.912","e_magnitude":"0.033","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50957.8889","band":"visual","magnitude":"12.1","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50958.079","band":"visual","magnitude":"12.1","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50958.868","band":"visual","magnitude":"12.2","observer":"LEH (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50958.90","band":"U","system":"Vega","magnitude":"12.41","e_magnitude":"0.1","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50958.90","band":"B","system":"Vega","magnitude":"12.470","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50958.90","band":"V","system":"Vega","magnitude":"11.989","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50958.90","band":"R","system":"Vega","magnitude":"11.858","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50958.90","band":"I","system":"Vega","magnitude":"12.055","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50959.14","band":"B","system":"Vega","magnitude":"12.44","e_magnitude":"0.04","observer":"B. E. Schaefer","telescope":"WIYN 3.5m","source":"7"},
+			{"u_time":"MJD","time":"50959.14","band":"V","system":"Vega","magnitude":"11.94","e_magnitude":"0.03","observer":"B. E. Schaefer","telescope":"WIYN 3.5m","source":"7"},
+			{"u_time":"MJD","time":"50959.142","band":"visual","magnitude":"11.8","observer":"BTB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50959.8507","band":"visual","magnitude":"11.8","observer":"CSM (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50959.895","band":"visual","magnitude":"11.7","observer":"SJZ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50959.899","band":"visual","magnitude":"12.2","observer":"LEH (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50959.97","band":"visual","magnitude":"12.4","observer":"MPR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50960.1","e_time":"0.05","band":"visual","magnitude":"12.5","observer":"MOW (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50960.117","band":"visual","magnitude":"12.1","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50960.8507","band":"visual","magnitude":"11.8","observer":"CSM (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50961.0","e_time":"0.05","band":"visual","magnitude":"12.0","observer":"HTB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50961.072","band":"visual","magnitude":"12.2","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50961.209","band":"visual","magnitude":"11.8","observer":"KSP (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50961.3653","band":"visual","magnitude":"12.1","observer":"TJN (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50961.3785","band":"visual","magnitude":"11.8","observer":"LRG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50961.844","band":"V","system":"Vega","magnitude":"12.28","e_magnitude":"0.01","observer":"D. Hanzl","source":"12"},
+			{"u_time":"MJD","time":"50961.844","band":"B","system":"Vega","magnitude":"12.92","e_magnitude":"0.02","observer":"D. Hanzl","description":"from the color B-V","source":"12"},
+			{"u_time":"MJD","time":"50961.896","band":"visual","magnitude":"11.8","observer":"SJZ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50961.91","band":"visual","magnitude":"12.5","observer":"BXA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50961.97","band":"visual","magnitude":"12.9","observer":"MPR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50962.0","e_time":"0.05","band":"visual","magnitude":"12.1","observer":"KOS (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50962.071","band":"visual","magnitude":"12.2","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50962.2","e_time":"0.05","band":"visual","magnitude":"11.9","observer":"RR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50962.23","band":"visual","magnitude":"12.0","observer":"SC (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50962.2354","band":"visual","magnitude":"12.1","observer":"HUZ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50962.3785","band":"visual","magnitude":"11.8","observer":"LRG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50962.8","e_time":"0.05","band":"visual","magnitude":"12.0","observer":"VET (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50962.862","band":"V","system":"Vega","magnitude":"12.38","e_magnitude":"0.01","observer":"D. Hanzl","source":"12"},
+			{"u_time":"MJD","time":"50962.862","band":"B","system":"Vega","magnitude":"13.09","e_magnitude":"0.09","observer":"D. Hanzl","description":"from the color B-V","source":"12"},
+			{"u_time":"MJD","time":"50962.875","band":"visual","magnitude":"12.3","observer":"LEH (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50962.899","band":"visual","magnitude":"12.0","observer":"SJZ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50962.91","band":"visual","magnitude":"12.6","observer":"BXA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50963.0","e_time":"0.05","band":"visual","magnitude":"11.8","observer":"BIV (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50963.0","e_time":"0.05","band":"visual","magnitude":"12.2","observer":"KIL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50963.1","e_time":"0.05","band":"visual","magnitude":"12.6","observer":"MOW (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50963.16","band":"V","system":"Vega","magnitude":"12.298","e_magnitude":"0.012","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50963.16","band":"R","system":"Vega","magnitude":"12.249","e_magnitude":"0.021","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50963.23","band":"visual","magnitude":"12.1","observer":"SC (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50963.4","e_time":"0.05","band":"visual","magnitude":"12.6","observer":"CR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50963.8299","band":"R","system":"Vega","magnitude":"12.3","observer":"PEF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50963.89","band":"B","system":"Vega","magnitude":"12.880","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50963.89","band":"V","system":"Vega","magnitude":"12.298","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50963.89","band":"R","system":"Vega","magnitude":"12.261","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50963.89","band":"I","system":"Vega","magnitude":"12.327","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50963.97","band":"visual","magnitude":"12.9","observer":"MPR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50964.072","band":"visual","magnitude":"12.2","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50964.3958","band":"visual","magnitude":"12.0","observer":"LRG (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50964.873","band":"V","system":"Vega","magnitude":"12.51","e_magnitude":"0.01","observer":"D. Hanzl","source":"12"},
+			{"u_time":"MJD","time":"50964.873","band":"B","system":"Vega","magnitude":"13.26","e_magnitude":"0.02","observer":"D. Hanzl","description":"from the color B-V","source":"12"},
+			{"u_time":"MJD","time":"50964.885","band":"visual","magnitude":"12.3","observer":"LEH (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50965.16","band":"B","system":"Vega","magnitude":"12.920","e_magnitude":"0.035","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50965.16","band":"R","system":"Vega","magnitude":"12.350","e_magnitude":"0.024","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50965.16","band":"I","system":"Vega","magnitude":"12.352","e_magnitude":"0.025","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50965.88","band":"B","system":"Vega","magnitude":"13.104","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50965.88","band":"V","system":"Vega","magnitude":"12.448","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50965.88","band":"R","system":"Vega","magnitude":"12.398","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50965.88","band":"I","system":"Vega","magnitude":"12.398","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50966.069","band":"visual","magnitude":"12.3","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50966.2","e_time":"0.05","band":"visual","magnitude":"12.2","observer":"CKB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50966.872","band":"V","system":"Vega","magnitude":"12.63","e_magnitude":"0.02","observer":"D. Hanzl","source":"12"},
+			{"u_time":"MJD","time":"50966.872","band":"B","system":"Vega","magnitude":"13.36","e_magnitude":"0.04","observer":"D. Hanzl","description":"from the color B-V","source":"12"},
+			{"u_time":"MJD","time":"50966.8924","band":"visual","magnitude":"12.2","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50967.88","band":"B","system":"Vega","magnitude":"13.352","e_magnitude":"0.032","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50967.88","band":"V","system":"Vega","magnitude":"12.558","e_magnitude":"0.019","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50967.88","band":"R","system":"Vega","magnitude":"12.414","e_magnitude":"0.025","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50967.88","band":"I","system":"Vega","magnitude":"12.332","e_magnitude":"0.026","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50968.075","band":"visual","magnitude":"12.2","observer":"TSC (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50968.076","band":"visual","magnitude":"12.3","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50968.0826","band":"visual","magnitude":"12.4","observer":"DPL (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50968.22","band":"U","system":"Vega","magnitude":"13.44","e_magnitude":"0.1","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50968.22","band":"B","system":"Vega","magnitude":"13.367","e_magnitude":"0.027","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50968.84","band":"B","system":"Vega","magnitude":"13.381","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50968.84","band":"V","system":"Vega","magnitude":"12.644","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50968.84","band":"R","system":"Vega","magnitude":"12.419","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50968.92","band":"B","system":"Vega","magnitude":"13.498","e_magnitude":"0.036","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50968.92","band":"V","system":"Vega","magnitude":"12.616","e_magnitude":"0.02","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50968.92","band":"R","system":"Vega","magnitude":"12.431","e_magnitude":"0.024","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50968.92","band":"I","system":"Vega","magnitude":"12.284","e_magnitude":"0.025","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50969.083","band":"visual","magnitude":"12.4","observer":"CGF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50969.20","band":"U","system":"Vega","magnitude":"13.76","e_magnitude":"0.1","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50969.20","band":"R","system":"Vega","magnitude":"12.480","e_magnitude":"0.015","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50969.84","band":"B","system":"Vega","magnitude":"13.487","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50969.84","band":"V","system":"Vega","magnitude":"12.719","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50969.84","band":"R","system":"Vega","magnitude":"12.443","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50970.83","band":"B","system":"Vega","magnitude":"13.607","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50970.83","band":"V","system":"Vega","magnitude":"12.784","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50970.83","band":"R","system":"Vega","magnitude":"12.444","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50971.85","band":"B","system":"Vega","magnitude":"13.717","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50971.85","band":"V","system":"Vega","magnitude":"12.834","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50971.85","band":"R","system":"Vega","magnitude":"12.452","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50971.870","band":"V","system":"Vega","magnitude":"12.84","e_magnitude":"0.02","observer":"D. Hanzl","source":"12"},
+			{"u_time":"MJD","time":"50971.888","magnitude":"12.7","observer":"G. Masi","description":"band not stated; unfiltered CCD","source":"13"},
+			{"u_time":"MJD","time":"50971.89","band":"visual","magnitude":"12.4","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50972.18","band":"B","system":"Vega","magnitude":"13.821","e_magnitude":"0.028","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50972.18","band":"R","system":"Vega","magnitude":"12.489","e_magnitude":"0.017","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50972.18","band":"I","system":"Vega","magnitude":"12.200","e_magnitude":"0.018","telescope":"WIYN 3.5m","source":"16"},
+			{"u_time":"MJD","time":"50972.83","band":"B","system":"Vega","magnitude":"13.782","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50972.83","band":"V","system":"Vega","magnitude":"12.888","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50972.83","band":"R","system":"Vega","magnitude":"12.465","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50973.83","band":"B","system":"Vega","magnitude":"13.912","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50973.83","band":"V","system":"Vega","magnitude":"12.958","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50973.83","band":"R","system":"Vega","magnitude":"12.472","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50973.860","band":"V","system":"Vega","magnitude":"12.94","e_magnitude":"0.01","observer":"D. Hanzl","source":"12"},
+			{"u_time":"MJD","time":"50973.860","band":"B","system":"Vega","magnitude":"14.14","e_magnitude":"0.20","observer":"D. Hanzl","description":"from the color B-V","source":"12"},
+			{"u_time":"MJD","time":"50974.2","e_time":"0.05","band":"V","system":"Vega","magnitude":"12.7","observer":"RR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50974.88","band":"visual","magnitude":"13.0","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50975.69","band":"visual","magnitude":"13.3","observer":"MLF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50975.89","band":"U","system":"Vega","magnitude":"14.60","e_magnitude":"0.1","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50975.89","band":"B","system":"Vega","magnitude":"14.218","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50975.89","band":"V","system":"Vega","magnitude":"12.955","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50975.89","band":"R","system":"Vega","magnitude":"12.494","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50975.89","band":"I","system":"Vega","magnitude":"12.096","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50976.8972","band":"visual","magnitude":"13.4","observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50976.91","band":"visual","magnitude":"13.3","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50976.95","band":"U","system":"Vega","magnitude":"14.72","e_magnitude":"0.10","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50976.95","band":"B","system":"Vega","magnitude":"14.316","e_magnitude":"0.076","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50976.95","band":"V","system":"Vega","magnitude":"13.035","e_magnitude":"0.019","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50976.95","band":"R","system":"Vega","magnitude":"12.532","e_magnitude":"0.024","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50976.95","band":"I","system":"Vega","magnitude":"12.102","e_magnitude":"0.025","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50977.2","e_time":"0.05","band":"V","system":"Vega","magnitude":"13.0","observer":"RR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50977.8438","band":"visual","magnitude":"12.6","observer":"PEF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50977.89","band":"B","system":"Vega","magnitude":"14.461","e_magnitude":"0.074","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50977.89","band":"V","system":"Vega","magnitude":"13.055","e_magnitude":"0.018","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50977.89","band":"R","system":"Vega","magnitude":"12.563","e_magnitude":"0.024","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50977.89","band":"I","system":"Vega","magnitude":"12.077","e_magnitude":"0.027","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50977.8965","band":"visual","magnitude":"13.4","observer":"PUJ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50978.1646","band":"visual","magnitude":"13.5","observer":"KRB (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50978.2","e_time":"0.05","magnitude":"12.6","observer":"CR (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"50978.89","band":"visual","magnitude":"13.5","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50978.9063","band":"visual","magnitude":"13.3","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50980.8333","band":"visual","magnitude":"12.7","observer":"PEF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50980.84","band":"U","system":"Vega","magnitude":"15.20","e_magnitude":"0.1","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50980.84","band":"B","system":"Vega","magnitude":"14.649","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50980.84","band":"V","system":"Vega","magnitude":"13.246","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50980.84","band":"I","system":"Vega","magnitude":"12.101","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50980.9","e_time":"0.05","band":"visual","magnitude":"13.5","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50980.9063","band":"visual","magnitude":"13.3","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50982.89","band":"U","system":"Vega","magnitude":"15.22","e_magnitude":"0.1","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50982.89","band":"B","system":"Vega","magnitude":"14.867","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50982.89","band":"V","system":"Vega","magnitude":"13.461","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50982.89","band":"R","system":"Vega","magnitude":"12.804","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50982.89","band":"I","system":"Vega","magnitude":"12.184","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50982.9","e_time":"0.05","band":"visual","magnitude":"13.6","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50982.9061","band":"visual","magnitude":"13.4","observer":"GPA (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50983.855","band":"V","system":"Vega","magnitude":"13.52","e_magnitude":"0.04","observer":"D. Hanzl","source":"13"},
+			{"u_time":"MJD","time":"50983.855","band":"B","system":"Vega","magnitude":"14.92","e_magnitude":"0.50","observer":"D. Hanzl","description":"from the color B-V","source":"13"},
+			{"u_time":"MJD","time":"50983.9073","magnitude":"13.4","observer":"DRG (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"50984.85","band":"B","system":"Vega","magnitude":"14.885","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50984.85","band":"I","system":"Vega","magnitude":"12.473","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50984.877","band":"V","system":"Vega","magnitude":"13.54","e_magnitude":"0.06","observer":"D. Hanzl","source":"13"},
+			{"u_time":"MJD","time":"50984.90","band":"B","system":"Vega","magnitude":"15.039","e_magnitude":"0.05","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50984.90","band":"V","system":"Vega","magnitude":"13.530","e_magnitude":"0.018","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50984.90","band":"R","system":"Vega","magnitude":"12.899","e_magnitude":"0.025","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50984.90","band":"I","system":"Vega","magnitude":"12.403","e_magnitude":"0.025","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50984.92","band":"visual","magnitude":"14.0","upperlimit":true,"observer":"VET (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50985.1417","band":"visual","magnitude":"14.1","observer":"MOW (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50985.69","band":"visual","magnitude":"13.7","upperlimit":true,"observer":"MLF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50985.84","band":"B","system":"Vega","magnitude":"14.928","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50985.84","band":"I","system":"Vega","magnitude":"12.473","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50985.862","band":"V","system":"Vega","magnitude":"13.63","e_magnitude":"0.01","observer":"D. Hanzl","source":"13"},
+			{"u_time":"MJD","time":"50986.9","e_time":"0.05","band":"visual","magnitude":"13.7","observer":"MRX (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50987.8906","magnitude":"13.51","observer":"DRG (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"50989.84","band":"B","system":"Vega","magnitude":"15.135","e_magnitude":"0.075","telescope":"Jacobus Kapteyn Telescope","source":"16"},
+			{"u_time":"MJD","time":"50989.874","band":"V","system":"Vega","magnitude":"13.75","e_magnitude":"0.05","observer":"D. Hanzl","source":"13"},
+			{"u_time":"MJD","time":"50991.1146","band":"visual","magnitude":"12.6","upperlimit":true,"observer":"MRV (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50991.4","e_time":"0.05","band":"visual","magnitude":"14.0","upperlimit":true,"observer":"CVR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50991.859","band":"V","system":"Vega","magnitude":"13.90","e_magnitude":"0.08","observer":"D. Hanzl","source":"13"},
+			{"u_time":"MJD","time":"50991.9","e_time":"0.05","band":"visual","magnitude":"13.7","observer":"OJR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50992.2282","band":"visual","magnitude":"13.9","observer":"STR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50994.2","e_time":"0.05","band":"visual","magnitude":"13.6","observer":"RR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"50996.90","band":"B","system":"Vega","magnitude":"15.286","e_magnitude":"0.068","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50996.90","band":"V","system":"Vega","magnitude":"13.990","e_magnitude":"0.019","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50996.90","band":"R","system":"Vega","magnitude":"13.578","e_magnitude":"0.02","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50996.90","band":"I","system":"Vega","magnitude":"13.141","e_magnitude":"0.026","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50999.90","band":"B","system":"Vega","magnitude":"15.372","e_magnitude":"0.07","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50999.90","band":"V","system":"Vega","magnitude":"14.097","e_magnitude":"0.021","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50999.90","band":"R","system":"Vega","magnitude":"13.677","e_magnitude":"0.025","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"50999.90","band":"I","system":"Vega","magnitude":"13.292","e_magnitude":"0.028","telescope":"IAC 0.8m","source":"16"},
+			{"u_time":"MJD","time":"51199.985","magnitude":"17.7","e_magnitude":"0.3","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"8"},
+			{"u_time":"MJD","time":"51204.5","e_time":"0.5","band":"H","system":"Vega","magnitude":"17.5","e_magnitude":"0.1","telescope":"NTT","instrument":"SofI","source":"15"},
+			{"u_time":"MJD","time":"51256.922","band":"V","system":"Vega","magnitude":"18.3","e_magnitude":"0.4","observer":"L. Kiss and B. Csak","telescope":"Piszkesteto","source":"9"},
+			{"u_time":"MJD","time":"51299.5","e_time":"0.5","band":"H","system":"Vega","magnitude":"17.5","e_magnitude":"0.1","telescope":"VLT","instrument":"ISAAC","source":"15"},
+			{"u_time":"MJD","time":"51335.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"19.96","e_magnitude":"0.10","telescope":"VLT","instrument":"FORS1","source":"15"},
+			{"u_time":"MJD","time":"51516.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.75","e_magnitude":"0.08","source":"14"},
+			{"u_time":"MJD","time":"51589.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"21.07","telescope":"Danish 1.5m","instrument":"DFOSC","source":"10"},
+			{"u_time":"MJD","time":"51589.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"21.16","telescope":"Danish 1.5m","instrument":"DFOSC","source":"10"}
 		]
 	}
 }

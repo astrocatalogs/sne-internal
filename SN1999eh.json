@@ -1,0 +1,18 @@
+{
+	"SN1999eh":{
+		"name":"SN1999eh",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7282....1H","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07282.html","alias":"1"},
+			{"bibcode":"1999IAUC.7304....4S","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07304.html","alias":"2"},
+			{"bibcode":"2006ApJ...638..930S","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51463.1375","magnitude":"17.5","observer":"M. Armstrong","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51477.069","band":"R","system":"Vega","magnitude":"18.3","e_magnitude":"0.3","telescope":"Piszkesteto","source":"2"},
+			{"u_time":"MJD","time":"52929.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.057","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma","source":"3"}
+		]
+	}
+}

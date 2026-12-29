@@ -1,0 +1,19 @@
+{
+	"SN1997Y":{
+		"name":"SN1997Y",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1997IAUC.6556....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06556.html","alias":"2"},
+			{"bibcode":"1997IAUC.6557....1F","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06557.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50481.5","e_time":"0.5","magnitude":"14.8","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50486.5","e_time":"0.5","magnitude":"14.4","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50488.5","band":"V","system":"Vega","magnitude":"15.3","e_magnitude":"0.1","telescope":"Whipple Observatory 1.2m","source":"3"},
+			{"u_time":"MJD","time":"50489.2701","band":"visual","magnitude":"14.6","observer":"GRI (AAVSO)","source":"1"}
+		]
+	}
+}

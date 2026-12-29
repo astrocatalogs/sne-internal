@@ -1,0 +1,61 @@
+{
+	"SN1998as":{
+		"name":"SN1998as",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2003ApJ...598..102K","alias":"1"},
+			{"bibcode":"1998IAUC.6881....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06881.html","alias":"2"},
+			{"bibcode":"2009ApJ...700.1415N","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50872.13","band":"R","system":"Vega","magnitude":"24.45","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux -0.1 +/- 0.1 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50872.16","band":"R","system":"Vega","magnitude":"24.56","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux -0.07 +/- 0.09 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50872.17","band":"R","system":"Vega","magnitude":"24.34","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 0.06 +/- 0.09 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50872.22","band":"R","system":"Vega","magnitude":"24.45","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux -0.07 +/- 0.1 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50872.23","band":"R","system":"Vega","magnitude":"24.34","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux -0.06 +/- 0.11 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50873.07","band":"R","system":"Vega","magnitude":"24.16","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 0.06 +/- 0.11 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50873.08","band":"R","system":"Vega","magnitude":"24.34","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 0.03 +/- 0.1 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50894.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"22.0","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"50895.08","band":"R","system":"Vega","magnitude":"22.22","e_magnitude":"0.06","telescope":"CTIO 4m","instrument":"BTC","description":"from the flux 2.33 +/- 0.12 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50895.12","band":"R","system":"Vega","magnitude":"22.16","e_magnitude":"0.07","telescope":"CTIO 4m","instrument":"BTC","description":"from the flux 2.47 +/- 0.15 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50896.08","band":"R","system":"Vega","magnitude":"22.08","e_magnitude":"0.05","telescope":"CTIO 4m","instrument":"BTC","description":"from the flux 2.64 +/- 0.12 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50899.20","band":"R","system":"Vega","magnitude":"22.26","e_magnitude":"0.06","telescope":"CTIO 4m","instrument":"BTC","description":"from the flux 2.24 +/- 0.12 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50904.18","band":"R","system":"Vega","magnitude":"22.31","e_magnitude":"0.06","telescope":"CTIO 4m","instrument":"BTC","description":"from the flux 2.15 +/- 0.11 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50904.19","band":"R","system":"Vega","magnitude":"22.36","e_magnitude":"0.05","telescope":"CTIO 4m","instrument":"BTC","description":"from the flux 2.05 +/- 0.1 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50904.20","band":"R","system":"Vega","magnitude":"22.28","e_magnitude":"0.05","telescope":"CTIO 4m","instrument":"BTC","description":"from the flux 2.2 +/- 0.1 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50904.21","band":"R","system":"Vega","magnitude":"22.41","e_magnitude":"0.06","telescope":"CTIO 4m","instrument":"BTC","description":"from the flux 1.95 +/- 0.11 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50904.22","band":"R","system":"Vega","magnitude":"22.39","e_magnitude":"0.05","telescope":"CTIO 4m","instrument":"BTC","description":"from the flux 2.0 +/- 0.1 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50909.35","band":"F110W","system":"Vega","magnitude":"22.404","e_magnitude":"0.036","telescope":"HST","instrument":"NICMOS","source":"3"},
+			{"u_time":"MJD","time":"50911.79","band":"R","system":"Vega","magnitude":"22.76","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","description":"from the flux 1.42 +/- 0.04 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50911.81","band":"I","system":"Vega","magnitude":"22.37","e_magnitude":"0.02","telescope":"HST","instrument":"WFPC2","description":"from the flux 9.24 +/- 0.21 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"50921.27","band":"F110W","system":"Vega","magnitude":"22.408","e_magnitude":"0.037","telescope":"HST","instrument":"NICMOS","source":"3"},
+			{"u_time":"MJD","time":"50923.57","band":"I","system":"Vega","magnitude":"22.63","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","description":"from the flux 7.27 +/- 0.19 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"50932.15","band":"I","system":"Vega","magnitude":"22.73","upperlimit":true,"telescope":"WIYN 3.5m","description":"3 sigma limit from the flux 1.95 +/- 1.56 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"50934.51","band":"R","system":"Vega","magnitude":"24.34","e_magnitude":"0.07","telescope":"HST","instrument":"WFPC2","description":"from the flux 0.33 +/- 0.02 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50934.52","band":"I","system":"Vega","magnitude":"23.07","e_magnitude":"0.04","telescope":"HST","instrument":"WFPC2","description":"from the flux 4.86 +/- 0.17 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"50948.02","band":"R","system":"Vega","magnitude":"24.64","e_magnitude":"0.09","telescope":"HST","instrument":"WFPC2","description":"from the flux 0.25 +/- 0.02 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50948.03","band":"I","system":"Vega","magnitude":"23.76","e_magnitude":"0.06","telescope":"HST","instrument":"WFPC2","description":"from the flux 2.57 +/- 0.14 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"50962.67","band":"R","system":"Vega","magnitude":"24.94","e_magnitude":"0.11","telescope":"HST","instrument":"WFPC2","description":"from the flux 0.19 +/- 0.02 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"50962.69","band":"I","system":"Vega","magnitude":"24.16","e_magnitude":"0.07","telescope":"HST","instrument":"WFPC2","description":"from the flux 1.79 +/- 0.12 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"51193.33","band":"R","system":"Vega","magnitude":"24.45","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 0.06 +/- 0.08 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"51193.34","band":"R","system":"Vega","magnitude":"24.69","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux -0.07 +/- 0.08 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"51193.36","band":"R","system":"Vega","magnitude":"24.52","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 0.04 +/- 0.08 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"51194.36","band":"I","system":"Vega","magnitude":"23.62","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux -1.02 +/- 0.98 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"51194.37","band":"I","system":"Vega","magnitude":"23.29","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 0.6 +/- 1.12 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"51195.53","band":"R","system":"Vega","magnitude":"23.69","upperlimit":true,"telescope":"WIYN 3.5m","description":"3 sigma limit from the flux 0.21 +/- 0.13 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"51195.54","band":"R","system":"Vega","magnitude":"24.25","upperlimit":true,"telescope":"WIYN 3.5m","description":"3 sigma limit from the flux -0.19 +/- 0.12 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"51195.55","band":"R","system":"Vega","magnitude":"23.94","upperlimit":true,"telescope":"WIYN 3.5m","description":"3 sigma limit from the flux -0.11 +/- 0.16 with zero point 23.139","source":"1"},
+			{"u_time":"MJD","time":"51196.43","band":"I","system":"Vega","magnitude":"23.37","upperlimit":true,"telescope":"WIYN 3.5m","description":"3 sigma limit from the flux -0.55 +/- 1.23 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"51196.44","band":"I","system":"Vega","magnitude":"23.26","upperlimit":true,"telescope":"WIYN 3.5m","description":"3 sigma limit from the flux 0.73 +/- 1.12 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"51196.46","band":"I","system":"Vega","magnitude":"23.33","upperlimit":true,"telescope":"WIYN 3.5m","description":"3 sigma limit from the flux -1.44 +/- 1.28 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"51280.00","band":"I","system":"Vega","magnitude":"22.97","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 0.53 +/- 1.6 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"51280.01","band":"I","system":"Vega","magnitude":"23.15","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux -2.08 +/- 1.5 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"51280.01","band":"I","system":"Vega","magnitude":"23.00","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 0.67 +/- 1.5 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"51280.02","band":"I","system":"Vega","magnitude":"23.13","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 0.6 +/- 1.33 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"51280.03","band":"I","system":"Vega","magnitude":"22.90","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 1.32 +/- 1.45 with zero point 24.788","source":"1"},
+			{"u_time":"MJD","time":"51280.04","band":"I","system":"Vega","magnitude":"23.02","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 0.72 +/- 1.46 with zero point 24.788","source":"1"}
+		]
+	}
+}

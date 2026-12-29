@@ -1,0 +1,14 @@
+{
+	"SN1999ay":{
+		"name":"SN1999ay",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7130....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07130.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51258.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.0","telescope":"Wise 1m","description":"uncertain","source":"1"}
+		]
+	}
+}

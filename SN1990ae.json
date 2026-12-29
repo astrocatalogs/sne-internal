@@ -1,0 +1,17 @@
+{
+	"SN1990ae":{
+		"name":"SN1990ae",
+		"sources":[
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
+		],
+		"dec":[
+			{"value":"+06:49:02.6","u_value":"degrees","source":"1"}
+		],
+		"ra":[
+			{"value":"00:22:50.80","u_value":"hours","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48178.28","band":"R","system":"Vega","magnitude":"19.35","e_magnitude":"0.23","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP752, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

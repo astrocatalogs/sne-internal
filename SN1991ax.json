@@ -1,0 +1,21 @@
+{
+	"SN1991ax":{
+		"name":"SN1991ax",
+		"sources":[
+			{"bibcode":"1991IAUC.5356....2D","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05356.html","alias":"1"},
+			{"bibcode":"2009MNRAS.399..683J","alias":"2"},
+			{"name":"NASA/IPAC Extragalactic Database (NED)","url":"https://ned.ipac.caltech.edu/","alias":"3"}
+		],
+		"redshift":[
+			{"value":"0.03150","e_value":"0.00015","kind":"host","source":"2,3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48517.35","band":"V","system":"Vega","magnitude":"17.89","observer":"H. E. Bond","telescope":"CTIO 0.9m","source":"1"},
+			{"u_time":"MJD","time":"48519.26","band":"V","system":"Vega","magnitude":"17.77","observer":"H. E. Bond","telescope":"CTIO 0.9m","source":"1"},
+			{"u_time":"MJD","time":"48521.28","band":"V","system":"Vega","magnitude":"17.70","observer":"H. E. Bond","telescope":"CTIO 0.9m","source":"1"},
+			{"u_time":"MJD","time":"48523.27","band":"V","system":"Vega","magnitude":"17.70","observer":"H. E. Bond","telescope":"CTIO 0.9m","source":"1"},
+			{"u_time":"MJD","time":"48525.38","band":"V","system":"Vega","magnitude":"17.71","observer":"H. E. Bond","telescope":"CTIO 0.9m","source":"1"},
+			{"u_time":"MJD","time":"48527.36","band":"V","system":"Vega","magnitude":"17.81","observer":"H. E. Bond","telescope":"CTIO 0.9m","source":"1"}
+		]
+	}
+}

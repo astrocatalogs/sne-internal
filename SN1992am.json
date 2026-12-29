@@ -1,0 +1,63 @@
+{
+	"SN1992am":{
+		"name":"SN1992am",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5570....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05570.html","alias":"1"},
+			{"bibcode":"1994AJ....107.1444S","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48829.326","band":"pg","magnitude":"18.5","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"48832.4","band":"B","system":"Vega","magnitude":"18.87","e_magnitude":"0.04","observer":"Tyson","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48832.4","band":"V","system":"Vega","magnitude":"18.42","e_magnitude":"0.03","observer":"Tyson","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48846.4","band":"B","system":"Vega","magnitude":"19.40","e_magnitude":"0.06","observer":"Aviles, Hamuy","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48846.4","band":"V","system":"Vega","magnitude":"18.58","e_magnitude":"0.03","observer":"Aviles, Hamuy","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48847.3","band":"B","system":"Vega","magnitude":"19.43","e_magnitude":"0.07","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48847.3","band":"V","system":"Vega","magnitude":"18.56","e_magnitude":"0.03","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48847.3","band":"I","system":"Vega","magnitude":"18.02","e_magnitude":"0.03","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48848.4","band":"B","system":"Vega","magnitude":"19.58","e_magnitude":"0.12","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48848.4","band":"V","system":"Vega","magnitude":"18.62","e_magnitude":"0.04","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48848.4","band":"I","system":"Vega","magnitude":"18.00","e_magnitude":"0.04","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48869.4","band":"V","system":"Vega","magnitude":"18.83","e_magnitude":"0.04","observer":"Zucker","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48869.4","band":"I","system":"Vega","magnitude":"18.02","e_magnitude":"0.05","observer":"Zucker","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48869.5","band":"V","system":"Vega","magnitude":"18.71","e_magnitude":"0.10","observer":"Bolte","telescope":"Lick 1.0m","source":"2"},
+			{"u_time":"MJD","time":"48869.5","band":"I","system":"Vega","magnitude":"17.95","e_magnitude":"0.15","observer":"Bolte","telescope":"Lick 1.0m","source":"2"},
+			{"u_time":"MJD","time":"48872.3","band":"B","system":"Vega","magnitude":"20.05","e_magnitude":"0.25","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48872.3","band":"V","system":"Vega","magnitude":"18.87","e_magnitude":"0.05","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48872.3","band":"I","system":"Vega","magnitude":"18.07","e_magnitude":"0.05","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48873.2","band":"B","system":"Vega","magnitude":"20.17","e_magnitude":"0.20","observer":"Grashuis","telescope":"UNM 0.61m","source":"2"},
+			{"u_time":"MJD","time":"48873.2","band":"V","system":"Vega","magnitude":"18.91","e_magnitude":"0.10","observer":"Grashuis","telescope":"UNM 0.61m","source":"2"},
+			{"u_time":"MJD","time":"48873.2","band":"I","system":"Vega","magnitude":"18.08","e_magnitude":"0.09","observer":"Grashuis","telescope":"UNM 0.61m","source":"2"},
+			{"u_time":"MJD","time":"48885.4","band":"V","system":"Vega","magnitude":"18.97","e_magnitude":"0.04","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48885.4","band":"I","system":"Vega","magnitude":"17.96","e_magnitude":"0.10","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48888.3","band":"V","system":"Vega","magnitude":"18.96","e_magnitude":"0.04","observer":"Grashuis","telescope":"UNM 0.61m","source":"2"},
+			{"u_time":"MJD","time":"48888.3","band":"I","system":"Vega","magnitude":"18.11","e_magnitude":"0.03","observer":"Grashuis","telescope":"UNM 0.61m","source":"2"},
+			{"u_time":"MJD","time":"48890.3","band":"B","system":"Vega","magnitude":"20.39","e_magnitude":"0.14","observer":"Kuijken","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48890.3","band":"V","system":"Vega","magnitude":"19.05","e_magnitude":"0.05","observer":"Kuijken","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48890.3","band":"I","system":"Vega","magnitude":"18.03","e_magnitude":"0.04","observer":"Kuijken","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48896.1","band":"B","system":"Vega","magnitude":"20.47","e_magnitude":"0.19","observer":"Challis","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48896.1","band":"V","system":"Vega","magnitude":"19.10","e_magnitude":"0.05","observer":"Challis","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48896.1","band":"I","system":"Vega","magnitude":"18.19","e_magnitude":"0.05","observer":"Challis","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48898.1","band":"B","system":"Vega","magnitude":"20.46","e_magnitude":"0.09","observer":"Challis","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48898.1","band":"V","system":"Vega","magnitude":"19.13","e_magnitude":"0.03","observer":"Challis","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48898.1","band":"I","system":"Vega","magnitude":"18.11","e_magnitude":"0.04","observer":"Challis","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48899.2","band":"V","system":"Vega","magnitude":"18.94","e_magnitude":"0.17","observer":"Grashuis","telescope":"UNM 0.61m","source":"2"},
+			{"u_time":"MJD","time":"48899.2","band":"I","system":"Vega","magnitude":"18.19","e_magnitude":"0.13","observer":"Grashuis","telescope":"UNM 0.61m","source":"2"},
+			{"u_time":"MJD","time":"48905.2","band":"V","system":"Vega","magnitude":"19.12","e_magnitude":"0.11","observer":"Aviles, Hamuy","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48905.2","band":"I","system":"Vega","magnitude":"18.14","e_magnitude":"0.08","observer":"Aviles, Hamuy","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48908.2","band":"B","system":"Vega","magnitude":"20.51","e_magnitude":"0.30","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48908.2","band":"V","system":"Vega","magnitude":"19.19","e_magnitude":"0.10","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48908.2","band":"I","system":"Vega","magnitude":"18.20","e_magnitude":"0.07","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48922.1","band":"B","system":"Vega","magnitude":"20.88","e_magnitude":"0.12","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48922.1","band":"V","system":"Vega","magnitude":"19.40","e_magnitude":"0.04","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48922.1","band":"I","system":"Vega","magnitude":"18.29","e_magnitude":"0.05","observer":"Aviles","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"48979.1","band":"B","system":"Vega","magnitude":"22.50","e_magnitude":"0.30","observer":"Suntzeff","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"48979.1","band":"V","system":"Vega","magnitude":"21.04","e_magnitude":"0.12","observer":"Suntzeff","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"48979.1","band":"I","system":"Vega","magnitude":"19.81","e_magnitude":"0.14","observer":"Suntzeff","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"48982.1","band":"V","system":"Vega","magnitude":"21.01","e_magnitude":"0.23","observer":"Schmidt","telescope":"FLWO 1.2m","source":"2"},
+			{"u_time":"MJD","time":"48982.1","band":"I","system":"Vega","magnitude":"19.86","e_magnitude":"0.28","observer":"Schmidt","telescope":"FLWO 1.2m","source":"2"}
+		]
+	}
+}

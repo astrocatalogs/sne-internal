@@ -1,0 +1,11 @@
+{
+	"SN1998O":{
+		"name":"SN1998O",
+		"sources":[
+			{"bibcode":"1998IAUC.6820....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06820.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50840.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.9","telescope":"MSSSO 1.27m","source":"1"}
+		]
+	}
+}

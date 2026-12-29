@@ -1,0 +1,16 @@
+{
+	"SN1999an":{
+		"name":"SN1999an",
+		"sources":[
+			{"bibcode":"1999IAUC.7124....1W","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07124.html","alias":"1"},
+			{"bibcode":"1999IAUC.7158....4Y","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07158.html","alias":"2"},
+			{"bibcode":"1999IAUC.7185....4S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07185.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51244.83","magnitude":"15","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51250.657","magnitude":"15.0","observer":"S. Yoshida and K. Kadota","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51256.962","band":"V","system":"Vega","magnitude":"15.2","e_magnitude":"0.2","observer":"L. Kiss and B. Csak","telescope":"Piszkesteto","source":"2"},
+			{"u_time":"MJD","time":"51323.987","band":"R","system":"Vega","magnitude":"16.5","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"3"}
+		]
+	}
+}

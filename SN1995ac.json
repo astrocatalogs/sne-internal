@@ -1,11 +1,15 @@
 {
 	"SN1995ac":{
 		"name":"SN1995ac",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1995IAUC.6237....2P","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06237.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -153,7 +157,8 @@
 				"telescope":"ESO 3.6m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"49982.91","band":"V","system":"Vega","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"2"}
 		]
 	}
 }

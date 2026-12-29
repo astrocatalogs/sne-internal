@@ -1,0 +1,17 @@
+{
+	"SN1999cf":{
+		"name":"SN1999cf",
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1999IAUC.7178....2S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07178.html","alias":"2"},
+			{"bibcode":"1999IAUC.7196....4S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07196.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51320.27","magnitude":"15.9","telescope":"Tenagra 0.35m","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51323.837","band":"R","system":"Vega","magnitude":"16.0","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"3"},
+			{"u_time":"MJD","time":"51336.2","e_time":"0.05","magnitude":"16.41","observer":"KRK (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51339.3","e_time":"0.05","magnitude":"16.71","observer":"KRK (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51355.3","e_time":"0.05","magnitude":"17.86","observer":"KRK (AAVSO)","description":"band not stated","source":"1"}
+		]
+	}
+}

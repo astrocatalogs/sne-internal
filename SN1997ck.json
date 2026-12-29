@@ -1,0 +1,26 @@
+{
+	"SN1997ck":{
+		"name":"SN1997ck",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6646....1T","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06646.html","alias":"1"},
+			{"bibcode":"1998ApJ...493L..53G","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50542.6","band":"B","system":"Vega","magnitude":"25.9","upperlimit":true,"telescope":"CFHT","kcorrected":true,"description":"K-corrected to the rest frame from I","source":"2"},
+			{"u_time":"MJD","time":"50567.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"24","source":"1"},
+			{"u_time":"MJD","time":"50567.5","band":"B","system":"Vega","magnitude":"24.97","e_magnitude":"0.15","telescope":"CFHT","kcorrected":true,"description":"K-corrected to the rest frame from I","source":"2"},
+			{"u_time":"MJD","time":"50571.4","band":"B","system":"Vega","magnitude":"24.92","e_magnitude":"0.25","telescope":"MDM","kcorrected":true,"description":"K-corrected to the rest frame from V45","source":"2"},
+			{"u_time":"MJD","time":"50574.3","band":"B","system":"Vega","magnitude":"24.61","e_magnitude":"0.21","telescope":"MDM","kcorrected":true,"description":"K-corrected to the rest frame from z","source":"2"},
+			{"u_time":"MJD","time":"50579.4","band":"B","system":"Vega","magnitude":"25.01","e_magnitude":"0.23","telescope":"University of Hawaii 2.2m","kcorrected":true,"description":"K-corrected to the rest frame from I","source":"2"},
+			{"u_time":"MJD","time":"50581.9","band":"B","system":"Vega","magnitude":"24.77","e_magnitude":"0.09","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F850LP","source":"2"},
+			{"u_time":"MJD","time":"50591.3","band":"B","system":"Vega","magnitude":"25.06","e_magnitude":"0.10","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F850LP","source":"2"},
+			{"u_time":"MJD","time":"50598.6","band":"B","system":"Vega","magnitude":"25.60","e_magnitude":"0.15","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F850LP","source":"2"},
+			{"u_time":"MJD","time":"50601.6","band":"B","system":"Vega","magnitude":"25.76","e_magnitude":"0.25","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F850LP","source":"2"},
+			{"u_time":"MJD","time":"50607.0","band":"B","system":"Vega","magnitude":"25.63","e_magnitude":"0.16","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F850LP","source":"2"},
+			{"u_time":"MJD","time":"50620.0","band":"B","system":"Vega","magnitude":"26.52","e_magnitude":"0.19","telescope":"HST","instrument":"WFPC2","kcorrected":true,"description":"K-corrected to the rest frame from F850LP","source":"2"}
+		]
+	}
+}

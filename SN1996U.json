@@ -1,0 +1,26 @@
+{
+	"SN1996U":{
+		"name":"SN1996U",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998AJ....116.1009R","alias":"1"},
+			{"bibcode":"1996IAUC.6358....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06358.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50157.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"22.2","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"50158.2","band":"B45","magnitude":"22.16","e_magnitude":"0.04","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50160.2","band":"B45","magnitude":"22.00","e_magnitude":"0.11","telescope":"MDM","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50160.2","band":"V45","magnitude":"22.03","e_magnitude":"0.18","telescope":"MDM","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50161.2","band":"B45","magnitude":"22.04","e_magnitude":"0.05","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50161.2","band":"V45","magnitude":"22.23","e_magnitude":"0.26","telescope":"CTIO 4m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50165.2","band":"V45","magnitude":"22.35","e_magnitude":"0.28","telescope":"CTIO 1.5m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50167.2","band":"B45","magnitude":"22.19","e_magnitude":"0.10","telescope":"CTIO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50186.2","band":"R","system":"Vega","magnitude":"23.33","e_magnitude":"0.17","telescope":"LCO","source":"1"},
+			{"u_time":"MJD","time":"50186.2","band":"I","system":"Vega","magnitude":"22.64","e_magnitude":"0.28","telescope":"LCO","source":"1"},
+			{"u_time":"MJD","time":"50188.2","band":"B45","magnitude":"23.51","e_magnitude":"0.17","telescope":"WIYN","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50188.2","band":"V45","magnitude":"22.96","e_magnitude":"0.36","telescope":"WIYN","description":"high-z filter V45 (V at redshift 0.45)","source":"1"}
+		]
+	}
+}

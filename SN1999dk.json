@@ -1,6 +1,9 @@
 {
 	"SN1999dk":{
 		"name":"SN1999dk",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2001AJ....122.1616K",
@@ -9,7 +12,11 @@
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"2"
-			}
+			},
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"3"},
+			{"bibcode":"1999IAUC.7237....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07237.html","alias":"4"},
+			{"bibcode":"1999IAUC.7261....2H","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07261.html","alias":"5"},
+			{"bibcode":"1999IAUC.7275....4K","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07275.html","alias":"6"}
 		],
 		"alias":[
 			{
@@ -27,42 +34,10 @@
 				"source":"1"
 			},
 			{
-				"time":"51412.4810",
-				"band":"V-R",
-				"e_magnitude":"0.016",
-				"magnitude":"0.006",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51413.3730",
-				"band":"B-V",
-				"e_magnitude":"0.013",
-				"magnitude":"0.082",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
 				"time":"51413.3730",
 				"band":"V",
 				"e_magnitude":"0.008",
 				"magnitude":"14.986",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51413.3730",
-				"band":"V-R",
-				"e_magnitude":"0.014",
-				"magnitude":"0.028",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51416.4240",
-				"band":"B-V",
-				"e_magnitude":"0.019",
-				"magnitude":"0.113",
 				"u_time":"MJD",
 				"source":"1"
 			},
@@ -76,25 +51,9 @@
 			},
 			{
 				"time":"51425.3880",
-				"band":"B-V",
-				"e_magnitude":"0.016",
-				"magnitude":"0.497",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51425.3880",
 				"band":"V",
 				"e_magnitude":"0.009",
 				"magnitude":"15.216",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51426.3640",
-				"band":"B-V",
-				"e_magnitude":"0.015",
-				"magnitude":"0.476",
 				"u_time":"MJD",
 				"source":"1"
 			},
@@ -108,41 +67,9 @@
 			},
 			{
 				"time":"51437.3780",
-				"band":"B-V",
-				"e_magnitude":"0.024",
-				"magnitude":"1.088",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51437.3780",
 				"band":"V",
 				"e_magnitude":"0.010",
 				"magnitude":"15.820",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51437.3780",
-				"band":"V-I",
-				"e_magnitude":"0.022",
-				"magnitude":"0.256",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51437.3780",
-				"band":"V-R",
-				"e_magnitude":"0.018",
-				"magnitude":"0.225",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51442.3300",
-				"band":"B-V",
-				"e_magnitude":"0.026",
-				"magnitude":"1.297",
 				"u_time":"MJD",
 				"source":"1"
 			},
@@ -155,58 +82,10 @@
 				"source":"1"
 			},
 			{
-				"time":"51442.3300",
-				"band":"V-I",
-				"e_magnitude":"0.025",
-				"magnitude":"0.438",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51442.3300",
-				"band":"V-R",
-				"e_magnitude":"0.017",
-				"magnitude":"0.342",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51463.3530",
-				"band":"B-V",
-				"e_magnitude":"0.059",
-				"magnitude":"1.100",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
 				"time":"51463.3530",
 				"band":"V",
 				"e_magnitude":"0.026",
 				"magnitude":"16.966",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51463.3530",
-				"band":"V-I",
-				"e_magnitude":"0.046",
-				"magnitude":"0.317",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51463.3530",
-				"band":"V-R",
-				"e_magnitude":"0.035",
-				"magnitude":"0.251",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51464.2230",
-				"band":"B-V",
-				"e_magnitude":"0.050",
-				"magnitude":"0.900",
 				"u_time":"MJD",
 				"source":"1"
 			},
@@ -219,30 +98,6 @@
 				"source":"1"
 			},
 			{
-				"time":"51464.2230",
-				"band":"V-I",
-				"e_magnitude":"0.061",
-				"magnitude":"0.309",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51464.2230",
-				"band":"V-R",
-				"e_magnitude":"0.041",
-				"magnitude":"0.425",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51466.2200",
-				"band":"B-V",
-				"e_magnitude":"0.045",
-				"magnitude":"0.936",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
 				"time":"51466.2200",
 				"band":"V",
 				"e_magnitude":"0.023",
@@ -251,50 +106,10 @@
 				"source":"1"
 			},
 			{
-				"time":"51466.2200",
-				"band":"V-I",
-				"e_magnitude":"0.051",
-				"magnitude":"0.393",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51466.2200",
-				"band":"V-R",
-				"e_magnitude":"0.033",
-				"magnitude":"0.345",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51469.3510",
-				"band":"B-V",
-				"e_magnitude":"0.044",
-				"magnitude":"1.016",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
 				"time":"51469.3510",
 				"band":"V",
 				"e_magnitude":"0.020",
 				"magnitude":"17.154",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51469.3510",
-				"band":"V-I",
-				"e_magnitude":"0.041",
-				"magnitude":"0.289",
-				"u_time":"MJD",
-				"source":"1"
-			},
-			{
-				"time":"51469.3510",
-				"band":"V-R",
-				"e_magnitude":"0.033",
-				"magnitude":"0.303",
 				"u_time":"MJD",
 				"source":"1"
 			},
@@ -597,7 +412,48 @@
 				"telescope":"TNG",
 				"u_time":"MJD",
 				"source":"2"
-			}
+			},
+			{"u_time":"MJD","time":"51397.5","magnitude":"18.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51402.5","magnitude":"16.7","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51403.5","magnitude":"16.4","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51412.4810","band":"R","system":"Vega","magnitude":"14.957","e_magnitude":"0.019","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51412.4810","band":"I","system":"Vega","magnitude":"15.183","e_magnitude":"0.024","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51413.3730","band":"B","system":"Vega","magnitude":"15.068","e_magnitude":"0.015","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51413.3730","band":"R","system":"Vega","magnitude":"14.958","e_magnitude":"0.016","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51413.3730","band":"I","system":"Vega","magnitude":"15.215","e_magnitude":"0.019","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51413.980","band":"V","system":"Vega","magnitude":"14.32","e_magnitude":"0.03","observer":"D. Hanzl","source":"5"},
+			{"u_time":"MJD","time":"51416.4240","band":"B","system":"Vega","magnitude":"15.036","e_magnitude":"0.022","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51416.4240","band":"R","system":"Vega","magnitude":"14.925","e_magnitude":"0.020","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51416.4240","band":"I","system":"Vega","magnitude":"15.291","e_magnitude":"0.025","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51425.3880","band":"B","system":"Vega","magnitude":"15.713","e_magnitude":"0.018","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51425.3880","band":"R","system":"Vega","magnitude":"15.301","e_magnitude":"0.018","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51425.3880","band":"I","system":"Vega","magnitude":"15.691","e_magnitude":"0.027","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51425.952","band":"V","system":"Vega","magnitude":"14.54","e_magnitude":"0.05","observer":"D. Hanzl","source":"5"},
+			{"u_time":"MJD","time":"51426.3640","band":"B","system":"Vega","magnitude":"15.746","e_magnitude":"0.017","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51426.3640","band":"R","system":"Vega","magnitude":"15.392","e_magnitude":"0.018","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51426.3640","band":"I","system":"Vega","magnitude":"15.728","e_magnitude":"0.026","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51427.3632","band":"visual","magnitude":"14.8","observer":"KRB (AAVSO)","source":"3"},
+			{"u_time":"MJD","time":"51430.935","band":"V","system":"Vega","magnitude":"14.99","e_magnitude":"0.02","observer":"D. Hanzl","source":"5"},
+			{"u_time":"MJD","time":"51433.963","band":"V","system":"Vega","magnitude":"15.02","e_magnitude":"0.06","observer":"D. Hanzl","source":"5"},
+			{"u_time":"MJD","time":"51437.3780","band":"B","system":"Vega","magnitude":"16.908","e_magnitude":"0.026","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51437.3780","band":"R","system":"Vega","magnitude":"15.595","e_magnitude":"0.021","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51437.3780","band":"I","system":"Vega","magnitude":"15.564","e_magnitude":"0.024","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51442.3300","band":"B","system":"Vega","magnitude":"17.433","e_magnitude":"0.028","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51442.3300","band":"R","system":"Vega","magnitude":"15.794","e_magnitude":"0.020","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51442.3300","band":"I","system":"Vega","magnitude":"15.698","e_magnitude":"0.027","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51444.88","magnitude":"15.7","e_magnitude":"0.3","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"6"},
+			{"u_time":"MJD","time":"51463.3530","band":"B","system":"Vega","magnitude":"18.066","e_magnitude":"0.064","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51463.3530","band":"R","system":"Vega","magnitude":"16.715","e_magnitude":"0.044","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51463.3530","band":"I","system":"Vega","magnitude":"16.649","e_magnitude":"0.053","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51464.2230","band":"B","system":"Vega","magnitude":"17.953","e_magnitude":"0.058","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51464.2230","band":"R","system":"Vega","magnitude":"16.628","e_magnitude":"0.051","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51464.2230","band":"I","system":"Vega","magnitude":"16.744","e_magnitude":"0.068","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51466.2200","band":"B","system":"Vega","magnitude":"17.934","e_magnitude":"0.051","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51466.2200","band":"R","system":"Vega","magnitude":"16.653","e_magnitude":"0.040","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51466.2200","band":"I","system":"Vega","magnitude":"16.605","e_magnitude":"0.056","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51469.3510","band":"B","system":"Vega","magnitude":"18.170","e_magnitude":"0.048","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51469.3510","band":"R","system":"Vega","magnitude":"16.851","e_magnitude":"0.039","description":"from V and the published color","source":"1"},
+			{"u_time":"MJD","time":"51469.3510","band":"I","system":"Vega","magnitude":"16.865","e_magnitude":"0.046","description":"from V and the published color","source":"1"}
 		]
 	}
 }

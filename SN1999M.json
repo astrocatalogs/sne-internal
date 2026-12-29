@@ -1,0 +1,21 @@
+{
+	"SN1999M":{
+		"name":"SN1999M",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7097....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07097.html","alias":"1"},
+			{"bibcode":"2006ApJ...642....1C","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51191.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"23.4","telescope":"CTIO 4m","source":"1"},
+			{"u_time":"MJD","time":"51191.850","band":"R","system":"Vega","magnitude":"23.230","e_magnitude":"0.050","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"51196.810","band":"R","system":"Vega","magnitude":"23.125","e_magnitude":"0.059","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"51198.780","band":"B45","magnitude":"23.251","e_magnitude":"0.090","telescope":"CTIO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51198.790","band":"V45","magnitude":"22.100","e_magnitude":"0.153","telescope":"CTIO 1.5m","description":"high-z filter V45 (V at redshift 0.45)","source":"2"},
+			{"u_time":"MJD","time":"51225.980","band":"R","system":"Vega","magnitude":"24.178","e_magnitude":"0.068","telescope":"UH 2.2m","source":"2"},
+			{"u_time":"MJD","time":"51225.990","band":"I","system":"Vega","magnitude":"23.165","e_magnitude":"0.105","telescope":"UH 2.2m","source":"2"}
+		]
+	}
+}

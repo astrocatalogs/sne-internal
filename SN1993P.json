@@ -1,0 +1,14 @@
+{
+	"SN1993P":{
+		"name":"SN1993P",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1993IAUC.5799....1H","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05799.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49125.16","band":"pg","magnitude":"17.5","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

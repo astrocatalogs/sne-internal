@@ -1,0 +1,14 @@
+{
+	"SN1997bl":{
+		"name":"SN1997bl",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6605....1R","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06605.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50514.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"21.5","telescope":"ESO 1m Marly","description":"approximate","source":"1"}
+		]
+	}
+}

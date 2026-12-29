@@ -1,0 +1,14 @@
+{
+	"SN1999gk":{
+		"name":"SN1999gk",
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1999IAUC.7332....1J","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07332.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51527.53","band":"V","system":"Vega","magnitude":"15.7","observer":"C. W. Hergenrother","telescope":"Whipple Observatory 1.2m","source":"2"},
+			{"u_time":"MJD","time":"51527.53","band":"R","system":"Vega","magnitude":"15.8","observer":"C. W. Hergenrother","telescope":"Whipple Observatory 1.2m","source":"2"},
+			{"u_time":"MJD","time":"51580.208","band":"visual","magnitude":"15.0","upperlimit":true,"observer":"HSB (AAVSO)","source":"1"}
+		]
+	}
+}

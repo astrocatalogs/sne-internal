@@ -1,0 +1,17 @@
+{
+	"SN1996Z":{
+		"name":"SN1996Z",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6401....1J","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06401.html","alias":"1"},
+			{"bibcode":"1996IAUC.6403....3N","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06403.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50219.17","magnitude":"16","observer":"W. Johnson","description":"band not stated; approximate; CCD","source":"1"},
+			{"u_time":"MJD","time":"50221.1","band":"V","system":"Vega","magnitude":"14.3","telescope":"Whipple Observatory 1.2m","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"50221.463","band":"V","system":"Vega","magnitude":"14.2","observer":"R. Kushida","source":"2"}
+		]
+	}
+}

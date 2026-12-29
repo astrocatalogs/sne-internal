@@ -1,0 +1,20 @@
+{
+	"SN1991ae":{
+		"name":"SN1991ae",
+		"sources":[
+			{"bibcode":"1991IAUC.5282....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05282.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"3"},
+			{"bibcode":"1996AJ....111.1271V","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48392.31","band":"Bj","magnitude":"17.23","e_magnitude":"0.60","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ068, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"48395.33","band":"I","system":"Vega","magnitude":"16.63","e_magnitude":"0.19","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI068, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"48413.5","e_time":"0.5","magnitude":"17","description":"band not stated; approximate","source":"1"},
+			{"u_time":"MJD","time":"48415.26","band":"R","system":"Vega","magnitude":"16.43","e_magnitude":"0.27","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP068, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"49008.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"5 sigma limits; the position of the supernova is uncertain by 5 arcsec","source":"4"},
+			{"u_time":"MJD","time":"49400.5","e_time":"0.5","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.21","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"5 sigma limits; the position of the supernova is uncertain by 5 arcsec; observed at 3.6 cm; converted back from the limit given for 6 cm (0.31 mJy, spectral index -0.7)","source":"4"},
+			{"u_time":"MJD","time":"49401.319","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.117","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration AD","source":"2"}
+		]
+	}
+}

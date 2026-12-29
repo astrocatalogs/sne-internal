@@ -1,0 +1,17 @@
+{
+	"SN1993X":{
+		"name":"SN1993X",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1993IAUC.5850....1T","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05850.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49115.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17.5","upperlimit":true,"telescope":"Leuschner 0.76m","source":"1"},
+			{"u_time":"MJD","time":"49221.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.3","e_magnitude":"0.4","telescope":"Leuschner 0.76m","source":"1"},
+			{"u_time":"MJD","time":"49975.84","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.135","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"}
+		]
+	}
+}

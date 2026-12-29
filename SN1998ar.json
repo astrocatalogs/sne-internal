@@ -1,0 +1,11 @@
+{
+	"SN1998ar":{
+		"name":"SN1998ar",
+		"sources":[
+			{"bibcode":"1998IAUC.6877....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06877.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50886.5","e_time":"0.5","magnitude":"18.6","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,41 @@
+{
+	"SN1997dn":{
+		"name":"SN1997dn",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1997IAUC.6763....1H","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06763.html","alias":"2"},
+			{"bibcode":"1998IAUC.6803....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06803.html","alias":"3"},
+			{"bibcode":"1997IAUC.6785....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06785.html","alias":"4"},
+			{"bibcode":"2021ApJ...908...75B","alias":"5"},
+			{"bibcode":"2004AstL...30...32T","alias":"6"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50750.197","magnitude":"16.0","observer":"T. Boles","description":"band not stated; approximate; CCD","source":"2"},
+			{"u_time":"MJD","time":"50757.08","band":"B","system":"Vega","magnitude":"17.30","telescope":"Sternberg","description":"photographic","source":"6"},
+			{"u_time":"MJD","time":"50760.03","band":"B","system":"Vega","magnitude":"17.45","telescope":"Sternberg","description":"photographic","source":"6"},
+			{"u_time":"MJD","time":"50762.04","band":"B","system":"Vega","magnitude":"17.60","telescope":"Sternberg","description":"photographic","source":"6"},
+			{"u_time":"MJD","time":"50766.2083","magnitude":"15.9","observer":"BJO (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50775.125","magnitude":"15.7","observer":"BJO (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50780.2083","magnitude":"15.5","observer":"BJO (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50789.0625","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"PUJ (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50790.02","magnitude":"16.6","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"50801.09","magnitude":"15.9","observer":"BJO (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50807.06","magnitude":"16.3","observer":"BJO (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50811.94","magnitude":"16.7","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50866.03","band":"V","system":"Vega","magnitude":"17.98","e_magnitude":"0.25","telescope":"Sternberg","source":"6"},
+			{"u_time":"MJD","time":"50866.03","band":"R","system":"Vega","magnitude":"17.60","e_magnitude":"0.11","telescope":"Sternberg","source":"6"},
+			{"u_time":"MJD","time":"50866.92","band":"V","system":"Vega","magnitude":"18.34","e_magnitude":"0.29","telescope":"Sternberg","source":"6"},
+			{"u_time":"MJD","time":"50866.92","band":"R","system":"Vega","magnitude":"17.73","e_magnitude":"0.13","telescope":"Sternberg","source":"6"},
+			{"u_time":"MJD","time":"50867.96","band":"V","system":"Vega","magnitude":"18.31","e_magnitude":"0.27","telescope":"Sternberg","source":"6"},
+			{"u_time":"MJD","time":"50867.96","band":"R","system":"Vega","magnitude":"17.72","e_magnitude":"0.14","telescope":"Sternberg","source":"6"},
+			{"u_time":"MJD","time":"50872.95","band":"V","system":"Vega","magnitude":"18.29","e_magnitude":"0.26","telescope":"Sternberg","source":"6"},
+			{"u_time":"MJD","time":"50872.95","band":"R","system":"Vega","magnitude":"17.82","e_magnitude":"0.14","telescope":"Sternberg","source":"6"},
+			{"u_time":"MJD","time":"50874.00","band":"V","system":"Vega","magnitude":"18.58","e_magnitude":"0.23","telescope":"Sternberg","source":"6"},
+			{"u_time":"MJD","time":"50874.00","band":"R","system":"Vega","magnitude":"17.80","e_magnitude":"0.11","telescope":"Sternberg","source":"6"},
+			{"u_time":"MJD","time":"51479.56","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.129","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration B","source":"5"}
+		]
+	}
+}

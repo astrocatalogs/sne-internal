@@ -1,0 +1,13 @@
+{
+	"SN1996cl":{
+		"name":"SN1996cl",
+		"sources":[
+			{"bibcode":"1997IAUC.6621....1F","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06621.html","alias":"1"},
+			{"bibcode":"2002MNRAS.332...37G","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50155.5","e_time":"0.5","band":"F814W","system":"Vega","magnitude":"23.71","e_magnitude":"0.04","telescope":"HST","instrument":"WFPC2","source":"2"},
+			{"u_time":"MJD","time":"50160.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"24.0","telescope":"CTIO 4m","source":"1"}
+		]
+	}
+}

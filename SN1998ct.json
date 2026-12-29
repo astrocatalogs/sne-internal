@@ -1,0 +1,17 @@
+{
+	"SN1998ct":{
+		"name":"SN1998ct",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6957....2S","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06957.html","alias":"1"},
+			{"bibcode":"1998IAUC.6964....1J","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06964.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50993.30","magnitude":"16.1","telescope":"Tenagra 0.35m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50996.2","band":"B","system":"Vega","magnitude":"17.4","telescope":"Whipple Observatory 1.2m","source":"2"},
+			{"u_time":"MJD","time":"50996.2","band":"V","system":"Vega","magnitude":"17.1","telescope":"Whipple Observatory 1.2m","source":"2"}
+		]
+	}
+}

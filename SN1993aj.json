@@ -1,0 +1,16 @@
+{
+	"SN1993aj":{
+		"name":"SN1993aj",
+		"sources":[
+			{"bibcode":"1994IAUC.5915....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05915.html","alias":"1"},
+			{"bibcode":"1994IAUC.5919....2H","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05919.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49348.23","band":"V","system":"Vega","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","source":"1"},
+			{"u_time":"MJD","time":"49350.333","band":"B","system":"Vega","magnitude":"18.58","e_magnitude":"0.10","observer":"J. Storm","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"49350.333","band":"V","system":"Vega","magnitude":"18.15","e_magnitude":"0.10","observer":"J. Storm","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"49354.320","band":"B","system":"Vega","magnitude":"18.76","e_magnitude":"0.10","observer":"J. Storm","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"49354.320","band":"V","system":"Vega","magnitude":"18.22","e_magnitude":"0.10","observer":"J. Storm","telescope":"CTIO 0.9m","source":"2"}
+		]
+	}
+}

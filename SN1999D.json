@@ -1,0 +1,52 @@
+{
+	"SN1999D":{
+		"name":"SN1999D",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7088....2Q","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07088.html","alias":"1"},
+			{"bibcode":"1999IAUC.7106....3P","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07106.html","alias":"2"},
+			{"bibcode":"1999IAUC.7094....2P","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07094.html","alias":"3"},
+			{"bibcode":"1999IAUC.7103....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07103.html","alias":"4"},
+			{"bibcode":"1999IAUC.7144....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07144.html","alias":"5"},
+			{"bibcode":"2021ApJ...908...75B","alias":"6"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"7"},
+			{"bibcode":"2004AstL...30...32T","alias":"8"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51177.5","e_time":"0.5","magnitude":"18.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51194.83","magnitude":"15.6","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51195.65","magnitude":"15.3","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51198.983","band":"R","system":"Vega","magnitude":"15.8","observer":"E. Prosperi","source":"3"},
+			{"u_time":"MJD","time":"51199.05","band":"V","system":"Vega","magnitude":"16.90","e_magnitude":"0.14","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51199.05","band":"R","system":"Vega","magnitude":"16.89","e_magnitude":"0.10","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51199.05","band":"I","system":"Vega","magnitude":"16.93","e_magnitude":"0.26","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51199.992","magnitude":"16.6","e_magnitude":"0.3","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51215.998","band":"R","system":"Vega","magnitude":"15.8","observer":"E. Prosperi","source":"2"},
+			{"u_time":"MJD","time":"51221.07","band":"V","system":"Vega","magnitude":"17.32","e_magnitude":"0.18","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51221.07","band":"R","system":"Vega","magnitude":"17.06","e_magnitude":"0.11","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51226.86","band":"V","system":"Vega","magnitude":"17.61","e_magnitude":"0.51","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51226.86","band":"R","system":"Vega","magnitude":"17.17","e_magnitude":"0.16","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51236.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"6"},
+			{"u_time":"MJD","time":"51246.04","band":"V","system":"Vega","magnitude":"17.11","e_magnitude":"0.35","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51246.04","band":"R","system":"Vega","magnitude":"17.06","e_magnitude":"0.12","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51251.97","band":"V","system":"Vega","magnitude":"17.54","e_magnitude":"0.22","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51251.97","band":"R","system":"Vega","magnitude":"16.83","e_magnitude":"0.15","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51256.863","band":"V","system":"Vega","magnitude":"17.0","e_magnitude":"0.3","observer":"L. Kiss and B. Csak","telescope":"Piszkesteto","source":"5"},
+			{"u_time":"MJD","time":"51257.80","band":"V","system":"Vega","magnitude":"17.30","e_magnitude":"0.12","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51257.80","band":"R","system":"Vega","magnitude":"16.90","e_magnitude":"0.10","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51257.80","band":"I","system":"Vega","magnitude":"16.79","e_magnitude":"0.22","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51258.34","band":"I","system":"Vega","magnitude":"16.38","e_magnitude":"0.19","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI129, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"7"},
+			{"u_time":"MJD","time":"51265.93","band":"V","system":"Vega","magnitude":"17.32","e_magnitude":"0.27","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51265.93","band":"R","system":"Vega","magnitude":"16.93","e_magnitude":"0.12","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51265.93","band":"I","system":"Vega","magnitude":"16.66","e_magnitude":"0.35","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51267.96","band":"V","system":"Vega","magnitude":"17.41","e_magnitude":"0.21","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51267.96","band":"R","system":"Vega","magnitude":"17.05","e_magnitude":"0.20","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51270.01","band":"V","system":"Vega","magnitude":"17.27","e_magnitude":"0.44","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51270.01","band":"R","system":"Vega","magnitude":"17.11","e_magnitude":"0.22","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51294.86","band":"R","system":"Vega","magnitude":"17.35","e_magnitude":"0.26","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"51480.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.213","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"6"}
+		]
+	}
+}

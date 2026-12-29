@@ -1,0 +1,21 @@
+{
+	"SN1994S":{
+		"name":"SN1994S",
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1994IAUC.6005....1S","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06005.html","alias":"2"},
+			{"bibcode":"1994IAUC.6016....2B","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06016.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49507.5","e_time":"0.5","band":"visual","magnitude":"14.5","observer":"L. Mitchell","source":"2"},
+			{"u_time":"MJD","time":"49512.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"14","observer":"B. Skiff","telescope":"Lowell 1.1m","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"49513.92","band":"B","system":"Vega","magnitude":"15.33","telescope":"IAC-80 0.82m","description":"provisional","source":"3"},
+			{"u_time":"MJD","time":"49513.92","band":"V","system":"Vega","magnitude":"15.22","telescope":"IAC-80 0.82m","description":"provisional","source":"3"},
+			{"u_time":"MJD","time":"49513.92","band":"R","system":"Vega","magnitude":"15.02","telescope":"IAC-80 0.82m","description":"provisional","source":"3"},
+			{"u_time":"MJD","time":"49513.92","band":"I","system":"Vega","magnitude":"15.24","telescope":"IAC-80 0.82m","description":"provisional","source":"3"},
+			{"u_time":"MJD","time":"49517.965","band":"visual","magnitude":"14.0","upperlimit":true,"observer":"VMT (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"49517.972","band":"visual","magnitude":"14.5","observer":"BOS (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"49520.86","band":"visual","magnitude":"14.4","observer":"L. Szentasko","description":"uncertain","source":"3"}
+		]
+	}
+}

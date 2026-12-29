@@ -1,0 +1,13 @@
+{
+	"SN1999bx":{
+		"name":"SN1999bx",
+		"sources":[
+			{"bibcode":"1999IAUC.7154....1F","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07154.html","alias":"1"},
+			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51078.1","magnitude":"19.5","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51324.076","band":"R","system":"Vega","magnitude":"19.0","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"2"}
+		]
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"SN1993Z":{
+		"name":"SN1993Z",
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1993IAUC.5870....3T","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05870.html","alias":"2"},
+			{"bibcode":"2003ApJ...596..323B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49129.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.3","upperlimit":true,"telescope":"Leuschner 0.76m","source":"2"},
+			{"u_time":"MJD","time":"49253.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"13.9","e_magnitude":"0.3","telescope":"Leuschner 0.76m","source":"2"},
+			{"u_time":"MJD","time":"49288.13","band":"visual","magnitude":"15.4","observer":"VNZ (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"49831.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"27.7E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"corrected for Galactic absorption","source":"3"}
+		]
+	}
+}

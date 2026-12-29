@@ -1,0 +1,11 @@
+{
+	"SN1996cm":{
+		"name":"SN1996cm",
+		"sources":[
+			{"bibcode":"1997IAUC.6621....1F","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06621.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50160.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"22.7","telescope":"CTIO 4m","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"SN1999ao":{
+		"name":"SN1999ao",
+		"sources":[
+			{"bibcode":"1999IAUC.7124....2R","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07124.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51188.5","e_time":"0.5","magnitude":"20.5","upperlimit":true,"telescope":"MSSSO 1.27m","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51240.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"18.2","telescope":"MSSSO 1.27m","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"51240.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.4","telescope":"MSSSO 1.27m","description":"approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1995U":{
+		"name":"SN1995U",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6197....1S","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06197.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49927.56","band":"R","system":"Vega","magnitude":"18","telescope":"UK Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"AT1991bm":{
+		"name":"AT1991bm",
+		"sources":[
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48474.21","band":"R","system":"Vega","magnitude":"16.25","e_magnitude":"0.50","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP280, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

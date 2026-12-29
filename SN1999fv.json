@@ -1,0 +1,19 @@
+{
+	"SN1999fv":{
+		"name":"SN1999fv",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2003ApJ...594....1T","alias":"1"},
+			{"bibcode":"1999IAUC.7312....1T","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07312.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51454.34","band":"I","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"CFHT 3.6m","instrument":"CFHT12K","source":"1"},
+			{"u_time":"MJD","time":"51485.20","band":"I","system":"Vega","magnitude":"24.17","e_magnitude":"0.09","telescope":"CFHT 3.6m","instrument":"CFHT12K","source":"1"},
+			{"u_time":"MJD","time":"51485.5","e_time":"0.5","magnitude":"24.5","telescope":"CFHT 3.6m","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"51502.60","band":"J","system":"Vega","magnitude":"23.61","e_magnitude":"0.20","telescope":"VLT","instrument":"ISAAC","source":"1"},
+			{"u_time":"MJD","time":"51503.53","band":"J","system":"Vega","magnitude":"23.06","e_magnitude":"0.15","telescope":"VLT","instrument":"ISAAC","source":"1"}
+		]
+	}
+}

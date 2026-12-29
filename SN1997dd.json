@@ -1,0 +1,17 @@
+{
+	"SN1997dd":{
+		"name":"SN1997dd",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6724....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06724.html","alias":"1"},
+			{"bibcode":"1997IAUC.6731....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06731.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50680.535","band":"V","system":"Vega","magnitude":"16.4","observer":"M. Aoki","source":"1"},
+			{"u_time":"MJD","time":"50689.89","magnitude":"16.7","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50689.905","magnitude":"17.1","observer":"L. Boschini","description":"band not stated; unfiltered CCD","source":"2"}
+		]
+	}
+}

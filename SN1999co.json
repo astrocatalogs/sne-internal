@@ -1,0 +1,50 @@
+{
+	"SN1999co":{
+		"name":"SN1999co",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7205....1K","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07205.html","alias":"1"},
+			{"bibcode":"2014MNRAS.445..554F","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51327.5","magnitude":"18.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51342.5","magnitude":"17.8","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51347.45","magnitude":"17.4","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51352.42","band":"B","system":"Vega","magnitude":"17.975","e_magnitude":"0.053","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51352.42","band":"V","system":"Vega","magnitude":"17.663","e_magnitude":"0.056","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51352.42","band":"I","system":"Vega","magnitude":"17.275","e_magnitude":"0.125","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51370.38","band":"B","system":"Vega","magnitude":"18.472","e_magnitude":"0.132","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51370.38","band":"V","system":"Vega","magnitude":"17.927","e_magnitude":"0.044","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51370.38","band":"I","system":"Vega","magnitude":"17.318","e_magnitude":"0.112","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51377.41","band":"B","system":"Vega","magnitude":"18.612","e_magnitude":"0.082","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51377.41","band":"V","system":"Vega","magnitude":"18.011","e_magnitude":"0.060","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51377.41","band":"I","system":"Vega","magnitude":"17.403","e_magnitude":"0.095","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51384.35","band":"B","system":"Vega","magnitude":"18.831","e_magnitude":"0.228","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51384.35","band":"V","system":"Vega","magnitude":"18.132","e_magnitude":"0.218","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51384.35","band":"I","system":"Vega","magnitude":"17.637","e_magnitude":"0.194","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51391.40","band":"B","system":"Vega","magnitude":"18.925","e_magnitude":"0.139","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51391.40","band":"V","system":"Vega","magnitude":"18.197","e_magnitude":"0.115","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51391.40","band":"I","system":"Vega","magnitude":"17.501","e_magnitude":"0.112","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51398.30","band":"B","system":"Vega","magnitude":"19.148","e_magnitude":"0.173","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51398.30","band":"V","system":"Vega","magnitude":"18.360","e_magnitude":"0.142","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51398.30","band":"I","system":"Vega","magnitude":"17.567","e_magnitude":"0.187","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51405.29","band":"B","system":"Vega","magnitude":"19.335","e_magnitude":"0.143","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51405.29","band":"V","system":"Vega","magnitude":"18.451","e_magnitude":"0.115","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51405.29","band":"I","system":"Vega","magnitude":"17.551","e_magnitude":"0.128","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51412.23","band":"B","system":"Vega","magnitude":"19.285","e_magnitude":"0.250","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51412.23","band":"V","system":"Vega","magnitude":"18.473","e_magnitude":"0.084","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51412.23","band":"I","system":"Vega","magnitude":"18.033","e_magnitude":"0.230","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51419.30","band":"B","system":"Vega","magnitude":"19.532","e_magnitude":"0.340","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51419.30","band":"V","system":"Vega","magnitude":"18.490","e_magnitude":"0.138","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51419.30","band":"I","system":"Vega","magnitude":"17.608","e_magnitude":"0.136","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51426.23","band":"B","system":"Vega","magnitude":"19.683","e_magnitude":"0.184","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51426.23","band":"V","system":"Vega","magnitude":"18.840","e_magnitude":"0.102","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51426.23","band":"I","system":"Vega","magnitude":"17.788","e_magnitude":"0.156","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51433.20","band":"B","system":"Vega","magnitude":"19.799","e_magnitude":"0.274","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51433.20","band":"V","system":"Vega","magnitude":"19.182","e_magnitude":"0.147","telescope":"KAIT","source":"2"},
+			{"u_time":"MJD","time":"51433.20","band":"I","system":"Vega","magnitude":"17.938","e_magnitude":"0.165","telescope":"KAIT","source":"2"}
+		]
+	}
+}

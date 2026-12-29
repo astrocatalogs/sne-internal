@@ -1,0 +1,13 @@
+{
+	"SN1998dy":{
+		"name":"SN1998dy",
+		"sources":[
+			{"bibcode":"1998IAUC.7015....1R","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07015.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50916.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20","upperlimit":true,"telescope":"MSSSO 1.27m","source":"1"},
+			{"u_time":"MJD","time":"51008.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"19.0","telescope":"MSSSO 1.27m","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"51026.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"19.0","telescope":"MSSSO 1.27m","source":"1"}
+		]
+	}
+}

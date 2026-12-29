@@ -1,0 +1,15 @@
+{
+	"SN1995au":{
+		"name":"SN1995au",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6270....1D","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06270.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49624.5","e_time":"0.5","magnitude":"24","upperlimit":true,"telescope":"KPNO 4m","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50019.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20.7","telescope":"CTIO 4m","source":"1"}
+		]
+	}
+}

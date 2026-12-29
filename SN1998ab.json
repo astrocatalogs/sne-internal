@@ -1,0 +1,20 @@
+{
+	"SN1998ab":{
+		"name":"SN1998ab",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6858....1W","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06858.html","alias":"1"},
+			{"bibcode":"1998IAUC.6891....3S","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06891.html","alias":"2"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50904.67","magnitude":"16.1","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50907.4","band":"B","system":"Vega","magnitude":"16.6","telescope":"Whipple Observatory 1.2m","source":"1"},
+			{"u_time":"MJD","time":"50907.4","band":"V","system":"Vega","magnitude":"16.4","telescope":"Whipple Observatory 1.2m","source":"1"},
+			{"u_time":"MJD","time":"50908.11","magnitude":"15.9","observer":"K. Sarneczky and L. Kiss","description":"band not stated; unfiltered CCD, R comparison stars","source":"2"},
+			{"u_time":"MJD","time":"50918.35","band":"I","system":"Vega","magnitude":"16.44","e_magnitude":"0.15","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI322, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"}
+		]
+	}
+}

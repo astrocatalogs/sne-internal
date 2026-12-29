@@ -1,11 +1,16 @@
 {
 	"SN1992K":{
 		"name":"SN1992K",
+		"errors":[
+			{"value":"1996AJ....112.2408H","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1992IAUC.5468....1H","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05468.html","alias":"2"},
+			{"bibcode":"1996AJ....112.2408H","alias":"3"}
 		],
 		"alias":[
 			{
@@ -53,7 +58,49 @@
 				"telescope":"MPG/ESO 2.2m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"48687.25","band":"B","system":"Vega","magnitude":"18.017","e_magnitude":"0.031","source":"3"},
+			{"u_time":"MJD","time":"48687.25","band":"V","system":"Vega","magnitude":"16.416","e_magnitude":"0.030","source":"3"},
+			{"u_time":"MJD","time":"48687.25","band":"V","system":"Vega","magnitude":"16.408","e_magnitude":"0.030","source":"3"},
+			{"u_time":"MJD","time":"48687.3","band":"V","system":"Vega","magnitude":"16.23","observer":"N. Suntzeff","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"48691.19","band":"B","system":"Vega","magnitude":"18.285","e_magnitude":"0.032","source":"3"},
+			{"u_time":"MJD","time":"48691.19","band":"V","system":"Vega","magnitude":"16.806","e_magnitude":"0.030","source":"3"},
+			{"u_time":"MJD","time":"48691.19","band":"I","system":"Vega","magnitude":"15.780","e_magnitude":"0.030","source":"3"},
+			{"u_time":"MJD","time":"48691.24","band":"B","system":"Vega","magnitude":"18.254","e_magnitude":"0.082","source":"3"},
+			{"u_time":"MJD","time":"48691.24","band":"V","system":"Vega","magnitude":"16.830","e_magnitude":"0.075","source":"3"},
+			{"u_time":"MJD","time":"48694.34","band":"B","system":"Vega","magnitude":"18.501","e_magnitude":"0.037","source":"3"},
+			{"u_time":"MJD","time":"48694.34","band":"V","system":"Vega","magnitude":"17.045","e_magnitude":"0.030","source":"3"},
+			{"u_time":"MJD","time":"48700.15","band":"B","system":"Vega","magnitude":"18.704","e_magnitude":"0.044","source":"3"},
+			{"u_time":"MJD","time":"48700.15","band":"V","system":"Vega","magnitude":"17.338","e_magnitude":"0.034","source":"3"},
+			{"u_time":"MJD","time":"48700.27","band":"V","system":"Vega","magnitude":"17.362","e_magnitude":"0.033","source":"3"},
+			{"u_time":"MJD","time":"48700.27","band":"I","system":"Vega","magnitude":"16.505","e_magnitude":"0.033","source":"3"},
+			{"u_time":"MJD","time":"48710.31","band":"B","system":"Vega","magnitude":"18.939","e_magnitude":"0.037","source":"3"},
+			{"u_time":"MJD","time":"48710.31","band":"V","system":"Vega","magnitude":"17.842","e_magnitude":"0.033","source":"3"},
+			{"u_time":"MJD","time":"48717.26","band":"B","system":"Vega","magnitude":"19.170","e_magnitude":"0.039","source":"3"},
+			{"u_time":"MJD","time":"48717.26","band":"V","system":"Vega","magnitude":"18.089","e_magnitude":"0.031","source":"3"},
+			{"u_time":"MJD","time":"48719.25","band":"B","system":"Vega","magnitude":"19.114","e_magnitude":"0.036","source":"3"},
+			{"u_time":"MJD","time":"48719.25","band":"V","system":"Vega","magnitude":"18.156","e_magnitude":"0.031","source":"3"},
+			{"u_time":"MJD","time":"48719.25","band":"I","system":"Vega","magnitude":"17.496","e_magnitude":"0.033","source":"3"},
+			{"u_time":"MJD","time":"48724.06","band":"B","system":"Vega","magnitude":"19.273","e_magnitude":"0.050","source":"3"},
+			{"u_time":"MJD","time":"48724.06","band":"V","system":"Vega","magnitude":"18.307","e_magnitude":"0.033","source":"3"},
+			{"u_time":"MJD","time":"48728.19","band":"B","system":"Vega","magnitude":"19.317","e_magnitude":"0.144","source":"3"},
+			{"u_time":"MJD","time":"48728.19","band":"V","system":"Vega","magnitude":"18.401","e_magnitude":"0.061","source":"3"},
+			{"u_time":"MJD","time":"48728.19","band":"I","system":"Vega","magnitude":"17.708","e_magnitude":"0.094","source":"3"},
+			{"u_time":"MJD","time":"48731.05","band":"B","system":"Vega","magnitude":"19.374","e_magnitude":"0.116","source":"3"},
+			{"u_time":"MJD","time":"48731.05","band":"V","system":"Vega","magnitude":"18.590","e_magnitude":"0.048","source":"3"},
+			{"u_time":"MJD","time":"48731.05","band":"B","system":"Vega","magnitude":"19.339","e_magnitude":"0.078","source":"3"},
+			{"u_time":"MJD","time":"48732.33","band":"B","system":"Vega","magnitude":"19.476","e_magnitude":"0.050","source":"3"},
+			{"u_time":"MJD","time":"48732.33","band":"V","system":"Vega","magnitude":"18.571","e_magnitude":"0.042","source":"3"},
+			{"u_time":"MJD","time":"48753.25","band":"V","system":"Vega","magnitude":"19.268","e_magnitude":"0.046","source":"3"},
+			{"u_time":"MJD","time":"48767.02","band":"B","system":"Vega","magnitude":"20.433","e_magnitude":"0.259","source":"3"},
+			{"u_time":"MJD","time":"48767.02","band":"V","system":"Vega","magnitude":"19.820","e_magnitude":"0.221","source":"3"},
+			{"u_time":"MJD","time":"48767.02","band":"I","system":"Vega","magnitude":"19.446","e_magnitude":"0.210","source":"3"},
+			{"u_time":"MJD","time":"48806.09","band":"B","system":"Vega","magnitude":"20.988","e_magnitude":"0.088","source":"3"},
+			{"u_time":"MJD","time":"48806.09","band":"V","system":"Vega","magnitude":"20.936","e_magnitude":"0.072","source":"3"},
+			{"u_time":"MJD","time":"48835.07","band":"V","system":"Vega","magnitude":"21.623","e_magnitude":"0.073","source":"3"},
+			{"u_time":"MJD","time":"48835.07","band":"V","system":"Vega","magnitude":"21.458","e_magnitude":"0.070","source":"3"},
+			{"u_time":"MJD","time":"48835.07","band":"V","system":"Vega","magnitude":"21.517","e_magnitude":"0.067","source":"3"},
+			{"u_time":"MJD","time":"48835.07","band":"V","system":"Vega","magnitude":"21.577","e_magnitude":"0.064","source":"3"}
 		]
 	}
 }

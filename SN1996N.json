@@ -1,0 +1,18 @@
+{
+	"SN1996N":{
+		"name":"SN1996N",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6351....1W","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06351.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"},
+			{"bibcode":"2006ApJ...638..930S","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50154.538","band":"R","system":"Vega","magnitude":"16","telescope":"Perth-Lowell 0.61m","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"50196.93","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.197","u_fluxdensity":"mJy","e_fluxdensity":"0.099","telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"52927.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.108","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma","source":"3"}
+		]
+	}
+}

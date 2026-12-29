@@ -1,0 +1,14 @@
+{
+	"SN1991Z":{
+		"name":"SN1991Z",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1991IAUC.5261....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05261.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48382.5","band":"R","system":"Vega","magnitude":"20","telescope":"UK Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

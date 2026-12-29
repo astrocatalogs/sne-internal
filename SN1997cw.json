@@ -1,6 +1,9 @@
 {
 	"SN1997cw":{
 		"name":"SN1997cw",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"alias":"1",
@@ -9,7 +12,13 @@
 			{
 				"alias":"2",
 				"bibcode":"2001ApJ...551..973S"
-			}
+			},
+			{"bibcode":"1997IAUC.6699....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06699.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50639.79","magnitude":"16.5","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50640.70","magnitude":"16.4","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50643.5","band":"V","system":"Vega","magnitude":"16.4","observer":"C. W. Hergenrother","telescope":"Whipple Observatory 1.2m","source":"1"}
 		],
 		"claimedtype":[
 			{

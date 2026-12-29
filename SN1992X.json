@@ -2,9 +2,20 @@
 	"SN1992X":{
 		"name":"SN1992X",
 		"sources":[
-			{
-				"bibcode":"2004yCat.2250....0S"
-			}
+			{"bibcode":"2004yCat.2250....0S","alias":"1"},
+			{"bibcode":"1992IAUC.5517....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05517.html","alias":"2"}
+		],
+		"host":[
+			{"value":"MCG +06-32-024","source":"2"}
+		],
+		"discoverer":[
+			{"value":"Jean Mueller","source":"2"}
+		],
+		"discoverdate":[
+			{"value":"1992/05/02","source":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48744.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"2"}
 		],
 		"alias":[
 			{

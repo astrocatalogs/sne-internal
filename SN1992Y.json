@@ -1,0 +1,19 @@
+{
+	"SN1992Y":{
+		"name":"SN1992Y",
+		"sources":[
+			{"bibcode":"1992IAUC.5517....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05517.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
+		],
+		"dec":[
+			{"value":"+28:31:34.4","u_value":"degrees","source":"2"}
+		],
+		"ra":[
+			{"value":"11:07:19.18","u_value":"hours","source":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48743.19","band":"Bj","magnitude":"19.20","e_magnitude":"0.33","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ438, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
+			{"u_time":"MJD","time":"48744.5","e_time":"0.5","magnitude":"18.75","e_magnitude":"0.25","telescope":"Palomar 1.2m Schmidt","description":"band not stated; blue plate","source":"1"}
+		]
+	}
+}

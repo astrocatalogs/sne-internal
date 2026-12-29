@@ -1,0 +1,31 @@
+{
+	"SN1999dd":{
+		"name":"SN1999dd",
+		"sources":[
+			{"bibcode":"1999IAUC.7227....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07227.html","alias":"1"},
+			{"bibcode":"2005ATel..586....1G","alias":"2"}
+		],
+		"redshift":[
+			{"value":"1.064","source":"2"}
+		],
+		"claimedtype":[
+			{"value":"AGN","source":"2"}
+		],
+		"discoverer":[
+			{"value":"A. Gal-Yam","source":"1"},
+			{"value":"D. Maoz","source":"1"}
+		],
+		"discoverdate":[
+			{"value":"1999/07/10","source":"1"}
+		],
+		"dec":[
+			{"value":"+21:42:47.0","source":"1"}
+		],
+		"ra":[
+			{"value":"00:27:31.06","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51369.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"21.1","telescope":"Wise 1m","source":"1"}
+		]
+	}
+}

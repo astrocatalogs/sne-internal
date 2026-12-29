@@ -1,0 +1,14 @@
+{
+	"SN1996ar":{
+		"name":"SN1996ar",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6461....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06461.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50315.05","band":"V","system":"Vega","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

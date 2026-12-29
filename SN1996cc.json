@@ -1,0 +1,14 @@
+{
+	"SN1996cc":{
+		"name":"SN1996cc",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6525....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06525.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50436.769","band":"pg","magnitude":"15","observer":"S. Sasaki","description":"T-Max 400 film","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"SN1995ak":{
+		"name":"SN1995ak",
+		"sources":[
+			{"bibcode":"1995IAUC.6254....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06254.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50017.06","band":"V","system":"Vega","magnitude":"16.4","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

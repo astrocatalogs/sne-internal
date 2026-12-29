@@ -1,0 +1,14 @@
+{
+	"SN1998R":{
+		"name":"SN1998R",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6826....1J","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06826.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50867.5","band":"V","system":"Vega","magnitude":"16","observer":"D. Koranyi","telescope":"Whipple Observatory 1.2m","description":"approximate","source":"1"}
+		]
+	}
+}

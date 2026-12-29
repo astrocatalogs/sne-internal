@@ -1,0 +1,37 @@
+{
+	"SN1996J":{
+		"name":"SN1996J",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998AJ....116.1009R","alias":"1"},
+			{"bibcode":"1996IAUC.6332....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06332.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50127.1","band":"B45","magnitude":"22.01","e_magnitude":"0.02","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50128.1","band":"B45","magnitude":"21.95","e_magnitude":"0.03","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50128.1","band":"V45","magnitude":"21.95","e_magnitude":"0.07","telescope":"CTIO 4m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50133.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"22.5","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"50134.1","band":"B45","magnitude":"21.57","e_magnitude":"0.03","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50134.1","band":"V45","magnitude":"21.59","e_magnitude":"0.05","telescope":"CTIO 4m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50135.1","band":"B45","magnitude":"21.62","e_magnitude":"0.04","telescope":"ESO 3.6m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50135.1","band":"V45","magnitude":"21.61","e_magnitude":"0.04","telescope":"ESO 3.6m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50135.1","band":"B35","magnitude":"21.84","e_magnitude":"0.03","telescope":"ESO 3.6m","description":"high-z filter B35 (B at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50135.1","band":"V35","magnitude":"21.46","e_magnitude":"0.06","telescope":"ESO 3.6m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50135.1","band":"B35","magnitude":"21.89","e_magnitude":"0.04","telescope":"ESO 3.6m","description":"high-z filter B35 (B at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50135.1","band":"V35","magnitude":"21.47","e_magnitude":"0.02","telescope":"ESO 3.6m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50139.2","band":"B45","magnitude":"21.63","e_magnitude":"0.04","telescope":"ESO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50139.2","band":"V45","magnitude":"21.46","e_magnitude":"0.07","telescope":"ESO 1.5m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50140.2","band":"B35","magnitude":"21.90","e_magnitude":"0.07","telescope":"ESO 1.5m","description":"high-z filter B35 (B at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50140.2","band":"V35","magnitude":"21.77","e_magnitude":"0.05","telescope":"ESO 1.5m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50157.1","band":"B45","magnitude":"22.77","e_magnitude":"0.05","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50157.1","band":"V45","magnitude":"22.06","e_magnitude":"0.12","telescope":"CTIO 4m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50157.1","band":"B35","magnitude":"23.69","e_magnitude":"0.07","telescope":"CTIO 4m","description":"high-z filter B35 (B at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50157.1","band":"V35","magnitude":"21.83","e_magnitude":"0.04","telescope":"CTIO 4m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50161.3","band":"B35","magnitude":"24.34","e_magnitude":"0.19","telescope":"CTIO 4m","description":"high-z filter B35 (B at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50161.3","band":"V35","magnitude":"22.05","e_magnitude":"0.05","telescope":"CTIO 4m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50166.1","band":"V35","magnitude":"22.76","e_magnitude":"0.07","telescope":"CTIO 1.5m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"}
+		]
+	}
+}

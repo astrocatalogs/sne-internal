@@ -1,0 +1,21 @@
+{
+	"SN1998V":{
+		"name":"SN1998V",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1998IAUC.6841....1H","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06841.html","alias":"2"},
+			{"bibcode":"1998IAUC.6891....3S","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06891.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50882.219","magnitude":"16","observer":"M. Armstrong","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50884.115","magnitude":"15.5","observer":"M. Armstrong","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50894.11","band":"visual","magnitude":"15.1","observer":"KTO (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50897.11","band":"visual","magnitude":"15.2","observer":"KTO (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50903.139","band":"visual","magnitude":"15.5","observer":"PYG (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50907.05","magnitude":"16.2","observer":"K. Sarneczky and L. Kiss","description":"band not stated; unfiltered CCD, R comparison stars","source":"3"}
+		]
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"SN1997ei":{
+		"name":"SN1997ei",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6795....2N","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06795.html","alias":"1"},
+			{"bibcode":"1998IAUC.6805....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06805.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50805.5","e_time":"0.5","magnitude":"16.5","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50821.85","magnitude":"15.9","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50973.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.173","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"3"}
+		]
+	}
+}

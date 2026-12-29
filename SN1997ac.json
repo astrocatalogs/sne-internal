@@ -1,0 +1,11 @@
+{
+	"SN1997ac":{
+		"name":"SN1997ac",
+		"sources":[
+			{"bibcode":"1997IAUC.6596....1W","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06596.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50489.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"23.1","telescope":"CTIO 4m","source":"1"}
+		]
+	}
+}

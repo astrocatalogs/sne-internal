@@ -1,0 +1,14 @@
+{
+	"SN1999es":{
+		"name":"SN1999es",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7301....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07301.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51484.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.5","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"SN1997fc":{
+		"name":"SN1997fc",
+		"sources":[
+			{"bibcode":"1998IAUC.6807....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06807.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50813.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.5","telescope":"MSSSO 1.27m","source":"1"}
+		]
+	}
+}

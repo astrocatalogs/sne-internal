@@ -1,0 +1,17 @@
+{
+	"SN1997Z":{
+		"name":"SN1997Z",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6558....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06558.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50489.64","band":"R","system":"Vega","magnitude":"15.5","telescope":"Perth-Lowell 0.61m","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"50491.12","band":"B","system":"Vega","magnitude":"19.0","observer":"S. Benetti","telescope":"MPG/ESO 2.2m","instrument":"EFOSC2","source":"1"},
+			{"u_time":"MJD","time":"50491.12","band":"V","system":"Vega","magnitude":"17.6","observer":"S. Benetti","telescope":"MPG/ESO 2.2m","instrument":"EFOSC2","description":"from the color B-V","source":"1"},
+			{"u_time":"MJD","time":"50491.12","band":"R","system":"Vega","magnitude":"16.3","observer":"S. Benetti","telescope":"MPG/ESO 2.2m","instrument":"EFOSC2","description":"from the color V-R","source":"1"}
+		]
+	}
+}

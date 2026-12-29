@@ -1,0 +1,17 @@
+{
+	"SN1992bi":{
+		"name":"SN1992bi",
+		"sources":[
+			{"bibcode":"1992IAUC.5652....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05652.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48706.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"24","upperlimit":true,"source":"1"},
+			{"u_time":"MJD","time":"48708.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"24","upperlimit":true,"source":"1"},
+			{"u_time":"MJD","time":"48733.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"22","source":"1"},
+			{"u_time":"MJD","time":"48783.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"24","upperlimit":true,"telescope":"Palomar 5m","source":"1"},
+			{"u_time":"MJD","time":"48809.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"24","upperlimit":true,"telescope":"INT 2.5m","source":"1"},
+			{"u_time":"MJD","time":"48855.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"24","upperlimit":true,"source":"1"},
+			{"u_time":"MJD","time":"48856.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"24","upperlimit":true,"source":"1"}
+		]
+	}
+}

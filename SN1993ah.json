@@ -1,0 +1,36 @@
+{
+	"SN1993ah":{
+		"name":"SN1993ah",
+		"errors":[
+			{"value":"Sternberg Astronomical Institute Supernova Light Curve Catalogue","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1993IAUC.5895....1H","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05895.html","alias":"1"},
+			{"bibcode":"1993IAUC.5897....1B","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05897.html","alias":"2"},
+			{"bibcode":"1996AJ....112.2408H","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49307.13","band":"pg","magnitude":"17","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"49314.08","band":"B","system":"Vega","magnitude":"17.193","e_magnitude":"0.031","source":"3"},
+			{"u_time":"MJD","time":"49314.08","band":"V","system":"Vega","magnitude":"16.896","e_magnitude":"0.031","source":"3"},
+			{"u_time":"MJD","time":"49315.09","band":"B","system":"Vega","magnitude":"17.339","e_magnitude":"0.034","source":"3"},
+			{"u_time":"MJD","time":"49315.09","band":"V","system":"Vega","magnitude":"16.942","e_magnitude":"0.034","source":"3"},
+			{"u_time":"MJD","time":"49315.09","band":"I","system":"Vega","magnitude":"17.404","e_magnitude":"0.041","source":"3"},
+			{"u_time":"MJD","time":"49316.1","band":"B","system":"Vega","magnitude":"17.2","e_magnitude":"0.1","telescope":"ESO 0.9m Dutch","source":"2"},
+			{"u_time":"MJD","time":"49316.1","band":"V","system":"Vega","magnitude":"16.4","e_magnitude":"0.1","telescope":"ESO 0.9m Dutch","source":"2"},
+			{"u_time":"MJD","time":"49320.03","band":"B","system":"Vega","magnitude":"18.045","e_magnitude":"0.038","source":"3"},
+			{"u_time":"MJD","time":"49320.03","band":"V","system":"Vega","magnitude":"17.213","e_magnitude":"0.035","source":"3"},
+			{"u_time":"MJD","time":"49322.04","band":"B","system":"Vega","magnitude":"18.207","e_magnitude":"0.032","source":"3"},
+			{"u_time":"MJD","time":"49322.04","band":"V","system":"Vega","magnitude":"17.372","e_magnitude":"0.031","source":"3"},
+			{"u_time":"MJD","time":"49322.04","band":"I","system":"Vega","magnitude":"17.184","e_magnitude":"0.035","source":"3"},
+			{"u_time":"MJD","time":"49324.10","band":"B","system":"Vega","magnitude":"18.595","e_magnitude":"0.037","source":"3"},
+			{"u_time":"MJD","time":"49324.10","band":"V","system":"Vega","magnitude":"17.465","e_magnitude":"0.031","source":"3"},
+			{"u_time":"MJD","time":"49324.10","band":"I","system":"Vega","magnitude":"17.115","e_magnitude":"0.031","source":"3"},
+			{"u_time":"MJD","time":"49366.05","band":"B","system":"Vega","magnitude":"20.049","e_magnitude":"0.067","source":"3"},
+			{"u_time":"MJD","time":"49366.05","band":"V","system":"Vega","magnitude":"19.135","e_magnitude":"0.036","source":"3"},
+			{"u_time":"MJD","time":"49366.05","band":"I","system":"Vega","magnitude":"19.089","e_magnitude":"0.048","source":"3"},
+			{"u_time":"MJD","time":"49388.06","band":"B","system":"Vega","magnitude":"20.479","e_magnitude":"0.094","source":"3"},
+			{"u_time":"MJD","time":"49388.06","band":"V","system":"Vega","magnitude":"19.747","e_magnitude":"0.065","source":"3"}
+		]
+	}
+}

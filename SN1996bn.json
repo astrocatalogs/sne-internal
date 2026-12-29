@@ -1,0 +1,17 @@
+{
+	"SN1996bn":{
+		"name":"SN1996bn",
+		"sources":[
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
+		],
+		"dec":[
+			{"value":"+64:25:45.0","u_value":"degrees","source":"1"}
+		],
+		"ra":[
+			{"value":"06:15:48.99","u_value":"hours","source":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50372.47","band":"R","system":"Vega","magnitude":"17.44","e_magnitude":"0.40","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP086, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; fainter than the comparison stars, so extrapolated","source":"1"}
+		]
+	}
+}

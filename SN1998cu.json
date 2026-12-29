@@ -1,0 +1,16 @@
+{
+	"SN1998cu":{
+		"name":"SN1998cu",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6958....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06958.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50981.5","e_time":"0.5","magnitude":"18.5","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50993.4","magnitude":"18.4","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50994.4","magnitude":"18.1","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+		]
+	}
+}

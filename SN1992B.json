@@ -1,0 +1,14 @@
+{
+	"SN1992B":{
+		"name":"SN1992B",
+		"sources":[
+			{"bibcode":"1992IAUC.5437....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05437.html","alias":"1"},
+			{"bibcode":"1992IAUC.5447....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05447.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48635.2","band":"pv","magnitude":"17.8","telescope":"CERGA 0.9m Schmidt","source":"1"},
+			{"u_time":"MJD","time":"48654.1","magnitude":"20","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate; Tech Pan film","source":"2"},
+			{"u_time":"MJD","time":"48658.2","magnitude":"20","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate; Tech Pan film","source":"2"}
+		]
+	}
+}

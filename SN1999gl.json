@@ -2,7 +2,18 @@
 	"SN1999gl":{
 		"name":"SN1999gl",
 		"distinctfrom":[
-			"SN2014dj"
+			{"value":"SN2014dj"}
+		],
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1999IAUC.7333....1H","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07333.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51438.02","magnitude":"18","upperlimit":true,"observer":"T. Boles","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51526.73","magnitude":"16.2","observer":"T. Boles","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51546.1299","magnitude":"14.10","observer":"SUX (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51578.051","magnitude":"14.01","observer":"SUX (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51583.22","magnitude":"14.20","observer":"SUX (AAVSO)","description":"band not stated","source":"1"}
 		]
 	}
 }

@@ -1,0 +1,14 @@
+{
+	"SN1996B":{
+		"name":"SN1996B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6292....1D","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06292.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50098.9","magnitude":"17.75","e_magnitude":"0.25","description":"band not stated; CCD","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"SN1995ae":{
+		"name":"SN1995ae",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6241....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06241.html","alias":"1"},
+			{"bibcode":"1998ApJ...504..935R","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49982.97","band":"V","system":"Vega","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","source":"1"},
+			{"u_time":"MJD","time":"49993.2","band":"B","system":"Vega","magnitude":"19.28","e_magnitude":"0.05","source":"2"},
+			{"u_time":"MJD","time":"49993.2","band":"V","system":"Vega","magnitude":"18.92","e_magnitude":"0.03","source":"2"},
+			{"u_time":"MJD","time":"49993.2","band":"R","system":"Vega","magnitude":"18.78","e_magnitude":"0.04","source":"2"},
+			{"u_time":"MJD","time":"49993.2","band":"I","system":"Vega","magnitude":"19.11","e_magnitude":"0.06","source":"2"},
+			{"u_time":"MJD","time":"49994.2","band":"B","system":"Vega","magnitude":"19.34","e_magnitude":"0.07","source":"2"},
+			{"u_time":"MJD","time":"49994.2","band":"V","system":"Vega","magnitude":"18.95","e_magnitude":"0.03","source":"2"},
+			{"u_time":"MJD","time":"49994.2","band":"R","system":"Vega","magnitude":"18.74","e_magnitude":"0.04","source":"2"},
+			{"u_time":"MJD","time":"49994.2","band":"I","system":"Vega","magnitude":"19.48","e_magnitude":"0.15","source":"2"}
+		]
+	}
+}

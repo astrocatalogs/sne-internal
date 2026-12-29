@@ -1,0 +1,17 @@
+{
+	"SN1997cq":{
+		"name":"SN1997cq",
+		"sources":[
+			{"bibcode":"1997IAUC.6674....1A","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06674.html","alias":"1"},
+			{"bibcode":"1997IAUC.6675....2J","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06675.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50603.186","band":"V","system":"Vega","magnitude":"19.23","description":"preliminary","source":"1"},
+			{"u_time":"MJD","time":"50603.186","band":"B","system":"Vega","magnitude":"19.36","description":"preliminary; from the color B-V","source":"1"},
+			{"u_time":"MJD","time":"50603.186","band":"R","system":"Vega","magnitude":"19.14","description":"preliminary; from the color V-R","source":"1"},
+			{"u_time":"MJD","time":"50603.186","band":"I","system":"Vega","magnitude":"18.87","description":"preliminary; from the color V-I","source":"1"},
+			{"u_time":"MJD","time":"50604.34","band":"V","system":"Vega","magnitude":"19.0","observer":"L. Macri","telescope":"Whipple Observatory 1.2m","source":"2"},
+			{"u_time":"MJD","time":"50604.34","band":"R","system":"Vega","magnitude":"18.9","observer":"L. Macri","telescope":"Whipple Observatory 1.2m","source":"2"}
+		]
+	}
+}

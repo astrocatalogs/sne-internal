@@ -1,0 +1,39 @@
+{
+	"SN1999bw":{
+		"name":"SN1999bw",
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"2"},
+			{"bibcode":"2002PASP..114..403L","alias":"3"},
+			{"bibcode":"2011MNRAS.415..773S","alias":"4"},
+			{"bibcode":"2012ApJ...758..142K","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51289.19","band":"B","system":"Vega","magnitude":"19.27","e_magnitude":"0.14","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51289.19","band":"V","system":"Vega","magnitude":"18.45","e_magnitude":"0.06","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51289.19","band":"R","system":"Vega","magnitude":"17.99","e_magnitude":"0.07","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51289.19","band":"I","system":"Vega","magnitude":"17.60","e_magnitude":"0.10","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51291.20","band":"V","system":"Vega","magnitude":"18.36","e_magnitude":"0.05","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51291.20","band":"R","system":"Vega","magnitude":"17.98","e_magnitude":"0.08","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51291.20","band":"I","system":"Vega","magnitude":"17.67","e_magnitude":"0.06","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51292.19","band":"V","system":"Vega","magnitude":"18.39","e_magnitude":"0.14","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51292.19","band":"R","system":"Vega","magnitude":"17.87","e_magnitude":"0.12","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51292.19","band":"I","system":"Vega","magnitude":"17.69","e_magnitude":"0.13","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51295.22","band":"V","system":"Vega","magnitude":"18.37","e_magnitude":"0.10","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51295.22","band":"I","system":"Vega","magnitude":"17.83","e_magnitude":"0.30","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51298.22","band":"V","system":"Vega","magnitude":"18.33","e_magnitude":"0.08","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51298.22","band":"R","system":"Vega","magnitude":"17.82","e_magnitude":"0.08","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51298.22","band":"I","system":"Vega","magnitude":"17.72","e_magnitude":"0.11","telescope":"KAIT","source":"4"},
+			{"u_time":"MJD","time":"51309.0208","magnitude":"17.5","observer":"SUX (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51323.821","band":"R","system":"Vega","magnitude":"18.5","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"2"},
+			{"u_time":"MJD","time":"51918.58","band":"V","system":"Vega","magnitude":"24.08","e_magnitude":"0.06","telescope":"HST","instrument":"WFPC2","description":"measured in F555W","source":"3"},
+			{"u_time":"MJD","time":"53126","band":"I1","system":"AB","magnitude":"20.647","e_magnitude":"0.489","telescope":"Spitzer","instrument":"IRAC","description":"converted from flux densities","source":"5"},
+			{"u_time":"MJD","time":"53126","band":"I2","system":"AB","magnitude":"19.895","e_magnitude":"0.109","telescope":"Spitzer","instrument":"IRAC","description":"converted from flux densities","source":"5"},
+			{"u_time":"MJD","time":"53126","band":"I3","system":"AB","magnitude":"18.504","e_magnitude":"0.143","telescope":"Spitzer","instrument":"IRAC","description":"converted from flux densities","source":"5"},
+			{"u_time":"MJD","time":"53126","band":"I4","system":"AB","magnitude":"17.527","e_magnitude":"0.209","telescope":"Spitzer","instrument":"IRAC","description":"converted from flux densities","source":"5"},
+			{"u_time":"MJD","time":"54559","band":"F110W","system":"Vega","magnitude":"23.11","upperlimit":true,"telescope":"HST","instrument":"NICMOS","source":"5"},
+			{"u_time":"MJD","time":"54559","band":"F160W","system":"Vega","magnitude":"22.20","upperlimit":true,"telescope":"HST","instrument":"NICMOS","source":"5"},
+			{"u_time":"MJD","time":"54559","band":"F205W","system":"Vega","magnitude":"21.18","upperlimit":true,"telescope":"HST","instrument":"NICMOS","source":"5"}
+		]
+	}
+}

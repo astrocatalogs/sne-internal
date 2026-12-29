@@ -5,7 +5,8 @@
 			{
 				"bibcode":"2004A&A...426..963E",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1990IAUC.5003....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05003.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -886,7 +887,9 @@
 				"telescope":"CTIO-4.0 m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"48010.3","band":"B","system":"Vega","magnitude":"16.7","telescope":"ESO 2.2m","source":"2"},
+			{"u_time":"MJD","time":"48010.3","band":"V","system":"Vega","magnitude":"15.6","telescope":"ESO 2.2m","source":"2"}
 		]
 	}
 }

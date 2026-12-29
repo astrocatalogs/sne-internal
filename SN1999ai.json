@@ -1,0 +1,18 @@
+{
+	"SN1999ai":{
+		"name":"SN1999ai",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7144....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07144.html","alias":"1"},
+			{"bibcode":"1999IAUC.7117....1K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07117.html","alias":"2"},
+			{"bibcode":"2004A&A...423..881B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51224.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"18.1","telescope":"ESO 1m Marly","source":"2"},
+			{"u_time":"MJD","time":"51224.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"18.0","telescope":"ESO 1m MARLY","instrument":"EROS 2","description":"magnitude at discovery","source":"3"},
+			{"u_time":"MJD","time":"51256.939","band":"V","system":"Vega","magnitude":"18.9","e_magnitude":"0.4","observer":"L. Kiss and B. Csak","telescope":"Piszkesteto","source":"1"}
+		]
+	}
+}

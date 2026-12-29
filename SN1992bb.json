@@ -1,0 +1,12 @@
+{
+	"SN1992bb":{
+		"name":"SN1992bb",
+		"sources":[
+			{"bibcode":"1992IAUC.5629....2M","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05629.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48867.5","band":"I","system":"Vega","magnitude":"19.5","upperlimit":true,"telescope":"UK Schmidt","source":"1"},
+			{"u_time":"MJD","time":"48892.4","magnitude":"18","telescope":"UK Schmidt","description":"band not stated; approximate; objective prism film","source":"1"}
+		]
+	}
+}

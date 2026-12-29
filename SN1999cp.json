@@ -1,0 +1,34 @@
+{
+	"SN1999cp":{
+		"name":"SN1999cp",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1999IAUC.7205....1K","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07205.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51342.2","magnitude":"19.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51347.25","magnitude":"18.2","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51348.2","magnitude":"17.2","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51355.2","e_time":"0.05","magnitude":"14.66","observer":"KRK (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51360.74","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51361.9306","band":"visual","magnitude":"13.8","observer":"PUJ (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51362.75","band":"visual","magnitude":"14.0","observer":"MLF (AAVSO) and MWN (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51364.796","band":"visual","magnitude":"13.9","observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51365.1972","band":"visual","magnitude":"14.1","observer":"KRB (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51365.3","e_time":"0.05","magnitude":"14.04","observer":"KRK (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51367.1681","band":"visual","magnitude":"14.2","observer":"MRV (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51367.709","band":"visual","magnitude":"14.0","observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51368.735","band":"visual","magnitude":"14.0","observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51368.9132","band":"visual","magnitude":"14.4","observer":"PUJ (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51369.9097","band":"visual","magnitude":"14.4","observer":"PUJ (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51371.2028","band":"visual","magnitude":"14.3","observer":"MRV (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51371.723","band":"visual","magnitude":"14.1","observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51372.1333","band":"visual","magnitude":"14.2","observer":"MRV (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51376.775","band":"visual","magnitude":"14.4","observer":"MLF (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51383.1","e_time":"0.05","magnitude":"14.94","observer":"KRK (AAVSO)","description":"band not stated","source":"1"}
+		]
+	}
+}

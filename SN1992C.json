@@ -1,0 +1,14 @@
+{
+	"SN1992C":{
+		"name":"SN1992C",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5440....1V","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05440.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48649.3","band":"B","system":"Vega","magnitude":"16.5","telescope":"ESO 1m Schmidt","description":"preliminary","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"SN1999ey":{
+		"name":"SN1999ey",
+		"sources":[
+			{"bibcode":"1999IAUC.7310....3B","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07310.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51434.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"23.5","upperlimit":true,"telescope":"ESO/MPI 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51496.20","band":"V","system":"Vega","magnitude":"20.3","telescope":"ESO 3.6m","instrument":"EFOSC2","description":"approximate","source":"1"}
+		]
+	}
+}

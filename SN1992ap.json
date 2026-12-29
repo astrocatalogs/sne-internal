@@ -1,0 +1,18 @@
+{
+	"SN1992ap":{
+		"name":"SN1992ap",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5573....2B","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05573.html","alias":"1"},
+			{"bibcode":"1992IAUC.5587....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05587.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48809.97","band":"R","system":"Vega","magnitude":"17.2","description":"pre-discovery plate","source":"2"},
+			{"u_time":"MJD","time":"48832.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"18","telescope":"Calar Alto 0.80m Schmidt","description":"approximate; IIIa-J plate","source":"1"},
+			{"u_time":"MJD","time":"48842.88","band":"R","system":"Vega","magnitude":"17.5","source":"2"},
+			{"u_time":"MJD","time":"48844.89","band":"R","system":"Vega","magnitude":"17.5","source":"2"}
+		]
+	}
+}

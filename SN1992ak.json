@@ -1,0 +1,15 @@
+{
+	"SN1992ak":{
+		"name":"SN1992ak",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5565....1H","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05565.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48630.406","magnitude":"16.0","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"48651.289","magnitude":"16.7","description":"band not stated","source":"1"}
+		]
+	}
+}

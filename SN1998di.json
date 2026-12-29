@@ -2,7 +2,24 @@
 	"SN1998di":{
 		"name":"SN1998di",
 		"sources":[
-		  {"bibcode":"1998IAUC.6983....1J"}
+			{"bibcode":"1998IAUC.6983....1J","alias":"1"},
+			{"bibcode":"1998IAUC.6982....1S","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06982.html","alias":"2"}
+		],
+		"discoverer":[
+			{"value":"M. Schwartz","source":"2"}
+		],
+		"discoverdate":[
+			{"value":"1998/08/02","source":"2"}
+		],
+		"dec":[
+			{"value":"+59:41:46.7","source":"2"}
+		],
+		"ra":[
+			{"value":"19:24:38.19","source":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51016.46","magnitude":"19","upperlimit":true,"telescope":"Tenagra 0.35m","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51027.48","magnitude":"16.8","telescope":"Tenagra 0.35m","description":"band not stated; unfiltered CCD","source":"2"}
 		],
 		"alias":[
 			{

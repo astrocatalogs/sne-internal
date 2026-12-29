@@ -1,0 +1,12 @@
+{
+	"SN1998Z":{
+		"name":"SN1998Z",
+		"sources":[
+			{"bibcode":"1998IAUC.6850....2G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06850.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50862.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.5","upperlimit":true,"telescope":"MSSSO 1.27m","source":"1"},
+			{"u_time":"MJD","time":"50888.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"19.6","telescope":"MSSSO 1.27m","source":"1"}
+		]
+	}
+}
