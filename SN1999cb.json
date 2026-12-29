@@ -2,10 +2,15 @@
 	"SN1999cb":{
 		"name":"SN1999cb",
 		"sources":[
-			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"1"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"51323.068","band":"R","system":"Vega","magnitude":"17.7","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"1"}
+			{"u_time":"MJD","time":"51299.058","band":"visual","magnitude":"16.8","observer":"TRO (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51303.999","band":"visual","magnitude":"17.0","observer":"TRO (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51314.971","band":"visual","magnitude":"18.3","observer":"TRO (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51315.986","band":"visual","magnitude":"18.5","observer":"TRO (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51323.068","band":"R","system":"Vega","magnitude":"17.7","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"2"}
 		]
 	}
 }

@@ -11,6 +11,15 @@
 		    "alias":"2"
 		  }
 		],
+		"discoverdate":[
+			{"value":"1991/04/17","source":"2"}
+		],
+		"host":[
+			{"value":"IC 4425","source":"2"}
+		],
+		"discoverer":[
+			{"value":"Jean Mueller","source":"2"}
+		],
 		"photometry":[
 			{"u_time":"MJD","time":"48363.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.5","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"2"}
 		],

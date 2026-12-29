@@ -10,7 +10,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"49019.7","band":"R","system":"Vega","magnitude":"18","telescope":"UK Schmidt","description":"approximate","source":"1"},
-			{"u_time":"MJD","time":"49019.72","band":"R","system":"Vega","magnitude":"17.1","e_magnitude":"0.4","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS571, measured on the digitized scan against Pan-STARRS stars; light of the host galaxy may be included","source":"2"}
+			{"u_time":"MJD","time":"49019.72","band":"R","system":"Vega","magnitude":"17.04","e_magnitude":"0.41","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS571, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
 		]
 	}
 }

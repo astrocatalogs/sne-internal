@@ -13,9 +13,10 @@
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"2"
 			},
-			{"bibcode":"1999IAUC.7237....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07237.html","alias":"3"},
-			{"bibcode":"1999IAUC.7261....2H","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07261.html","alias":"4"},
-			{"bibcode":"1999IAUC.7275....4K","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07275.html","alias":"5"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"3"},
+			{"bibcode":"1999IAUC.7237....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07237.html","alias":"4"},
+			{"bibcode":"1999IAUC.7261....2H","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07261.html","alias":"5"},
+			{"bibcode":"1999IAUC.7275....4K","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07275.html","alias":"6"}
 		],
 		"alias":[
 			{
@@ -604,14 +605,15 @@
 				"u_time":"MJD",
 				"source":"2"
 			},
-			{"u_time":"MJD","time":"51397.5","magnitude":"18.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"3"},
-			{"u_time":"MJD","time":"51402.5","magnitude":"16.7","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"3"},
-			{"u_time":"MJD","time":"51403.5","magnitude":"16.4","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"3"},
-			{"u_time":"MJD","time":"51413.980","band":"V","system":"Vega","magnitude":"14.32","e_magnitude":"0.03","observer":"D. Hanzl","source":"4"},
-			{"u_time":"MJD","time":"51425.952","band":"V","system":"Vega","magnitude":"14.54","e_magnitude":"0.05","observer":"D. Hanzl","source":"4"},
-			{"u_time":"MJD","time":"51430.935","band":"V","system":"Vega","magnitude":"14.99","e_magnitude":"0.02","observer":"D. Hanzl","source":"4"},
-			{"u_time":"MJD","time":"51433.963","band":"V","system":"Vega","magnitude":"15.02","e_magnitude":"0.06","observer":"D. Hanzl","source":"4"},
-			{"u_time":"MJD","time":"51444.88","magnitude":"15.7","e_magnitude":"0.3","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"5"}
+			{"u_time":"MJD","time":"51397.5","magnitude":"18.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51402.5","magnitude":"16.7","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51403.5","magnitude":"16.4","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51413.980","band":"V","system":"Vega","magnitude":"14.32","e_magnitude":"0.03","observer":"D. Hanzl","source":"5"},
+			{"u_time":"MJD","time":"51425.952","band":"V","system":"Vega","magnitude":"14.54","e_magnitude":"0.05","observer":"D. Hanzl","source":"5"},
+			{"u_time":"MJD","time":"51427.3632","band":"visual","magnitude":"14.8","observer":"KRB (AAVSO)","source":"3"},
+			{"u_time":"MJD","time":"51430.935","band":"V","system":"Vega","magnitude":"14.99","e_magnitude":"0.02","observer":"D. Hanzl","source":"5"},
+			{"u_time":"MJD","time":"51433.963","band":"V","system":"Vega","magnitude":"15.02","e_magnitude":"0.06","observer":"D. Hanzl","source":"5"},
+			{"u_time":"MJD","time":"51444.88","magnitude":"15.7","e_magnitude":"0.3","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"6"}
 		]
 	}
 }

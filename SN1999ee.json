@@ -6,7 +6,8 @@
 				"bibcode":"2004AJ....127.1664K",
 				"alias":"1"
 			},
-			{"bibcode":"1999IAUC.7284....2W","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07284.html","alias":"2"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"2"},
+			{"bibcode":"1999IAUC.7284....2W","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07284.html","alias":"3"}
 		],
 		"alias":[
 			{
@@ -1119,7 +1120,12 @@
 				"u_time":"MJD",
 				"source":"1"
 			},
-			{"u_time":"MJD","time":"51469.49","magnitude":"15.5","e_magnitude":"0.5","telescope":"Perth 0.25m Mike Candy","description":"band not stated; CCD","source":"2"}
+			{"u_time":"MJD","time":"51462.83","band":"visual","magnitude":"14.4","upperlimit":true,"observer":"MLF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"51464.77","band":"visual","magnitude":"14.4","upperlimit":true,"observer":"MLF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"51469.49","magnitude":"15.5","e_magnitude":"0.5","telescope":"Perth 0.25m Mike Candy","description":"band not stated; CCD","source":"3"},
+			{"u_time":"MJD","time":"51469.74","band":"visual","magnitude":"13.8","upperlimit":true,"observer":"MLF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"51477.72","band":"visual","magnitude":"14.4","upperlimit":true,"observer":"MLF (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"51483.75","band":"visual","magnitude":"14.4","upperlimit":true,"observer":"MLF (AAVSO)","source":"2"}
 		]
 	}
 }

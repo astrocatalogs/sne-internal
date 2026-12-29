@@ -5,6 +5,21 @@
 			{"bibcode":"1991IAUC.5328....1F","alias":"1"},
 			{"bibcode":"1991IAUC.5327....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05327.html","alias":"2"}
 		],
+		"discoverdate":[
+			{"value":"1991/08/16","source":"2"}
+		],
+		"redshift":[
+			{"value":"1.143","source":"1"}
+		],
+		"discoverer":[
+			{"value":"Christian Pollas","source":"2"}
+		],
+		"dec":[
+			{"value":"+32:00:36.7","source":"2"}
+		],
+		"ra":[
+			{"value":"00:18:23.80","source":"2"}
+		],
 		"photometry":[
 			{"u_time":"MJD","time":"48484.1","magnitude":"19","telescope":"CERGA 0.9m Schmidt","description":"band not stated; Tech Pan film","source":"2"}
 		],

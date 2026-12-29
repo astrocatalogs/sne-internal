@@ -5,10 +5,12 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1999IAUC.7117....1K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07117.html","alias":"1"}
+			{"bibcode":"1999IAUC.7117....1K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07117.html","alias":"1"},
+			{"bibcode":"2004A&A...423..881B","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"51221.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.7","telescope":"ESO 1m Marly","source":"1"}
+			{"u_time":"MJD","time":"51221.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.7","telescope":"ESO 1m Marly","source":"1"},
+			{"u_time":"MJD","time":"51221.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.1","telescope":"ESO 1m MARLY","instrument":"EROS 2","description":"magnitude at discovery","source":"2"}
 		]
 	}
 }

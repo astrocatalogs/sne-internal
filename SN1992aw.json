@@ -9,7 +9,7 @@
 			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48860.19","band":"R","system":"Vega","magnitude":"17.8","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP231, measured on the digitized scan against Pan-STARRS stars","source":"2"},
+			{"u_time":"MJD","time":"48860.19","band":"R","system":"Vega","magnitude":"17.93","e_magnitude":"0.24","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP231, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
 			{"u_time":"MJD","time":"48861.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"1"}
 		]
 	}

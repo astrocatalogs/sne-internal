@@ -5,8 +5,22 @@
 			{"bibcode":"2003IAUC.8171....2G","alias":"1"},
 			{"bibcode":"1998IAUC.7055....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07055.html","alias":"2"}
 		],
+		"discoverer":[
+			{"value":"A. Gal-Yam","source":"2"},
+			{"value":"D. Maoz","source":"2"}
+		],
+		"discoverdate":[
+			{"value":"1998/11/14","source":"2"}
+		],
+		"dec":[
+			{"value":"+25:00:59.1","source":"2"}
+		],
+		"ra":[
+			{"value":"01:04:12.68","source":"2"}
+		],
 		"photometry":[
-			{"u_time":"MJD","time":"51009.5","e_time":"15","band":"R","system":"Vega","magnitude":"22.5","upperlimit":true,"telescope":"Wise 1m","source":"2"}
+			{"u_time":"MJD","time":"51009.5","e_time":"15","band":"R","system":"Vega","magnitude":"22.5","upperlimit":true,"telescope":"Wise 1m","source":"2"},
+			{"u_time":"MJD","time":"51131.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"21.3","telescope":"Wise 1m","source":"2"}
 		],
 		"alias":[
 			{

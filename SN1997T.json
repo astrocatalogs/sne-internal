@@ -6,7 +6,7 @@
 			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50467.53","band":"Bj","magnitude":"17.7","e_magnitude":"0.2","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ020, measured on the digitized scan against Pan-STARRS stars","source":"2"},
+			{"u_time":"MJD","time":"50467.53","band":"Bj","magnitude":"17.54","e_magnitude":"0.26","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ020, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
 			{"u_time":"MJD","time":"50470.619","magnitude":"17.6","observer":"R. Kushida","description":"band not stated; unfiltered CCD","source":"1"}
 		]
 	}

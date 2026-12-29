@@ -6,12 +6,14 @@
 		],
 		"sources":[
 			{"bibcode":"1992IAUC.5494....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05494.html","alias":"1"},
-			{"bibcode":"1993AJ....106..245G","alias":"2"}
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"},
+			{"bibcode":"1993AJ....106..245G","alias":"3"}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"48719.47","band":"Bj","magnitude":"18.25","e_magnitude":"0.31","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ137, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
 			{"u_time":"MJD","time":"48720.5","e_time":"0.5","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"1"},
-			{"u_time":"MJD","time":"48800.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.2","e_magnitude":"0.2","telescope":"Jacobus Kapteyn Telescope","source":"2"},
-			{"u_time":"MJD","time":"48800.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"19.5","e_magnitude":"0.2","telescope":"Jacobus Kapteyn Telescope","source":"2"}
+			{"u_time":"MJD","time":"48800.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"20.2","e_magnitude":"0.2","telescope":"Jacobus Kapteyn Telescope","source":"3"},
+			{"u_time":"MJD","time":"48800.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"19.5","e_magnitude":"0.2","telescope":"Jacobus Kapteyn Telescope","source":"3"}
 		]
 	}
 }

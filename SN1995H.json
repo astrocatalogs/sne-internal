@@ -10,9 +10,9 @@
 			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"3"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"49771.35","band":"I","system":"Vega","magnitude":"15.1","e_magnitude":"0.4","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI784, measured on the digitized scan against Pan-STARRS stars; light of the host galaxy may be included","source":"3"},
+			{"u_time":"MJD","time":"49771.35","band":"I","system":"Vega","magnitude":"14.77","e_magnitude":"0.54","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI784, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
 			{"u_time":"MJD","time":"49772.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"16","telescope":"Palomar 1.2m Schmidt","description":"approximate; IV-N plate","source":"1"},
-			{"u_time":"MJD","time":"49773.32","band":"R","system":"Vega","magnitude":"15.4","e_magnitude":"0.4","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP784, measured on the digitized scan against Pan-STARRS stars; light of the host galaxy may be included","source":"3"},
+			{"u_time":"MJD","time":"49773.32","band":"R","system":"Vega","magnitude":"14.85","e_magnitude":"0.51","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP784, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
 			{"u_time":"MJD","time":"49783.21","band":"V","system":"Vega","magnitude":"16.0","telescope":"Danish 1.5m","source":"1"},
 			{"u_time":"MJD","time":"49783.71","band":"V","system":"Vega","magnitude":"15.7","telescope":"Siding Spring 1m","source":"2"}
 		]

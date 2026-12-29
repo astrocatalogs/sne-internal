@@ -8,10 +8,10 @@
 			{"bibcode":"1996AJ....111.1271V","alias":"4"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48392.31","band":"Bj","magnitude":"17.6","e_magnitude":"0.4","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ068, measured on the digitized scan against Pan-STARRS stars; light of the host galaxy may be included","source":"3"},
-			{"u_time":"MJD","time":"48395.33","band":"I","system":"Vega","magnitude":"16.1","e_magnitude":"0.4","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI068, measured on the digitized scan against Pan-STARRS stars; light of the host galaxy may be included","source":"3"},
+			{"u_time":"MJD","time":"48392.31","band":"Bj","magnitude":"16.80","e_magnitude":"0.51","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ068, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"48395.33","band":"I","system":"Vega","magnitude":"16.38","e_magnitude":"0.41","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI068, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
 			{"u_time":"MJD","time":"48413.5","e_time":"0.5","magnitude":"17","description":"band not stated; approximate","source":"1"},
-			{"u_time":"MJD","time":"48415.26","band":"R","system":"Vega","magnitude":"16.1","e_magnitude":"0.4","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP068, measured on the digitized scan against Pan-STARRS stars; light of the host galaxy may be included","source":"3"},
+			{"u_time":"MJD","time":"48415.26","band":"R","system":"Vega","magnitude":"16.17","e_magnitude":"0.51","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP068, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
 			{"u_time":"MJD","time":"49008.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"5 sigma limits; the position of the supernova is uncertain by 5 arcsec","source":"4"},
 			{"u_time":"MJD","time":"49400.5","e_time":"0.5","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.21","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"5 sigma limits; the position of the supernova is uncertain by 5 arcsec; observed at 3.6 cm; converted back from the limit given for 6 cm (0.31 mJy, spectral index -0.7)","source":"4"},
 			{"u_time":"MJD","time":"49401.319","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.117","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration AD","source":"2"}
