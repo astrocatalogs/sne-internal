@@ -5,7 +5,8 @@
 			{
 				"bibcode":"1938ApJ....88..285B"
 			},
-			{"bibcode":"1939BHarO.910....1H","alias":"2"}
+			{"bibcode":"1939BHarO.910....1H","alias":"2"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"3"}
 		],
 		"alias":[
 			{
@@ -33,7 +34,9 @@
 			},
 			{"u_time":"MJD","time":"13301.2","e_time":"0.3","band":"pg","magnitude":"12.5","telescope":"8-inch Draper","source":"2"},
 			{"u_time":"MJD","time":"13324.2","e_time":"0.3","band":"pg","magnitude":"13.3","telescope":"8-inch Draper and 8-inch Bache","source":"2"},
-			{"u_time":"MJD","time":"13350.2","e_time":"0.3","band":"pg","magnitude":"14.0","telescope":"8-inch Bache","source":"2"}
+			{"u_time":"MJD","time":"13350.2","e_time":"0.3","band":"pg","magnitude":"14.0","telescope":"8-inch Bache","source":"2"},
+			{"u_time":"MJD","time":"13301.15","band":"B","system":"Vega","magnitude":"12.74","e_magnitude":"0.14","description":"Harvard plate i12693, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 16.0) subtracted with a modern template image scaled to plates without the supernova","source":"3"},
+			{"u_time":"MJD","time":"13324.16","band":"B","system":"Vega","magnitude":"14.62","e_magnitude":"0.21","description":"Harvard plate b13252, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 16.8) subtracted with a modern template image scaled to plates without the supernova","source":"3"}
 		]
 	}
 }

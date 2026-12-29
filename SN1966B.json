@@ -2,10 +2,13 @@
 	"SN1966B":{
 		"name":"SN1966B",
 		"sources":[
-			{"bibcode":"2002ApJ...573..306E","alias":"1"}
+			{"bibcode":"2002ApJ...573..306E","alias":"1"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"47008.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.16","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"1"}
+			{"u_time":"MJD","time":"47008.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.16","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"1"},
+			{"u_time":"MJD","time":"39150.41","band":"B","system":"Vega","magnitude":"16.28","e_magnitude":"0.42","description":"Harvard plate rh16196, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 16.6) subtracted with a modern template image scaled to plates without the supernova","source":"2"},
+			{"u_time":"MJD","time":"39151.40","band":"B","system":"Vega","magnitude":"15.90","e_magnitude":"0.36","description":"Harvard plate rh16197, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 16.3) subtracted with a modern template image scaled to plates without the supernova","source":"2"}
 		]
 	}
 }

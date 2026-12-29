@@ -47,11 +47,12 @@
 				"magnitude":"16.8",
 				"band":"pg"
 			},
-			{"u_time":"MJD","time":"29223.07","band":"B","system":"Vega","magnitude":"15.16","e_magnitude":"0.14","description":"Harvard plate ir02508, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 19.3) subtracted with a modern template image","source":"2"},
-			{"u_time":"MJD","time":"29223.17","band":"B","system":"Vega","magnitude":"15.04","e_magnitude":"0.14","description":"Harvard plate ir02510, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 18.8) subtracted with a modern template image","source":"2"},
-			{"u_time":"MJD","time":"29224.07","band":"B","system":"Vega","magnitude":"15.28","e_magnitude":"0.19","description":"Harvard plate ir02522, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 18.8) subtracted with a modern template image","source":"2"},
-			{"u_time":"MJD","time":"29224.11","band":"B","system":"Vega","magnitude":"15.19","e_magnitude":"0.18","description":"Harvard plate ir02523, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 18.8) subtracted with a modern template image","source":"2"},
-			{"u_time":"MJD","time":"29224.15","band":"B","system":"Vega","magnitude":"15.51","e_magnitude":"0.15","description":"Harvard plate ir02524, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 18.8) subtracted with a modern template image","source":"2"}
+			{"u_time":"MJD","time":"29223.07","band":"B","system":"Vega","magnitude":"15.67","e_magnitude":"0.12","description":"Harvard plate ir02508, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 18.1) subtracted with a modern template image scaled to plates without the supernova","source":"2"},
+			{"u_time":"MJD","time":"29223.17","band":"B","system":"Vega","magnitude":"15.61","e_magnitude":"0.16","description":"Harvard plate ir02510, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 18.1) subtracted with a modern template image scaled to plates without the supernova","source":"2"},
+			{"u_time":"MJD","time":"29224.07","band":"B","system":"Vega","magnitude":"15.74","e_magnitude":"0.14","description":"Harvard plate ir02522, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 18.4) subtracted with a modern template image scaled to plates without the supernova","source":"2"},
+			{"u_time":"MJD","time":"29224.11","band":"B","system":"Vega","magnitude":"15.74","e_magnitude":"0.14","description":"Harvard plate ir02523, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 18.5) subtracted with a modern template image scaled to plates without the supernova","source":"2"},
+			{"u_time":"MJD","time":"29224.15","band":"B","system":"Vega","magnitude":"16.01","e_magnitude":"0.18","description":"Harvard plate ir02524, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 17.9) subtracted with a modern template image scaled to plates without the supernova","source":"2"},
+			{"u_time":"MJD","time":"29228.15","band":"B","system":"Vega","magnitude":"16.82","e_magnitude":"0.47","description":"Harvard plate rl02168, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 17.5) subtracted with a modern template image scaled to plates without the supernova","source":"2"}
 		]
 	}
 }

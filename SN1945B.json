@@ -8,7 +8,8 @@
 			{"bibcode":"2020MNRAS.495..479R","alias":"1"},
 			{"bibcode":"1990IBVS.3497....1L","alias":"2"},
 			{"bibcode":"2002ApJ...573..306E","alias":"3"},
-			{"bibcode":"2006AJ....131..889S","alias":"4"}
+			{"bibcode":"2006AJ....131..889S","alias":"4"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"5"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"31619.0","band":"B","system":"Vega","magnitude":"15","upperlimit":true,"observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"2"},
@@ -25,7 +26,8 @@
 			{"u_time":"MJD","time":"51118","e_time":"1","frequency":"4.860","u_frequency":"GHz","fluxdensity":"0.12","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
 			{"u_time":"MJD","time":"55680.5","e_time":"1.5","frequency":"5.5","u_frequency":"GHz","fluxdensity":"0.075","u_fluxdensity":"mJy","upperlimit":true,"telescope":"ATCA","source":"1"},
 			{"u_time":"MJD","time":"57198.5","e_time":"1.5","frequency":"5.5","u_frequency":"GHz","fluxdensity":"0.025","u_fluxdensity":"mJy","upperlimit":true,"telescope":"ATCA","source":"1"},
-			{"u_time":"MJD","time":"58078.5","e_time":"1.5","frequency":"5.5","u_frequency":"GHz","fluxdensity":"0.060","u_fluxdensity":"mJy","upperlimit":true,"telescope":"ATCA","source":"1"}
+			{"u_time":"MJD","time":"58078.5","e_time":"1.5","frequency":"5.5","u_frequency":"GHz","fluxdensity":"0.060","u_fluxdensity":"mJy","upperlimit":true,"telescope":"ATCA","source":"1"},
+			{"u_time":"MJD","time":"31668.77","band":"B","system":"Vega","magnitude":"14.78","e_magnitude":"0.23","description":"Harvard plate rb13892, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"5"}
 		]
 	}
 }

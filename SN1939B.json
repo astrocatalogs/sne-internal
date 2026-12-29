@@ -8,7 +8,8 @@
 			{"name":"Shapley, H.: 1939, Harvard Coll.Ann.Card No. 487","alias":"1"},
 			{"bibcode":"1964ARA&A...2..247M","alias":"2"},
 			{"bibcode":"1939AnHar.190...31C","alias":"3"},
-			{"bibcode":"1973A&A....26..105D","alias":"4"}
+			{"bibcode":"1973A&A....26..105D","alias":"4"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"5"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"29350.50","band":"pg","magnitude":"15.40","upperlimit":true,"description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
@@ -53,7 +54,8 @@
 			{"u_time":"MJD","time":"29457.50","band":"pg","magnitude":"16.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
 			{"u_time":"MJD","time":"29457.50","band":"pg","magnitude":"16.40","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
 			{"u_time":"MJD","time":"29611.50","band":"pg","magnitude":"18.80","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"2"},
-			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"4"}
+			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"4"},
+			{"u_time":"MJD","time":"29396.14","band":"B","system":"Vega","magnitude":"13.95","e_magnitude":"0.44","description":"Harvard plate bm01318, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 14.4) subtracted with a modern template image scaled to plates without the supernova","source":"5"}
 		]
 	}
 }

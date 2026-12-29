@@ -6,7 +6,8 @@
 				"bibcode":"1938ApJ....88..285B"
 			},
 			{"bibcode":"1961LAstr..75..268B","alias":"2"},
-			{"bibcode":"1939BHarO.910....1H","alias":"3"}
+			{"bibcode":"1939BHarO.910....1H","alias":"3"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"4"}
 		],
 		"alias":[
 			{
@@ -47,7 +48,9 @@
 			},
 			{"u_time":"MJD","time":"24651.5","e_time":"0.5","band":"visual","magnitude":"13.5","observer":"W. H. Steavenson","telescope":"28-inch telescope","source":"2"},
 			{"u_time":"MJD","time":"24665.5","e_time":"0.5","band":"visual","magnitude":"14.1","observer":"W. H. Steavenson","telescope":"28-inch telescope","source":"2"},
-			{"u_time":"MJD","time":"24678.2","e_time":"0.3","band":"pg","magnitude":"15.7","telescope":"24-inch Bruce","source":"3"}
+			{"u_time":"MJD","time":"24678.2","e_time":"0.3","band":"pg","magnitude":"15.7","telescope":"24-inch Bruce","source":"3"},
+			{"u_time":"MJD","time":"24653.09","band":"B","system":"Vega","magnitude":"15.38","e_magnitude":"0.25","description":"Harvard plate mc21939, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 17.2) subtracted with a modern template image scaled to plates without the supernova","source":"4"},
+			{"u_time":"MJD","time":"24676.12","band":"B","system":"Vega","magnitude":"15.77","e_magnitude":"0.32","description":"Harvard plate mc21960, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 17.5) subtracted with a modern template image scaled to plates without the supernova","source":"4"}
 		]
 	}
 }

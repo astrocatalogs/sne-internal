@@ -11,7 +11,8 @@
 				"alias":"2"
 			},
 			{"bibcode":"1973A&A....26..105D","alias":"3"},
-			{"bibcode":"1978ApJ...220..467B","alias":"4"}
+			{"bibcode":"1978ApJ...220..467B","alias":"4"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"5"}
 		],
 		"alias":[
 			{
@@ -163,7 +164,11 @@
 			},
 			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"2","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"3"},
 			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"2.695","u_frequency":"GHz","fluxdensity":"10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"4"},
-			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"4"}
+			{"u_time":"MJD","time":"42047","e_time":"274","frequency":"8.085","u_frequency":"GHz","fluxdensity":"10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Green Bank Interferometer","description":"3 sigma limit; observed in April 1973 and September 1974","source":"4"},
+			{"u_time":"MJD","time":"29447.29","band":"B","system":"Vega","magnitude":"13.63","e_magnitude":"0.30","description":"Harvard plate bm01365, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 15.7) subtracted with a modern template image scaled to plates without the supernova","source":"5"},
+			{"u_time":"MJD","time":"29447.34","band":"B","system":"Vega","magnitude":"13.32","e_magnitude":"0.35","description":"Harvard plate bm01366, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 15.6) subtracted with a modern template image scaled to plates without the supernova","source":"5"},
+			{"u_time":"MJD","time":"29448.21","band":"B","system":"Vega","magnitude":"13.41","e_magnitude":"0.34","description":"Harvard plate ac35001, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 15.7) subtracted with a modern template image scaled to plates without the supernova","source":"5"},
+			{"u_time":"MJD","time":"29455.29","band":"B","system":"Vega","magnitude":"13.41","e_magnitude":"0.38","description":"Harvard plate rl02481, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 15.5) subtracted with a modern template image scaled to plates without the supernova","source":"5"}
 		]
 	}
 }

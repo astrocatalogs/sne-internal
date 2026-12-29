@@ -79,7 +79,9 @@
 			{"u_time":"MJD","time":"35152.40","band":"pg","magnitude":"17.08","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"5"},
 			{"u_time":"MJD","time":"35184.95","band":"pg","magnitude":"17.30","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"3"},
 			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"6"},
-			{"u_time":"MJD","time":"46553.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.068","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"8"}
+			{"u_time":"MJD","time":"46553.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.068","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"8"},
+			{"u_time":"MJD","time":"34867.31","band":"B","system":"Vega","magnitude":"12.30","e_magnitude":"0.28","description":"Harvard plate ai44371, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 18.5) subtracted with a modern template image scaled to plates without the supernova","source":"1"},
+			{"u_time":"MJD","time":"34868.33","band":"B","system":"Vega","magnitude":"12.22","e_magnitude":"0.29","description":"Harvard plate ai44378, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 18.4) subtracted with a modern template image scaled to plates without the supernova","source":"1"}
 		]
 	}
 }
