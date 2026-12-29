@@ -9,7 +9,8 @@
 			{"bibcode":"2000ApJ...536..778P","alias":"5"},
 			{"bibcode":"2004ApJ...608..872K","alias":"6"},
 			{"bibcode":"2001ApJ...555..900P","alias":"7"},
-			{"bibcode":"2002A&A...386..944S","alias":"8"}
+			{"bibcode":"2002A&A...386..944S","alias":"8"},
+			{"bibcode":"2004AdSpR..34.2711P","alias":"9"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50929.896","e_time":"0.562","energy":["2","10"],"u_energy":"keV","flux":"428E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"56E-15","e_lower_flux":"56E-15","telescope":"BeppoSAX","instrument":"MECS","description":"count rate converted as in the paper (9.3E-11 erg/cm^2 per count); source S1 within 3 arcmin, blended with weaker sources","source":"5"},
@@ -104,13 +105,18 @@
 			{"u_time":"MJD","time":"51128.379","e_time":"0.625","energy":["2","10"],"u_energy":"keV","flux":"167E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"37E-15","e_lower_flux":"37E-15","telescope":"BeppoSAX","instrument":"MECS","description":"count rate converted as in the paper (9.3E-11 erg/cm^2 per count); source S1 within 3 arcmin, blended with weaker sources","source":"5"},
 			{"u_time":"MJD","time":"51299.5","e_time":"0.5","band":"J","system":"Vega","magnitude":"20.16","e_magnitude":"0.1","telescope":"VLT","instrument":"ISAAC","source":"8"},
 			{"u_time":"MJD","time":"51299.5","e_time":"0.5","band":"H","system":"Vega","magnitude":"19.54","e_magnitude":"0.1","telescope":"VLT","instrument":"ISAAC","source":"8"},
+			{"u_time":"MJD","time":"51634.9","e_time":"0.5","band":"B","system":"Vega","magnitude":"25.1","upperlimit":true,"telescope":"ESO","description":"day 706 after the gamma-ray burst","source":"8"},
+			{"u_time":"MJD","time":"51634.9","e_time":"0.5","band":"V","system":"Vega","magnitude":"25.1","upperlimit":true,"telescope":"ESO","description":"day 706 after the gamma-ray burst","source":"8"},
+			{"u_time":"MJD","time":"51634.9","e_time":"0.5","band":"R","system":"Vega","magnitude":"25.1","upperlimit":true,"telescope":"ESO","description":"day 706 after the gamma-ray burst","source":"8"},
+			{"u_time":"MJD","time":"51634.9","e_time":"0.5","band":"I","system":"Vega","magnitude":"24.7","upperlimit":true,"telescope":"ESO","description":"day 706 after the gamma-ray burst","source":"8"},
 			{"u_time":"MJD","time":"51706.5","e_time":"0.5","band":"50CCD","system":"AB","magnitude":"25.42","e_magnitude":"0.06","telescope":"HST","instrument":"STIS","description":"unfiltered (50CCD) and long-pass (F28X50LP) images","source":"4"},
 			{"u_time":"MJD","time":"51706.5","e_time":"0.5","band":"F28X50LP","system":"AB","magnitude":"25.51","e_magnitude":"0.08","telescope":"HST","instrument":"STIS","description":"unfiltered (50CCD) and long-pass (F28X50LP) images","source":"4"},
 			{"u_time":"MJD","time":"51706.5","e_time":"0.5","band":"Clear","system":"AB","magnitude":"25.90","e_magnitude":"0.05","telescope":"HST","instrument":"STIS","description":"STIS clear filter, template subtracted; the paper gives 0.2 mag as a more reliable error","source":"8"},
 			{"u_time":"MJD","time":"51720.5","e_time":"0.5","band":"Clear","system":"AB","magnitude":"26.03","e_magnitude":"0.04","telescope":"HST","instrument":"STIS","description":"STIS clear filter, template subtracted; the paper gives 0.2 mag as a more reliable error","source":"8"},
 			{"u_time":"MJD","time":"51869.5","e_time":"0.5","band":"Clear","system":"AB","magnitude":"26.88","e_magnitude":"0.06","telescope":"HST","instrument":"STIS","description":"STIS clear filter, template subtracted; the paper gives 0.2 mag as a more reliable error","source":"8"},
 			{"u_time":"MJD","time":"52149.5","e_time":"0.5","band":"Clear","system":"AB","magnitude":"28.5","upperlimit":true,"telescope":"HST","instrument":"STIS","description":"STIS clear filter, template subtracted","source":"8"},
-			{"u_time":"MJD","time":"52209.5","e_time":"0.5","energy":["0.3","10"],"u_energy":"keV","flux":"8E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"2E-15","e_lower_flux":"2E-15","telescope":"Chandra","instrument":"ACIS","source":"6"}
+			{"u_time":"MJD","time":"52209.5","e_time":"0.5","energy":["0.3","10"],"u_energy":"keV","flux":"8E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"2E-15","e_lower_flux":"2E-15","telescope":"Chandra","instrument":"ACIS","source":"6"},
+			{"u_time":"MJD","time":"52361.71","e_time":"0.13","energy":["2","10"],"u_energy":"keV","flux":"31.8E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"4.6E-15","e_lower_flux":"4.6E-15","telescope":"XMM-Newton","instrument":"EPIC-PN","source":"9"}
 		]
 	}
 }

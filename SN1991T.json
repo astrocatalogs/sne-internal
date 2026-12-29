@@ -19,7 +19,8 @@
 			{"bibcode":"1991IAUC.5300....3H","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05300.html","alias":"9"},
 			{"bibcode":"1991IAUC.5246....2M","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05246.html","alias":"10"},
 			{"bibcode":"1991IAUC.5256....1W","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05256.html","alias":"11"},
-			{"bibcode":"2003ApJ...596..323B","alias":"12"}
+			{"bibcode":"2003ApJ...596..323B","alias":"12"},
+			{"bibcode":"1994ApJ...434L..19S","alias":"13"}
 		],
 		"alias":[
 			{
@@ -1180,6 +1181,15 @@
 			{"u_time":"MJD","time":"48420.18","band":"visual","magnitude":"13.6","observer":"R. J. Modic","source":"9"},
 			{"u_time":"MJD","time":"48424.27","band":"visual","magnitude":"13.7","observer":"W. Wren","source":"9"},
 			{"u_time":"MJD","time":"48443.21","band":"visual","magnitude":"14.1","observer":"W. Wren","source":"9"},
+			{"u_time":"MJD","time":"48688.3","band":"I","system":"Vega","magnitude":"18.43","e_magnitude":"0.05","telescope":"KPNO 2.1m or FLWO 1.2m","source":"13"},
+			{"u_time":"MJD","time":"49013.3","band":"B","system":"Vega","magnitude":"21.02","e_magnitude":"0.05","telescope":"KPNO 2.1m or FLWO 1.2m","source":"13"},
+			{"u_time":"MJD","time":"49013.3","band":"V","system":"Vega","magnitude":"21.01","e_magnitude":"0.06","telescope":"KPNO 2.1m or FLWO 1.2m","source":"13"},
+			{"u_time":"MJD","time":"49013.3","band":"R","system":"Vega","magnitude":"21.41","e_magnitude":"0.18","telescope":"KPNO 2.1m or FLWO 1.2m","source":"13"},
+			{"u_time":"MJD","time":"49013.3","band":"I","system":"Vega","magnitude":"21.1","upperlimit":true,"telescope":"KPNO 2.1m or FLWO 1.2m","source":"13"},
+			{"u_time":"MJD","time":"49067.4","band":"B","system":"Vega","magnitude":"21.20","e_magnitude":"0.08","telescope":"KPNO 2.1m or FLWO 1.2m","source":"13"},
+			{"u_time":"MJD","time":"49132.3","band":"B","system":"Vega","magnitude":"21.28","e_magnitude":"0.07","telescope":"KPNO 2.1m or FLWO 1.2m","source":"13"},
+			{"u_time":"MJD","time":"49331.5","band":"B","system":"Vega","magnitude":"21.30","e_magnitude":"0.15","telescope":"KPNO 2.1m or FLWO 1.2m","source":"13"},
+			{"u_time":"MJD","time":"49331.5","band":"V","system":"Vega","magnitude":"21.43","e_magnitude":"0.15","telescope":"KPNO 2.1m or FLWO 1.2m","source":"13"},
 			{"u_time":"MJD","time":"49894.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"25.7E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"corrected for Galactic absorption","source":"12"}
 		]
 	}

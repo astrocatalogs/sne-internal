@@ -5,10 +5,19 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1999IAUC.7304....2N","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07304.html","alias":"1"}
+			{"bibcode":"1999IAUC.7304....2N","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07304.html","alias":"1"},
+			{"bibcode":"2004MNRAS.347...74P","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"51487.5","e_time":"0.5","magnitude":"17.3","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"1"}
+			{"u_time":"MJD","time":"51487.5","e_time":"0.5","magnitude":"17.3","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51494.19","band":"J","system":"Vega","magnitude":"15.81","e_magnitude":"0.01","telescope":"ESO NTT","instrument":"SofI","source":"2"},
+			{"u_time":"MJD","time":"51494.19","band":"H","system":"Vega","magnitude":"15.61","e_magnitude":"0.01","telescope":"ESO NTT","instrument":"SofI","source":"2"},
+			{"u_time":"MJD","time":"51494.19","band":"Ks","magnitude":"15.50","e_magnitude":"0.02","telescope":"ESO NTT","instrument":"SofI","source":"2"},
+			{"u_time":"MJD","time":"51540.15","band":"B","system":"Vega","magnitude":"22.68","upperlimit":true,"telescope":"ESO 2.2m","instrument":"WFI","source":"2"},
+			{"u_time":"MJD","time":"51858.23","band":"J","system":"Vega","magnitude":"21.93","e_magnitude":"0.43","telescope":"ESO NTT","instrument":"SofI","source":"2"},
+			{"u_time":"MJD","time":"51858.23","band":"H","system":"Vega","magnitude":"20.62","e_magnitude":"0.34","telescope":"ESO NTT","instrument":"SofI","source":"2"},
+			{"u_time":"MJD","time":"51858.23","band":"Ks","magnitude":"20.50","e_magnitude":"0.30","telescope":"ESO NTT","instrument":"SofI","source":"2"},
+			{"u_time":"MJD","time":"52117.37","band":"V","system":"Vega","magnitude":"24.0","upperlimit":true,"telescope":"VLT","instrument":"FORS1","source":"2"}
 		]
 	}
 }

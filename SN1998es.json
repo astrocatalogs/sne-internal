@@ -12,7 +12,8 @@
 			{"bibcode":"1999IAUC.7094....2P","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07094.html","alias":"5"},
 			{"bibcode":"1999IAUC.7103....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07103.html","alias":"6"},
 			{"bibcode":"1998IAUC.7077....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07077.html","alias":"7"},
-			{"bibcode":"2004AstL...30...32T","alias":"8"}
+			{"bibcode":"2004AstL...30...32T","alias":"8"},
+			{"bibcode":"2003fthp.conf..321P","alias":"9"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51107.3","magnitude":"19.5","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"2"},
@@ -62,7 +63,8 @@
 			{"u_time":"MJD","time":"51222.75","band":"V","system":"Vega","magnitude":"16.58","e_magnitude":"0.12","telescope":"Sternberg","source":"8"},
 			{"u_time":"MJD","time":"51222.75","band":"R","system":"Vega","magnitude":"16.58","e_magnitude":"0.16","telescope":"Sternberg","source":"8"},
 			{"u_time":"MJD","time":"51226.71","band":"V","system":"Vega","magnitude":"16.73","e_magnitude":"0.24","telescope":"Sternberg","source":"8"},
-			{"u_time":"MJD","time":"51226.71","band":"R","system":"Vega","magnitude":"16.56","e_magnitude":"0.21","telescope":"Sternberg","source":"8"}
+			{"u_time":"MJD","time":"51226.71","band":"R","system":"Vega","magnitude":"16.56","e_magnitude":"0.21","telescope":"Sternberg","source":"8"},
+			{"u_time":"MJD","time":"52177.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"25.5","upperlimit":true,"telescope":"VLT","instrument":"FORS2","description":"limit on a light echo","source":"9"}
 		]
 	}
 }
