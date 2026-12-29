@@ -11,7 +11,7 @@
 			{"value":"-27:38:04.2","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"43373.728","band":"B_J","magnitude":"20.45","e_magnitude":"0.33","telescope":"UK Schmidt","description":"plate J 3516, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"43373.728","band":"B_J","magnitude":"20.45","e_magnitude":"0.47","telescope":"UK Schmidt","description":"plate J 3516, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }
