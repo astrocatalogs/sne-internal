@@ -6,13 +6,29 @@
 		],
 		"sources":[
 			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
-			{"bibcode":"1995IAUC.6138....2E","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06138.html","alias":"2"}
+			{"bibcode":"1995IAUC.6138....2E","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06138.html","alias":"2"},
+			{"bibcode":"2002MNRAS.333...27P","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"49771.5","band":"visual","magnitude":"15.5","observer":"R. Evans","source":"2"},
 			{"u_time":"MJD","time":"49778.0","e_time":"0.05","band":"visual","magnitude":"15.2","observer":"SNO (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"49778.0","e_time":"0.05","band":"visual","magnitude":"15.5","observer":"VNZ (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"49799.813","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"HSB (AAVSO)","source":"1"}
+			{"u_time":"MJD","time":"49799.813","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"HSB (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50417.8","band":"J","system":"Vega","magnitude":"18.3","telescope":"ESO 2.2m","instrument":"IRAC2","source":"3"},
+			{"u_time":"MJD","time":"50417.8","band":"H","system":"Vega","magnitude":"17.7","telescope":"ESO 2.2m","instrument":"IRAC2","source":"3"},
+			{"u_time":"MJD","time":"50417.8","band":"K'","magnitude":"17.2","telescope":"ESO 2.2m","instrument":"IRAC2","source":"3"},
+			{"u_time":"MJD","time":"50472.6","band":"J","system":"Vega","magnitude":"18.5","telescope":"ESO 2.2m","instrument":"IRAC2","source":"3"},
+			{"u_time":"MJD","time":"50472.6","band":"H","system":"Vega","magnitude":"18.2","telescope":"ESO 2.2m","instrument":"IRAC2","source":"3"},
+			{"u_time":"MJD","time":"50472.6","band":"K'","magnitude":"17.6","telescope":"ESO 2.2m","instrument":"IRAC2","source":"3"},
+			{"u_time":"MJD","time":"50533.6","band":"J","system":"Vega","magnitude":"18.4","telescope":"ESO 2.2m","instrument":"IRAC2","source":"3"},
+			{"u_time":"MJD","time":"50533.6","band":"H","system":"Vega","magnitude":"18.4","telescope":"ESO 2.2m","instrument":"IRAC2","source":"3"},
+			{"u_time":"MJD","time":"50533.6","band":"K'","magnitude":"17.4","telescope":"ESO 2.2m","instrument":"IRAC2","source":"3"},
+			{"u_time":"MJD","time":"50708.9","band":"J","system":"Vega","magnitude":"19.1","telescope":"ESO 2.2m","instrument":"IRAC2","description":"approximate","source":"3"},
+			{"u_time":"MJD","time":"50770.2","band":"J","system":"Vega","magnitude":"19.2","telescope":"ESO 2.2m","instrument":"IRAC2","source":"3"},
+			{"u_time":"MJD","time":"51169.3","band":"V","system":"Vega","magnitude":"21.4","upperlimit":true,"telescope":"Dutch 0.91m","source":"3"},
+			{"u_time":"MJD","time":"51169.3","band":"R","system":"Vega","magnitude":"21.2","upperlimit":true,"telescope":"Dutch 0.91m","source":"3"},
+			{"u_time":"MJD","time":"51182.2","band":"J","system":"Vega","magnitude":"20.7","telescope":"NTT","instrument":"SOFI","source":"3"},
+			{"u_time":"MJD","time":"51486.3","band":"R","system":"Vega","magnitude":"22.1","upperlimit":true,"telescope":"Danish 1.54m","instrument":"DFOSC","source":"3"}
 		]
 	}
 }

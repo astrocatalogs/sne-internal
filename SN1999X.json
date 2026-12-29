@@ -6,12 +6,39 @@
 		],
 		"sources":[
 			{"bibcode":"1999IAUC.7105....1S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07105.html","alias":"1"},
-			{"bibcode":"1999IAUC.7144....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07144.html","alias":"2"}
+			{"bibcode":"1999IAUC.7144....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07144.html","alias":"2"},
+			{"bibcode":"2004AstL...30...32T","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51201.23","magnitude":"16.1","telescope":"Tenagra 0.35m","description":"band not stated; unfiltered CCD","source":"1"},
 			{"u_time":"MJD","time":"51205.13","magnitude":"15.3","telescope":"Tenagra 0.35m","description":"band not stated; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"51255.835","band":"V","system":"Vega","magnitude":"18.3","e_magnitude":"0.4","observer":"L. Kiss and B. Csak","telescope":"Piszkesteto","source":"2"}
+			{"u_time":"MJD","time":"51220.88","band":"V","system":"Vega","magnitude":"16.85","e_magnitude":"0.08","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51220.88","band":"R","system":"Vega","magnitude":"17.10","e_magnitude":"0.06","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51221.80","band":"V","system":"Vega","magnitude":"17.02","e_magnitude":"0.11","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51221.80","band":"R","system":"Vega","magnitude":"17.07","e_magnitude":"0.08","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51223.86","band":"V","system":"Vega","magnitude":"17.07","e_magnitude":"0.17","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51223.86","band":"R","system":"Vega","magnitude":"16.96","e_magnitude":"0.13","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51226.77","band":"V","system":"Vega","magnitude":"17.41","e_magnitude":"0.34","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51226.77","band":"R","system":"Vega","magnitude":"17.11","e_magnitude":"0.11","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51227.78","band":"V","system":"Vega","magnitude":"16.95","e_magnitude":"0.16","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51227.78","band":"R","system":"Vega","magnitude":"17.08","e_magnitude":"0.14","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51229.75","band":"V","system":"Vega","magnitude":"17.43","e_magnitude":"0.27","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51229.75","band":"R","system":"Vega","magnitude":"17.09","e_magnitude":"0.12","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51234.05","band":"R","system":"Vega","magnitude":"17.37","e_magnitude":"0.20","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51245.93","band":"R","system":"Vega","magnitude":"18.18","e_magnitude":"0.31","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51251.83","band":"V","system":"Vega","magnitude":"18.72","e_magnitude":"0.35","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51251.83","band":"R","system":"Vega","magnitude":"18.53","e_magnitude":"0.34","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51253.81","band":"V","system":"Vega","magnitude":"18.23","e_magnitude":"0.35","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51253.81","band":"R","system":"Vega","magnitude":"18.00","e_magnitude":"0.19","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51255.835","band":"V","system":"Vega","magnitude":"18.3","e_magnitude":"0.4","observer":"L. Kiss and B. Csak","telescope":"Piszkesteto","source":"2"},
+			{"u_time":"MJD","time":"51257.76","band":"V","system":"Vega","magnitude":"18.58","e_magnitude":"0.21","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51257.76","band":"R","system":"Vega","magnitude":"18.50","e_magnitude":"0.14","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51265.80","band":"V","system":"Vega","magnitude":"19.21","e_magnitude":"0.41","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51265.80","band":"R","system":"Vega","magnitude":"18.68","e_magnitude":"0.35","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51267.79","band":"V","system":"Vega","magnitude":"18.99","e_magnitude":"0.57","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51267.79","band":"R","system":"Vega","magnitude":"18.70","e_magnitude":"0.26","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51269.78","band":"V","system":"Vega","magnitude":"19.07","e_magnitude":"0.36","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"51269.78","band":"R","system":"Vega","magnitude":"18.69","e_magnitude":"0.22","telescope":"Sternberg","source":"3"}
 		]
 	}
 }

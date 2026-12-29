@@ -10,7 +10,8 @@
 			{"bibcode":"1997IAUC.6627....1T","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06627.html","alias":"3"},
 			{"bibcode":"1997IAUC.6673....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06673.html","alias":"4"},
 			{"bibcode":"2002PASP..114..403L","alias":"5"},
-			{"bibcode":"2015MNRAS.452.2195A","alias":"6"}
+			{"bibcode":"2015MNRAS.452.2195A","alias":"6"},
+			{"bibcode":"2026A&A...706A.154R","alias":"7"}
 		],
 		"alias":[
 			{
@@ -569,16 +570,32 @@
 			{"u_time":"MJD","time":"50570.92","magnitude":"17.5","observer":"S. Moretti","description":"band not stated","source":"4"},
 			{"u_time":"MJD","time":"50595.88","magnitude":"18.6","observer":"S. Moretti","description":"band not stated; GSC comparison stars","source":"4"},
 			{"u_time":"MJD","time":"51972.46","band":"V","system":"Vega","magnitude":"25.79","e_magnitude":"0.25","telescope":"HST","instrument":"WFPC2","description":"measured in F555W","source":"5"},
+			{"u_time":"MJD","time":"53148.35011","band":"I1","system":"Vega","magnitude":"18.667","e_magnitude":"0.123","telescope":"Spitzer","instrument":"IRAC","description":"template subtracted","source":"7"},
+			{"u_time":"MJD","time":"53148.35011","band":"I2","system":"Vega","magnitude":"17.096","e_magnitude":"0.058","telescope":"Spitzer","instrument":"IRAC","description":"template subtracted","source":"7"},
+			{"u_time":"MJD","time":"53148.35011","band":"I3","system":"Vega","magnitude":"15.700","e_magnitude":"0.200","telescope":"Spitzer","instrument":"IRAC","description":"template subtracted","source":"7"},
+			{"u_time":"MJD","time":"53148.35011","band":"I4","system":"Vega","magnitude":"14.600","e_magnitude":"0.200","telescope":"Spitzer","instrument":"IRAC","description":"template subtracted","source":"7"},
 			{"u_time":"MJD","time":"53370.5","e_time":"0.5","band":"F435W","system":"Vega","magnitude":"26.78","e_magnitude":"0.17","telescope":"HST","instrument":"ACS","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
 			{"u_time":"MJD","time":"55179.5","e_time":"0.5","band":"F555W","system":"Vega","magnitude":"25.97","e_magnitude":"0.17","telescope":"HST","instrument":"ACS","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
 			{"u_time":"MJD","time":"55179.5","e_time":"0.5","band":"F814W","system":"Vega","magnitude":"24.81","e_magnitude":"0.10","telescope":"HST","instrument":"ACS","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
+			{"u_time":"MJD","time":"56595.03796","band":"F814W","system":"AB","magnitude":"25.799","e_magnitude":"0.263","telescope":"HST","instrument":"WFC3","source":"7"},
 			{"u_time":"MJD","time":"56624.5","e_time":"0.5","band":"F110W","system":"Vega","magnitude":"23.83","e_magnitude":"0.35","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
 			{"u_time":"MJD","time":"56625.5","e_time":"0.5","band":"F160W","system":"Vega","magnitude":"22.64","e_magnitude":"0.26","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
 			{"u_time":"MJD","time":"56659.5","e_time":"36","band":"F555W","system":"Vega","magnitude":"26.90","e_magnitude":"0.54","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
 			{"u_time":"MJD","time":"56659.5","e_time":"36","band":"F814W","system":"Vega","magnitude":"25.49","e_magnitude":"0.16","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
 			{"u_time":"MJD","time":"56696.5","e_time":"0.5","band":"F275W","system":"Vega","magnitude":"24.7","upperlimit":true,"telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
 			{"u_time":"MJD","time":"56696.5","e_time":"0.5","band":"F336W","system":"Vega","magnitude":"26.72","e_magnitude":"0.93","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
-			{"u_time":"MJD","time":"56696.5","e_time":"0.5","band":"F438W","system":"Vega","magnitude":"27.13","e_magnitude":"0.64","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"}
+			{"u_time":"MJD","time":"56696.5","e_time":"0.5","band":"F438W","system":"Vega","magnitude":"27.13","e_magnitude":"0.64","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
+			{"u_time":"MJD","time":"58590.82213","band":"F814W","system":"AB","magnitude":"25.700","upperlimit":true,"telescope":"HST","instrument":"ACS","source":"7"},
+			{"u_time":"MJD","time":"59957.52454","band":"F770W","system":"AB","magnitude":"20.300","upperlimit":true,"telescope":"JWST","instrument":"MIRI","source":"7"},
+			{"u_time":"MJD","time":"59957.53126","band":"F1000W","system":"AB","magnitude":"21.200","upperlimit":true,"telescope":"JWST","instrument":"MIRI","source":"7"},
+			{"u_time":"MJD","time":"59957.53850","band":"F1130W","system":"AB","magnitude":"19.600","upperlimit":true,"telescope":"JWST","instrument":"MIRI","source":"7"},
+			{"u_time":"MJD","time":"59957.54736","band":"F2100W","system":"AB","magnitude":"19.100","upperlimit":true,"telescope":"JWST","instrument":"MIRI","source":"7"},
+			{"u_time":"MJD","time":"59957.64017","band":"F200W","system":"AB","magnitude":"24.770","e_magnitude":"0.330","telescope":"JWST","instrument":"NIRCam","source":"7"},
+			{"u_time":"MJD","time":"60074.31448","band":"F814W","system":"AB","magnitude":"25.500","e_magnitude":"0.300","telescope":"HST","instrument":"ACS","source":"7"},
+			{"u_time":"MJD","time":"60074.32105","band":"F555W","system":"AB","magnitude":"25.950","upperlimit":true,"telescope":"HST","instrument":"ACS","source":"7"},
+			{"u_time":"MJD","time":"60665.74636","band":"F277W","system":"AB","magnitude":"24.700","e_magnitude":"0.500","telescope":"JWST","instrument":"NIRCam","source":"7"},
+			{"u_time":"MJD","time":"60665.76863","band":"F150W","system":"AB","magnitude":"24.520","e_magnitude":"0.210","telescope":"JWST","instrument":"NIRCam","source":"7"},
+			{"u_time":"MJD","time":"60665.76863","band":"F444W","system":"AB","magnitude":"24.600","upperlimit":true,"telescope":"JWST","instrument":"NIRCam","source":"7"}
 		]
 	}
 }

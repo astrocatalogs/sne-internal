@@ -8,6 +8,8 @@
 			{"bibcode":"2006ApJ...652..512Q","alias":"4"}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"49772.0","e_time":"0.05","band":"visual","magnitude":"15.4","observer":"SNO (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"49774.375","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"STR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"49776.0","e_time":"0.05","band":"visual","magnitude":"15.5","observer":"SNO (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"49776.147","band":"visual","magnitude":"15.5","observer":"YRK (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"49776.215","band":"R","system":"Vega","magnitude":"15.5","e_magnitude":"0.1","observer":"D. Lane et al.","source":"3"},

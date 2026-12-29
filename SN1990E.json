@@ -1080,8 +1080,16 @@
 			},
 			{"u_time":"MJD","time":"47932.5","e_time":"0.5","magnitude":"19","upperlimit":true,"description":"band not stated; 95 percent confidence limit","source":"2"},
 			{"u_time":"MJD","time":"47937.145","magnitude":"16.7","e_magnitude":"0.5","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"47938.1","band":"J","system":"Vega","magnitude":"14.56","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47938.1","band":"H","system":"Vega","magnitude":"14.44","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47939.1","band":"J","system":"Vega","magnitude":"14.42","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47939.1","band":"H","system":"Vega","magnitude":"14.26","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47943.1","band":"J","system":"Vega","magnitude":"14.14","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47943.1","band":"H","system":"Vega","magnitude":"14.21","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
 			{"u_time":"MJD","time":"47945.76","band":"R","system":"Vega","magnitude":"15.10","source":"3"},
-			{"u_time":"MJD","time":"47945.77","band":"V","system":"Vega","magnitude":"15.70","source":"3"}
+			{"u_time":"MJD","time":"47945.77","band":"V","system":"Vega","magnitude":"15.70","source":"3"},
+			{"u_time":"MJD","time":"47965.1","band":"J","system":"Vega","magnitude":"13.57","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"},
+			{"u_time":"MJD","time":"47965.1","band":"H","system":"Vega","magnitude":"13.44","e_magnitude":"0.20","observer":"S. Willner","telescope":"FLWO 0.61m","instrument":"SONIC","source":"1"}
 		]
 	}
 }

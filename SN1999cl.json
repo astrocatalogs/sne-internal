@@ -12,7 +12,8 @@
 			{"bibcode":"1999IAUC.7185....1P","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07185.html","alias":"2"},
 			{"bibcode":"1999IAUC.7191....2M","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07191.html","alias":"3"},
 			{"bibcode":"1999IAUC.7198....3G","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07198.html","alias":"4"},
-			{"bibcode":"1999IAUC.7207....4Y","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07207.html","alias":"5"}
+			{"bibcode":"1999IAUC.7207....4Y","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07207.html","alias":"5"},
+			{"bibcode":"1999JBAA..109..178J","alias":"6"}
 		],
 		"alias":[
 			{
@@ -283,6 +284,7 @@
 			{"u_time":"MJD","time":"51329.5","e_time":"0.5","magnitude":"15.3","telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"2"},
 			{"u_time":"MJD","time":"51331.914","band":"R","system":"Vega","magnitude":"14.7","observer":"D. Hanzl","source":"3"},
 			{"u_time":"MJD","time":"51332.881","band":"visual","magnitude":"14.6","observer":"K. Hornoch","source":"3"},
+			{"u_time":"MJD","time":"51332.90","magnitude":"14.5","observer":"N. D. James","telescope":"0.3m reflector","description":"band not stated; unfiltered CCD; approximate","source":"6"},
 			{"u_time":"MJD","time":"51333.96","band":"visual","magnitude":"14.2","observer":"J. Carvajal","source":"3"},
 			{"u_time":"MJD","time":"51334.858","magnitude":"14.1","observer":"G. Masi","description":"band not stated; unfiltered CCD","source":"3"},
 			{"u_time":"MJD","time":"51334.883","band":"visual","magnitude":"14.4","observer":"K. Hornoch","source":"3"},

@@ -15,7 +15,8 @@
 			{"bibcode":"2002PASP..114..403L","alias":"5"},
 			{"bibcode":"2009ApJ...690.1839C","alias":"6"},
 			{"bibcode":"2013AJ....145..118V","alias":"7"},
-			{"bibcode":"2002ApJ...575.1007G","alias":"8"}
+			{"bibcode":"2002ApJ...575.1007G","alias":"8"},
+			{"bibcode":"2025ApJ...991..133C","alias":"9"}
 		],
 		"alias":[
 			{
@@ -1155,7 +1156,10 @@
 			{"u_time":"MJD","time":"55318.5","e_time":"91","band":"W1","system":"AB","magnitude":"19.002","e_magnitude":"0.072","telescope":"WISE","description":"converted from the published flux density, without color correction; mean of observations on Jan. 31-Feb. 1 and July 31-Aug. 1","source":"7"},
 			{"u_time":"MJD","time":"55318.5","e_time":"91","band":"W2","system":"AB","magnitude":"18.868","e_magnitude":"0.126","telescope":"WISE","description":"converted from the published flux density, without color correction; mean of observations on Jan. 31-Feb. 1 and July 31-Aug. 1","source":"7"},
 			{"u_time":"MJD","time":"55318.5","e_time":"91","band":"W3","system":"AB","magnitude":"15.996","e_magnitude":"0.079","telescope":"WISE","description":"converted from the published flux density, without color correction; mean of observations on Jan. 31-Feb. 1 and July 31-Aug. 1","source":"7"},
-			{"u_time":"MJD","time":"55318.5","e_time":"91","band":"W4","system":"AB","magnitude":"15.027","e_magnitude":"0.233","telescope":"WISE","description":"converted from the published flux density, without color correction; mean of observations on Jan. 31-Feb. 1 and July 31-Aug. 1","source":"7"}
+			{"u_time":"MJD","time":"55318.5","e_time":"91","band":"W4","system":"AB","magnitude":"15.027","e_magnitude":"0.233","telescope":"WISE","description":"converted from the published flux density, without color correction; mean of observations on Jan. 31-Feb. 1 and July 31-Aug. 1","source":"7"},
+			{"u_time":"MJD","time":"56803.5","e_time":"0.5","band":"g","magnitude":"23.2","telescope":"CTIO 4m","instrument":"DECam","description":"approximate","source":"9"},
+			{"u_time":"MJD","time":"56803.5","e_time":"0.5","band":"r","magnitude":"22.1","telescope":"CTIO 4m","instrument":"DECam","description":"approximate","source":"9"},
+			{"u_time":"MJD","time":"59298.5","e_time":"0.5","band":"i","magnitude":"23.1","telescope":"CTIO 4m","instrument":"DECam","description":"approximate","source":"9"}
 		]
 	}
 }

@@ -9,7 +9,8 @@
 			{"bibcode":"1998IAUC.6937....2H","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06937.html","alias":"5"},
 			{"bibcode":"1998IAUC.6978....4H","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06978.html","alias":"6"},
 			{"bibcode":"1998IAUC.7070....3M","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07070.html","alias":"7"},
-			{"bibcode":"1999IAUC.7103....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07103.html","alias":"8"}
+			{"bibcode":"1999IAUC.7103....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07103.html","alias":"8"},
+			{"bibcode":"2004AstL...30...32T","alias":"9"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50916.080","magnitude":"14.9","observer":"M. Armstrong","description":"band not stated; unfiltered CCD","source":"2"},
@@ -313,7 +314,14 @@
 			{"u_time":"MJD","time":"50992.2075","band":"visual","magnitude":"14.5","observer":"STR (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"50993.967","band":"V","system":"Vega","magnitude":"14.45","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"6"},
 			{"u_time":"MJD","time":"51014.977","band":"V","system":"Vega","magnitude":"14.86","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"6"},
+			{"u_time":"MJD","time":"51043.84","band":"B","system":"Vega","magnitude":"16.52","telescope":"Sternberg","description":"photographic","source":"9"},
+			{"u_time":"MJD","time":"51044.79","band":"B","system":"Vega","magnitude":"16.32","telescope":"Sternberg","description":"photographic","source":"9"},
+			{"u_time":"MJD","time":"51045.76","band":"B","system":"Vega","magnitude":"16.43","telescope":"Sternberg","description":"photographic","source":"9"},
+			{"u_time":"MJD","time":"51046.79","band":"B","system":"Vega","magnitude":"16.60","telescope":"Sternberg","description":"photographic","source":"9"},
+			{"u_time":"MJD","time":"51052.79","band":"B","system":"Vega","magnitude":"16.68","telescope":"Sternberg","description":"photographic","source":"9"},
 			{"u_time":"MJD","time":"51137.139","band":"V","system":"Vega","magnitude":"19.0","e_magnitude":"0.2","observer":"L. Kiss and K. Sarneczky","source":"7"},
+			{"u_time":"MJD","time":"51141.02","band":"V","system":"Vega","magnitude":"18.10","e_magnitude":"0.46","telescope":"Sternberg","source":"9"},
+			{"u_time":"MJD","time":"51141.02","band":"R","system":"Vega","magnitude":"17.76","e_magnitude":"0.41","telescope":"Sternberg","source":"9"},
 			{"u_time":"MJD","time":"51199.999","magnitude":"19.6","e_magnitude":"0.4","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"8"}
 		]
 	}

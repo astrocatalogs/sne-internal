@@ -10,7 +10,8 @@
 			{"bibcode":"1998IAUC.6989....2K","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06989.html","alias":"3"},
 			{"bibcode":"1998IAUC.6999....2B","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06999.html","alias":"4"},
 			{"bibcode":"1998IAUC.7011....4H","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07011.html","alias":"5"},
-			{"bibcode":"1998IAUC.6981....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06981.html","alias":"6"}
+			{"bibcode":"1998IAUC.6981....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06981.html","alias":"6"},
+			{"bibcode":"2004AstL...30...32T","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51010.5","magnitude":"19.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"2"},
@@ -48,7 +49,10 @@
 			{"u_time":"MJD","time":"51043.9965","band":"visual","magnitude":"14.6","observer":"PUJ (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"51044.2931","band":"visual","magnitude":"15.0","observer":"OCN (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"51045.3472","band":"visual","magnitude":"14.5","observer":"MRV (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51046.00","band":"B","system":"Vega","magnitude":"15.41","telescope":"Sternberg","description":"photographic","source":"7"},
 			{"u_time":"MJD","time":"51046.9743","band":"visual","magnitude":"14.6","observer":"PUJ (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51047.01","band":"B","system":"Vega","magnitude":"15.68","telescope":"Sternberg","description":"photographic","source":"7"},
+			{"u_time":"MJD","time":"51048.01","band":"B","system":"Vega","magnitude":"15.82","telescope":"Sternberg","description":"photographic","source":"7"},
 			{"u_time":"MJD","time":"51048.0208","band":"visual","magnitude":"14.7","observer":"PUJ (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"51049.04","magnitude":"14.9","observer":"S. Moretti","description":"band not stated; unfiltered CCD","source":"4"},
 			{"u_time":"MJD","time":"51049.9896","band":"visual","magnitude":"14.8","observer":"PUJ (AAVSO)","source":"1"},
@@ -66,7 +70,11 @@
 			{"u_time":"MJD","time":"51068.9306","band":"visual","magnitude":"15.6","observer":"PUJ (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"51079.2424","band":"visual","magnitude":"15.8","observer":"OCN (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"51095.2264","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"OCN (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"51112.1042","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"OCN (AAVSO)","source":"1"}
+			{"u_time":"MJD","time":"51112.1042","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"OCN (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"51127.89","band":"B","system":"Vega","magnitude":"17.38","telescope":"Sternberg","description":"photographic","source":"7"},
+			{"u_time":"MJD","time":"51140.73","band":"V","system":"Vega","magnitude":"17.45","e_magnitude":"0.23","telescope":"Sternberg","source":"7"},
+			{"u_time":"MJD","time":"51140.73","band":"R","system":"Vega","magnitude":"17.74","e_magnitude":"0.19","telescope":"Sternberg","source":"7"},
+			{"u_time":"MJD","time":"51143.67","band":"R","system":"Vega","magnitude":"17.98","e_magnitude":"0.22","telescope":"Sternberg","source":"7"}
 		]
 	}
 }

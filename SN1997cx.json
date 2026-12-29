@@ -7,13 +7,26 @@
 		"sources":[
 			{"bibcode":"1997IAUC.6700....1S","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06700.html","alias":"1"},
 			{"bibcode":"1997IAUC.6716....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06716.html","alias":"2"},
-			{"bibcode":"1997IAUC.6731....4M","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06731.html","alias":"3"}
+			{"bibcode":"1997IAUC.6731....4M","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06731.html","alias":"3"},
+			{"bibcode":"2004AstL...30...32T","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50641.33","magnitude":"15","observer":"M. Schwartz","description":"band not stated; approximate; CCD","source":"1"},
 			{"u_time":"MJD","time":"50643.2","band":"R","system":"Vega","magnitude":"15.4","observer":"C. W. Hergenrother","telescope":"Whipple Observatory 1.2m","source":"1"},
 			{"u_time":"MJD","time":"50657.96","magnitude":"15.3","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"2"},
-			{"u_time":"MJD","time":"50689.90","magnitude":"16.7","observer":"Moretti","description":"band not stated","source":"3"}
+			{"u_time":"MJD","time":"50659.90","band":"B","system":"Vega","magnitude":"17.37","telescope":"Sternberg","description":"photographic","source":"4"},
+			{"u_time":"MJD","time":"50660.94","band":"B","system":"Vega","magnitude":"17.52","telescope":"Sternberg","description":"photographic","source":"4"},
+			{"u_time":"MJD","time":"50662.93","band":"B","system":"Vega","magnitude":"17.65","telescope":"Sternberg","description":"photographic","source":"4"},
+			{"u_time":"MJD","time":"50666.91","band":"B","system":"Vega","magnitude":"17.61","telescope":"Sternberg","description":"photographic","source":"4"},
+			{"u_time":"MJD","time":"50667.90","band":"B","system":"Vega","magnitude":"17.78","telescope":"Sternberg","description":"photographic","source":"4"},
+			{"u_time":"MJD","time":"50671.90","band":"B","system":"Vega","magnitude":"17.68","telescope":"Sternberg","description":"photographic","source":"4"},
+			{"u_time":"MJD","time":"50689.90","magnitude":"16.7","observer":"Moretti","description":"band not stated","source":"3"},
+			{"u_time":"MJD","time":"50751.05","band":"B","system":"Vega","magnitude":"18.60","telescope":"Sternberg","description":"photographic","source":"4"},
+			{"u_time":"MJD","time":"50753.05","band":"B","system":"Vega","magnitude":"19.10","telescope":"Sternberg","description":"photographic","source":"4"},
+			{"u_time":"MJD","time":"50761.05","band":"B","system":"Vega","magnitude":"19.20","telescope":"Sternberg","description":"photographic","source":"4"},
+			{"u_time":"MJD","time":"50867.93","band":"R","system":"Vega","magnitude":"18.89","e_magnitude":"0.10","telescope":"Sternberg","source":"4"},
+			{"u_time":"MJD","time":"50873.95","band":"V","system":"Vega","magnitude":"19.45","e_magnitude":"0.17","telescope":"Sternberg","source":"4"},
+			{"u_time":"MJD","time":"50873.95","band":"R","system":"Vega","magnitude":"18.78","e_magnitude":"0.12","telescope":"Sternberg","source":"4"}
 		]
 	}
 }

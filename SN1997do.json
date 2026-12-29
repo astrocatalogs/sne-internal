@@ -6,15 +6,32 @@
 		],
 		"sources":[
 			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
-			{"bibcode":"1997IAUC.6766....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06766.html","alias":"2"}
+			{"bibcode":"1997IAUC.6766....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06766.html","alias":"2"},
+			{"bibcode":"2004AstL...30...32T","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50746.5","e_time":"0.5","magnitude":"18.5","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"2"},
 			{"u_time":"MJD","time":"50752.84","band":"R","system":"Vega","magnitude":"15.8","telescope":"BAO 0.60m","source":"2"},
 			{"u_time":"MJD","time":"50753.67","band":"R","system":"Vega","magnitude":"15.6","telescope":"BAO 0.60m","source":"2"},
+			{"u_time":"MJD","time":"50755.88","band":"B","system":"Vega","magnitude":"15.36","telescope":"Sternberg","description":"photographic; listed as SN 1997dn in the table, but the dates and magnitudes are those of SN 1997do","source":"3"},
 			{"u_time":"MJD","time":"50756.0284","magnitude":"14.4","observer":"JLT (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50757.05","band":"B","system":"Vega","magnitude":"15.01","telescope":"Sternberg","description":"photographic; listed as SN 1997dn in the table, but the dates and magnitudes are those of SN 1997do","source":"3"},
+			{"u_time":"MJD","time":"50758.01","band":"B","system":"Vega","magnitude":"14.78","telescope":"Sternberg","description":"photographic; listed as SN 1997dn in the table, but the dates and magnitudes are those of SN 1997do","source":"3"},
+			{"u_time":"MJD","time":"50759.99","band":"B","system":"Vega","magnitude":"14.36","telescope":"Sternberg","description":"photographic; listed as SN 1997dn in the table, but the dates and magnitudes are those of SN 1997do","source":"3"},
 			{"u_time":"MJD","time":"50761.969","band":"visual","magnitude":"14.8","observer":"PYG (AAVSO)","source":"1"},
-			{"u_time":"MJD","time":"50773.969","band":"visual","magnitude":"14.8","observer":"PYG (AAVSO)","source":"1"}
+			{"u_time":"MJD","time":"50761.98","band":"B","system":"Vega","magnitude":"14.36","telescope":"Sternberg","description":"photographic; listed as SN 1997dn in the table, but the dates and magnitudes are those of SN 1997do","source":"3"},
+			{"u_time":"MJD","time":"50773.969","band":"visual","magnitude":"14.8","observer":"PYG (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50776.98","band":"B","system":"Vega","magnitude":"15.07","telescope":"Sternberg","description":"photographic; listed as SN 1997dn in the table, but the dates and magnitudes are those of SN 1997do","source":"3"},
+			{"u_time":"MJD","time":"50780.97","band":"B","system":"Vega","magnitude":"15.68","telescope":"Sternberg","description":"photographic; listed as SN 1997dn in the table, but the dates and magnitudes are those of SN 1997do","source":"3"},
+			{"u_time":"MJD","time":"50866.78","band":"V","system":"Vega","magnitude":"17.90","e_magnitude":"0.13","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"50866.78","band":"R","system":"Vega","magnitude":"17.95","e_magnitude":"0.16","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"50867.76","band":"V","system":"Vega","magnitude":"18.11","e_magnitude":"0.18","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"50867.76","band":"R","system":"Vega","magnitude":"17.91","e_magnitude":"0.13","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"50868.81","band":"R","system":"Vega","magnitude":"17.91","e_magnitude":"0.14","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"50870.86","band":"V","system":"Vega","magnitude":"17.96","e_magnitude":"0.11","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"50870.86","band":"R","system":"Vega","magnitude":"18.02","e_magnitude":"0.15","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"50873.84","band":"V","system":"Vega","magnitude":"18.05","e_magnitude":"0.15","telescope":"Sternberg","source":"3"},
+			{"u_time":"MJD","time":"50873.84","band":"R","system":"Vega","magnitude":"18.20","e_magnitude":"0.18","telescope":"Sternberg","source":"3"}
 		]
 	}
 }

@@ -7,7 +7,8 @@
 		"sources":[
 			{"bibcode":"1996IAUC.6505....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06505.html","alias":"1"},
 			{"bibcode":"1996IAUC.6509....2A","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06509.html","alias":"2"},
-			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+			{"bibcode":"2021ApJ...908...75B","alias":"3"},
+			{"bibcode":"2026ApJ..1008...25K","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50401.212","magnitude":"18.0","description":"band not stated; unfiltered CCD","source":"2"},
@@ -15,7 +16,13 @@
 			{"u_time":"MJD","time":"50404.49","band":"V","system":"Vega","magnitude":"17.6","telescope":"Whipple Observatory 1.2m","source":"1"},
 			{"u_time":"MJD","time":"50404.49","band":"B","system":"Vega","magnitude":"18.1","telescope":"Whipple Observatory 1.2m","source":"1"},
 			{"u_time":"MJD","time":"50421.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.162","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
-			{"u_time":"MJD","time":"51480.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.129","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
+			{"u_time":"MJD","time":"51480.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.129","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"57437","frequency":"6.199","u_frequency":"GHz","fluxdensity":"0.0263","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"limits are 3 sigma","source":"4"},
+			{"u_time":"MJD","time":"57437","frequency":"9.774","u_frequency":"GHz","fluxdensity":"0.0279","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"limits are 3 sigma","source":"4"},
+			{"u_time":"MJD","time":"58019","frequency":"2.988","u_frequency":"GHz","fluxdensity":"0.3807","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"limits are 3 sigma; VLASS","source":"4"},
+			{"u_time":"MJD","time":"59063","frequency":"2.988","u_frequency":"GHz","fluxdensity":"0.5592","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"limits are 3 sigma; VLASS","source":"4"},
+			{"u_time":"MJD","time":"59984","frequency":"2.988","u_frequency":"GHz","fluxdensity":"0.3274","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"limits are 3 sigma; VLASS","source":"4"},
+			{"u_time":"MJD","time":"60952","frequency":"2.988","u_frequency":"GHz","fluxdensity":"0.3718","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"limits are 3 sigma; VLASS","source":"4"}
 		]
 	}
 }
