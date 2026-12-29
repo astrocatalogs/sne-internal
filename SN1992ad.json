@@ -2,28 +2,38 @@
 	"SN1992ad":{
 		"name":"SN1992ad",
 		"sources":[
-			{"bibcode":"1992IAUC.5552....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05552.html","alias":"1"},
-			{"bibcode":"1992IAUC.5570....3L","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05570.html","alias":"2"},
-			{"bibcode":"2021ApJ...908...75B","alias":"3"},
-			{"bibcode":"2003ApJ...596..323B","alias":"4"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1992IAUC.5552....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05552.html","alias":"2"},
+			{"bibcode":"1992IAUC.5570....3L","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05570.html","alias":"3"},
+			{"bibcode":"2021ApJ...908...75B","alias":"4"},
+			{"bibcode":"2003ApJ...596..323B","alias":"5"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48802.98","band":"V","system":"Vega","magnitude":"14.0","observer":"W. Liller","description":"Tech Pan film","source":"2"},
-			{"u_time":"MJD","time":"48804.37","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"1"},
-			{"u_time":"MJD","time":"48805.4","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"1"},
-			{"u_time":"MJD","time":"48806.09","band":"visual","magnitude":"13.6","observer":"M. Adams","source":"2"},
-			{"u_time":"MJD","time":"48806.11","band":"visual","magnitude":"13.5","observer":"B. Wilson and P. Sventek","source":"2"},
-			{"u_time":"MJD","time":"48806.21","band":"visual","magnitude":"13.8","observer":"A. Hale","source":"2"},
-			{"u_time":"MJD","time":"48806.42","band":"visual","magnitude":"13.5","observer":"P. Camilleri","source":"2"},
-			{"u_time":"MJD","time":"48807.37","band":"visual","magnitude":"13.5","observer":"P. Camilleri","source":"2"},
-			{"u_time":"MJD","time":"48810.90","band":"visual","magnitude":"13.3","observer":"S. Pesci","source":"2"},
-			{"u_time":"MJD","time":"48822.5","e_time":"0.5","band":"visual","magnitude":"13.8","observer":"R. Evans","source":"2"},
-			{"u_time":"MJD","time":"48824.5","e_time":"0.5","band":"visual","magnitude":"13.8","observer":"R. Evans","source":"2"},
-			{"u_time":"MJD","time":"48825.5","e_time":"0.5","band":"visual","magnitude":"13.8","observer":"R. Evans","source":"2"},
-			{"u_time":"MJD","time":"48979.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"15.2E-15","u_flux":"ergs/s/cm^2","telescope":"ROSAT","instrument":"PSPC","description":"corrected for Galactic absorption","source":"4"},
-			{"u_time":"MJD","time":"49165.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"17.4E-15","u_flux":"ergs/s/cm^2","telescope":"ROSAT","instrument":"PSPC","description":"corrected for Galactic absorption","source":"4"},
-			{"u_time":"MJD","time":"49286.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
-			{"u_time":"MJD","time":"50223.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
+			{"u_time":"MJD","time":"48802.98","band":"V","system":"Vega","magnitude":"14.0","observer":"W. Liller","description":"Tech Pan film","source":"3"},
+			{"u_time":"MJD","time":"48804.37","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"2"},
+			{"u_time":"MJD","time":"48805.4","band":"visual","magnitude":"13.5","observer":"R. Evans","source":"2"},
+			{"u_time":"MJD","time":"48806.09","band":"visual","magnitude":"13.6","observer":"M. Adams","source":"3"},
+			{"u_time":"MJD","time":"48806.11","band":"visual","magnitude":"13.5","observer":"B. Wilson and P. Sventek","source":"3"},
+			{"u_time":"MJD","time":"48806.21","band":"visual","magnitude":"13.8","observer":"A. Hale","source":"3"},
+			{"u_time":"MJD","time":"48806.42","band":"visual","magnitude":"13.5","observer":"P. Camilleri","source":"3"},
+			{"u_time":"MJD","time":"48807.37","band":"visual","magnitude":"13.5","observer":"P. Camilleri","source":"3"},
+			{"u_time":"MJD","time":"48809.1875","magnitude":"13.6","observer":"RR (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"48810.90","band":"visual","magnitude":"13.3","observer":"S. Pesci","source":"3"},
+			{"u_time":"MJD","time":"48813.1","e_time":"0.05","band":"visual","magnitude":"13.0","upperlimit":true,"observer":"SWT (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48819.7","e_time":"0.05","band":"visual","magnitude":"13.0","upperlimit":true,"observer":"JRW (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48820.2083","magnitude":"14.0","upperlimit":true,"observer":"RR (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"48820.864","band":"visual","magnitude":"14.5","observer":"BAX (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48820.864","band":"visual","magnitude":"14.3","observer":"TMB (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48822.5","e_time":"0.5","band":"visual","magnitude":"13.8","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"48824.5","e_time":"0.5","band":"visual","magnitude":"13.8","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"48825.5","e_time":"0.5","band":"visual","magnitude":"13.8","observer":"R. Evans","source":"3"},
+			{"u_time":"MJD","time":"48833.1979","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"RR (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"48834.2083","magnitude":"15.0","observer":"RR (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"48979.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"15.2E-15","u_flux":"ergs/s/cm^2","telescope":"ROSAT","instrument":"PSPC","description":"corrected for Galactic absorption","source":"5"},
+			{"u_time":"MJD","time":"48993.632","magnitude":"17.5","observer":"TMB (AAVSO)","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"49165.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"17.4E-15","u_flux":"ergs/s/cm^2","telescope":"ROSAT","instrument":"PSPC","description":"corrected for Galactic absorption","source":"5"},
+			{"u_time":"MJD","time":"49286.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
+			{"u_time":"MJD","time":"50223.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"}
 		]
 	}
 }

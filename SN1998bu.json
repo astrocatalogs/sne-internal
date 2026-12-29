@@ -1508,7 +1508,6 @@
 			{"u_time":"MJD","time":"50971.89","band":"visual","magnitude":"12.4","observer":"OJR (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"50973.860","band":"V","system":"Vega","magnitude":"12.94","e_magnitude":"0.01","observer":"D. Hanzl","source":"12"},
 			{"u_time":"MJD","time":"50973.860","band":"B","system":"Vega","magnitude":"14.14","e_magnitude":"0.20","observer":"D. Hanzl","description":"from the color B-V","source":"12"},
-			{"u_time":"MJD","time":"50974.0819","band":"visual","magnitude":"13.6","upperlimit":true,"observer":"TSC (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"50974.2","e_time":"0.05","band":"V","system":"Vega","magnitude":"12.7","observer":"RR (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"50974.88","band":"visual","magnitude":"13.0","observer":"OJR (AAVSO)","source":"2"},
 			{"u_time":"MJD","time":"50975.69","band":"visual","magnitude":"13.3","observer":"MLF (AAVSO)","source":"2"},

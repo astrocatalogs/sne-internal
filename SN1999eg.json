@@ -5,10 +5,12 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1999IAUC.7275....3H","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07275.html","alias":"1"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
+			{"bibcode":"1999IAUC.7275....3H","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07275.html","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"51455.078","magnitude":"17.5","observer":"M. Armstrong","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+			{"u_time":"MJD","time":"51455.078","magnitude":"17.5","observer":"M. Armstrong","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51491.0097","magnitude":"18.00","observer":"SUX (AAVSO)","description":"band not stated","source":"1"}
 		]
 	}
 }

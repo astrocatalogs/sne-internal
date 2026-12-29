@@ -5,7 +5,8 @@
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"2"}
 		],
 		"alias":[
 			{
@@ -570,7 +571,25 @@
 				"u_time":"MJD",
 				"upperlimit":true,
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"48634.5","e_time":"0.05","band":"visual","magnitude":"13.3","observer":"CR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48641.1","e_time":"0.05","magnitude":"12.6","observer":"RR (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"48642.1","e_time":"0.05","magnitude":"12.4","observer":"RR (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"48643.1","e_time":"0.05","magnitude":"12.9","observer":"RR (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"48644.1","e_time":"0.05","magnitude":"12.8","observer":"RR (AAVSO)","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"48645.1","e_time":"0.05","band":"visual","magnitude":"13.2","observer":"WDN (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48646.08","band":"visual","magnitude":"12.7","observer":"STI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48646.1","e_time":"0.05","band":"visual","magnitude":"12.8","observer":"RR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48646.5","e_time":"0.05","band":"visual","magnitude":"12.8","observer":"CR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48647.05","band":"visual","magnitude":"12.8","observer":"STI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48647.1","e_time":"0.05","band":"visual","magnitude":"12.2","observer":"SET (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48649.5","e_time":"0.05","band":"visual","magnitude":"12.7","observer":"CR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48652.0","e_time":"0.05","band":"visual","magnitude":"12.3","observer":"EWK (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48653.0285","band":"visual","magnitude":"13.1","observer":"SET (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48653.11","band":"visual","magnitude":"13.0","observer":"CWP (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48653.5","e_time":"0.05","band":"visual","magnitude":"12.8","observer":"CR (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48654.0","e_time":"0.05","band":"visual","magnitude":"13.2","observer":"EWK (AAVSO) and STI (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"48654.075","band":"visual","magnitude":"13.1","observer":"SET (AAVSO)","source":"2"}
 		]
 	}
 }
