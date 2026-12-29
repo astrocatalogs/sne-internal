@@ -1,0 +1,12 @@
+{
+	"SN1997U":{
+		"name":"SN1997U",
+		"sources":[
+			{"bibcode":"2026AJ....171..285D","alias":"1"},
+			{"name":"NASA/IPAC Extragalactic Database (NED)","url":"https://ned.ipac.caltech.edu/","alias":"2"}
+		],
+		"redshift":[
+			{"value":"0.17053","e_value":"0.00003","kind":"host","source":"1,2"}
+		]
+	}
+}

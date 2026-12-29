@@ -1,0 +1,17 @@
+{
+	"AT1999ha":{
+		"name":"AT1999ha",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2015ApJS..219...12A","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51258.41","band":"g","system":"AB","magnitude":"21.17","e_magnitude":"0.08","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51258.41","band":"r","system":"AB","magnitude":"20.21","e_magnitude":"0.05","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51258.41","band":"i","system":"AB","magnitude":"20.80","e_magnitude":"0.16","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51258.41","band":"z","system":"AB","magnitude":"20.59","e_magnitude":"0.20","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"}
+		]
+	}
+}

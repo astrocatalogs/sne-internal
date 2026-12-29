@@ -1,0 +1,23 @@
+{
+	"AT1999hb":{
+		"name":"AT1999hb",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2015ApJS..219...12A","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51257.32","band":"u","system":"AB","magnitude":"22.89","e_magnitude":"0.51","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51257.32","band":"g","system":"AB","magnitude":"21.50","e_magnitude":"0.09","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51257.32","band":"r","system":"AB","magnitude":"21.19","e_magnitude":"0.11","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51257.32","band":"i","system":"AB","magnitude":"21.01","e_magnitude":"0.15","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51257.32","band":"z","system":"AB","magnitude":"21.35","e_magnitude":"0.51","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51259.32","band":"u","system":"AB","magnitude":"22.02","e_magnitude":"0.16","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51259.32","band":"g","system":"AB","magnitude":"20.98","e_magnitude":"0.12","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51259.32","band":"r","system":"AB","magnitude":"20.71","e_magnitude":"0.21","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51259.32","band":"i","system":"AB","magnitude":"20.63","e_magnitude":"0.28","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"},
+			{"u_time":"MJD","time":"51259.32","band":"z","system":"AB","magnitude":"20.82","e_magnitude":"0.28","telescope":"SDSS 2.5m","description":"point-source magnitude; may include light of the host galaxy","source":"1"}
+		]
+	}
+}

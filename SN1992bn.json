@@ -5,7 +5,12 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1992IAUC.5678....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05678.html","alias":"1"}
+			{"bibcode":"1992IAUC.5678....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05678.html","alias":"1"},
+			{"bibcode":"2026AJ....171..285D","alias":"2"},
+			{"name":"NASA/IPAC Extragalactic Database (NED)","url":"https://ned.ipac.caltech.edu/","alias":"3"}
+		],
+		"redshift":[
+			{"value":"0.04911","e_value":"0.00001","kind":"host","source":"2,3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"48969.83","magnitude":"19","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate","source":"1"}

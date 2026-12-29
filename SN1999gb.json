@@ -2,10 +2,12 @@
 	"SN1999gb":{
 		"name":"SN1999gb",
 		"sources":[
-			{"bibcode":"1999IAUC.7316....2F","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07316.html","alias":"1"}
+			{"bibcode":"1999IAUC.7316....2F","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07316.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"51496.4","magnitude":"18.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"}
+			{"u_time":"MJD","time":"51496.4","magnitude":"18.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51528.46","band":"I","system":"Vega","magnitude":"16.71","e_magnitude":"0.43","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI369, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
 		]
 	}
 }
