@@ -495,7 +495,8 @@
 			{"u_time":"MJD","time":"58921.5","e_time":"0.5","energy":["2","10"],"u_energy":"keV","flux":"2.5E-15","u_flux":"ergs/s/cm^2","e_upper_flux":"4.4E-15","e_lower_flux":"1.6E-15","telescope":"Chandra","instrument":"ACIS","description":"flux from a spectral model, corrected for Galactic absorption; errors are 90 percent intervals; observation 23141","source":"13"},
 			{"u_time":"MJD","time":"59088.5","e_time":"0.5","frequency":"4.5","u_frequency":"GHz","fluxdensity":"0.36","u_fluxdensity":"mJy","e_fluxdensity":"0.02","telescope":"e-MERLIN","description":"several observations combined; the date is the first","source":"10"},
 			{"u_time":"MJD","time":"59091.5","e_time":"0.5","frequency":"1.5","u_frequency":"GHz","fluxdensity":"1.014","u_fluxdensity":"mJy","e_fluxdensity":"0.033","telescope":"e-MERLIN","source":"10"},
-			{"u_time":"MJD","time":"59168.5","e_time":"0.5","frequency":"6.1","u_frequency":"GHz","fluxdensity":"0.37","u_fluxdensity":"mJy","e_fluxdensity":"0.02","telescope":"VLA","source":"10"}
+			{"u_time":"MJD","time":"59168.5","e_time":"0.5","frequency":"6.1","u_frequency":"GHz","fluxdensity":"0.37","u_fluxdensity":"mJy","e_fluxdensity":"0.02","telescope":"VLA","source":"10"},
+			{"u_time":"MJD","time":"44016.13","band":"B","system":"Vega","magnitude":"13.86","e_magnitude":"0.16","description":"Harvard plate dnb02314, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 15.3) subtracted with a modern template image scaled to plates without the supernova","source":"20"}
 		]
 	}
 }

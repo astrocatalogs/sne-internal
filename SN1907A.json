@@ -5,9 +5,10 @@
 			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"17705.18","band":"B","system":"Vega","magnitude":"13.02","e_magnitude":"0.11","description":"Harvard plate a08267, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 15.3) subtracted with a modern template image","source":"1"},
-			{"u_time":"MJD","time":"17707.21","band":"B","system":"Vega","magnitude":"13.22","e_magnitude":"0.16","description":"Harvard plate a08272, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 15.1) subtracted with a modern template image","source":"1"},
-			{"u_time":"MJD","time":"17725.17","band":"B","system":"Vega","magnitude":"15.14","e_magnitude":"0.37","description":"Harvard plate a08324, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 15.7) subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"17705.18","band":"B","system":"Vega","magnitude":"13.50","e_magnitude":"0.08","description":"Harvard plate a08267, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 16.1) subtracted with a modern template image scaled to plates without the supernova","source":"1"},
+			{"u_time":"MJD","time":"17707.21","band":"B","system":"Vega","magnitude":"13.56","e_magnitude":"0.09","description":"Harvard plate a08272, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 15.5) subtracted with a modern template image scaled to plates without the supernova","source":"1"},
+			{"u_time":"MJD","time":"17725.17","band":"B","system":"Vega","magnitude":"15.13","e_magnitude":"0.21","description":"Harvard plate a08324, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 16.1) subtracted with a modern template image scaled to plates without the supernova","source":"1"},
+			{"u_time":"MJD","time":"17727.02","band":"B","system":"Vega","magnitude":"15.51","e_magnitude":"0.31","description":"Harvard plate b37516, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 16.3) subtracted with a modern template image scaled to plates without the supernova","source":"1"}
 		]
 	}
 }

@@ -11,7 +11,8 @@
 			{"bibcode":"1937AN....263S.379.","alias":"3"},
 			{"bibcode":"1939BHarO.910....1H","alias":"4"},
 			{"bibcode":"1995AJ....110.2885P","alias":"5"},
-			{"bibcode":"2002ApJ...573..306E","alias":"6"}
+			{"bibcode":"2002ApJ...573..306E","alias":"6"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"28654.2","e_time":"0.3","band":"pg","magnitude":"15.2","upperlimit":true,"telescope":"3-inch Ross-Lundin","source":"4"},
@@ -227,7 +228,25 @@
 			{"u_time":"MJD","time":"29048.201","band":"B","system":"Vega","magnitude":"15.74","e_magnitude":"0.09","telescope":"Palomar 18-inch Schmidt","description":"remeasured on Baade and Zwicky's films; transformed from m_pg","source":"5"},
 			{"u_time":"MJD","time":"29103.222","band":"B","system":"Vega","magnitude":"16.60","e_magnitude":"0.15","telescope":"Palomar 18-inch Schmidt","description":"remeasured on Baade and Zwicky's films; transformed from m_pg","source":"5"},
 			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"1"},
-			{"u_time":"MJD","time":"46552.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"6"}
+			{"u_time":"MJD","time":"46552.5","e_time":"0.5","frequency":"1.465","u_frequency":"GHz","fluxdensity":"0.10","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"6"},
+			{"u_time":"MJD","time":"28875.44","band":"B","system":"Vega","magnitude":"12.68","e_magnitude":"0.14","description":"Harvard plate ac33963, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28879.46","band":"B","system":"Vega","magnitude":"12.71","e_magnitude":"0.17","description":"Harvard plate ac33983, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28898.46","band":"B","system":"Vega","magnitude":"13.20","e_magnitude":"0.09","description":"Harvard plate ac34023, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28904.45","band":"B","system":"Vega","magnitude":"13.20","e_magnitude":"0.08","description":"Harvard plate ac34034, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28909.45","band":"B","system":"Vega","magnitude":"13.45","e_magnitude":"0.13","description":"Harvard plate rh08023, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28931.38","band":"B","system":"Vega","magnitude":"13.76","e_magnitude":"0.32","description":"Harvard plate ac34102, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28934.42","band":"B","system":"Vega","magnitude":"13.69","e_magnitude":"0.15","description":"Harvard plate md29389, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28937.37","band":"B","system":"Vega","magnitude":"13.59","e_magnitude":"0.12","description":"Harvard plate rl01709, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28964.39","band":"B","system":"Vega","magnitude":"14.72","e_magnitude":"0.12","description":"Harvard plate ac34151, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28983.24","band":"B","system":"Vega","magnitude":"14.41","e_magnitude":"0.25","description":"Harvard plate rl01778, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28990.17","band":"B","system":"Vega","magnitude":"14.53","e_magnitude":"0.22","description":"Harvard plate rl01791, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28990.28","band":"B","system":"Vega","magnitude":"14.47","e_magnitude":"0.34","description":"Harvard plate ac34210, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28992.21","band":"B","system":"Vega","magnitude":"14.49","e_magnitude":"0.16","description":"Harvard plate rl01799, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"28993.21","band":"B","system":"Vega","magnitude":"14.49","e_magnitude":"0.29","description":"Harvard plate rl01802, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"29008.20","band":"B","system":"Vega","magnitude":"14.55","e_magnitude":"0.15","description":"Harvard plate md29523, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"29012.18","band":"B","system":"Vega","magnitude":"15.45","e_magnitude":"0.30","description":"Harvard plate ac34246, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"29016.20","band":"B","system":"Vega","magnitude":"14.42","e_magnitude":"0.16","description":"Harvard plate md29528, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"},
+			{"u_time":"MJD","time":"29052.14","band":"B","system":"Vega","magnitude":"15.44","e_magnitude":"0.31","description":"Harvard plate rl01895, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"7"}
 		]
 	}
 }

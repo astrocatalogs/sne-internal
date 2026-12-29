@@ -11,7 +11,8 @@
 			{"bibcode":"1990AJ....100..771T","alias":"7"},
 			{"bibcode":"1992A&A...259...63C","alias":"8"},
 			{"bibcode":"1987ApJ...315L.129F","alias":"9"},
-			{"bibcode":"2002ApJ...573..306E","alias":"10"}
+			{"bibcode":"2002ApJ...573..306E","alias":"10"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"11"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"46535.55","band":"visual","magnitude":"16.0","upperlimit":true,"observer":"R. Evans","source":"5"},
@@ -194,7 +195,8 @@
 			{"u_time":"MJD","time":"47091.5","e_time":"0.5","frequency":"1.4","u_frequency":"GHz","fluxdensity":"15.18","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"6"},
 			{"u_time":"MJD","time":"47091.5","e_time":"0.5","frequency":"4.8","u_frequency":"GHz","fluxdensity":"3.93","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"6"},
 			{"u_time":"MJD","time":"47091.5","e_time":"0.5","frequency":"15.0","u_frequency":"GHz","fluxdensity":"13.41","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"6"},
-			{"u_time":"MJD","time":"47622.5","e_time":"0.5","frequency":"4.8","u_frequency":"GHz","fluxdensity":"12.24","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"6"}
+			{"u_time":"MJD","time":"47622.5","e_time":"0.5","frequency":"4.8","u_frequency":"GHz","fluxdensity":"12.24","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma limit from the map noise","source":"6"},
+			{"u_time":"MJD","time":"46564.44","band":"B","system":"Vega","magnitude":"13.80","e_magnitude":"0.24","description":"Harvard plate dsb01975, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture negligible","source":"11"}
 		]
 	}
 }

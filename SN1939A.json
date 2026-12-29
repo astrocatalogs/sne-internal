@@ -10,7 +10,8 @@
 			{"bibcode":"1939AN....268..341B","alias":"2"},
 			{"bibcode":"1939PASP...51..166G","alias":"3"},
 			{"bibcode":"1996AJ....111.2047B","alias":"4"},
-			{"bibcode":"1939BHarO.910....1H","alias":"5"}
+			{"bibcode":"1939BHarO.910....1H","alias":"5"},
+			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"6"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"29278.2","e_time":"0.3","band":"pg","magnitude":"14.0","upperlimit":true,"telescope":"3-inch Ross-Lundin","source":"5"},
@@ -64,7 +65,14 @@
 			{"u_time":"MJD","time":"29430.50","band":"pg","magnitude":"17.00","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
 			{"u_time":"MJD","time":"29431.50","band":"pg","magnitude":"17.10","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
 			{"u_time":"MJD","time":"29457.50","band":"pg","magnitude":"17.70","description":"from the catalogue of Cadonau and Leibundgut (1990)","source":"1"},
-			{"u_time":"MJD","time":"48989.5","e_time":"0.5","band":"F555W","magnitude":"22.7","upperlimit":true,"telescope":"HST","instrument":"WFPC","description":"limit from the faintest objects near the nominal position","source":"4"}
+			{"u_time":"MJD","time":"48989.5","e_time":"0.5","band":"F555W","magnitude":"22.7","upperlimit":true,"telescope":"HST","instrument":"WFPC","description":"limit from the faintest objects near the nominal position","source":"4"},
+			{"u_time":"MJD","time":"29282.09","band":"B","system":"Vega","magnitude":"13.64","e_magnitude":"0.23","description":"Harvard plate a20641, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 16.1) subtracted with a modern template image scaled to plates without the supernova","source":"6"},
+			{"u_time":"MJD","time":"29284.32","band":"B","system":"Vega","magnitude":"13.30","e_magnitude":"0.06","description":"Harvard plate i56689, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 16.1) subtracted with a modern template image scaled to plates without the supernova","source":"6"},
+			{"u_time":"MJD","time":"29284.35","band":"B","system":"Vega","magnitude":"13.14","e_magnitude":"0.10","description":"Harvard plate i56690, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 15.4) subtracted with a modern template image scaled to plates without the supernova","source":"6"},
+			{"u_time":"MJD","time":"29289.44","band":"B","system":"Vega","magnitude":"12.66","e_magnitude":"0.14","description":"Harvard plate bm01137, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 13.9) subtracted with a modern template image scaled to plates without the supernova","source":"6"},
+			{"u_time":"MJD","time":"29290.11","band":"B","system":"Vega","magnitude":"12.82","e_magnitude":"0.18","description":"Harvard plate rb08449, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 14.0) subtracted with a modern template image scaled to plates without the supernova","source":"6"},
+			{"u_time":"MJD","time":"29291.39","band":"B","system":"Vega","magnitude":"12.68","e_magnitude":"0.13","description":"Harvard plate i56692, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 15.6) subtracted with a modern template image scaled to plates without the supernova","source":"6"},
+			{"u_time":"MJD","time":"29291.45","band":"B","system":"Vega","magnitude":"13.05","e_magnitude":"0.24","description":"Harvard plate rh08748, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 14.2) subtracted with a modern template image scaled to plates without the supernova","source":"6"}
 		]
 	}
 }
