@@ -8,7 +8,7 @@
 			{"name":"SuperCOSMOS Sky Surveys (ESO red survey)","url":"http://www-wfau.roe.ac.uk/sss/","alias":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"47473.072","band":"R","system":"Vega","magnitude":"15.98","e_magnitude":"0.40","telescope":"ESO 1-m Schmidt","description":"plate R7674, SuperCOSMOS scan, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"47473.072","band":"R","system":"Vega","magnitude":"16.17","e_magnitude":"0.34","telescope":"ESO 1-m Schmidt","description":"plate R7674, SuperCOSMOS scan, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }

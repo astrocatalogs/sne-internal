@@ -23,7 +23,7 @@
 			{"value":"+30:01:57.2","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"35188.319","band":"R","system":"Vega","magnitude":"16.37","e_magnitude":"0.17","telescope":"Palomar Schmidt","description":"plate E 1357, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"35188.319","band":"R","system":"Vega","magnitude":"16.38","e_magnitude":"0.18","telescope":"Palomar Schmidt","description":"plate E 1357, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }

@@ -11,7 +11,7 @@
 			{"value":"+47:04:48.2","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"47129.5","e_time":"0.5","band":"B_J","magnitude":"17.43","e_magnitude":"0.15","telescope":"Palomar Schmidt","description":"plate SJ01623, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"47129.5","e_time":"0.5","band":"B_J","magnitude":"17.44","e_magnitude":"0.32","telescope":"Palomar Schmidt","description":"plate SJ01623, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }
