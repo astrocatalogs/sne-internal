@@ -7,7 +7,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"48686.3","band":"V","system":"Vega","magnitude":"18.35","observer":"K. Janes","telescope":"CTIO 0.9m","source":"1"},
-			{"u_time":"MJD","time":"48711.49","band":"R","system":"Vega","magnitude":"19.35","e_magnitude":"0.24","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS500, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
+			{"u_time":"MJD","time":"48711.49","band":"R","system":"Vega","magnitude":"19.36","e_magnitude":"0.24","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS500, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
 		]
 	}
 }

@@ -15,7 +15,7 @@
 			{"value":"0.06005","e_value":"0.00002","kind":"host","source":"4,5"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48720.38","band":"Bj","magnitude":"19.40","e_magnitude":"0.31","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ446, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"48720.38","band":"Bj","magnitude":"19.47","e_magnitude":"0.31","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ446, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
 			{"u_time":"MJD","time":"48721.5","e_time":"0.5","magnitude":"18.5","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"1"},
 			{"u_time":"MJD","time":"48739.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20","telescope":"Palomar 1.2m Schmidt","description":"estimated on a red plate","source":"2"}
 		]

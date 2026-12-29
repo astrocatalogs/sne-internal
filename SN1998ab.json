@@ -14,7 +14,7 @@
 			{"u_time":"MJD","time":"50907.4","band":"B","system":"Vega","magnitude":"16.6","telescope":"Whipple Observatory 1.2m","source":"1"},
 			{"u_time":"MJD","time":"50907.4","band":"V","system":"Vega","magnitude":"16.4","telescope":"Whipple Observatory 1.2m","source":"1"},
 			{"u_time":"MJD","time":"50908.11","magnitude":"15.9","observer":"K. Sarneczky and L. Kiss","description":"band not stated; unfiltered CCD, R comparison stars","source":"2"},
-			{"u_time":"MJD","time":"50918.35","band":"I","system":"Vega","magnitude":"16.34","e_magnitude":"0.41","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI322, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"}
+			{"u_time":"MJD","time":"50918.35","band":"I","system":"Vega","magnitude":"16.40","e_magnitude":"0.41","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI322, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"}
 		]
 	}
 }

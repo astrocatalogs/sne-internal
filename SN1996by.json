@@ -13,7 +13,7 @@
 			{"u_time":"MJD","time":"50428.5","e_time":"0.5","magnitude":"18.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
 			{"u_time":"MJD","time":"50431.5","e_time":"0.5","magnitude":"16.5","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
 			{"u_time":"MJD","time":"50432.5","e_time":"0.5","magnitude":"16.1","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"50516.15","band":"R","system":"Vega","magnitude":"18.07","e_magnitude":"0.24","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP057, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
+			{"u_time":"MJD","time":"50516.15","band":"R","system":"Vega","magnitude":"18.18","e_magnitude":"0.24","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP057, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
 		]
 	}
 }

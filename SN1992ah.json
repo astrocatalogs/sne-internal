@@ -10,7 +10,7 @@
 			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"3"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48799.31","band":"R","system":"Vega","magnitude":"16.48","e_magnitude":"0.20","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP660, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"48799.31","band":"R","system":"Vega","magnitude":"16.49","e_magnitude":"0.20","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP660, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
 			{"u_time":"MJD","time":"48800.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"2"}
 		],
 		"redshift":[

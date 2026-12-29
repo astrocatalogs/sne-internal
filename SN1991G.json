@@ -809,7 +809,7 @@
 				"u_time":"MJD",
 				"source":"1"
 			},
-			{"u_time":"MJD","time":"48296.46","band":"R","system":"Vega","magnitude":"15.45","e_magnitude":"0.40","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP217, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; brighter than the comparison stars, so extrapolated","source":"5"},
+			{"u_time":"MJD","time":"48296.46","band":"R","system":"Vega","magnitude":"16.10","e_magnitude":"0.59","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP217, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; brighter than the comparison stars, so extrapolated","source":"5"},
 			{"u_time":"MJD","time":"48297.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"2"},
 			{"u_time":"MJD","time":"48324.95","band":"pg","magnitude":"16.0","observer":"D. Tsvetkov","source":"3"},
 			{"u_time":"MJD","time":"48912.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.487","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration A","source":"4"},

@@ -12,7 +12,7 @@
 			{"u_time":"MJD","time":"49802.05","band":"V","system":"Vega","magnitude":"20.0","telescope":"CERGA 0.9m Schmidt","source":"1"},
 			{"u_time":"MJD","time":"49811.04","band":"B","system":"Vega","magnitude":"19.5","telescope":"CERGA 0.9m Schmidt","source":"1"},
 			{"u_time":"MJD","time":"49815.3","band":"V","system":"Vega","magnitude":"19.2","e_magnitude":"0.1","telescope":"Whipple Observatory 1.2m","source":"1"},
-			{"u_time":"MJD","time":"49829.27","band":"Bj","magnitude":"19.94","e_magnitude":"0.51","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ444, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
+			{"u_time":"MJD","time":"49829.27","band":"Bj","magnitude":"20.03","e_magnitude":"0.51","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ444, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
 		]
 	}
 }

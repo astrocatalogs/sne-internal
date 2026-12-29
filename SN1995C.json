@@ -10,7 +10,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"49756.74","band":"R","system":"Vega","magnitude":"17.5","telescope":"UK Schmidt","description":"approximate","source":"1"},
-			{"u_time":"MJD","time":"49756.76","band":"R","system":"Vega","magnitude":"16.27","e_magnitude":"0.30","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS440, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
+			{"u_time":"MJD","time":"49756.76","band":"R","system":"Vega","magnitude":"16.56","e_magnitude":"0.44","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS440, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
 		]
 	}
 }

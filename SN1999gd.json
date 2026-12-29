@@ -14,7 +14,7 @@
 			{"u_time":"MJD","time":"51507.6","magnitude":"17.4","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
 			{"u_time":"MJD","time":"51527.5","e_time":"0.5","band":"K'","magnitude":"16.0","e_magnitude":"0.2","telescope":"TNG","source":"4"},
 			{"u_time":"MJD","time":"51543.219","band":"R","system":"Vega","magnitude":"17.5","e_magnitude":"0.3","telescope":"Piszkesteto","source":"2"},
-			{"u_time":"MJD","time":"51547.42","band":"I","system":"Vega","magnitude":"16.88","e_magnitude":"0.31","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI495, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"51547.42","band":"I","system":"Vega","magnitude":"16.95","e_magnitude":"0.31","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI495, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
 			{"u_time":"MJD","time":"51568.5","e_time":"0.5","band":"K'","magnitude":"17.4","e_magnitude":"0.2","telescope":"TNG","source":"4"},
 			{"u_time":"MJD","time":"51585.5","e_time":"0.5","band":"K'","magnitude":"18.0","upperlimit":true,"telescope":"TNG","source":"4"}
 		]

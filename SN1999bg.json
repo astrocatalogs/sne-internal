@@ -40,7 +40,7 @@
 			{"u_time":"MJD","time":"51288.2869","band":"Ks","magnitude":"14.318","e_magnitude":"0.090","telescope":"2MASS","source":"7"},
 			{"u_time":"MJD","time":"51297.808","band":"R","system":"Vega","magnitude":"15.4","observer":"D. Hanzl","source":"4"},
 			{"u_time":"MJD","time":"51298.030","band":"V","system":"Vega","magnitude":"15.85","e_magnitude":"0.14","observer":"D. Hanzl","source":"4"},
-			{"u_time":"MJD","time":"51317.20","band":"I","system":"Vega","magnitude":"15.18","e_magnitude":"0.22","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI094, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"6"},
+			{"u_time":"MJD","time":"51317.20","band":"I","system":"Vega","magnitude":"15.31","e_magnitude":"0.22","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI094, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"6"},
 			{"u_time":"MJD","time":"51323.999","band":"R","system":"Vega","magnitude":"15.6","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"5"}
 		]
 	}

@@ -5,9 +5,11 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1995IAUC.6262....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06262.html","alias":"1"}
+			{"bibcode":"1995IAUC.6262....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06262.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"49987.25","band":"I","system":"Vega","magnitude":"15.70","e_magnitude":"0.23","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI411, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
 			{"u_time":"MJD","time":"50012.832","band":"V","system":"Vega","magnitude":"15.0","telescope":"Piszkesteto 0.6m Schmidt","description":"approximate; 103a-D plate","source":"1"}
 		]
 	}
