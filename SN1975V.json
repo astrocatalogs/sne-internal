@@ -11,7 +11,7 @@
 			{"value":"-69:03:39.2","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"42653.497","band":"B_J","magnitude":"20.03","e_magnitude":"0.35","telescope":"UK Schmidt","description":"plate J 1791, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"42653.497","band":"B_J","magnitude":"20.03","e_magnitude":"0.48","telescope":"UK Schmidt","description":"plate J 1791, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }
