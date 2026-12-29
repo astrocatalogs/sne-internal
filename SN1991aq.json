@@ -5,10 +5,12 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1991IAUC.5331....2M","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05331.html","alias":"1"}
+			{"bibcode":"1991IAUC.5331....2M","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05331.html","alias":"1"},
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48486.75","band":"R","system":"Vega","magnitude":"18","telescope":"UK Schmidt","description":"approximate; estimated on a red plate","source":"1"}
+			{"u_time":"MJD","time":"48486.75","band":"R","system":"Vega","magnitude":"18","telescope":"UK Schmidt","description":"approximate; estimated on a red plate","source":"1"},
+			{"u_time":"MJD","time":"48486.78","band":"R","system":"Vega","magnitude":"18.23","e_magnitude":"0.22","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS013, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
 		]
 	}
 }

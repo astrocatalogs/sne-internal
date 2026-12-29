@@ -1,0 +1,11 @@
+{
+	"AT1995bg":{
+		"name":"AT1995bg",
+		"sources":[
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49802.31","band":"Bj","magnitude":"19.40","e_magnitude":"0.22","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ645, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}
