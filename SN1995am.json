@@ -1,0 +1,14 @@
+{
+	"SN1995am":{
+		"name":"SN1995am",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6262....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06262.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50012.832","band":"V","system":"Vega","magnitude":"15.0","telescope":"Piszkesteto 0.6m Schmidt","description":"approximate; 103a-D plate","source":"1"}
+		]
+	}
+}

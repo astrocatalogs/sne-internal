@@ -1,0 +1,21 @@
+{
+	"SN1999eb":{
+		"name":"SN1999eb",
+		"sources":[
+			{"bibcode":"1999IAUC.7268....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07268.html","alias":"1"},
+			{"bibcode":"2002PASP..114..403L","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51434.4","magnitude":"19.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51440.4","magnitude":"19.0","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD, at the limiting magnitude","source":"1"},
+			{"u_time":"MJD","time":"51443.4","magnitude":"18.0","telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51450.4","magnitude":"16.8","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51479.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.085","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration AB","source":"3"},
+			{"u_time":"MJD","time":"51772.68","band":"I","system":"Vega","magnitude":"19.19","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","description":"measured in F814W","source":"2"},
+			{"u_time":"MJD","time":"51828.42","band":"I","system":"Vega","magnitude":"19.58","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","description":"measured in F814W","source":"2"},
+			{"u_time":"MJD","time":"51915.61","band":"V","system":"Vega","magnitude":"21.11","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","description":"measured in F555W","source":"2"},
+			{"u_time":"MJD","time":"52099.94","band":"I","system":"Vega","magnitude":"22.23","e_magnitude":"0.04","telescope":"HST","instrument":"WFPC2","description":"measured in F814W","source":"2"}
+		]
+	}
+}

@@ -1,0 +1,29 @@
+{
+	"SN1998es":{
+		"name":"SN1998es",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.7050....1H","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07050.html","alias":"1"},
+			{"bibcode":"1998IAUC.7078....4P","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07078.html","alias":"2"},
+			{"bibcode":"1999IAUC.7106....3P","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07106.html","alias":"3"},
+			{"bibcode":"1999IAUC.7094....2P","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07094.html","alias":"4"},
+			{"bibcode":"1999IAUC.7103....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07103.html","alias":"5"},
+			{"bibcode":"1998IAUC.7077....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07077.html","alias":"6"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51107.3","magnitude":"19.5","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51110.3","magnitude":"16.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51130.3","magnitude":"14.6","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51131.387","band":"V","system":"Vega","magnitude":"14.5","observer":"M. Aoki","source":"1"},
+			{"u_time":"MJD","time":"51131.4","magnitude":"14.3","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51159.510","magnitude":"14.6","observer":"K. Kadota and S. Yoshida","description":"band not stated; unfiltered CCD","source":"6"},
+			{"u_time":"MJD","time":"51167.822","band":"visual","magnitude":"14.2","observer":"M. Reszelski","source":"6"},
+			{"u_time":"MJD","time":"51173.84","band":"R","system":"Vega","magnitude":"14.6","observer":"E. Prosperi","source":"2"},
+			{"u_time":"MJD","time":"51198.840","band":"R","system":"Vega","magnitude":"15.0","observer":"E. Prosperi","source":"4"},
+			{"u_time":"MJD","time":"51199.706","magnitude":"15.8","e_magnitude":"0.2","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"5"},
+			{"u_time":"MJD","time":"51215.747","band":"R","system":"Vega","magnitude":"15.2","observer":"E. Prosperi","source":"3"}
+		]
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"SN1990N":{
+		"name":"SN1990N",
+		"sources":[
+			{"bibcode":"1990IAUC.5042....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05042.html","alias":"1"},
+			{"bibcode":"1990IAUC.5039....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05039.html","alias":"2"},
+			{"bibcode":"1990IAUC.5040....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05040.html","alias":"3"},
+			{"bibcode":"1991IAUC.5203....2B","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05203.html","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48055.27","band":"V","system":"Vega","magnitude":"17.0","upperlimit":true,"telescope":"Leuschner Observatory","description":"95 percent confidence limit","source":"1"},
+			{"u_time":"MJD","time":"48065.93","magnitude":"15.5","telescope":"OCA 0.90m Schmidt","description":"band not stated; approximate; IIa-O plate","source":"2"},
+			{"u_time":"MJD","time":"48068.89","band":"V","system":"Vega","magnitude":"14.6","telescope":"Asiago 1.82m","source":"3"},
+			{"u_time":"MJD","time":"48068.89","band":"R","system":"Vega","magnitude":"14.5","telescope":"Asiago 1.82m","source":"3"},
+			{"u_time":"MJD","time":"48310.15","band":"V","system":"Vega","magnitude":"18.2","telescope":"Pic du Midi","source":"4"}
+		]
+	}
+}

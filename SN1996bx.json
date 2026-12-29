@@ -1,0 +1,15 @@
+{
+	"SN1996bx":{
+		"name":"SN1996bx",
+		"sources":[
+			{"bibcode":"1996IAUC.6517....1C","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06517.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50405.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"19.2","telescope":"MSSSO 1.27m","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"50407.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"19.2","telescope":"MSSSO 1.27m","source":"1"},
+			{"u_time":"MJD","time":"50418.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"19.7","telescope":"MSSSO 1.27m","source":"1"},
+			{"u_time":"MJD","time":"50421.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"19.8","telescope":"MSSSO 1.27m","source":"1"},
+			{"u_time":"MJD","time":"50424.3","band":"V","system":"Vega","magnitude":"18.3","telescope":"ESO 3.6m","instrument":"EFOSC","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"SN1999gr":{
+		"name":"SN1999gr",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2000IAUC.7342....1H","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07342.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51525.185","magnitude":"18.5","observer":"M. Armstrong","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51527.166","magnitude":"18.6","observer":"M. Armstrong","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51531.173","magnitude":"18.6","observer":"T. Boles","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"SN1992av":{
+		"name":"SN1992av",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5595....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05595.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48855.96","band":"V","system":"Vega","magnitude":"20","telescope":"CERGA 0.9m Schmidt","description":"approximate; inconsistent with the CCD magnitude two days later","source":"1"},
+			{"u_time":"MJD","time":"48858.0","band":"B","system":"Vega","magnitude":"18.9","telescope":"Asiago 1.82m","source":"1"},
+			{"u_time":"MJD","time":"48858.0","band":"V","system":"Vega","magnitude":"18.6","telescope":"Asiago 1.82m","source":"1"},
+			{"u_time":"MJD","time":"48858.0","band":"R","system":"Vega","magnitude":"18.7","telescope":"Asiago 1.82m","source":"1"}
+		]
+	}
+}

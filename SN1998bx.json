@@ -1,0 +1,14 @@
+{
+	"SN1998bx":{
+		"name":"SN1998bx",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6904....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06904.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50924.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"19.6","telescope":"ESO 1m Marly","source":"1"}
+		]
+	}
+}

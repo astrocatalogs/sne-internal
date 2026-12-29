@@ -1,0 +1,14 @@
+{
+	"SN1999fy":{
+		"name":"SN1999fy",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7312....1T","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07312.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51485.5","e_time":"0.5","magnitude":"22.7","telescope":"CFHT 3.6m","description":"band not stated","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"SN1999gn":{
+		"name":"SN1999gn",
+		"sources":[
+			{"bibcode":"1999IAUC.7335....1D","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07335.html","alias":"1"},
+			{"bibcode":"2000IAUC.7435....3V","url":"https://www.cbat.eps.harvard.edu/iauc/07400/07435.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51508.5","magnitude":"19.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51599.27","band":"J","system":"Vega","magnitude":"14.69","e_magnitude":"0.04","telescope":"2MASS","source":"2"},
+			{"u_time":"MJD","time":"51599.27","band":"H","system":"Vega","magnitude":"14.40","e_magnitude":"0.06","telescope":"2MASS","source":"2"},
+			{"u_time":"MJD","time":"51599.27","band":"K","system":"Vega","magnitude":"14.06","e_magnitude":"0.07","telescope":"2MASS","source":"2"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1996bp":{
+		"name":"SN1996bp",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6498....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06498.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50306.8","band":"R","system":"Vega","magnitude":"18","telescope":"UK Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

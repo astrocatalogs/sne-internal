@@ -1,0 +1,14 @@
+{
+	"SN1997eh":{
+		"name":"SN1997eh",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6795....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06795.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50777.246","band":"B","system":"Vega","magnitude":"18.5","telescope":"Cerro El Roble Maksutov","description":"approximate","source":"1"}
+		]
+	}
+}

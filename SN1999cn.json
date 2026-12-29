@@ -1,0 +1,16 @@
+{
+	"SN1999cn":{
+		"name":"SN1999cn",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7202....1B","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07202.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51343.99","band":"V","system":"Vega","magnitude":"17.9","telescope":"TNG 3.5m","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"51346.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.324","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"2"}
+		]
+	}
+}

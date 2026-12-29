@@ -1,11 +1,15 @@
 {
 	"SN1996X":{
 		"name":"SN1996X",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2001MNRAS.321..254S",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1996IAUC.6380....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06380.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -1459,7 +1463,8 @@
 				"telescope":"HST + WFPC2",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"50185.5","band":"visual","magnitude":"13","observer":"R. Evans","description":"approximate","source":"2"}
 		]
 	}
 }

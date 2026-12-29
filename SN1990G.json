@@ -1,0 +1,15 @@
+{
+	"SN1990G":{
+		"name":"SN1990G",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990IAUC.4982....1M","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04982.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47969.5","e_time":"0.5","band":"pg","magnitude":"15","telescope":"Palomar 1.2m Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"47970.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.3","telescope":"Mt. Hopkins 0.61m","description":"approximate","source":"1"}
+		]
+	}
+}

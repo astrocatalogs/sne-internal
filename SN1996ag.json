@@ -1,0 +1,13 @@
+{
+	"SN1996ag":{
+		"name":"SN1996ag",
+		"sources":[
+			{"bibcode":"1996IAUC.6418....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06418.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50225.5","e_time":"0.5","magnitude":"20.5","upperlimit":true,"telescope":"MSSSO 1.27m","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"50246.5","e_time":"0.5","magnitude":"20.5","telescope":"MSSSO 1.27m","description":"band not stated; approximate; V and R CCD images","source":"1"},
+			{"u_time":"MJD","time":"50249.5","e_time":"0.5","magnitude":"20.5","telescope":"MSSSO 1.27m","description":"band not stated; approximate; V and R CCD images","source":"1"}
+		]
+	}
+}

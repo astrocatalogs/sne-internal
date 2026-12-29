@@ -1,0 +1,14 @@
+{
+	"SN1998M":{
+		"name":"SN1998M",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6819....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06819.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50837.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"23.3","source":"1"}
+		]
+	}
+}

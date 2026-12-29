@@ -1,0 +1,15 @@
+{
+	"SN1999ej":{
+		"name":"SN1999ej",
+		"sources":[
+			{"bibcode":"1999IAUC.7286....1F","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07286.html","alias":"1"},
+			{"bibcode":"1999IAUC.7304....4S","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07304.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51466.3","magnitude":"19.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51469.3","magnitude":"18.1","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51470.3","magnitude":"18.1","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51478.742","band":"R","system":"Vega","magnitude":"16.1","e_magnitude":"0.1","telescope":"Piszkesteto","source":"2"}
+		]
+	}
+}

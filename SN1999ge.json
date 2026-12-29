@@ -1,0 +1,13 @@
+{
+	"SN1999ge":{
+		"name":"SN1999ge",
+		"sources":[
+			{"bibcode":"1999IAUC.7321....1S","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07321.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51482.3","magnitude":"19.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51509.2","magnitude":"17.2","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51510.2","magnitude":"16.9","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+		]
+	}
+}

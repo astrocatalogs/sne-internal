@@ -1,0 +1,11 @@
+{
+	"SN1991ag":{
+		"name":"SN1991ag",
+		"sources":[
+			{"bibcode":"1991IAUC.5287....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05287.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48416.19","band":"pg","magnitude":"15","telescope":"CTIO Curtis Schmidt","description":"approximate; unfiltered IIa-O plate","source":"1"}
+		]
+	}
+}

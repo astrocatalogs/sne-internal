@@ -5,7 +5,11 @@
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1995IAUC.6134....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06134.html","alias":"2"},
+			{"bibcode":"1995IAUC.6144....2T","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06144.html","alias":"3"},
+			{"bibcode":"1995IAUC.6153....4M","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06153.html","alias":"4"},
+			{"bibcode":"1995IAUC.6137....2B","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06137.html","alias":"5"}
 		],
 		"alias":[
 			{
@@ -458,7 +462,15 @@
 				"u_time":"MJD",
 				"upperlimit":true,
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"49689.5","e_time":"0.5","magnitude":"17","upperlimit":true,"observer":"R. Kushida","description":"band not stated; CCD","source":"2"},
+			{"u_time":"MJD","time":"49730.5","e_time":"0.5","magnitude":"17","upperlimit":true,"observer":"R. Kushida","description":"band not stated; CCD","source":"2"},
+			{"u_time":"MJD","time":"49742.5","e_time":"0.5","magnitude":"17","upperlimit":true,"observer":"R. Kushida","description":"band not stated; CCD","source":"2"},
+			{"u_time":"MJD","time":"49763.99","band":"H","system":"Vega","magnitude":"14.1","e_magnitude":"0.1","telescope":"Calar Alto 2.2m","instrument":"MAGIC","source":"3"},
+			{"u_time":"MJD","time":"49763.99","band":"K","system":"Vega","magnitude":"14.0","e_magnitude":"0.1","telescope":"Calar Alto 2.2m","instrument":"MAGIC","source":"3"},
+			{"u_time":"MJD","time":"49767.07","band":"R","system":"Vega","magnitude":"13.2","e_magnitude":"0.1","observer":"M. Blake and T. Fuller","source":"3"},
+			{"u_time":"MJD","time":"49768.99","magnitude":"13.08","observer":"S. Meister","description":"band not stated; comparison stars from Guide Star Catalogue","source":"5"},
+			{"u_time":"MJD","time":"49788.019","band":"R","system":"Vega","magnitude":"14.2","e_magnitude":"0.1","observer":"M. Blake et al.","source":"4"}
 		]
 	}
 }

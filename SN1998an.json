@@ -1,0 +1,22 @@
+{
+	"SN1998an":{
+		"name":"SN1998an",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6871....1B","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06871.html","alias":"1"},
+			{"bibcode":"1998IAUC.6877....3H","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06877.html","alias":"2"},
+			{"bibcode":"1998IAUC.6982....3B","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06982.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50909.871","magnitude":"15.3","observer":"R. Arbour","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50911.792","band":"V","system":"Vega","magnitude":"15.6","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"2"},
+			{"u_time":"MJD","time":"50914.819","band":"V","system":"Vega","magnitude":"15.6","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"2"},
+			{"u_time":"MJD","time":"50916.815","band":"V","system":"Vega","magnitude":"15.7","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"2"},
+			{"u_time":"MJD","time":"50917.856","band":"V","system":"Vega","magnitude":"15.6","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"2"},
+			{"u_time":"MJD","time":"50923.835","band":"V","system":"Vega","magnitude":"16.17","observer":"D. Hanzl","source":"3"},
+			{"u_time":"MJD","time":"50928.841","band":"V","system":"Vega","magnitude":"16.37","e_magnitude":"0.07","observer":"D. Hanzl","source":"3"}
+		]
+	}
+}

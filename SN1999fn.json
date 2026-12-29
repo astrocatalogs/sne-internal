@@ -1,0 +1,57 @@
+{
+	"SN1999fn":{
+		"name":"SN1999fn",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2003ApJ...594....1T","alias":"1"},
+			{"bibcode":"1999IAUC.7312....1T","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07312.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51459.59","band":"R","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"CFHT 3.6m","instrument":"CFHT12K","source":"1"},
+			{"u_time":"MJD","time":"51459.62","band":"I","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"CFHT 3.6m","instrument":"CFHT12K","source":"1"},
+			{"u_time":"MJD","time":"51485.5","e_time":"0.5","magnitude":"23.5","telescope":"CFHT 3.6m","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"51485.54","band":"I","system":"Vega","magnitude":"23.26","e_magnitude":"0.09","telescope":"CFHT 3.6m","instrument":"CFHT12K","source":"1"},
+			{"u_time":"MJD","time":"51494.30","band":"R","system":"Vega","magnitude":"22.93","e_magnitude":"0.04","telescope":"UH8K mosaic","source":"1"},
+			{"u_time":"MJD","time":"51494.32","band":"I","system":"Vega","magnitude":"22.52","e_magnitude":"0.12","telescope":"UH8K mosaic","source":"1"},
+			{"u_time":"MJD","time":"51496.58","band":"R","system":"Vega","magnitude":"22.78","e_magnitude":"0.06","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51496.59","band":"I","system":"Vega","magnitude":"22.31","e_magnitude":"0.10","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51496.61","band":"z","magnitude":"22.30","e_magnitude":"0.56","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51497.50","band":"R","system":"Vega","magnitude":"22.71","e_magnitude":"0.04","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51497.51","band":"I","system":"Vega","magnitude":"22.37","e_magnitude":"0.05","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51497.52","band":"z","magnitude":"22.02","e_magnitude":"0.26","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51498.52","band":"J","system":"Vega","magnitude":"22.30","e_magnitude":"0.20","telescope":"UKIRT 3.8m","instrument":"UFTI","source":"1"},
+			{"u_time":"MJD","time":"51501.34","band":"I","system":"Vega","magnitude":"22.59","e_magnitude":"0.12","telescope":"VATT 1.8m","source":"1"},
+			{"u_time":"MJD","time":"51501.36","band":"J","system":"Vega","magnitude":"22.22","e_magnitude":"0.05","telescope":"Keck 10m","instrument":"NIRC","source":"1"},
+			{"u_time":"MJD","time":"51512.29","band":"R","system":"Vega","magnitude":"23.17","e_magnitude":"0.08","telescope":"UH8K mosaic","source":"1"},
+			{"u_time":"MJD","time":"51512.32","band":"I","system":"Vega","magnitude":"22.55","e_magnitude":"0.15","telescope":"UH8K mosaic","source":"1"},
+			{"u_time":"MJD","time":"51512.49","band":"I","system":"Vega","magnitude":"22.79","e_magnitude":"0.07","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51512.54","band":"z","magnitude":"22.47","e_magnitude":"0.29","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51517.47","band":"I","system":"Vega","magnitude":"23.03","e_magnitude":"0.08","telescope":"Keck 10m","instrument":"LRIS","source":"1"},
+			{"u_time":"MJD","time":"51517.49","band":"z","magnitude":"22.41","e_magnitude":"0.05","telescope":"Keck 10m","instrument":"LRIS","source":"1"},
+			{"u_time":"MJD","time":"51517.53","band":"R","system":"Vega","magnitude":"23.32","e_magnitude":"0.12","telescope":"Keck 10m","instrument":"LRIS","source":"1"},
+			{"u_time":"MJD","time":"51518.27","band":"R","system":"Vega","magnitude":"23.49","e_magnitude":"0.08","telescope":"UH8K mosaic","source":"1"},
+			{"u_time":"MJD","time":"51518.28","band":"I","system":"Vega","magnitude":"22.97","e_magnitude":"0.12","telescope":"UH8K mosaic","source":"1"},
+			{"u_time":"MJD","time":"51518.33","band":"z","magnitude":"22.75","e_magnitude":"0.36","telescope":"UH8K mosaic","source":"1"},
+			{"u_time":"MJD","time":"51526.45","band":"J","system":"Vega","magnitude":"22.86","e_magnitude":"0.21","telescope":"Keck 10m","instrument":"NIRC","source":"1"},
+			{"u_time":"MJD","time":"51528.41","band":"I","system":"Vega","magnitude":"23.34","e_magnitude":"0.09","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51528.42","band":"z","magnitude":"23.38","e_magnitude":"0.27","telescope":"UKIRT 3.8m","instrument":"UFTI","source":"1"},
+			{"u_time":"MJD","time":"51529.44","band":"R","system":"Vega","magnitude":"24.28","e_magnitude":"0.06","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51530.30","band":"J","system":"Vega","magnitude":"22.53","e_magnitude":"0.39","telescope":"UKIRT 3.8m","instrument":"UFTI","source":"1"},
+			{"u_time":"MJD","time":"51530.32","band":"R","system":"Vega","magnitude":"24.19","e_magnitude":"0.03","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51530.37","band":"z","magnitude":"23.31","e_magnitude":"0.14","telescope":"UH 2.2m","source":"1"},
+			{"u_time":"MJD","time":"51545.30","band":"R","system":"Vega","magnitude":"24.92","e_magnitude":"0.27","telescope":"UH8K mosaic","source":"1"},
+			{"u_time":"MJD","time":"51570.24","band":"z","magnitude":"23.32","e_magnitude":"0.62","telescope":"Keck 10m","instrument":"LRIS","source":"1"},
+			{"u_time":"MJD","time":"51570.34","band":"I","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"Keck 10m","instrument":"LRIS","source":"1"},
+			{"u_time":"MJD","time":"51570.36","band":"R","system":"Vega","magnitude":"25.63","e_magnitude":"0.34","telescope":"Keck 10m","instrument":"LRIS","source":"1"},
+			{"u_time":"MJD","time":"51579.09","band":"I","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"VLT","instrument":"FORS","source":"1"},
+			{"u_time":"MJD","time":"51581.10","band":"R","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"VLT","instrument":"FORS","source":"1"},
+			{"u_time":"MJD","time":"51603.02","band":"R","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"VLT","instrument":"FORS","source":"1"},
+			{"u_time":"MJD","time":"51637.33","band":"R","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"HST","source":"1"},
+			{"u_time":"MJD","time":"51637.40","band":"I","system":"Vega","magnitude":"24.50","upperlimit":true,"telescope":"HST","source":"1"},
+			{"u_time":"MJD","time":"51637.47","band":"z","magnitude":"24.50","upperlimit":true,"telescope":"HST","source":"1"},
+			{"u_time":"MJD","time":"51873.35","band":"z","magnitude":"24.50","upperlimit":true,"telescope":"WIYN 3.5m","source":"1"}
+		]
+	}
+}

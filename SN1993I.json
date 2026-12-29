@@ -1,0 +1,15 @@
+{
+	"SN1993I":{
+		"name":"SN1993I",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1993IAUC.5728....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05728.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49063.02","magnitude":"21","telescope":"CERGA 0.9m Schmidt","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"49069.03","magnitude":"18.0","telescope":"CERGA 0.9m Schmidt","description":"band not stated","source":"1"}
+		]
+	}
+}

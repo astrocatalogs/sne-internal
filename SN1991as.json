@@ -1,10 +1,15 @@
 {
 	"SN1991as":{
 		"name":"SN1991as",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
-			{
-				"bibcode":"2011PhDT.......384S"
-			}
+			{"bibcode":"2011PhDT.......384S","alias":"1"},
+			{"bibcode":"1991IAUC.5336....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05336.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48487.5","e_time":"0.5","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"2"}
 		],
 		"redshift":[
 			{

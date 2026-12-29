@@ -1,0 +1,16 @@
+{
+	"SN1999go":{
+		"name":"SN1999go",
+		"sources":[
+			{"bibcode":"1999IAUC.7337....1P","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07337.html","alias":"1"},
+			{"bibcode":"1999IAUC.7339....4S","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07339.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51527.2","magnitude":"18.5","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51539.04","band":"J","system":"Vega","magnitude":"15.25","e_magnitude":"0.04","telescope":"APO 3.5m","instrument":"GRIM II","description":"preliminary","source":"2"},
+			{"u_time":"MJD","time":"51539.04","band":"K","system":"Vega","magnitude":"14.80","e_magnitude":"0.06","telescope":"APO 3.5m","instrument":"GRIM II","description":"preliminary","source":"2"},
+			{"u_time":"MJD","time":"54873.19","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.148","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
+		]
+	}
+}

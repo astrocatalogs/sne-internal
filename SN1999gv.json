@@ -1,0 +1,14 @@
+{
+	"SN1999gv":{
+		"name":"SN1999gv",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2000IAUC.7405....2G","url":"https://www.cbat.eps.harvard.edu/iauc/07400/07405.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51248.17","band":"F606W","magnitude":"22.8","telescope":"HST","instrument":"WFPC2","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1994K":{
+		"name":"SN1994K",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1994IAUC.5972....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05972.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49443.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17.5","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"1"}
+		]
+	}
+}

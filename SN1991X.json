@@ -1,0 +1,18 @@
+{
+	"SN1991X":{
+		"name":"SN1991X",
+		"sources":[
+			{"bibcode":"1991IAUC.5258....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05258.html","alias":"1"},
+			{"bibcode":"1991IAUC.5263....2K","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05263.html","alias":"2"},
+			{"bibcode":"1991IAUC.5288....3P","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05288.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48366.5","e_time":"0.5","band":"visual","magnitude":"15.5","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48381.49","band":"visual","magnitude":"13.75","e_magnitude":"0.25","observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48383.445","band":"J","system":"Vega","magnitude":"13.262","e_magnitude":"0.009","description":"12.4 arcsec aperture","source":"2"},
+			{"u_time":"MJD","time":"48383.447","band":"H","system":"Vega","magnitude":"12.785","e_magnitude":"0.023","description":"12.4 arcsec aperture","source":"2"},
+			{"u_time":"MJD","time":"48383.449","band":"K","system":"Vega","magnitude":"12.529","e_magnitude":"0.022","description":"12.4 arcsec aperture","source":"2"},
+			{"u_time":"MJD","time":"48415.22","band":"visual","magnitude":"14.5","observer":"J. Mood","source":"3"}
+		]
+	}
+}

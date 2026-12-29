@@ -1,0 +1,21 @@
+{
+	"SN1996bu":{
+		"name":"SN1996bu",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6505....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06505.html","alias":"1"},
+			{"bibcode":"1996IAUC.6509....2A","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06509.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50401.212","magnitude":"18.0","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50401.793","magnitude":"17.3","observer":"R. Kushida","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50404.49","band":"V","system":"Vega","magnitude":"17.6","telescope":"Whipple Observatory 1.2m","source":"1"},
+			{"u_time":"MJD","time":"50404.49","band":"B","system":"Vega","magnitude":"18.1","telescope":"Whipple Observatory 1.2m","source":"1"},
+			{"u_time":"MJD","time":"50421.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.162","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"51480.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.129","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
+		]
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"SN1995F":{
+		"name":"SN1995F",
+		"sources":[
+			{"bibcode":"1995IAUC.6165....2V","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06165.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49754.918","magnitude":"14.3","observer":"A. Vagnozzi, G. Piermarini and V. Russo","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

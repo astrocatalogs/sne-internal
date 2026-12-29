@@ -1,0 +1,16 @@
+{
+	"SN1999be":{
+		"name":"SN1999be",
+		"sources":[
+			{"bibcode":"1999IAUC.7158....4Y","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07158.html","alias":"1"},
+			{"bibcode":"1999IAUC.7185....4S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07185.html","alias":"2"},
+			{"bibcode":"1999IAUC.7134....1N","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07134.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51247.5","e_time":"0.5","magnitude":"15.8","description":"band not stated","source":"3"},
+			{"u_time":"MJD","time":"51281.675","magnitude":"15.7","observer":"S. Yoshida and K. Kadota","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51284.662","magnitude":"15.6","observer":"S. Yoshida and K. Kadota","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51319.819","band":"R","system":"Vega","magnitude":"17.8","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"2"}
+		]
+	}
+}

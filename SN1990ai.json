@@ -1,0 +1,14 @@
+{
+	"SN1990ai":{
+		"name":"SN1990ai",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990IAUC.5147....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05147.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48221.08","magnitude":"19.5","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate","source":"1"}
+		]
+	}
+}

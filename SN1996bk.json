@@ -1,0 +1,20 @@
+{
+	"SN1996bk":{
+		"name":"SN1996bk",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6491....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06491.html","alias":"1"},
+			{"bibcode":"1996IAUC.6502....3C","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06502.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50368.79","band":"visual","magnitude":"14.75","e_magnitude":"0.25","observer":"P. Mazza and S. Pesci","source":"1"},
+			{"u_time":"MJD","time":"50369.82","band":"visual","magnitude":"13.9","source":"1"},
+			{"u_time":"MJD","time":"50370.80","band":"visual","magnitude":"14.1","source":"1"},
+			{"u_time":"MJD","time":"50376.18","band":"visual","magnitude":"14.1","observer":"J. Carvajal","source":"2"},
+			{"u_time":"MJD","time":"50388.91","band":"visual","magnitude":"14.0","observer":"J. M. San Juan","source":"2"},
+			{"u_time":"MJD","time":"50389.81","band":"visual","magnitude":"14.3","observer":"J. Carvajal","source":"2"}
+		]
+	}
+}

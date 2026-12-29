@@ -1,0 +1,11 @@
+{
+	"SN1996bm":{
+		"name":"SN1996bm",
+		"sources":[
+			{"bibcode":"1996IAUC.6492....2S","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06492.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50360.5","e_time":"0.5","magnitude":"20.5","telescope":"MSSSO 1.27m","description":"band not stated; approximate; V and R CCD images","source":"1"}
+		]
+	}
+}

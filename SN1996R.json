@@ -1,0 +1,20 @@
+{
+	"SN1996R":{
+		"name":"SN1996R",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998AJ....116.1009R","alias":"1"},
+			{"bibcode":"1996IAUC.6358....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06358.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50157.2","band":"B45","magnitude":"20.48","e_magnitude":"0.01","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50157.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20.6","telescope":"CTIO 4m","source":"2"},
+			{"u_time":"MJD","time":"50158.2","band":"B45","magnitude":"20.59","e_magnitude":"0.03","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50158.2","band":"V45","magnitude":"20.70","e_magnitude":"0.03","telescope":"CTIO 4m","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50167.2","band":"V","system":"Vega","magnitude":"21.62","e_magnitude":"0.04","telescope":"CTIO 1.5m","source":"1"},
+			{"u_time":"MJD","time":"50191.2","band":"B45","magnitude":"22.41","e_magnitude":"0.09","telescope":"ESO 1.5m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"}
+		]
+	}
+}

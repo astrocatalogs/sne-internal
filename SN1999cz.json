@@ -1,0 +1,12 @@
+{
+	"SN1999cz":{
+		"name":"SN1999cz",
+		"sources":[
+			{"bibcode":"1999IAUC.7214....1W","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07214.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51320.6","magnitude":"18","upperlimit":true,"telescope":"Perth-Lowell 0.61m","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"51350.53","magnitude":"16","telescope":"Perth-Lowell 0.61m","description":"band not stated; approximate; CCD","source":"1"}
+		]
+	}
+}

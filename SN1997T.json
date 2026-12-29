@@ -1,0 +1,11 @@
+{
+	"SN1997T":{
+		"name":"SN1997T",
+		"sources":[
+			{"bibcode":"1997IAUC.6543....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06543.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50470.619","magnitude":"17.6","observer":"R. Kushida","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

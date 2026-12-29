@@ -1,0 +1,11 @@
+{
+	"SN1992bh":{
+		"name":"SN1992bh",
+		"sources":[
+			{"bibcode":"1992IAUC.5645....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05645.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48916.32","band":"pg","magnitude":"17.3","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

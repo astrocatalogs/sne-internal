@@ -1,8 +1,26 @@
 {
 	"SN1996bw":{
 		"name":"SN1996bw",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"distinctfrom":[
-			"SN1997W"
+			{"value":"SN1997W"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6512....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06512.html","alias":"1"},
+			{"bibcode":"1996IAUC.6516....2F","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06516.html","alias":"2"},
+			{"bibcode":"1997IAUC.6551....1B","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06551.html","alias":"3"},
+			{"bibcode":"2021ApJ...908...75B","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50402.5","e_time":"0.5","magnitude":"19.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50413.5","e_time":"0.5","magnitude":"19.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50417.5","e_time":"0.5","magnitude":"17.5","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50419.5","e_time":"0.5","magnitude":"17.2","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50420.2","magnitude":"17.35","e_magnitude":"0.15","observer":"D. di Cicco","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50480.2","band":"V","system":"Vega","magnitude":"18.2","telescope":"Whipple Observatory 1.2m","source":"3"},
+			{"u_time":"MJD","time":"51834.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.206","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration A; from the web pages of K. Weiler","source":"4"}
 		]
 	}
 }

@@ -1,0 +1,25 @@
+{
+	"SN1996ae":{
+		"name":"SN1996ae",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6409....1V","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06409.html","alias":"1"},
+			{"bibcode":"1996IAUC.6411....3R","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06411.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50224.951","magnitude":"16.5","observer":"A. Vagnozzi, G. Piermarini and V. Russo","description":"band not stated; CCD","source":"1"},
+			{"u_time":"MJD","time":"50231.0","band":"U","system":"Vega","magnitude":"18.7","e_magnitude":"0.1","telescope":"CTIO 0.9m","description":"rough CCD magnitudes","source":"2"},
+			{"u_time":"MJD","time":"50231.0","band":"B","system":"Vega","magnitude":"18.8","telescope":"CTIO 0.9m","description":"rough CCD magnitudes","source":"2"},
+			{"u_time":"MJD","time":"50231.0","band":"V","system":"Vega","magnitude":"17.4","telescope":"CTIO 0.9m","description":"rough CCD magnitudes","source":"2"},
+			{"u_time":"MJD","time":"50231.0","band":"R","system":"Vega","magnitude":"18.3","telescope":"CTIO 0.9m","description":"rough CCD magnitudes","source":"2"},
+			{"u_time":"MJD","time":"50231.0","band":"I","system":"Vega","magnitude":"17.6","e_magnitude":"0.05","telescope":"CTIO 0.9m","description":"rough CCD magnitudes","source":"2"},
+			{"u_time":"MJD","time":"50245.09","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.292","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"50312.5","e_time":"0.5","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.279","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"3"},
+			{"u_time":"MJD","time":"50379.769","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.165","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"51346.5","e_time":"0.5","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.193","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"3"}
+		]
+	}
+}

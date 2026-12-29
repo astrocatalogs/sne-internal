@@ -1,0 +1,12 @@
+{
+	"SN1998cs":{
+		"name":"SN1998cs",
+		"sources":[
+			{"bibcode":"1998IAUC.6957....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06957.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50966.17","magnitude":"18.75","upperlimit":true,"telescope":"Puckett 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50994.14","magnitude":"17.0","telescope":"Puckett 0.60m","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"SN1993ak":{
+		"name":"SN1993ak",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1994IAUC.6000....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06000.html","alias":"1"},
+			{"bibcode":"1994IAUC.6004....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06004.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49061.08","band":"V","system":"Vega","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"49076.1","band":"B","system":"Vega","magnitude":"16.5","telescope":"Tautenburg Schmidt","source":"1"},
+			{"u_time":"MJD","time":"49104.0","band":"B","system":"Vega","magnitude":"18.5","telescope":"Tautenburg Schmidt","source":"1"}
+		]
+	}
+}

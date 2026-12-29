@@ -1,0 +1,14 @@
+{
+	"SN1993ah":{
+		"name":"SN1993ah",
+		"sources":[
+			{"bibcode":"1993IAUC.5895....1H","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05895.html","alias":"1"},
+			{"bibcode":"1993IAUC.5897....1B","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05897.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49307.13","band":"pg","magnitude":"17","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"49316.1","band":"B","system":"Vega","magnitude":"17.2","e_magnitude":"0.1","telescope":"ESO 0.9m Dutch","source":"2"},
+			{"u_time":"MJD","time":"49316.1","band":"V","system":"Vega","magnitude":"16.4","e_magnitude":"0.1","telescope":"ESO 0.9m Dutch","source":"2"}
+		]
+	}
+}

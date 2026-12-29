@@ -1,0 +1,16 @@
+{
+	"SN1996bz":{
+		"name":"SN1996bz",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6523....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06523.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50368.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"21.0","telescope":"CERGA 0.9m Schmidt","description":"uncertain; faintly visible at the limit of the photograph","source":"1"},
+			{"u_time":"MJD","time":"50390.9","band":"V","system":"Vega","magnitude":"19.3","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"50432.87","band":"V","system":"Vega","magnitude":"20.1","telescope":"CERGA 0.9m Schmidt","description":"uncertain; faintly visible near the limit of the photograph","source":"1"}
+		]
+	}
+}

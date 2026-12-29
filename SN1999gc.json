@@ -1,0 +1,16 @@
+{
+	"SN1999gc":{
+		"name":"SN1999gc",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7317....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07317.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51492.25","band":"pv","magnitude":"17.5","telescope":"Cerro El Roble Maksutov","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"51506.23","band":"B","system":"Vega","magnitude":"19.81","e_magnitude":"0.05","telescope":"CTIO 0.91m","source":"1"},
+			{"u_time":"MJD","time":"51506.23","band":"V","system":"Vega","magnitude":"18.65","e_magnitude":"0.05","telescope":"CTIO 0.91m","source":"1"}
+		]
+	}
+}

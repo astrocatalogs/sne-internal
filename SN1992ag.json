@@ -1,0 +1,11 @@
+{
+	"SN1992ag":{
+		"name":"SN1992ag",
+		"sources":[
+			{"bibcode":"1992IAUC.5555....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05555.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48802.127","band":"pg","magnitude":"16.5","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

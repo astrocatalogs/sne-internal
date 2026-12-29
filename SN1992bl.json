@@ -1,0 +1,14 @@
+{
+	"SN1992bl":{
+		"name":"SN1992bl",
+		"sources":[
+			{"bibcode":"1992IAUC.5660....2A","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05660.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48946.07","band":"pg","magnitude":"17","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"48949.08","band":"V","system":"Vega","magnitude":"17.2","observer":"A. U. Landolt","telescope":"CTIO 1m","source":"1"},
+			{"u_time":"MJD","time":"48949.08","band":"B","system":"Vega","magnitude":"17.27","observer":"A. U. Landolt","telescope":"CTIO 1m","source":"1"},
+			{"u_time":"MJD","time":"48949.08","band":"U","system":"Vega","magnitude":"17.13","observer":"A. U. Landolt","telescope":"CTIO 1m","source":"1"}
+		]
+	}
+}

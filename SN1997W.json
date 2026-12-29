@@ -1,0 +1,17 @@
+{
+	"SN1997W":{
+		"name":"SN1997W",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6551....1B","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06551.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50480.2","band":"V","system":"Vega","magnitude":"18.0","telescope":"Whipple Observatory 1.2m","source":"1"},
+			{"u_time":"MJD","time":"51479.28","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.106","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"51834.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.206","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration A; from the web pages of K. Weiler","source":"2"}
+		]
+	}
+}

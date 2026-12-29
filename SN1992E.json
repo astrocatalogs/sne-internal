@@ -1,0 +1,14 @@
+{
+	"SN1992E":{
+		"name":"SN1992E",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5446....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05446.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48648.6","band":"R","system":"Vega","magnitude":"20","telescope":"UK Schmidt","description":"approximate; estimated on a red film","source":"1"}
+		]
+	}
+}

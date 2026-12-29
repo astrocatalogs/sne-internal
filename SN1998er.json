@@ -1,0 +1,15 @@
+{
+	"SN1998er":{
+		"name":"SN1998er",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.7046....2B","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07046.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51121.491","band":"R","system":"Vega","magnitude":"17.4","source":"1"},
+			{"u_time":"MJD","time":"51121.491","band":"V","system":"Vega","magnitude":"18.6","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,52 @@
+{
+	"SN1998aq":{
+		"name":"SN1998aq",
+		"sources":[
+			{"bibcode":"1998IAUC.6875....1H","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06875.html","alias":"1"},
+			{"bibcode":"1998IAUC.6880....2G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06880.html","alias":"2"},
+			{"bibcode":"1998IAUC.6909....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06909.html","alias":"3"},
+			{"bibcode":"1998IAUC.6937....2H","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06937.html","alias":"4"},
+			{"bibcode":"1998IAUC.6978....4H","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06978.html","alias":"5"},
+			{"bibcode":"1998IAUC.7070....3M","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07070.html","alias":"6"},
+			{"bibcode":"1999IAUC.7103....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07103.html","alias":"7"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50916.080","magnitude":"14.9","observer":"M. Armstrong","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50916.814","magnitude":"14.5","observer":"R. Arbour","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50918.91","magnitude":"14.2","observer":"K. Hornoch","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"50918.93","magnitude":"14.0","observer":"G. Hurst","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"50918.96","magnitude":"14.1","observer":"J. Shanklin","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"50920.14","band":"V","system":"Vega","magnitude":"13.35","description":"measured relative to a star of V = 13","source":"2"},
+			{"u_time":"MJD","time":"50920.20","magnitude":"13.7","observer":"C. E. Spratt","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"50920.83","magnitude":"13.1","observer":"M. Plsek","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"50920.98","magnitude":"12.8","observer":"J. Shanklin","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"50921.14","band":"V","system":"Vega","magnitude":"13.07","description":"measured relative to a star of V = 13","source":"2"},
+			{"u_time":"MJD","time":"50922.14","band":"V","system":"Vega","magnitude":"12.86","description":"measured relative to a star of V = 13","source":"2"},
+			{"u_time":"MJD","time":"50922.89","magnitude":"12.7","observer":"P. Schmeer","description":"band not stated","source":"2"},
+			{"u_time":"MJD","time":"50923.16","band":"V","system":"Vega","magnitude":"12.67","description":"measured relative to a star of V = 13","source":"2"},
+			{"u_time":"MJD","time":"50940.862","magnitude":"12.9","observer":"G. Masi","description":"band not stated","source":"3"},
+			{"u_time":"MJD","time":"50941.915","band":"V","system":"Vega","magnitude":"12.53","observer":"D. Hanzl","source":"3"},
+			{"u_time":"MJD","time":"50941.99","magnitude":"12.8","observer":"L. Boschini","description":"band not stated","source":"3"},
+			{"u_time":"MJD","time":"50942.898","magnitude":"13.0","observer":"G. Masi","description":"band not stated","source":"3"},
+			{"u_time":"MJD","time":"50942.94","magnitude":"13.5","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"6"},
+			{"u_time":"MJD","time":"50949.899","magnitude":"13.3","observer":"G. Masi","description":"band not stated","source":"3"},
+			{"u_time":"MJD","time":"50953.912","band":"V","system":"Vega","magnitude":"13.1","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"4"},
+			{"u_time":"MJD","time":"50955.863","magnitude":"13.4","observer":"G. Masi","description":"band not stated; unfiltered CCD","source":"6"},
+			{"u_time":"MJD","time":"50961.915","band":"V","system":"Vega","magnitude":"13.5","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"4"},
+			{"u_time":"MJD","time":"50962.940","band":"V","system":"Vega","magnitude":"13.56","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"4"},
+			{"u_time":"MJD","time":"50964.947","band":"V","system":"Vega","magnitude":"13.65","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"4"},
+			{"u_time":"MJD","time":"50966.921","band":"V","system":"Vega","magnitude":"13.67","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"4"},
+			{"u_time":"MJD","time":"50971.908","band":"V","system":"Vega","magnitude":"14.0","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"4"},
+			{"u_time":"MJD","time":"50973.906","band":"V","system":"Vega","magnitude":"13.90","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"4"},
+			{"u_time":"MJD","time":"50981.955","band":"V","system":"Vega","magnitude":"14.23","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"5"},
+			{"u_time":"MJD","time":"50983.966","band":"V","system":"Vega","magnitude":"14.4","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"5"},
+			{"u_time":"MJD","time":"50984.906","band":"V","system":"Vega","magnitude":"14.4","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"5"},
+			{"u_time":"MJD","time":"50985.948","band":"V","system":"Vega","magnitude":"14.3","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"5"},
+			{"u_time":"MJD","time":"50989.971","band":"V","system":"Vega","magnitude":"14.4","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"5"},
+			{"u_time":"MJD","time":"50993.967","band":"V","system":"Vega","magnitude":"14.45","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"5"},
+			{"u_time":"MJD","time":"51014.977","band":"V","system":"Vega","magnitude":"14.86","observer":"D. Hanzl","description":"magnitude scale from GSC stars","source":"5"},
+			{"u_time":"MJD","time":"51137.139","band":"V","system":"Vega","magnitude":"19.0","e_magnitude":"0.2","observer":"L. Kiss and K. Sarneczky","source":"6"},
+			{"u_time":"MJD","time":"51199.999","magnitude":"19.6","e_magnitude":"0.4","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"7"}
+		]
+	}
+}

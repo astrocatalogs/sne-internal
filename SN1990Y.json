@@ -1,0 +1,14 @@
+{
+	"SN1990Y":{
+		"name":"SN1990Y",
+		"sources":[
+			{"bibcode":"1990IAUC.5080....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05080.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48125.36","band":"B","system":"Vega","magnitude":"18","telescope":"CTIO Curtis Schmidt","description":"estimated on a 103a-O plate with GG385 filter","source":"1"},
+			{"u_time":"MJD","time":"48132.40","band":"V","system":"Vega","magnitude":"17.7","telescope":"CTIO 0.9m","description":"preliminary","source":"1"},
+			{"u_time":"MJD","time":"48132.40","band":"B","system":"Vega","magnitude":"18.5","telescope":"CTIO 0.9m","description":"preliminary","source":"1"},
+			{"u_time":"MJD","time":"48132.40","band":"R","system":"Vega","magnitude":"17.5","telescope":"CTIO 0.9m","description":"preliminary","source":"1"}
+		]
+	}
+}

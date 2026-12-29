@@ -1,0 +1,25 @@
+{
+	"SN1997dq":{
+		"name":"SN1997dq",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6770....2N","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06770.html","alias":"1"},
+			{"bibcode":"1998IAUC.6832....3D","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06832.html","alias":"2"},
+			{"bibcode":"1997IAUC.6785....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06785.html","alias":"3"},
+			{"bibcode":"1998IAUC.6853....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06853.html","alias":"4"},
+			{"bibcode":"1998IAUC.6823....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06823.html","alias":"5"},
+			{"bibcode":"2021ApJ...908...75B","alias":"6"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50754.5","e_time":"0.5","magnitude":"15.0","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50790.04","magnitude":"16.2","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50849.96","magnitude":"16.9","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"5"},
+			{"u_time":"MJD","time":"50854.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.096","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"6"},
+			{"u_time":"MJD","time":"50875.24","magnitude":"16.8","observer":"T. Doi","description":"band not stated; unfiltered","source":"2"},
+			{"u_time":"MJD","time":"50898.92","magnitude":"17.6","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"50973.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.188","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"6"}
+		]
+	}
+}

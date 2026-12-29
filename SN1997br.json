@@ -1,11 +1,15 @@
 {
 	"SN1997br":{
 		"name":"SN1997br",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1997IAUC.6623....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06623.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -203,7 +207,10 @@
 				"telescope":"ESO 3.6m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"50456.5","e_time":"0.5","magnitude":"18.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50548.6","magnitude":"14.5","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50549.6","magnitude":"14.2","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"2"}
 		]
 	}
 }

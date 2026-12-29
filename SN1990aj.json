@@ -1,0 +1,29 @@
+{
+	"SN1990aj":{
+		"name":"SN1990aj",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1991IAUC.5179....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05179.html","alias":"1"},
+			{"bibcode":"1991IAUC.5178....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05178.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47827.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"19.5","upperlimit":true,"telescope":"UK Schmidt","source":"1"},
+			{"u_time":"MJD","time":"47913.5","e_time":"0.5","band":"visual","magnitude":"14","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48091.5","e_time":"0.5","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48120.5","e_time":"0.5","band":"visual","magnitude":"15","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48156.5","e_time":"0.5","band":"visual","magnitude":"15","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48166.5","e_time":"0.5","band":"visual","magnitude":"15","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48174.5","e_time":"0.5","band":"visual","magnitude":"15","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48186.5","e_time":"0.5","band":"visual","magnitude":"15","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48204.5","e_time":"0.5","band":"visual","magnitude":"15","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48218.5","e_time":"0.5","band":"visual","magnitude":"15","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48231.49","magnitude":"18","telescope":"Uppsala Southern Schmidt","description":"band not stated; approximate; T-Max 400 film","source":"2"},
+			{"u_time":"MJD","time":"48236.5","e_time":"0.5","band":"visual","magnitude":"15","upperlimit":true,"observer":"R. Evans","source":"1"},
+			{"u_time":"MJD","time":"48243.69","magnitude":"18","telescope":"Uppsala Southern Schmidt","description":"band not stated; approximate; unfiltered Tech Pan film","source":"2"},
+			{"u_time":"MJD","time":"48286.1","band":"V","system":"Vega","magnitude":"19.1","telescope":"ESO 2.2m","description":"preliminary","source":"2"},
+			{"u_time":"MJD","time":"48286.1","band":"R","system":"Vega","magnitude":"18.4","telescope":"ESO 2.2m","description":"preliminary","source":"2"}
+		]
+	}
+}

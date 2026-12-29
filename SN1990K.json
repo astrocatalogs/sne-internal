@@ -5,7 +5,8 @@
 			{
 				"bibcode":"1995A&A...293..723C",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"}
 		],
 		"alias":[
 			{
@@ -576,7 +577,9 @@
 				"telescope":"3.6m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"48041.5","e_time":"0.5","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.149","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"49023.93","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.114","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"}
 		]
 	}
 }

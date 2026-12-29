@@ -1,0 +1,23 @@
+{
+	"SN1997ab":{
+		"name":"SN1997ab",
+		"sources":[
+			{"bibcode":"1997IAUC.6589....1H","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06589.html","alias":"1"},
+			{"bibcode":"1998IAUC.7058....2S","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07058.html","alias":"2"},
+			{"bibcode":"1999IAUC.7141....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07141.html","alias":"3"},
+			{"bibcode":"2021ApJ...908...75B","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50141.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"14.7","e_magnitude":"0.5","telescope":"Hamburg Schmidt","description":"from an objective prism spectrum","source":"1"},
+			{"u_time":"MJD","time":"50714.5","e_time":"0.5","frequency":"4.80","u_frequency":"GHz","fluxdensity":"0.125","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"4"},
+			{"u_time":"MJD","time":"50854.5","e_time":"0.5","frequency":"8.60","u_frequency":"GHz","fluxdensity":"0.251","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"4"},
+			{"u_time":"MJD","time":"50973.5","e_time":"0.5","frequency":"8.60","u_frequency":"GHz","fluxdensity":"0.193","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"4"},
+			{"u_time":"MJD","time":"51138.4","band":"B","system":"Vega","magnitude":"20.02","telescope":"WIYN 3.5m","source":"2"},
+			{"u_time":"MJD","time":"51138.4","band":"V","system":"Vega","magnitude":"19.92","telescope":"WIYN 3.5m","source":"2"},
+			{"u_time":"MJD","time":"51138.4","band":"R","system":"Vega","magnitude":"18.74","telescope":"WIYN 3.5m","source":"2"},
+			{"u_time":"MJD","time":"51248.6","band":"B","system":"Vega","magnitude":"20.78","telescope":"WIYN 3.5m","source":"3"},
+			{"u_time":"MJD","time":"51248.6","band":"V","system":"Vega","magnitude":"20.36","telescope":"WIYN 3.5m","source":"3"},
+			{"u_time":"MJD","time":"51248.6","band":"R","system":"Vega","magnitude":"19.46","telescope":"WIYN 3.5m","source":"3"}
+		]
+	}
+}

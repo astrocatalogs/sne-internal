@@ -5,7 +5,8 @@
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1992IAUC.5468....1H","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05468.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -53,7 +54,8 @@
 				"telescope":"MPG/ESO 2.2m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"48687.3","band":"V","system":"Vega","magnitude":"16.23","observer":"N. Suntzeff","telescope":"CTIO 4m","source":"2"}
 		]
 	}
 }

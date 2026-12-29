@@ -1,0 +1,22 @@
+{
+	"SN1996aq":{
+		"name":"SN1996aq",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6454....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06454.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50312.487","magnitude":"15.9","e_magnitude":"0.2","observer":"M. Aoki","description":"band not stated; CCD","source":"1"},
+			{"u_time":"MJD","time":"50313.444","magnitude":"15.0","observer":"R. and Y. Kushida","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50313.98","band":"V","system":"Vega","magnitude":"14.7","telescope":"ESO 0.9m Dutch","source":"1"},
+			{"u_time":"MJD","time":"50313.98","band":"B","system":"Vega","magnitude":"15.3","telescope":"ESO 0.9m Dutch","description":"from the color B-V","source":"1"},
+			{"u_time":"MJD","time":"50313.98","band":"R","system":"Vega","magnitude":"14.5","telescope":"ESO 0.9m Dutch","description":"from the color V-R","source":"1"},
+			{"u_time":"MJD","time":"50313.98","band":"I","system":"Vega","magnitude":"14.5","telescope":"ESO 0.9m Dutch","description":"from the color R-I","source":"1"},
+			{"u_time":"MJD","time":"50313.98","band":"U","system":"Vega","magnitude":"15.4","telescope":"ESO 0.9m Dutch","description":"from the color U-B","source":"1"},
+			{"u_time":"MJD","time":"50361.94","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.205","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"}
+		]
+	}
+}

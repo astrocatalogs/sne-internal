@@ -1,0 +1,14 @@
+{
+	"SN1996F":{
+		"name":"SN1996F",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6332....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06332.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50127.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"22.5","telescope":"CTIO 4m","source":"1"}
+		]
+	}
+}

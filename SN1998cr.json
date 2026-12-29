@@ -1,0 +1,15 @@
+{
+	"SN1998cr":{
+		"name":"SN1998cr",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6956....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06956.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50988.2","magnitude":"18.75","upperlimit":true,"telescope":"Puckett 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50993.10","magnitude":"17.5","telescope":"Puckett 0.60m","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

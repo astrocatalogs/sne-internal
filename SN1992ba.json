@@ -1,0 +1,16 @@
+{
+	"SN1992ba":{
+		"name":"SN1992ba",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5625....2E","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05625.html","alias":"1"},
+			{"bibcode":"1992IAUC.5632....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05632.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48882.7","band":"I","system":"Vega","magnitude":"19","upperlimit":true,"telescope":"UK Schmidt","source":"2"},
+			{"u_time":"MJD","time":"48895.75","band":"visual","magnitude":"14.0","observer":"R. Evans","description":"approximate","source":"1"}
+		]
+	}
+}

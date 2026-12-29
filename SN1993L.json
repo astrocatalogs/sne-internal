@@ -5,7 +5,9 @@
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1993IAUC.5780....1E","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05780.html","alias":"2"},
+			{"bibcode":"1993IAUC.5782....1D","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05782.html","alias":"3"}
 		],
 		"alias":[
 			{
@@ -787,7 +789,11 @@
 				"u_time":"MJD",
 				"upperlimit":true,
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"49107.8","band":"visual","magnitude":"14","observer":"R. Evans","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"49108.79","band":"J","system":"Vega","magnitude":"15.2","telescope":"AAT 3.9m","instrument":"IRIS","source":"3"},
+			{"u_time":"MJD","time":"49108.79","band":"H","system":"Vega","magnitude":"13.7","telescope":"AAT 3.9m","instrument":"IRIS","source":"3"},
+			{"u_time":"MJD","time":"49108.79","band":"K","system":"Vega","magnitude":"13.8","telescope":"AAT 3.9m","instrument":"IRIS","source":"3"}
 		]
 	}
 }

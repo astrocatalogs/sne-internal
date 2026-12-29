@@ -1,0 +1,20 @@
+{
+	"SN1992bd":{
+		"name":"SN1992bd",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5638....1S","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05638.html","alias":"1"},
+			{"bibcode":"2021ApJ...908...75B","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48907.26","band":"V","system":"Vega","magnitude":"15","telescope":"CTIO 0.9m","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"48926.24","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.081","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"49011.05","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.132","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"49023.93","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.141","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"49477.74","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.249","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration A","source":"2"},
+			{"u_time":"MJD","time":"49726.06","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration C","source":"2"}
+		]
+	}
+}

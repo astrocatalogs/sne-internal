@@ -1,0 +1,20 @@
+{
+	"SN1996W":{
+		"name":"SN1996W",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6380....2S","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06380.html","alias":"1"},
+			{"bibcode":"1996IAUC.6379....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06379.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50183.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16","telescope":"BAO 0.60m","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"50186.1","band":"V","system":"Vega","magnitude":"15.1","description":"provisional","source":"1"},
+			{"u_time":"MJD","time":"50379.769","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.19","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"50471.5","e_time":"0.5","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.264","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"3"},
+			{"u_time":"MJD","time":"50822.5","e_time":"0.5","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.208","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"3"}
+		]
+	}
+}

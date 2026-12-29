@@ -5,7 +5,10 @@
 			{
 				"bibcode":"2004AJ....128.3034K",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1991IAUC.5400....1K","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05400.html","alias":"2"},
+			{"bibcode":"1991IAUC.5408....1D","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05408.html","alias":"3"},
+			{"bibcode":"1992IAUC.5447....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05447.html","alias":"4"}
 		],
 		"alias":[
 			{
@@ -76,7 +79,17 @@
 				"telescope":"KPNO 1.3m + SQIID",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"48577.802","band":"pv","magnitude":"15.1","upperlimit":true,"observer":"Y. Kushida","source":"2"},
+			{"u_time":"MJD","time":"48599.844","band":"visual","magnitude":"14","observer":"R. Kushida","source":"2"},
+			{"u_time":"MJD","time":"48604.167","band":"visual","magnitude":"13.8","observer":"S. Pesci","source":"3"},
+			{"u_time":"MJD","time":"48605.35","band":"V","system":"Vega","magnitude":"14.03","telescope":"CTIO 4m","description":"from spectrophotometry","source":"3"},
+			{"u_time":"MJD","time":"48605.35","band":"B","system":"Vega","magnitude":"14.89","telescope":"CTIO 4m","description":"from spectrophotometry","source":"3"},
+			{"u_time":"MJD","time":"48605.52","band":"visual","magnitude":"13.9","observer":"W. Johnson","source":"3"},
+			{"u_time":"MJD","time":"48607.35","band":"V","system":"Vega","magnitude":"14.05","telescope":"CTIO 0.9m","description":"preliminary","source":"3"},
+			{"u_time":"MJD","time":"48607.35","band":"B","system":"Vega","magnitude":"14.94","telescope":"CTIO 0.9m","description":"preliminary","source":"3"},
+			{"u_time":"MJD","time":"48653.2","band":"B","system":"Vega","magnitude":"17.5","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"4"},
+			{"u_time":"MJD","time":"48654.2","band":"B","system":"Vega","magnitude":"17.5","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"4"}
 		]
 	}
 }

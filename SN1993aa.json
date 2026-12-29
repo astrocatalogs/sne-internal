@@ -2,9 +2,11 @@
 	"SN1993aa":{
 		"name":"SN1993aa",
 		"sources":[
-			{
-				"bibcode":"2011PhDT.......384S"
-			}
+			{"bibcode":"2011PhDT.......384S","alias":"1"},
+			{"bibcode":"1993IAUC.5871....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05871.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49249.13","band":"V","system":"Vega","magnitude":"17.75","e_magnitude":"0.25","telescope":"CERGA 0.9m Schmidt","source":"2"}
 		],
 		"redshift":[
 			{

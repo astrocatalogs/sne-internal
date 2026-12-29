@@ -1,0 +1,11 @@
+{
+	"SN1992bj":{
+		"name":"SN1992bj",
+		"sources":[
+			{"bibcode":"1992IAUC.5656....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05656.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48912.90","magnitude":"19.75","e_magnitude":"0.25","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate","source":"1"}
+		]
+	}
+}

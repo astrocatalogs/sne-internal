@@ -1,0 +1,11 @@
+{
+	"SN1993W":{
+		"name":"SN1993W",
+		"sources":[
+			{"bibcode":"1993IAUC.5848....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05848.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49217.06","band":"V","system":"Vega","magnitude":"17","telescope":"CERGA 0.9m Schmidt","source":"1"}
+		]
+	}
+}

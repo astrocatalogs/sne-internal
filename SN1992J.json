@@ -1,0 +1,11 @@
+{
+	"SN1992J":{
+		"name":"SN1992J",
+		"sources":[
+			{"bibcode":"1992IAUC.5467....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05467.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48686.3","band":"V","system":"Vega","magnitude":"18.35","observer":"K. Janes","telescope":"CTIO 0.9m","source":"1"}
+		]
+	}
+}

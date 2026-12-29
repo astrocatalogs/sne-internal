@@ -1,0 +1,17 @@
+{
+	"SN1997dp":{
+		"name":"SN1997dp",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6768....1A","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06768.html","alias":"1"},
+			{"bibcode":"1997IAUC.6777....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06777.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50753.10","magnitude":"17.8","e_magnitude":"0.4","observer":"D. Christen","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50753.93","magnitude":"17.9","e_magnitude":"0.4","observer":"D. Christen","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50755.89","magnitude":"17.9","observer":"S. Moretti","description":"band not stated; GSC reference stars","source":"2"}
+		]
+	}
+}

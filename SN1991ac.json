@@ -1,0 +1,15 @@
+{
+	"SN1991ac":{
+		"name":"SN1991ac",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1991IAUC.5270....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05270.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48282.2","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","description":"band not stated; Tech Pan film","source":"1"},
+			{"u_time":"MJD","time":"48353.0","magnitude":"21","upperlimit":true,"telescope":"CERGA 0.9m Schmidt","description":"band not stated","source":"1"}
+		]
+	}
+}

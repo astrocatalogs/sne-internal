@@ -1,0 +1,14 @@
+{
+	"SN1996co":{
+		"name":"SN1996co",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.7029....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07029.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50437.5","e_time":"0.5","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"band not stated","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1996ca":{
+		"name":"SN1996ca",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6523....2N","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06523.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50432.462","magnitude":"16.5","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

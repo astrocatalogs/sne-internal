@@ -1,0 +1,16 @@
+{
+	"SN1991bl":{
+		"name":"SN1991bl",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1993IAUC.5845....3P","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05845.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48442.93","band":"V","system":"Vega","magnitude":"17.5","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"48503.90","magnitude":"20.5","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate","source":"1"},
+			{"u_time":"MJD","time":"48504.88","magnitude":"20.5","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate","source":"1"}
+		]
+	}
+}

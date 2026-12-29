@@ -5,7 +5,10 @@
 			{
 				"bibcode":"1993AJ....106.1101F",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1992IAUC.5452....1K","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05452.html","alias":"2"},
+			{"bibcode":"1992IAUC.5458....1I","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05458.html","alias":"3"},
+			{"bibcode":"1992IAUC.5470....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05470.html","alias":"4"}
 		],
 		"alias":[
 			{
@@ -908,7 +911,19 @@
 				"magnitude":"17.50",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"48659.5","e_time":"0.5","band":"visual","magnitude":"13","upperlimit":true,"observer":"R. Kushida","source":"2"},
+			{"u_time":"MJD","time":"48661.60","band":"pv","magnitude":"14","observer":"S. Sasaki","description":"approximate; T-Max 400 film","source":"2"},
+			{"u_time":"MJD","time":"48665.75","magnitude":"14","observer":"S. Sasaki","description":"band not stated; approximate; T-Max 400 film","source":"2"},
+			{"u_time":"MJD","time":"48666.54","magnitude":"13.5","observer":"Y. and R. Kushida","description":"band not stated; approximate","source":"2"},
+			{"u_time":"MJD","time":"48668.677","band":"pv","magnitude":"13.9","source":"3"},
+			{"u_time":"MJD","time":"48673.85","band":"visual","magnitude":"12.7","observer":"P. Pujol","source":"3"},
+			{"u_time":"MJD","time":"48674.90","band":"visual","magnitude":"12.7","observer":"P. Pujol","source":"3"},
+			{"u_time":"MJD","time":"48674.957","band":"visual","magnitude":"13.2","observer":"M. Villi and G. Cortini","source":"3"},
+			{"u_time":"MJD","time":"48675.95","band":"visual","magnitude":"12.8","observer":"J. Ripero","source":"3"},
+			{"u_time":"MJD","time":"48677.95","band":"visual","magnitude":"13.5","observer":"A. Mizser","source":"4"},
+			{"u_time":"MJD","time":"48681.795","band":"visual","magnitude":"13.9","observer":"M. Tombelli","source":"4"},
+			{"u_time":"MJD","time":"48688.806","band":"visual","magnitude":"14.0","observer":"S. Korth","source":"4"}
 		]
 	}
 }

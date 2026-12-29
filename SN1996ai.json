@@ -1,0 +1,17 @@
+{
+	"SN1996ai":{
+		"name":"SN1996ai",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6422....1B","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06422.html","alias":"1"},
+			{"bibcode":"1996IAUC.6427....3P","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06427.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50215.5","e_time":"0.5","magnitude":"16.5","upperlimit":true,"observer":"R. and Y. Kushida","description":"band not stated; CCD","source":"1"},
+			{"u_time":"MJD","time":"50247.9","band":"visual","magnitude":"15.0","upperlimit":true,"observer":"P. Mazza","source":"2"},
+			{"u_time":"MJD","time":"50253.472","magnitude":"13.0","observer":"R. and Y. Kushida","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

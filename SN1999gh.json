@@ -1,0 +1,21 @@
+{
+	"SN1999gh":{
+		"name":"SN1999gh",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7328....1N","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07328.html","alias":"1"},
+			{"bibcode":"2000IAUC.7341....4Y","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07341.html","alias":"2"},
+			{"bibcode":"2000IAUC.7347....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07347.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51515.806","band":"pg","magnitude":"14.6","observer":"K. Takamizawa","description":"T-Max 400 film","source":"1"},
+			{"u_time":"MJD","time":"51517.819","magnitude":"14.8","observer":"R. Kushida","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51518.775","magnitude":"14.7","observer":"S. Yoshida and K. Kadota","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51521.781","magnitude":"15.0","observer":"S. Yoshida and K. Kadota","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51539.765","magnitude":"15.6","observer":"S. Yoshida and K. Kadota","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51544.020","magnitude":"16.7","e_magnitude":"0.3","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"3"}
+		]
+	}
+}

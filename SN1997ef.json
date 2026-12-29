@@ -1,0 +1,29 @@
+{
+	"SN1997ef":{
+		"name":"SN1997ef",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6797....2W","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06797.html","alias":"1"},
+			{"bibcode":"1998IAUC.6823....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06823.html","alias":"2"},
+			{"bibcode":"1997IAUC.6783....1H","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06783.html","alias":"3"},
+			{"bibcode":"2002PASP..114..403L","alias":"4"},
+			{"bibcode":"2021ApJ...908...75B","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50760.5","e_time":"0.5","magnitude":"17.5","upperlimit":true,"observer":"W. D. Li","description":"band not stated; uncertain","source":"3"},
+			{"u_time":"MJD","time":"50786.8","band":"R","system":"Vega","magnitude":"16.4","telescope":"BAO","source":"1"},
+			{"u_time":"MJD","time":"50793.7","band":"R","system":"Vega","magnitude":"16.1","telescope":"BAO","source":"1"},
+			{"u_time":"MJD","time":"50794.7","band":"R","system":"Vega","magnitude":"16.1","telescope":"BAO","source":"1"},
+			{"u_time":"MJD","time":"50795.8","band":"R","system":"Vega","magnitude":"16.2","telescope":"BAO","source":"1"},
+			{"u_time":"MJD","time":"50798.8","band":"R","system":"Vega","magnitude":"16.3","telescope":"BAO","source":"1"},
+			{"u_time":"MJD","time":"50804.8","band":"R","system":"Vega","magnitude":"16.3","telescope":"BAO","source":"1"},
+			{"u_time":"MJD","time":"50806.7","band":"R","system":"Vega","magnitude":"16.2","telescope":"BAO","source":"1"},
+			{"u_time":"MJD","time":"50808.8","band":"R","system":"Vega","magnitude":"16.2","telescope":"BAO","source":"1"},
+			{"u_time":"MJD","time":"50849.94","magnitude":"17.6","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51881.61","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.092","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"5"},
+			{"u_time":"MJD","time":"52027.50","band":"I","system":"Vega","magnitude":"20.00","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","description":"measured in F814W","source":"4"}
+		]
+	}
+}

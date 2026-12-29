@@ -1,0 +1,13 @@
+{
+	"SN1998D":{
+		"name":"SN1998D",
+		"sources":[
+			{"bibcode":"1998IAUC.6815....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06815.html","alias":"1"},
+			{"bibcode":"1998IAUC.6823....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06823.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50818.5","e_time":"0.5","magnitude":"18.5","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50851.17","magnitude":"15.8","observer":"L. Boschini","description":"band not stated; unfiltered CCD","source":"2"}
+		]
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"SN1995ao":{
+		"name":"SN1995ao",
+		"sources":[
+			{"bibcode":"1998AJ....116.1009R","alias":"1"},
+			{"bibcode":"1995IAUC.6267....1K","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06267.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50018.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"22.5","upperlimit":true,"source":"2"},
+			{"u_time":"MJD","time":"50039.1","band":"B45","magnitude":"21.42","e_magnitude":"0.05","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50046.1","band":"B45","magnitude":"21.30","e_magnitude":"0.03","telescope":"WIYN","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50046.1","band":"V45","magnitude":"21.10","e_magnitude":"0.13","telescope":"WIYN","description":"high-z filter V45 (V at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50051.1","band":"B45","magnitude":"21.24","e_magnitude":"0.05","telescope":"CTIO 4m","description":"high-z filter B45 (B at redshift 0.45)","source":"1"},
+			{"u_time":"MJD","time":"50051.1","band":"B35","magnitude":"21.52","e_magnitude":"0.05","telescope":"CTIO 4m","description":"high-z filter B35 (B at redshift 0.35)","source":"1"},
+			{"u_time":"MJD","time":"50051.1","band":"V35","magnitude":"21.12","e_magnitude":"0.03","telescope":"CTIO 4m","description":"high-z filter V35 (V at redshift 0.35)","source":"1"}
+		]
+	}
+}

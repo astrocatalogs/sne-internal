@@ -1,0 +1,17 @@
+{
+	"SN1999X":{
+		"name":"SN1999X",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7105....1S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07105.html","alias":"1"},
+			{"bibcode":"1999IAUC.7144....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07144.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51201.23","magnitude":"16.1","telescope":"Tenagra 0.35m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51205.13","magnitude":"15.3","telescope":"Tenagra 0.35m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51255.835","band":"V","system":"Vega","magnitude":"18.3","e_magnitude":"0.4","observer":"L. Kiss and B. Csak","telescope":"Piszkesteto","source":"2"}
+		]
+	}
+}

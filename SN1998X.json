@@ -1,0 +1,14 @@
+{
+	"SN1998X":{
+		"name":"SN1998X",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6847....1W","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06847.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50885.88","band":"R","system":"Vega","magnitude":"17","telescope":"Perth-Lowell 0.61m","source":"1"}
+		]
+	}
+}

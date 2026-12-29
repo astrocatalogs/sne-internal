@@ -1,0 +1,16 @@
+{
+	"SN1992O":{
+		"name":"SN1992O",
+		"sources":[
+			{"bibcode":"1992IAUC.5476....1H","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05476.html","alias":"1"},
+			{"bibcode":"1992IAUC.5492....2T","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05492.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48695.396","band":"V","system":"Vega","magnitude":"17.78","observer":"C. Prosser","telescope":"CTIO 0.9m","source":"1"},
+			{"u_time":"MJD","time":"48695.396","band":"B","system":"Vega","magnitude":"19.12","observer":"C. Prosser","telescope":"CTIO 0.9m","source":"1"},
+			{"u_time":"MJD","time":"48720.3","band":"V","system":"Vega","magnitude":"19.6","telescope":"ESO 2.2m","instrument":"EFOSC2","source":"2"},
+			{"u_time":"MJD","time":"48720.3","band":"B","system":"Vega","magnitude":"20.7","telescope":"ESO 2.2m","instrument":"EFOSC2","source":"2"},
+			{"u_time":"MJD","time":"48720.3","band":"R","system":"Vega","magnitude":"19.1","telescope":"ESO 2.2m","instrument":"EFOSC2","source":"2"}
+		]
+	}
+}

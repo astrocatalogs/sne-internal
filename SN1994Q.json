@@ -1,0 +1,11 @@
+{
+	"SN1994Q":{
+		"name":"SN1994Q",
+		"sources":[
+			{"bibcode":"1994IAUC.6001....2P","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06001.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49505.92","band":"R","system":"Vega","magnitude":"16.5","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

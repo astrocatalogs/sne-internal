@@ -1,0 +1,17 @@
+{
+	"SN1994Y":{
+		"name":"SN1994Y",
+		"sources":[
+			{"bibcode":"1996IAUC.6314....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06300/06314.html","alias":"1"},
+			{"bibcode":"1994IAUC.6058....1W","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06058.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49564.18","band":"visual","magnitude":"16.5","upperlimit":true,"source":"2"},
+			{"u_time":"MJD","time":"49975.84","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.267","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
+			{"u_time":"MJD","time":"50096.5","e_time":"0.5","band":"K","system":"Vega","magnitude":"15.6","description":"estimates","source":"1"},
+			{"u_time":"MJD","time":"50096.5","e_time":"0.5","band":"H","system":"Vega","magnitude":"17.1","description":"estimates","source":"1"},
+			{"u_time":"MJD","time":"50096.5","e_time":"0.5","band":"J","system":"Vega","magnitude":"18.9","description":"estimates","source":"1"}
+		]
+	}
+}

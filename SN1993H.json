@@ -5,7 +5,8 @@
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1993IAUC.5723....2H","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05723.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -143,7 +144,8 @@
 				"telescope":"Danish 1.54m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"49064.20","band":"pg","magnitude":"16.5","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"2"}
 		]
 	}
 }

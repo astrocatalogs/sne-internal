@@ -2,7 +2,11 @@
 	"SN1991ap":{
 		"name":"SN1991ap",
 		"sources":[
-		  {"bibcode":"1991IAUC.5328....1F"}
+			{"bibcode":"1991IAUC.5328....1F","alias":"1"},
+			{"bibcode":"1991IAUC.5327....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05327.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48484.1","magnitude":"19","telescope":"CERGA 0.9m Schmidt","description":"band not stated; Tech Pan film","source":"2"}
 		],
 		"alias":[
 			{

@@ -5,7 +5,15 @@
 			{
 				"bibcode":"1999AJ....117.1175S",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1998IAUC.6899....1V","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06899.html","alias":"2"},
+			{"bibcode":"1998IAUC.6902....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06902.html","alias":"3"},
+			{"bibcode":"1998IAUC.6905....1A","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06905.html","alias":"4"},
+			{"bibcode":"1998IAUC.6921....2E","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06921.html","alias":"5"},
+			{"bibcode":"1998IAUC.6926....1S","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06926.html","alias":"6"},
+			{"bibcode":"1999IAUC.7103....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07103.html","alias":"7"},
+			{"bibcode":"1999IAUC.7144....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07144.html","alias":"8"},
+			{"bibcode":"2000IAUC.7391....2C","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07391.html","alias":"9"}
 		],
 		"alias":[
 			{
@@ -1269,7 +1277,36 @@
 				"magnitude":"14.349",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"50936.14","magnitude":"16.5","e_magnitude":"0.3","observer":"C. Faranda","description":"band not stated; unfiltered CCD, V-band comparison stars","source":"4"},
+			{"u_time":"MJD","time":"50942.9","magnitude":"13","observer":"M. Villi","description":"band not stated; approximate; CCD","source":"2"},
+			{"u_time":"MJD","time":"50943.33","band":"visual","magnitude":"12.25","e_magnitude":"0.25","observer":"B. A. Skiff","source":"2"},
+			{"u_time":"MJD","time":"50943.618","band":"V","system":"Vega","magnitude":"11.8","observer":"M. Aoki","description":"bad weather conditions","source":"2"},
+			{"u_time":"MJD","time":"50943.84","magnitude":"12.6","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50944.14","band":"B","system":"Vega","magnitude":"13.1","telescope":"Yerkes 1m","source":"3"},
+			{"u_time":"MJD","time":"50944.14","band":"V","system":"Vega","magnitude":"12.7","telescope":"Yerkes 1m","source":"3"},
+			{"u_time":"MJD","time":"50944.14","band":"R","system":"Vega","magnitude":"12.3","telescope":"Yerkes 1m","source":"3"},
+			{"u_time":"MJD","time":"50944.14","band":"I","system":"Vega","magnitude":"12.2","telescope":"Yerkes 1m","source":"3"},
+			{"u_time":"MJD","time":"50944.83","band":"visual","magnitude":"11.9","observer":"A. Baransky","source":"3"},
+			{"u_time":"MJD","time":"50944.88","band":"visual","magnitude":"12.0","observer":"K. Hornoch","source":"3"},
+			{"u_time":"MJD","time":"50945.72","band":"visual","magnitude":"12.2","observer":"B. Monard","source":"3"},
+			{"u_time":"MJD","time":"50945.80","band":"visual","magnitude":"12.2","observer":"L. Kiss","source":"3"},
+			{"u_time":"MJD","time":"50945.82","band":"visual","magnitude":"12.0","observer":"A. Baransky","source":"3"},
+			{"u_time":"MJD","time":"50946.22","band":"visual","magnitude":"12.1","observer":"C. E. Spratt","source":"4"},
+			{"u_time":"MJD","time":"50946.86","band":"visual","magnitude":"12.2","observer":"A. Baransky","source":"4"},
+			{"u_time":"MJD","time":"50946.90","band":"visual","magnitude":"11.8","observer":"K. Hornoch","source":"4"},
+			{"u_time":"MJD","time":"50954.10","band":"I","system":"Vega","magnitude":"12.0","e_magnitude":"0.15","telescope":"Yerkes 1m","source":"5"},
+			{"u_time":"MJD","time":"50954.11","band":"R","system":"Vega","magnitude":"11.8","e_magnitude":"0.15","telescope":"Yerkes 1m","source":"5"},
+			{"u_time":"MJD","time":"50954.13","band":"B","system":"Vega","magnitude":"12.4","e_magnitude":"0.15","telescope":"Yerkes 1m","source":"5"},
+			{"u_time":"MJD","time":"50954.13","band":"V","system":"Vega","magnitude":"12.0","e_magnitude":"0.15","telescope":"Yerkes 1m","source":"5"},
+			{"u_time":"MJD","time":"50956.18","band":"B","system":"Vega","magnitude":"12.34","e_magnitude":"0.04","observer":"B. E. Schaefer","telescope":"WIYN 3.5m","source":"6"},
+			{"u_time":"MJD","time":"50956.18","band":"V","system":"Vega","magnitude":"11.92","e_magnitude":"0.03","observer":"B. E. Schaefer","telescope":"WIYN 3.5m","source":"6"},
+			{"u_time":"MJD","time":"50959.14","band":"B","system":"Vega","magnitude":"12.44","e_magnitude":"0.04","observer":"B. E. Schaefer","telescope":"WIYN 3.5m","source":"6"},
+			{"u_time":"MJD","time":"50959.14","band":"V","system":"Vega","magnitude":"11.94","e_magnitude":"0.03","observer":"B. E. Schaefer","telescope":"WIYN 3.5m","source":"6"},
+			{"u_time":"MJD","time":"51199.985","magnitude":"17.7","e_magnitude":"0.3","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"7"},
+			{"u_time":"MJD","time":"51256.922","band":"V","system":"Vega","magnitude":"18.3","e_magnitude":"0.4","observer":"L. Kiss and B. Csak","telescope":"Piszkesteto","source":"8"},
+			{"u_time":"MJD","time":"51589.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"21.07","telescope":"Danish 1.5m","instrument":"DFOSC","source":"9"},
+			{"u_time":"MJD","time":"51589.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"21.16","telescope":"Danish 1.5m","instrument":"DFOSC","source":"9"}
 		]
 	}
 }

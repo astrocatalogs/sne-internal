@@ -1,0 +1,11 @@
+{
+	"SN1998eu":{
+		"name":"SN1998eu",
+		"sources":[
+			{"bibcode":"1998IAUC.7055....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07055.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51009.5","e_time":"15","band":"R","system":"Vega","magnitude":"22.5","upperlimit":true,"telescope":"Wise 1m","source":"1"}
+		]
+	}
+}

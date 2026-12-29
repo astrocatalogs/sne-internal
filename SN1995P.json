@@ -1,0 +1,14 @@
+{
+	"SN1995P":{
+		"name":"SN1995P",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6175....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06175.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49843.5","magnitude":"18","telescope":"UK Schmidt","description":"band not stated; approximate; J plate","source":"1"}
+		]
+	}
+}

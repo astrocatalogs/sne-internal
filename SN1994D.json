@@ -5,7 +5,11 @@
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1994IAUC.5946....2T","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05946.html","alias":"2"},
+			{"bibcode":"1994IAUC.5950....1W","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05950.html","alias":"3"},
+			{"bibcode":"1994IAUC.5953....1C","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05953.html","alias":"4"},
+			{"bibcode":"1994IAUC.5959....3G","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05959.html","alias":"5"}
 		],
 		"alias":[
 			{
@@ -391,7 +395,26 @@
 				"u_time":"MJD",
 				"upperlimit":true,
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"49412.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17","upperlimit":true,"telescope":"Leuschner 0.76m","source":"2"},
+			{"u_time":"MJD","time":"49420.932","band":"visual","magnitude":"13.3","observer":"H. Dahle","source":"3"},
+			{"u_time":"MJD","time":"49421.885","band":"visual","magnitude":"12.9","observer":"O. Midtskogen","source":"3"},
+			{"u_time":"MJD","time":"49421.961","band":"visual","magnitude":"12.5","observer":"G. M. Hurst","source":"3"},
+			{"u_time":"MJD","time":"49422.548","magnitude":"12.8","observer":"Y. Sekino","description":"band not stated","source":"3"},
+			{"u_time":"MJD","time":"49423.012","band":"visual","magnitude":"12.4","observer":"G. M. Hurst","source":"3"},
+			{"u_time":"MJD","time":"49423.37","band":"visual","magnitude":"12.6","observer":"R. Royer","source":"4"},
+			{"u_time":"MJD","time":"49424.31","band":"visual","magnitude":"12.3","observer":"R. Royer","source":"4"},
+			{"u_time":"MJD","time":"49425.30","band":"visual","magnitude":"12.2","observer":"R. Royer","source":"4"},
+			{"u_time":"MJD","time":"49426.961","band":"visual","magnitude":"12.1","observer":"G. M. Hurst","source":"4"},
+			{"u_time":"MJD","time":"49427.94","band":"visual","magnitude":"12.2","observer":"G. Comello","source":"4"},
+			{"u_time":"MJD","time":"49428.399","band":"visual","magnitude":"11.9","observer":"W. G. Dillon","source":"4"},
+			{"u_time":"MJD","time":"49429.023","band":"visual","magnitude":"11.9","observer":"B. H. Granslo","source":"5"},
+			{"u_time":"MJD","time":"49430.02","band":"visual","magnitude":"11.8","observer":"B. H. Granslo","source":"5"},
+			{"u_time":"MJD","time":"49430.957","band":"visual","magnitude":"12.0","observer":"G. M. Hurst","source":"5"},
+			{"u_time":"MJD","time":"49433.01","band":"visual","magnitude":"11.8","observer":"B. H. Granslo","source":"5"},
+			{"u_time":"MJD","time":"49436.657","magnitude":"11.6","observer":"S. Takahashi","description":"band not stated","source":"5"},
+			{"u_time":"MJD","time":"49438.032","band":"visual","magnitude":"11.8","observer":"B. H. Granslo","source":"5"},
+			{"u_time":"MJD","time":"49439.014","band":"visual","magnitude":"11.9","observer":"H. Dahle","source":"5"}
 		]
 	}
 }

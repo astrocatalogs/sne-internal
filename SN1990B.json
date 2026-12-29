@@ -5,7 +5,8 @@
 			{
 				"bibcode":"2001ApJ...553..886C",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1990IAUC.4949....1P","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04949.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -769,7 +770,8 @@
 				"telescope":"K-2",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"47883.5","e_time":"0.5","magnitude":"18","upperlimit":true,"description":"band not stated; 95 percent confidence limit","source":"2"}
 		]
 	}
 }

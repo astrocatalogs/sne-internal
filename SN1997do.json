@@ -1,0 +1,16 @@
+{
+	"SN1997do":{
+		"name":"SN1997do",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6766....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06766.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50746.5","e_time":"0.5","magnitude":"18.5","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50752.84","band":"R","system":"Vega","magnitude":"15.8","telescope":"BAO 0.60m","source":"1"},
+			{"u_time":"MJD","time":"50753.67","band":"R","system":"Vega","magnitude":"15.6","telescope":"BAO 0.60m","source":"1"}
+		]
+	}
+}

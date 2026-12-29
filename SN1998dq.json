@@ -1,0 +1,14 @@
+{
+	"SN1998dq":{
+		"name":"SN1998dq",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6998....1W","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06998.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51048.4","band":"visual","magnitude":"14.3","observer":"B. White","source":"1"}
+		]
+	}
+}

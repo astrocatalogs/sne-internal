@@ -1,0 +1,11 @@
+{
+	"SN1999cb":{
+		"name":"SN1999cb",
+		"sources":[
+			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51323.068","band":"R","system":"Vega","magnitude":"17.7","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"1"}
+		]
+	}
+}

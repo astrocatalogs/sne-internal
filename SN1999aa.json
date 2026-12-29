@@ -1,11 +1,19 @@
 {
 	"SN1999aa":{
 		"name":"SN1999aa",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1999IAUC.7108....1A","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07108.html","alias":"2"},
+			{"bibcode":"1999IAUC.7109....3Q","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07109.html","alias":"3"},
+			{"bibcode":"1999IAUC.7139....3Y","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07139.html","alias":"4"},
+			{"bibcode":"1999IAUC.7185....4S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07185.html","alias":"5"},
+			{"bibcode":"1999IAUC.7116....4H","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07116.html","alias":"6"}
 		],
 		"alias":[
 			{
@@ -153,7 +161,20 @@
 				"telescope":"ESO 3.6m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"51220.0166","magnitude":"15.5","observer":"R. Arbour","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51220.6","magnitude":"16.3","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"51221.6","magnitude":"16.0","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"51224.855","magnitude":"14.9","observer":"D. Hanzl","description":"band not stated; CCD","source":"6"},
+			{"u_time":"MJD","time":"51226.911","band":"visual","magnitude":"15.0","observer":"K. Hornoch","source":"6"},
+			{"u_time":"MJD","time":"51227.897","magnitude":"14.8","observer":"K. Hornoch","description":"band not stated","source":"6"},
+			{"u_time":"MJD","time":"51231.698","magnitude":"15.2","observer":"S. Yoshida and K. Kadota","description":"band not stated; CCD","source":"6"},
+			{"u_time":"MJD","time":"51232.810","magnitude":"14.8","observer":"K. Hornoch","description":"band not stated","source":"6"},
+			{"u_time":"MJD","time":"51250.666","magnitude":"16.5","observer":"S. Yoshida and K. Kadota","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51253.534","magnitude":"16.2","observer":"S. Yoshida","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51255.826","band":"V","system":"Vega","magnitude":"15.6","e_magnitude":"0.2","observer":"L. Kiss and B. Csak","telescope":"Piszkesteto","source":"4"},
+			{"u_time":"MJD","time":"51257.92","magnitude":"16.0","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51322.820","band":"R","system":"Vega","magnitude":"18.2","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"5"}
 		]
 	}
 }

@@ -1,6 +1,9 @@
 {
 	"SN1994J":{
 		"name":"SN1994J",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"distinctfrom":[
 			{
 				"value":"PS17ccp"
@@ -8,6 +11,13 @@
 			{
 				"value":"AT2017cwa"
 			}
+		],
+		"sources":[
+			{"bibcode":"1994IAUC.5971....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05971.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49370.1","magnitude":"22","upperlimit":true,"telescope":"CERGA 0.9m Schmidt","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"49416.97","magnitude":"19","telescope":"CERGA 0.9m Schmidt","description":"band not stated; Tech Pan film","source":"1"}
 		]
 	}
 }

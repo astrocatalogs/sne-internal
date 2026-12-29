@@ -1,0 +1,11 @@
+{
+	"SN1990H":{
+		"name":"SN1990H",
+		"sources":[
+			{"bibcode":"1990IAUC.4992....1P","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04992.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47840.5","e_time":"0.5","magnitude":"18","upperlimit":true,"description":"band not stated; 95 percent confidence limit","source":"1"}
+		]
+	}
+}

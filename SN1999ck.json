@@ -1,0 +1,14 @@
+{
+	"SN1999ck":{
+		"name":"SN1999ck",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7182....1H","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07182.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51284.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"21.9","telescope":"INT 2.5m","source":"1"}
+		]
+	}
+}

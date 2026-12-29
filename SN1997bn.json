@@ -1,0 +1,11 @@
+{
+	"SN1997bn":{
+		"name":"SN1997bn",
+		"sources":[
+			{"bibcode":"1997IAUC.6612....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06612.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50534.6","magnitude":"18.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

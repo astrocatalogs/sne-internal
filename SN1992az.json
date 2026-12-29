@@ -1,0 +1,15 @@
+{
+	"SN1992az":{
+		"name":"SN1992az",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5625....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05625.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48892.04","magnitude":"18","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate; Tech Pan film","source":"1"},
+			{"u_time":"MJD","time":"48894.06","band":"V","system":"Vega","magnitude":"18.85","e_magnitude":"0.2","telescope":"OHP 1.2m","description":"nonphotometric conditions","source":"1"}
+		]
+	}
+}

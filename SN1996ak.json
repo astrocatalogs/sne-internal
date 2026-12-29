@@ -1,0 +1,14 @@
+{
+	"SN1996ak":{
+		"name":"SN1996ak",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6434....1C","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06434.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50277.93","magnitude":"18","telescope":"Pic du Midi 2m","description":"band not stated; CCD","source":"1"}
+		]
+	}
+}

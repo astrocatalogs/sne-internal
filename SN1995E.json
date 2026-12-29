@@ -1,0 +1,13 @@
+{
+	"SN1995E":{
+		"name":"SN1995E",
+		"sources":[
+			{"bibcode":"1995IAUC.6144....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06144.html","alias":"1"},
+			{"bibcode":"1995IAUC.6149....2L","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06149.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49776.215","band":"R","system":"Vega","magnitude":"15.5","e_magnitude":"0.1","observer":"D. Lane et al.","source":"2"},
+			{"u_time":"MJD","time":"49776.84","band":"B","system":"Vega","magnitude":"17.24","observer":"H. Mikuz","description":"from the color B-V","source":"1"}
+		]
+	}
+}

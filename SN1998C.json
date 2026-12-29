@@ -1,0 +1,18 @@
+{
+	"SN1998C":{
+		"name":"SN1998C",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6812....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06812.html","alias":"1"},
+			{"bibcode":"1998IAUC.6823....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06823.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50821.5","e_time":"0.5","magnitude":"18.5","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50834.57","magnitude":"18.1","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50835.59","magnitude":"17.9","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50850.86","magnitude":"17.1","observer":"L. Boschini","description":"band not stated; unfiltered CCD","source":"2"}
+		]
+	}
+}

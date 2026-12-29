@@ -1,0 +1,11 @@
+{
+	"SN1991K":{
+		"name":"SN1991K",
+		"sources":[
+			{"bibcode":"1991IAUC.5196....2M","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05196.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48307.55","band":"R","system":"Vega","magnitude":"18","telescope":"UK Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

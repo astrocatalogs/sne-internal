@@ -1,0 +1,14 @@
+{
+	"SN1990W":{
+		"name":"SN1990W",
+		"sources":[
+			{"bibcode":"1990IAUC.5080....2E","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05080.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48124.00","band":"V","system":"Vega","magnitude":"14.89","telescope":"CTIO 0.9m","description":"preliminary CCD photometry","source":"1"},
+			{"u_time":"MJD","time":"48124.00","band":"B","system":"Vega","magnitude":"15.44","telescope":"CTIO 0.9m","description":"preliminary CCD photometry","source":"1"},
+			{"u_time":"MJD","time":"48125.11","band":"V","system":"Vega","magnitude":"14.84","telescope":"CTIO 0.9m","description":"preliminary CCD photometry","source":"1"},
+			{"u_time":"MJD","time":"48125.11","band":"B","system":"Vega","magnitude":"15.44","telescope":"CTIO 0.9m","description":"preliminary CCD photometry","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"SN1999gi":{
+		"name":"SN1999gi",
+		"sources":[
+			{"bibcode":"1999IAUC.7329....1N","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07329.html","alias":"1"},
+			{"bibcode":"1999IAUC.7334....3T","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07334.html","alias":"2"},
+			{"bibcode":"2002PASP..114..403L","alias":"3"},
+			{"bibcode":"2021ApJ...908...75B","alias":"4"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51515.18","magnitude":"18.5","upperlimit":true,"observer":"O. Trondal","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51521.82","magnitude":"14.5","observer":"R. Kushida","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51522.73","magnitude":"14.3","observer":"R. Kushida","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51525.3","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.087","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration B","source":"4"},
+			{"u_time":"MJD","time":"51731.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.2","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
+			{"u_time":"MJD","time":"51933.43","band":"V","system":"Vega","magnitude":"19.94","e_magnitude":"0.02","telescope":"HST","instrument":"WFPC2","description":"measured in F555W","source":"3"},
+			{"u_time":"MJD","time":"53020.3","frequency":"4.89","u_frequency":"GHz","fluxdensity":"0.096","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"}
+		]
+	}
+}

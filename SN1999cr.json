@@ -1,0 +1,14 @@
+{
+	"SN1999cr":{
+		"name":"SN1999cr",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7210....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07210.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51249.20","band":"pg","magnitude":"18.0","telescope":"Cerro El Roble Maksutov","source":"1"}
+		]
+	}
+}

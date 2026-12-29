@@ -1,0 +1,11 @@
+{
+	"SN1992al":{
+		"name":"SN1992al",
+		"sources":[
+			{"bibcode":"1992IAUC.5569....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05569.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48830.6","band":"R","system":"Vega","magnitude":"16","telescope":"UK Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

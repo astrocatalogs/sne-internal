@@ -1,0 +1,37 @@
+{
+	"SN1998dh":{
+		"name":"SN1998dh",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6978....3L","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06978.html","alias":"1"},
+			{"bibcode":"1998IAUC.6989....2K","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06989.html","alias":"2"},
+			{"bibcode":"1998IAUC.6999....2B","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06999.html","alias":"3"},
+			{"bibcode":"1998IAUC.7011....4H","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07011.html","alias":"4"},
+			{"bibcode":"1998IAUC.6981....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06981.html","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51010.5","magnitude":"19.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51014.5","magnitude":"16.8","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51018.5","magnitude":"15.3","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51020.48","band":"visual","magnitude":"14.4","observer":"N. Biver","source":"5"},
+			{"u_time":"MJD","time":"51021.49","band":"visual","magnitude":"14.2","observer":"N. Biver","source":"5"},
+			{"u_time":"MJD","time":"51022.461","band":"J","system":"Vega","magnitude":"14.43","e_magnitude":"0.05","telescope":"San Pedro Martir 2.1m","instrument":"CAMILA","source":"2"},
+			{"u_time":"MJD","time":"51022.461","band":"H","system":"Vega","magnitude":"14.35","e_magnitude":"0.05","telescope":"San Pedro Martir 2.1m","instrument":"CAMILA","source":"2"},
+			{"u_time":"MJD","time":"51023.87","magnitude":"14.3","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51024.99","magnitude":"14.60","observer":"D. Rodriguez","description":"band not stated","source":"5"},
+			{"u_time":"MJD","time":"51027.00","band":"visual","magnitude":"14.3","observer":"K. Sarneczky","source":"5"},
+			{"u_time":"MJD","time":"51030.933","band":"V","system":"Vega","magnitude":"14.0","observer":"D. Hanzl","source":"2"},
+			{"u_time":"MJD","time":"51033.993","band":"V","system":"Vega","magnitude":"14.0","observer":"D. Hanzl","source":"2"},
+			{"u_time":"MJD","time":"51034.959","band":"V","system":"Vega","magnitude":"13.95","observer":"D. Hanzl","source":"2"},
+			{"u_time":"MJD","time":"51040.957","band":"V","system":"Vega","magnitude":"14.2","observer":"D. Hanzl","source":"4"},
+			{"u_time":"MJD","time":"51041.96","magnitude":"14.5","observer":"L. Boschini","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"51049.04","magnitude":"14.9","observer":"S. Moretti","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"51050.854","band":"V","system":"Vega","magnitude":"14.65","observer":"D. Hanzl","source":"4"},
+			{"u_time":"MJD","time":"51052.974","band":"V","system":"Vega","magnitude":"15.0","observer":"D. Rodriguez","source":"4"},
+			{"u_time":"MJD","time":"51055.94","magnitude":"15.0","observer":"L. Boschini","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51065.80","band":"V","system":"Vega","magnitude":"15.70","e_magnitude":"0.05","observer":"L. Kiss","source":"4"}
+		]
+	}
+}

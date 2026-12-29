@@ -1,0 +1,36 @@
+{
+	"SN1999by":{
+		"name":"SN1999by",
+		"sources":[
+			{"bibcode":"1999IAUC.7156....1A","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07156.html","alias":"1"},
+			{"bibcode":"1999IAUC.7223....4H","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07223.html","alias":"2"},
+			{"bibcode":"1999IAUC.7275....4K","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07275.html","alias":"3"},
+			{"bibcode":"1999IAUC.7158....2G","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07158.html","alias":"4"},
+			{"bibcode":"1999IAUC.7173....4M","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07173.html","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51298.2","magnitude":"15.7","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51301.822","band":"visual","magnitude":"13.8","observer":"M. Lehky","source":"4"},
+			{"u_time":"MJD","time":"51301.849","band":"visual","magnitude":"13.6","observer":"K. Hornoch","source":"4"},
+			{"u_time":"MJD","time":"51301.89","band":"visual","magnitude":"14.3","observer":"R. J. Bouma","source":"4"},
+			{"u_time":"MJD","time":"51302.86","band":"visual","magnitude":"13.5","observer":"T. Kinnunen","source":"5"},
+			{"u_time":"MJD","time":"51303.974","band":"visual","magnitude":"13.7","observer":"B. H. Granslo","source":"5"},
+			{"u_time":"MJD","time":"51304.842","band":"visual","magnitude":"13.4","observer":"K. Hornoch","source":"5"},
+			{"u_time":"MJD","time":"51306.995","band":"visual","magnitude":"13.2","observer":"P. Schmeer","source":"5"},
+			{"u_time":"MJD","time":"51307.92","band":"visual","magnitude":"13.2","observer":"R. J. Bouma","source":"5"},
+			{"u_time":"MJD","time":"51309.40","band":"visual","magnitude":"13.6","observer":"N. Biver","source":"5"},
+			{"u_time":"MJD","time":"51310.017","band":"visual","magnitude":"13.6","observer":"M. Suarez","source":"5"},
+			{"u_time":"MJD","time":"51313.844","band":"visual","magnitude":"13.3","observer":"K. Hornoch","source":"5"},
+			{"u_time":"MJD","time":"51314.90","band":"visual","magnitude":"13.2","observer":"J. Carvajal","source":"5"},
+			{"u_time":"MJD","time":"51316.899","band":"visual","magnitude":"13.4","observer":"M. Reszelski","source":"5"},
+			{"u_time":"MJD","time":"51331.868","band":"V","system":"Vega","magnitude":"14.70","e_magnitude":"0.03","observer":"D. Hanzl","source":"2"},
+			{"u_time":"MJD","time":"51331.868","band":"R","system":"Vega","magnitude":"14.40","observer":"D. Hanzl","description":"from the color V-R","source":"2"},
+			{"u_time":"MJD","time":"51331.868","band":"I","system":"Vega","magnitude":"13.90","observer":"D. Hanzl","description":"from the color V-I","source":"2"},
+			{"u_time":"MJD","time":"51363.852","band":"V","system":"Vega","magnitude":"16.1","e_magnitude":"0.1","observer":"D. Hanzl","source":"2"},
+			{"u_time":"MJD","time":"51363.852","band":"R","system":"Vega","magnitude":"15.89","observer":"D. Hanzl","description":"from the color V-R","source":"2"},
+			{"u_time":"MJD","time":"51364.860","band":"R","system":"Vega","magnitude":"15.8","e_magnitude":"0.2","observer":"D. Hanzl","source":"2"},
+			{"u_time":"MJD","time":"51364.871","band":"I","system":"Vega","magnitude":"15.3","e_magnitude":"0.1","observer":"D. Hanzl","source":"2"},
+			{"u_time":"MJD","time":"51445.07","magnitude":"18.6","e_magnitude":"0.3","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"3"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1995ab":{
+		"name":"SN1995ab",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6237....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06237.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49982.97","band":"V","system":"Vega","magnitude":"17.7","telescope":"CERGA 0.9m Schmidt","source":"1"}
+		]
+	}
+}

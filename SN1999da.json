@@ -1,11 +1,15 @@
 {
 	"SN1999da":{
 		"name":"SN1999da",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2001AJ....122.1616K",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1999IAUC.7215....1J","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07215.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -238,7 +242,10 @@
 				"telescope":"MRO",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"51358.4","magnitude":"19.5","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51361.4","magnitude":"17.6","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51364.4","magnitude":"17.0","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"2"}
 		]
 	}
 }

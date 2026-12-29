@@ -1,0 +1,17 @@
+{
+	"SN1992bu":{
+		"name":"SN1992bu",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1994IAUC.5960....2V","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05960.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48690.5","e_time":"0.5","band":"K","system":"Vega","magnitude":"16.6","e_magnitude":"0.2","telescope":"IRTF 3m","instrument":"ProtoCam","source":"1"},
+			{"u_time":"MJD","time":"48722.5","e_time":"0.5","band":"K","system":"Vega","magnitude":"17.2","e_magnitude":"0.3","telescope":"IRTF 3m","instrument":"ProtoCam","source":"1"},
+			{"u_time":"MJD","time":"48748.5","e_time":"0.5","band":"K","system":"Vega","magnitude":"18.1","e_magnitude":"0.5","telescope":"IRTF 3m","instrument":"ProtoCam","source":"1"},
+			{"u_time":"MJD","time":"49348.5","e_time":"0.5","band":"K","system":"Vega","magnitude":"19","upperlimit":true,"telescope":"IRTF 3m","instrument":"NSFCam","source":"1"}
+		]
+	}
+}

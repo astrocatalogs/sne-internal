@@ -1,0 +1,16 @@
+{
+	"SN1990F":{
+		"name":"SN1990F",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990IAUC.4969....1P","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04969.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47914.2","band":"B","system":"Vega","magnitude":"22.3","upperlimit":true,"telescope":"CERGA 0.9m Schmidt","source":"1"},
+			{"u_time":"MJD","time":"47946.1","band":"V","system":"Vega","magnitude":"18.7","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"47947.0","band":"B","system":"Vega","magnitude":"19.2","telescope":"CERGA 0.9m Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

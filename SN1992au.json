@@ -1,0 +1,11 @@
+{
+	"SN1992au":{
+		"name":"SN1992au",
+		"sources":[
+			{"bibcode":"1992IAUC.5584Q...1H","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05584.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48832.25","band":"pg","magnitude":"17","telescope":"CTIO Curtis Schmidt","description":"approximate; objective prism plate","source":"1"}
+		]
+	}
+}

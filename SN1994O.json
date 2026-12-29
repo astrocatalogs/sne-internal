@@ -1,0 +1,14 @@
+{
+	"SN1994O":{
+		"name":"SN1994O",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1994IAUC.5988....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05988.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49478.93","magnitude":"18.5","e_magnitude":"0.5","telescope":"CERGA 0.9m Schmidt","description":"band not stated","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1991al":{
+		"name":"SN1991al",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1991IAUC.5310....1W","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05310.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48453.2","band":"pg","magnitude":"16","telescope":"CTIO Curtis Schmidt","description":"approximate; unfiltered IIa-O plate","source":"1"}
+		]
+	}
+}

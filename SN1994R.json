@@ -1,0 +1,14 @@
+{
+	"SN1994R":{
+		"name":"SN1994R",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1994IAUC.6003....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06003.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49506.59","magnitude":"16","telescope":"Perth-Lowell 0.61m","description":"band not stated; approximate","source":"1"}
+		]
+	}
+}

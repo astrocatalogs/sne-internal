@@ -1,0 +1,11 @@
+{
+	"SN1991D":{
+		"name":"SN1991D",
+		"sources":[
+			{"bibcode":"1991IAUC.5182....1R","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05182.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48293.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.5","telescope":"MDM 1.3m","description":"approximate","source":"1"}
+		]
+	}
+}

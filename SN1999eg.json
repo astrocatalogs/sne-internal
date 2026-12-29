@@ -1,0 +1,14 @@
+{
+	"SN1999eg":{
+		"name":"SN1999eg",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7275....3H","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07275.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51455.078","magnitude":"17.5","observer":"M. Armstrong","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+		]
+	}
+}

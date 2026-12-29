@@ -1,11 +1,20 @@
 {
 	"SN1997bp":{
 		"name":"SN1997bp",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1997IAUC.6613....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06613.html","alias":"2"},
+			{"bibcode":"1997IAUC.6638....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06638.html","alias":"3"},
+			{"bibcode":"1997IAUC.6716....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06716.html","alias":"4"},
+			{"bibcode":"1997IAUC.6623....3E","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06623.html","alias":"5"},
+			{"bibcode":"1997IAUC.6651....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06651.html","alias":"6"},
+			{"bibcode":"1997IAUC.6666....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06666.html","alias":"7"}
 		],
 		"alias":[
 			{
@@ -348,7 +357,14 @@
 				"telescope":"ESO 3.6m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"50544.52","band":"visual","magnitude":"13.8","observer":"R. Evans","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"50545.3","band":"V","system":"Vega","magnitude":"14.2","telescope":"Whipple Observatory 1.2m","source":"2"},
+			{"u_time":"MJD","time":"50547.85","band":"visual","magnitude":"13.9","observer":"L. Kiss","source":"5"},
+			{"u_time":"MJD","time":"50561.86","magnitude":"15.0","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50570.94","magnitude":"15.2","observer":"S. Moretti","description":"band not stated; GSC comparison stars","source":"6"},
+			{"u_time":"MJD","time":"50582.92","magnitude":"15.6","observer":"S. Moretti","description":"band not stated; GSC comparison stars","source":"7"},
+			{"u_time":"MJD","time":"50595.92","magnitude":"16.1","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"4"}
 		]
 	}
 }

@@ -5,7 +5,8 @@
 			{
 				"bibcode":"2006AJ....131.1639K",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -405,7 +406,8 @@
 				"magnitude":"18.136",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"51323.058","band":"R","system":"Vega","magnitude":"16.7","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"2"}
 		]
 	}
 }

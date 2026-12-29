@@ -1,0 +1,16 @@
+{
+	"SN1995L":{
+		"name":"SN1995L",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6165....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06165.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49802.05","band":"V","system":"Vega","magnitude":"20.0","telescope":"CERGA 0.9m Schmidt","source":"1"},
+			{"u_time":"MJD","time":"49811.04","band":"B","system":"Vega","magnitude":"19.5","telescope":"CERGA 0.9m Schmidt","source":"1"},
+			{"u_time":"MJD","time":"49815.3","band":"V","system":"Vega","magnitude":"19.2","e_magnitude":"0.1","telescope":"Whipple Observatory 1.2m","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1995av":{
+		"name":"SN1995av",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6270....1D","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06270.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50041.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20.1","telescope":"CTIO 4m","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"SN1995ag":{
+		"name":"SN1995ag",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6244....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06244.html","alias":"1"},
+			{"bibcode":"1995IAUC.6253....3J","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06253.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49988.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"17","telescope":"Palomar 1.2m Schmidt","description":"approximate; IV-N plate","source":"1"},
+			{"u_time":"MJD","time":"50011.840","band":"R","system":"Vega","magnitude":"16.0","observer":"E. Jung","source":"2"}
+		]
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"SN1991H":{
+		"name":"SN1991H",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1991IAUC.5188....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05188.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48299.74","band":"R","system":"Vega","magnitude":"17.5","telescope":"UK Schmidt","source":"1"},
+			{"u_time":"MJD","time":"48300.77","magnitude":"18","telescope":"Uppsala Southern Schmidt","description":"band not stated; approximate; Tech Pan film","source":"1"}
+		]
+	}
+}

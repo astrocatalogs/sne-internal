@@ -1,0 +1,16 @@
+{
+	"SN1992S":{
+		"name":"SN1992S",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5494....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05494.html","alias":"1"},
+			{"bibcode":"1992IAUC.5525....3B","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05525.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48721.5","e_time":"0.5","magnitude":"18.5","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; blue plate","source":"1"},
+			{"u_time":"MJD","time":"48739.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20","telescope":"Palomar 1.2m Schmidt","description":"estimated on a red plate","source":"2"}
+		]
+	}
+}

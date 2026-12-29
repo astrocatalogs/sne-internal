@@ -1,0 +1,16 @@
+{
+	"SN1999et":{
+		"name":"SN1999et",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7304....1C","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07304.html","alias":"1"},
+			{"bibcode":"2000IAUC.7344....2Y","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07344.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51486.3","band":"R","system":"Vega","magnitude":"17.6","telescope":"Danish 1.5m","instrument":"DFOSC","source":"1"},
+			{"u_time":"MJD","time":"51506.5","e_time":"14","band":"R","system":"Vega","magnitude":"17.1","e_magnitude":"0.1","telescope":"Ayabe 0.95m","description":"constant from November 10 to December 8","source":"2"}
+		]
+	}
+}

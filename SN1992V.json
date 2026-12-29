@@ -1,0 +1,16 @@
+{
+	"SN1992V":{
+		"name":"SN1992V",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5507....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05507.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48684.1","band":"B","system":"Vega","magnitude":"19","upperlimit":true,"telescope":"CERGA 0.9m Schmidt","source":"1"},
+			{"u_time":"MJD","time":"48691.1","magnitude":"20.5","upperlimit":true,"telescope":"CERGA 0.9m Schmidt","description":"band not stated; panchromatic film","source":"1"},
+			{"u_time":"MJD","time":"48734.9","band":"B","system":"Vega","magnitude":"18.0","telescope":"CERGA 0.9m Schmidt","source":"1"}
+		]
+	}
+}

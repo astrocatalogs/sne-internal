@@ -5,7 +5,8 @@
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1991IAUC.5238....1H","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05238.html","alias":"2"}
 		],
 		"distinctfrom":[
 			{
@@ -94,7 +95,8 @@
 				"telescope":"ESO 3.6m",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"48359.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"18","telescope":"ESO","description":"approximate","source":"2"}
 		]
 	}
 }

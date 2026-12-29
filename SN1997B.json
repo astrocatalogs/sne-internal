@@ -1,0 +1,14 @@
+{
+	"SN1997B":{
+		"name":"SN1997B",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6535....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06535.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50461.91","magnitude":"16.5","observer":"A. Gabrijelcic","description":"band not stated; approximate; CCD","source":"1"}
+		]
+	}
+}

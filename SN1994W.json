@@ -1,0 +1,29 @@
+{
+	"SN1994W":{
+		"name":"SN1994W",
+		"sources":[
+			{"bibcode":"1994IAUC.6042....1C","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06042.html","alias":"1"},
+			{"bibcode":"1994IAUC.6058....3S","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06058.html","alias":"2"},
+			{"bibcode":"1994IAUC.6072....3S","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06072.html","alias":"3"},
+			{"bibcode":"1998ApJ...493..933S","alias":"4"},
+			{"bibcode":"2021ApJ...908...75B","alias":"5"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49544.8","band":"visual","magnitude":"14.5","upperlimit":true,"observer":"G. Cortini and M. Villi","source":"1"},
+			{"u_time":"MJD","time":"49572.83","band":"visual","magnitude":"13.5","observer":"L. Szentasko","source":"2"},
+			{"u_time":"MJD","time":"49574.84","band":"visual","magnitude":"14.0","observer":"L. Szentasko","source":"2"},
+			{"u_time":"MJD","time":"49576.83","band":"visual","magnitude":"13.9","observer":"L. Szentasko","source":"2"},
+			{"u_time":"MJD","time":"49580.83","band":"visual","magnitude":"14.0","observer":"L. Szentasko","source":"2"},
+			{"u_time":"MJD","time":"49582.83","band":"visual","magnitude":"13.8","observer":"L. Szentasko","source":"2"},
+			{"u_time":"MJD","time":"49586.89","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.146","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"5"},
+			{"u_time":"MJD","time":"49591.79","band":"visual","magnitude":"13.7","observer":"L. Szentasko","source":"3"},
+			{"u_time":"MJD","time":"49595.79","band":"visual","magnitude":"14.2","observer":"L. Szentasko","source":"3"},
+			{"u_time":"MJD","time":"49596.79","band":"visual","magnitude":"14.3","observer":"L. Szentasko","source":"3"},
+			{"u_time":"MJD","time":"49597.80","band":"visual","magnitude":"14.3","observer":"L. Szentasko","source":"3"},
+			{"u_time":"MJD","time":"49975.84","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.167","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"5"},
+			{"u_time":"MJD","time":"50193.0","e_time":"0.5","band":"R","system":"Vega","magnitude":"22","upperlimit":true,"observer":"J. Sollerman and M. Näslund","telescope":"NOT","instrument":"BroCam2","source":"4"},
+			{"u_time":"MJD","time":"51479.5","e_time":"0.5","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.171","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"5"},
+			{"u_time":"MJD","time":"51479.5","e_time":"0.5","frequency":"1.40","u_frequency":"GHz","fluxdensity":"0.171","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"5"}
+		]
+	}
+}

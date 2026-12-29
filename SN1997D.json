@@ -1,0 +1,14 @@
+{
+	"SN1997D":{
+		"name":"SN1997D",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6537....1D","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06537.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50463.05","band":"R","system":"Vega","magnitude":"16.3","telescope":"ESO 0.9m Dutch","source":"1"}
+		]
+	}
+}

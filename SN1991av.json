@@ -1,0 +1,14 @@
+{
+	"SN1991av":{
+		"name":"SN1991av",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1991IAUC.5338....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05338.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48503.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"SN1990D":{
+		"name":"SN1990D",
+		"sources":[
+			{"bibcode":"1990IAUC.4957....3P","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04957.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"47894.2","band":"R","system":"Vega","magnitude":"19","upperlimit":true,"source":"1"},
+			{"u_time":"MJD","time":"47914.2","band":"Bj","magnitude":"20","telescope":"CERGA 0.9m Schmidt","description":"unfiltered IIIa-J plate","source":"1"}
+		]
+	}
+}

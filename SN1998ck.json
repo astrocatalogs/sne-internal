@@ -1,0 +1,14 @@
+{
+	"SN1998ck":{
+		"name":"SN1998ck",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6925....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06925.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50964.969","band":"B","system":"Vega","magnitude":"17","telescope":"Cerro El Roble Maksutov","description":"approximate","source":"1"}
+		]
+	}
+}

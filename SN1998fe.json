@@ -1,0 +1,17 @@
+{
+	"SN1998fe":{
+		"name":"SN1998fe",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"2000IAUC.7438....3L","url":"https://www.cbat.eps.harvard.edu/iauc/07400/07438.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51013.3","magnitude":"18.0","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51015.3","magnitude":"18.0","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51017.3","magnitude":"18.0","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51020.3","magnitude":"18.0","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"SN1999J":{
+		"name":"SN1999J",
+		"sources":[
+			{"bibcode":"1999IAUC.7096....4B","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07096.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51195.672","band":"R","system":"Vega","magnitude":"16.8","source":"1"},
+			{"u_time":"MJD","time":"51195.672","band":"V","system":"Vega","magnitude":"17","source":"1"}
+		]
+	}
+}

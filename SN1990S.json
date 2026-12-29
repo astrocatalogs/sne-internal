@@ -1,0 +1,14 @@
+{
+	"SN1990S":{
+		"name":"SN1990S",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990IAUC.5058....1H","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05058.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48094.046","band":"B","system":"Vega","magnitude":"15.5","telescope":"CTIO Curtis Schmidt","description":"estimated on a 103a-O plate","source":"1"}
+		]
+	}
+}

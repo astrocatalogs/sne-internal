@@ -2,7 +2,11 @@
 	"SN1998ev":{
 		"name":"SN1998ev",
 		"sources":[
-		  {"bibcode":"2003IAUC.8171....2G"}
+			{"bibcode":"2003IAUC.8171....2G","alias":"1"},
+			{"bibcode":"1998IAUC.7055....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07055.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51009.5","e_time":"15","band":"R","system":"Vega","magnitude":"22.5","upperlimit":true,"telescope":"Wise 1m","source":"2"}
 		],
 		"alias":[
 			{

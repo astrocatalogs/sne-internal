@@ -1,0 +1,11 @@
+{
+	"SN1994N":{
+		"name":"SN1994N",
+		"sources":[
+			{"bibcode":"1994IAUC.5987....1T","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05987.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49482.0","band":"R","system":"Vega","magnitude":"17.5","e_magnitude":"0.5","observer":"B. Leibundgut","telescope":"ESO 0.9m Dutch","description":"poor conditions","source":"1"}
+		]
+	}
+}

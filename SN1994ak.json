@@ -1,0 +1,15 @@
+{
+	"SN1994ak":{
+		"name":"SN1994ak",
+		"sources":[
+			{"bibcode":"1994IAUC.6122....3N","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06122.html","alias":"1"},
+			{"bibcode":"1995IAUC.6123....1R","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06123.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49687.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"19","upperlimit":true,"telescope":"Leuschner 0.76m","source":"2"},
+			{"u_time":"MJD","time":"49703.5","e_time":"0.5","magnitude":"16.4","upperlimit":true,"description":"band not stated; CCD","source":"1"},
+			{"u_time":"MJD","time":"49975.84","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.217","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
+		]
+	}
+}

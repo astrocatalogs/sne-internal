@@ -1,0 +1,12 @@
+{
+	"SN1996bq":{
+		"name":"SN1996bq",
+		"sources":[
+			{"bibcode":"1996IAUC.6500....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06500.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50368.1","band":"V","system":"Vega","magnitude":"18.7","telescope":"CERGA 0.9m Schmidt","source":"1"},
+			{"u_time":"MJD","time":"50390.9","band":"V","system":"Vega","magnitude":"19.4","telescope":"CERGA 0.9m Schmidt","source":"1"}
+		]
+	}
+}

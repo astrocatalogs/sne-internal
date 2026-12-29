@@ -1,0 +1,12 @@
+{
+	"SN1995al":{
+		"name":"SN1995al",
+		"sources":[
+			{"bibcode":"1995IAUC.6255....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06200/06255.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50022.04","band":"visual","magnitude":"13.25","e_magnitude":"0.25","observer":"S. Pesci and P. Mazza","source":"1"},
+			{"u_time":"MJD","time":"50023.1","magnitude":"13.2","observer":"G. M. Hurst","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

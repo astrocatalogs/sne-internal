@@ -1,0 +1,11 @@
+{
+	"SN1992M":{
+		"name":"SN1992M",
+		"sources":[
+			{"bibcode":"1992IAUC.5473....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05473.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48677.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"18.25","e_magnitude":"0.25","telescope":"Palomar 1.2m Schmidt","description":"approximate; IV-N plate","source":"1"}
+		]
+	}
+}

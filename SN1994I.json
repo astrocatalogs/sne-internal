@@ -1,0 +1,41 @@
+{
+	"SN1994I":{
+		"name":"SN1994I",
+		"sources":[
+			{"bibcode":"1994IAUC.5961....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05961.html","alias":"1"},
+			{"bibcode":"1994IAUC.5963....1R","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05963.html","alias":"2"},
+			{"bibcode":"1994IAUC.5967....3S","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05967.html","alias":"3"},
+			{"bibcode":"1994IAUC.5991....3R","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05991.html","alias":"4"},
+			{"bibcode":"1994IAUC.6019....2L","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06019.html","alias":"5"},
+			{"bibcode":"1994IAUC.5964....1F","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05964.html","alias":"6"},
+			{"bibcode":"2008PASP..120..290C","alias":"7"},
+			{"bibcode":"2021ApJ...908...75B","alias":"8"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49439.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.2","upperlimit":true,"telescope":"Leuschner 0.76m","description":"preliminary","source":"2"},
+			{"u_time":"MJD","time":"49442.58","magnitude":"14","observer":"S. Sasaki","description":"band not stated; independent discovery","source":"3"},
+			{"u_time":"MJD","time":"49442.95","magnitude":"14.5","e_magnitude":"0.5","observer":"M. Moeller and C. Pawellek","description":"band not stated; approximate; trailed image with an unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"49443.25","band":"visual","magnitude":"14","upperlimit":true,"observer":"J. Leonard","source":"6"},
+			{"u_time":"MJD","time":"49443.997","magnitude":"13.3","observer":"J. Bustamante-Donas","description":"band not stated; prediscovery unfiltered CCD image","source":"3"},
+			{"u_time":"MJD","time":"49444.17","magnitude":"13.5","observer":"T. Puckett and J. Armstrong","description":"band not stated; CCD","source":"1"},
+			{"u_time":"MJD","time":"49444.19","band":"visual","magnitude":"13.7","observer":"W. Johnson and D. Millar","source":"1"},
+			{"u_time":"MJD","time":"49444.5","band":"B","system":"Vega","magnitude":"14.38","description":"preliminary","source":"2"},
+			{"u_time":"MJD","time":"49444.5","band":"V","system":"Vega","magnitude":"14.00","description":"preliminary","source":"2"},
+			{"u_time":"MJD","time":"49444.5","band":"I","system":"Vega","magnitude":"13.82","description":"preliminary","source":"2"},
+			{"u_time":"MJD","time":"49444.57","magnitude":"14","observer":"A. Yonezawa","description":"band not stated; independent discovery","source":"3"},
+			{"u_time":"MJD","time":"49444.62","magnitude":"14.2","observer":"Y. Fujita","description":"band not stated","source":"6"},
+			{"u_time":"MJD","time":"49444.66","band":"visual","magnitude":"13.8","observer":"R. Kushida","source":"1"},
+			{"u_time":"MJD","time":"49449.16","band":"visual","magnitude":"13.3","observer":"W. G. Dillon","source":"3"},
+			{"u_time":"MJD","time":"49465.2","band":"J","system":"Vega","magnitude":"13.18","e_magnitude":"0.08","telescope":"WIRO 2.3m","description":"K is the range 2.00-2.32 microns","source":"4"},
+			{"u_time":"MJD","time":"49465.2","band":"H","system":"Vega","magnitude":"12.70","e_magnitude":"0.08","telescope":"WIRO 2.3m","description":"K is the range 2.00-2.32 microns","source":"4"},
+			{"u_time":"MJD","time":"49465.2","band":"K","system":"Vega","magnitude":"12.33","e_magnitude":"0.08","telescope":"WIRO 2.3m","description":"K is the range 2.00-2.32 microns","source":"4"},
+			{"u_time":"MJD","time":"49494.5","e_time":"0.5","energy":["0.1","2.4"],"u_energy":"keV","flux":"20.6E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","description":"unabsorbed flux for thermal bremsstrahlung with kT 5 keV, 95.4 percent confidence; day 53 after the outburst","source":"5"},
+			{"u_time":"MJD","time":"49495.14","frequency":"8.44","u_frequency":"GHz","fluxdensity":"9.81","u_fluxdensity":"mJy","e_fluxdensity":"0.5","telescope":"VLA","description":"configuration BnA","source":"8"},
+			{"u_time":"MJD","time":"49504.15","frequency":"8.42","u_frequency":"GHz","fluxdensity":"7.15","u_fluxdensity":"mJy","e_fluxdensity":"0.376","telescope":"VLA","description":"configuration BnA","source":"8"},
+			{"u_time":"MJD","time":"49732.71","band":"F439W","magnitude":"21.63","e_magnitude":"0.02","telescope":"HST","instrument":"WFPC2","source":"7"},
+			{"u_time":"MJD","time":"49732.72","band":"F555W","magnitude":"21.03","e_magnitude":"0.01","telescope":"HST","instrument":"WFPC2","source":"7"},
+			{"u_time":"MJD","time":"49732.75","band":"F675W","magnitude":"20.21","e_magnitude":"0.01","telescope":"HST","instrument":"WFPC2","source":"7"},
+			{"u_time":"MJD","time":"49732.76","band":"F814W","magnitude":"19.69","e_magnitude":"0.01","telescope":"HST","instrument":"WFPC2","source":"7"}
+		]
+	}
+}

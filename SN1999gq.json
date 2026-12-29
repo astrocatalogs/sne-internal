@@ -1,0 +1,25 @@
+{
+	"SN1999gq":{
+		"name":"SN1999gq",
+		"sources":[
+			{"bibcode":"1999IAUC.7337....3P","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07337.html","alias":"1"},
+			{"bibcode":"1999IAUC.7339....1A","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07339.html","alias":"2"},
+			{"bibcode":"2000IAUC.7347....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07347.html","alias":"3"},
+			{"bibcode":"2000IAUC.7365....3Y","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07365.html","alias":"4"},
+			{"bibcode":"2002PASP..114..403L","alias":"5"},
+			{"bibcode":"2021ApJ...908...75B","alias":"6"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51526.23","magnitude":"14.2","observer":"M. Armstrong","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51535.6","magnitude":"14.5","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51536.6","magnitude":"14.6","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51537.806","magnitude":"15.1","observer":"S. Yoshida and K. Kadota","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51544.177","magnitude":"14.5","e_magnitude":"0.1","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"51555.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.147","u_fluxdensity":"mJy","e_fluxdensity":"0.04","telescope":"VLA","source":"6"},
+			{"u_time":"MJD","time":"51555.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.154","u_fluxdensity":"mJy","e_fluxdensity":"0.05","telescope":"VLA","source":"6"},
+			{"u_time":"MJD","time":"51564.191","magnitude":"14.97","observer":"M. Suarez","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51571.701","magnitude":"15.0","observer":"S. Yoshida and K. Kadota","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"52074.24","band":"I","system":"Vega","magnitude":"22.07","e_magnitude":"0.05","telescope":"HST","instrument":"WFPC2","description":"measured in F814W","source":"5"}
+		]
+	}
+}

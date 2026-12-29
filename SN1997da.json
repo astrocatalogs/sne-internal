@@ -1,0 +1,14 @@
+{
+	"SN1997da":{
+		"name":"SN1997da",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6711....1S","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06711.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50660.399","magnitude":"17","telescope":"Tenagra 0.35m","description":"band not stated; approximate; CCD","source":"1"}
+		]
+	}
+}

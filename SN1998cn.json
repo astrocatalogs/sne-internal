@@ -1,0 +1,14 @@
+{
+	"SN1998cn":{
+		"name":"SN1998cn",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6944....1S","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06944.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50981.48","magnitude":"15.8","telescope":"Tenagra 0.35m","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

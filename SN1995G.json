@@ -1,0 +1,14 @@
+{
+	"SN1995G":{
+		"name":"SN1995G",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1995IAUC.6138....2E","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06138.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49771.5","band":"visual","magnitude":"15.5","observer":"R. Evans","source":"1"}
+		]
+	}
+}

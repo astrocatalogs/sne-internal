@@ -61,6 +61,17 @@
           }
         ]
       }
-    ]
-  }
+    ],
+		"sources":[
+			{"bibcode":"1999IAUC.7141....1K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07141.html","alias":"1"},
+			{"bibcode":"1999IAUC.7143....1G","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07143.html","alias":"2"},
+			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51184.6","magnitude":"18.5","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51264.4","magnitude":"18.5","upperlimit":true,"description":"band not stated; CCD","source":"2"},
+			{"u_time":"MJD","time":"51272.4","magnitude":"17","upperlimit":true,"description":"band not stated; CCD","source":"2"},
+			{"u_time":"MJD","time":"51324.816","band":"R","system":"Vega","magnitude":"16.8","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"3"}
+		]
+	}
 }

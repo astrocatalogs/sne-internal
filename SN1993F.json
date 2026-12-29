@@ -1,0 +1,11 @@
+{
+	"SN1993F":{
+		"name":"SN1993F",
+		"sources":[
+			{"bibcode":"1993IAUC.5717....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05717.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49005.97","magnitude":"18.5","telescope":"CERGA 0.9m Schmidt","description":"band not stated; approximate; Tech Pan film","source":"1"}
+		]
+	}
+}

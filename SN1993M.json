@@ -1,0 +1,18 @@
+{
+	"SN1993M":{
+		"name":"SN1993M",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1993IAUC.5783....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05783.html","alias":"1"},
+			{"bibcode":"1993IAUC.5798....2C","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05798.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49105.33","band":"pg","magnitude":"18.5","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"49123.2","band":"B","system":"Vega","magnitude":"21.4","telescope":"Danish 1.5m","description":"preliminary","source":"2"},
+			{"u_time":"MJD","time":"49123.2","band":"V","system":"Vega","magnitude":"20.8","telescope":"Danish 1.5m","description":"preliminary; from the color B-V","source":"2"},
+			{"u_time":"MJD","time":"49123.2","band":"R","system":"Vega","magnitude":"20.5","telescope":"Danish 1.5m","description":"preliminary; from the color V-R","source":"2"}
+		]
+	}
+}

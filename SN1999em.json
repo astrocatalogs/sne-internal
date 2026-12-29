@@ -25,6 +25,22 @@
           }
         ]
       }
-    ]
+    ],
+		"sources":[
+			{"bibcode":"1999IAUC.7294....1L","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07294.html","alias":"1"},
+			{"bibcode":"1999IAUC.7303....4S","url":"https://www.cbat.eps.harvard.edu/iauc/07300/07303.html","alias":"2"},
+			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51471.45","magnitude":"19.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51480.44","magnitude":"13.5","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51483.000","magnitude":"13.9","e_magnitude":"0.2","observer":"K. Sarneczky and L. Kiss","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"51483.033","band":"V","system":"Vega","magnitude":"14.32","e_magnitude":"0.03","observer":"D. Hanzl","source":"2"},
+			{"u_time":"MJD","time":"51487.5","e_time":"0.5","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.264","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"configuration B; from the web pages of K. Weiler","source":"3"},
+			{"u_time":"MJD","time":"51513.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.162","u_fluxdensity":"mJy","e_fluxdensity":"0.029","telescope":"VLA","description":"configuration B","source":"3"},
+			{"u_time":"MJD","time":"51525.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.194","u_fluxdensity":"mJy","e_fluxdensity":"0.047","telescope":"VLA","description":"configuration B","source":"3"},
+			{"u_time":"MJD","time":"51539.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.128","u_fluxdensity":"mJy","e_fluxdensity":"0.036","telescope":"VLA","description":"configuration B","source":"3"},
+			{"u_time":"MJD","time":"51588.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.105","u_fluxdensity":"mJy","e_fluxdensity":"0.041","telescope":"VLA","description":"configuration B","source":"3"}
+		]
 	}
 }

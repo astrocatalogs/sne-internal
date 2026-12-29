@@ -1,0 +1,14 @@
+{
+	"SN1999cj":{
+		"name":"SN1999cj",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7207....3H","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07207.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51285.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"22.0","telescope":"INT 2.5m","description":"corrects the value on IAU Circular 7182","source":"1"}
+		]
+	}
+}

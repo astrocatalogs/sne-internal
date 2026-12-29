@@ -1,0 +1,14 @@
+{
+	"SN1990ag":{
+		"name":"SN1990ag",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990IAUC.5141....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05141.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48221.01","magnitude":"19","telescope":"CERGA 0.9m Schmidt","description":"band not stated; Tech Pan film","source":"1"}
+		]
+	}
+}

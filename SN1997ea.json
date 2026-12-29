@@ -1,0 +1,15 @@
+{
+	"SN1997ea":{
+		"name":"SN1997ea",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1997IAUC.6781....1A","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06781.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50751.42","band":"R","system":"Vega","magnitude":"21","upperlimit":true,"telescope":"McDonald 0.76m","source":"1"},
+			{"u_time":"MJD","time":"50782.395","band":"R","system":"Vega","magnitude":"19","telescope":"McDonald 0.76m","description":"approximate","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"SN1992ay":{
+		"name":"SN1992ay",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1992IAUC.5619....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05600/05619.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48885.323","band":"pg","magnitude":"18.5","telescope":"CTIO Curtis Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

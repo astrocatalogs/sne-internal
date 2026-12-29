@@ -1,0 +1,11 @@
+{
+	"SN1990T":{
+		"name":"SN1990T",
+		"sources":[
+			{"bibcode":"1990IAUC.5061....1H","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05061.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48093.105","band":"pg","magnitude":"16.5","telescope":"CTIO Curtis Schmidt","description":"estimated on a 103a-O plate","source":"1"}
+		]
+	}
+}

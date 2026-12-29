@@ -1,0 +1,11 @@
+{
+	"SN1997ct":{
+		"name":"SN1997ct",
+		"sources":[
+			{"bibcode":"1997IAUC.6691....1J","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06691.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50630.2","band":"V","system":"Vega","magnitude":"18.6","telescope":"Whipple Observatory 1.2m","source":"1"}
+		]
+	}
+}

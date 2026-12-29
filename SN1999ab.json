@@ -1,0 +1,14 @@
+{
+	"SN1999ab":{
+		"name":"SN1999ab",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7109....1S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07109.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51217.5074","magnitude":"18.3","telescope":"Tenagra 0.35m","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

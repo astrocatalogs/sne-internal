@@ -1,0 +1,14 @@
+{
+	"SN1990ac":{
+		"name":"SN1990ac",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1990IAUC.5101....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05101.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48157.74","band":"R","system":"Vega","magnitude":"18","telescope":"UK Schmidt","description":"approximate","source":"1"}
+		]
+	}
+}

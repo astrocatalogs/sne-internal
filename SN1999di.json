@@ -1,0 +1,14 @@
+{
+	"SN1999di":{
+		"name":"SN1999di",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7234....1P","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07234.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51398.38","magnitude":"18.0","telescope":"Puckett 0.60m","description":"band not stated","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"SN1994U":{
+		"name":"SN1994U",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1994IAUC.6011....1B","url":"https://www.cbat.eps.harvard.edu/iauc/06000/06011.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49513.5","e_time":"0.5","magnitude":"16.0","upperlimit":true,"description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"49530.10","magnitude":"14","description":"band not stated; approximate","source":"1"}
+		]
+	}
+}

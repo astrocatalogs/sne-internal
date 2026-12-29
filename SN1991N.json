@@ -1,0 +1,11 @@
+{
+	"SN1991N":{
+		"name":"SN1991N",
+		"sources":[
+			{"bibcode":"1991IAUC.5227....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05227.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48307.4","magnitude":"17.5","upperlimit":true,"description":"band not stated; 95 percent confidence limit","source":"1"}
+		]
+	}
+}

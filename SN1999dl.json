@@ -1,0 +1,11 @@
+{
+	"SN1999dl":{
+		"name":"SN1999dl",
+		"sources":[
+			{"bibcode":"1999IAUC.7237....2P","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07237.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51403.24","magnitude":"19.1","telescope":"Puckett 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+		]
+	}
+}

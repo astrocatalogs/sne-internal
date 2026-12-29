@@ -5,7 +5,8 @@
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1994IAUC.6105....1V","url":"https://www.cbat.eps.harvard.edu/iauc/06100/06105.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -452,7 +453,8 @@
 				"u_time":"MJD",
 				"upperlimit":true,
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"49659.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17","upperlimit":true,"telescope":"Leuschner 0.76m","source":"2"}
 		]
 	}
 }

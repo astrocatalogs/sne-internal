@@ -1,11 +1,15 @@
 {
 	"SN1996al":{
 		"name":"SN1996al",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2016MNRAS.456.3296B",
 				"alias":"1"
-			}
+			},
+			{"bibcode":"1996IAUC.6437....1E","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06437.html","alias":"2"}
 		],
 		"alias":[
 			{
@@ -1354,7 +1358,8 @@
 				"telescope":"EF2a",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"50286.71","band":"visual","magnitude":"14.0","observer":"R. Evans and R. Benton","description":"approximate","source":"2"}
 		]
 	}
 }

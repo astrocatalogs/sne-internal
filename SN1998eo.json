@@ -1,0 +1,14 @@
+{
+	"SN1998eo":{
+		"name":"SN1998eo",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.7046....1A","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07046.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51101.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"23.6","telescope":"Keck 10m","source":"1"}
+		]
+	}
+}

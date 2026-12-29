@@ -1,0 +1,16 @@
+{
+	"SN1991be":{
+		"name":"SN1991be",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1991IAUC.5382....2M","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05382.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"48560.4","magnitude":"19","telescope":"UK Schmidt","description":"band not stated; approximate; J plate","source":"1"},
+			{"u_time":"MJD","time":"48561.4","magnitude":"19","telescope":"UK Schmidt","description":"band not stated; approximate; J plate","source":"1"},
+			{"u_time":"MJD","time":"48567.4","magnitude":"18.5","telescope":"UK Schmidt","description":"band not stated; approximate; J plate","source":"1"}
+		]
+	}
+}

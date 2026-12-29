@@ -1,0 +1,13 @@
+{
+	"SN1999bw":{
+		"name":"SN1999bw",
+		"sources":[
+			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"1"},
+			{"bibcode":"2002PASP..114..403L","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51323.821","band":"R","system":"Vega","magnitude":"18.5","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"1"},
+			{"u_time":"MJD","time":"51918.58","band":"V","system":"Vega","magnitude":"24.08","e_magnitude":"0.06","telescope":"HST","instrument":"WFPC2","description":"measured in F555W","source":"2"}
+		]
+	}
+}

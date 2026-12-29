@@ -1,0 +1,22 @@
+{
+	"SN1998eg":{
+		"name":"SN1998eg",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.7033....1H","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07033.html","alias":"1"},
+			{"bibcode":"1998IAUC.7037....4S","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07037.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51073.5","e_time":"0.5","magnitude":"18","upperlimit":true,"observer":"T. Boles","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51105.896","magnitude":"15.7","observer":"M. Armstrong","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51105.906","magnitude":"16.0","observer":"T. Boles","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51106.45","band":"V","system":"Vega","magnitude":"17.4","telescope":"Asiago 1.82m","description":"approximate","source":"2"},
+			{"u_time":"MJD","time":"51106.88","band":"R","system":"Vega","magnitude":"16.4","observer":"S. Benetti et al.","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"51106.995","magnitude":"15.5","observer":"M. Armstrong","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51107.25","band":"R","system":"Vega","magnitude":"17.6","telescope":"DAO 1.82m","source":"1"},
+			{"u_time":"MJD","time":"51107.385","magnitude":"16.2","observer":"Y. Sano","description":"band not stated; unfiltered CCD","source":"1"}
+		]
+	}
+}

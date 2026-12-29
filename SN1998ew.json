@@ -11,7 +11,15 @@
 				"value":"Latest Supernovae",
 				"kind":"name",
 				"extra":"dec"
-			}
+			},
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.7061....1M","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07061.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51128.06","band":"B","system":"Vega","magnitude":"19.5","upperlimit":true,"telescope":"Cerro El Roble Maksutov","source":"1"},
+			{"u_time":"MJD","time":"51140.02","band":"B","system":"Vega","magnitude":"14","telescope":"Cerro El Roble Maksutov","description":"approximate","source":"1"}
 		]
 	}
 }

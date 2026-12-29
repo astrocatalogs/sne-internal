@@ -1,0 +1,22 @@
+{
+	"SN1998bp":{
+		"name":"SN1998bp",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1998IAUC.6890....1H","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06890.html","alias":"1"},
+			{"bibcode":"1998IAUC.6982....3B","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06982.html","alias":"2"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50892.283","magnitude":"16.7","upperlimit":true,"observer":"M. Armstrong","description":"band not stated; CCD","source":"1"},
+			{"u_time":"MJD","time":"50932.101","magnitude":"14.8","observer":"M. Armstrong","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50932.135","magnitude":"14.7","observer":"T. Boles","description":"band not stated; CCD, strong twilight","source":"1"},
+			{"u_time":"MJD","time":"50933.980","band":"R","system":"Vega","magnitude":"14.8","observer":"D. Hanzl","source":"2"},
+			{"u_time":"MJD","time":"50941.948","band":"V","system":"Vega","magnitude":"14.74","observer":"D. Hanzl","source":"2"},
+			{"u_time":"MJD","time":"50942.11","magnitude":"14.6","observer":"L. Boschini","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50943.087","magnitude":"14.9","observer":"G. Masi","description":"band not stated; unfiltered CCD","source":"2"},
+			{"u_time":"MJD","time":"50944.94","magnitude":"15.1","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"2"}
+		]
+	}
+}

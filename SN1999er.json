@@ -1,0 +1,14 @@
+{
+	"SN1999er":{
+		"name":"SN1999er",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7297....1S","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07297.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51452.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"20.4","telescope":"KPNO 0.9m","source":"1"}
+		]
+	}
+}

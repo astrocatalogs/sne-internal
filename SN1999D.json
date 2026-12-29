@@ -1,0 +1,27 @@
+{
+	"SN1999D":{
+		"name":"SN1999D",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1999IAUC.7088....2Q","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07088.html","alias":"1"},
+			{"bibcode":"1999IAUC.7106....3P","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07106.html","alias":"2"},
+			{"bibcode":"1999IAUC.7094....2P","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07094.html","alias":"3"},
+			{"bibcode":"1999IAUC.7103....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07103.html","alias":"4"},
+			{"bibcode":"1999IAUC.7144....3K","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07144.html","alias":"5"},
+			{"bibcode":"2021ApJ...908...75B","alias":"6"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"51177.5","e_time":"0.5","magnitude":"18.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51194.83","magnitude":"15.6","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51195.65","magnitude":"15.3","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51198.983","band":"R","system":"Vega","magnitude":"15.8","observer":"E. Prosperi","source":"3"},
+			{"u_time":"MJD","time":"51199.992","magnitude":"16.6","e_magnitude":"0.3","telescope":"Piszkesteto","description":"band not stated; unfiltered CCD","source":"4"},
+			{"u_time":"MJD","time":"51215.998","band":"R","system":"Vega","magnitude":"15.8","observer":"E. Prosperi","source":"2"},
+			{"u_time":"MJD","time":"51236.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"from the web pages of K. Weiler","source":"6"},
+			{"u_time":"MJD","time":"51256.863","band":"V","system":"Vega","magnitude":"17.0","e_magnitude":"0.3","observer":"L. Kiss and B. Csak","telescope":"Piszkesteto","source":"5"},
+			{"u_time":"MJD","time":"51480.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.213","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"6"}
+		]
+	}
+}

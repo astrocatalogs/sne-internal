@@ -1,0 +1,17 @@
+{
+	"SN1993K":{
+		"name":"SN1993K",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1993IAUC.5733....1W","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05733.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"49074.5","magnitude":"14.5","description":"band not stated","source":"1"},
+			{"u_time":"MJD","time":"49076.09","band":"V","system":"Vega","magnitude":"15.4","telescope":"CTIO 0.9m","description":"quick-look photometry","source":"1"},
+			{"u_time":"MJD","time":"49076.09","band":"B","system":"Vega","magnitude":"15.6","telescope":"CTIO 0.9m","description":"quick-look photometry","source":"1"},
+			{"u_time":"MJD","time":"49076.09","band":"R","system":"Vega","magnitude":"15.3","telescope":"CTIO 0.9m","description":"quick-look photometry","source":"1"}
+		]
+	}
+}
