@@ -10,7 +10,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"48157.74","band":"R","system":"Vega","magnitude":"18","telescope":"UK Schmidt","description":"approximate","source":"1"},
-			{"u_time":"MJD","time":"48157.77","band":"R","system":"Vega","magnitude":"17.82","e_magnitude":"0.51","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS419, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
+			{"u_time":"MJD","time":"48157.77","band":"R","system":"Vega","magnitude":"17.70","e_magnitude":"0.33","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS419, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
 		]
 	}
 }

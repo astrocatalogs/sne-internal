@@ -5,8 +5,8 @@
 			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50127.38","band":"Bj","magnitude":"16.04","e_magnitude":"0.26","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ504, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; brighter than the comparison stars, so extrapolated","source":"1"},
-			{"u_time":"MJD","time":"50218.21","band":"R","system":"Vega","magnitude":"17.69","e_magnitude":"0.21","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP504, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"50127.38","band":"Bj","magnitude":"16.02","e_magnitude":"0.35","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ504, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; brighter than the comparison stars, so extrapolated","source":"1"},
+			{"u_time":"MJD","time":"50218.21","band":"R","system":"Vega","magnitude":"17.70","e_magnitude":"0.19","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP504, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }

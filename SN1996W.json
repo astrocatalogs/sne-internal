@@ -66,7 +66,7 @@
 			{"u_time":"MJD","time":"50222.04","band":"V","system":"Vega","magnitude":"15.31","e_magnitude":"0.01","telescope":"MPG/ESO 2.2m","source":"7"},
 			{"u_time":"MJD","time":"50222.04","band":"R","system":"Vega","magnitude":"14.79","e_magnitude":"0.01","telescope":"MPG/ESO 2.2m","source":"7"},
 			{"u_time":"MJD","time":"50222.04","band":"I","system":"Vega","magnitude":"14.49","e_magnitude":"0.02","telescope":"MPG/ESO 2.2m","source":"7"},
-			{"u_time":"MJD","time":"50228.42","band":"I","system":"Vega","magnitude":"14.48","e_magnitude":"0.51","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate IS572, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"5"},
+			{"u_time":"MJD","time":"50228.42","band":"I","system":"Vega","magnitude":"14.67","e_magnitude":"0.36","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate IS572, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"5"},
 			{"u_time":"MJD","time":"50379.769","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.19","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
 			{"u_time":"MJD","time":"50432.31","band":"B","system":"Vega","magnitude":"19.24","e_magnitude":"0.13","telescope":"MPG/ESO 2.2m","source":"7"},
 			{"u_time":"MJD","time":"50432.31","band":"V","system":"Vega","magnitude":"18.34","e_magnitude":"0.12","telescope":"MPG/ESO 2.2m","source":"7"},

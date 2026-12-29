@@ -7,7 +7,7 @@
 			{"bibcode":"1998ApJ...504..935R","alias":"3"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50182.19","band":"R","system":"Vega","magnitude":"16.62","e_magnitude":"0.19","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP785, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
+			{"u_time":"MJD","time":"50182.19","band":"R","system":"Vega","magnitude":"16.61","e_magnitude":"0.16","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XP785, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
 			{"u_time":"MJD","time":"50183.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"16.5","telescope":"Palomar 1.2m Schmidt","description":"approximate; estimated on a red plate","source":"1"},
 			{"u_time":"MJD","time":"50184.2","band":"B","system":"Vega","magnitude":"16.97","e_magnitude":"0.03","source":"3"},
 			{"u_time":"MJD","time":"50184.2","band":"V","system":"Vega","magnitude":"16.62","e_magnitude":"0.03","source":"3"},

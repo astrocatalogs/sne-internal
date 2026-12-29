@@ -7,7 +7,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51496.4","magnitude":"18.0","upperlimit":true,"telescope":"KAIT","description":"band not stated; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"51528.46","band":"I","system":"Vega","magnitude":"16.74","e_magnitude":"0.43","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI369, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
+			{"u_time":"MJD","time":"51528.46","band":"I","system":"Vega","magnitude":"16.76","e_magnitude":"0.21","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI369, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
 		]
 	}
 }

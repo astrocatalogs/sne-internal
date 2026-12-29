@@ -11,10 +11,10 @@
 			{"bibcode":"1996IBVS.4312....1B","alias":"4"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50127.47","band":"I","system":"Vega","magnitude":"16.94","e_magnitude":"0.31","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI221, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"50127.47","band":"I","system":"Vega","magnitude":"16.98","e_magnitude":"0.15","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI221, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
 			{"u_time":"MJD","time":"50128.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"approximate; IV-N plate","source":"1"},
 			{"u_time":"MJD","time":"50130.5","band":"V","system":"Vega","magnitude":"16","telescope":"Whipple Observatory 1.2m","description":"approximate","source":"1"},
-			{"u_time":"MJD","time":"50136.52","band":"Bj","magnitude":"16.88","e_magnitude":"0.48","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ221, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"50136.52","band":"Bj","magnitude":"16.70","e_magnitude":"0.40","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ221, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
 			{"u_time":"MJD","time":"50137.47","band":"V","system":"Vega","magnitude":"16.4","telescope":"DAO 1.82m","description":"preliminary","source":"2"},
 			{"u_time":"MJD","time":"50137.47","band":"V","system":"Vega","magnitude":"16.87","e_magnitude":"0.01","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted","source":"4"},
 			{"u_time":"MJD","time":"50137.47","band":"B","system":"Vega","magnitude":"16.95","e_magnitude":"0.02","telescope":"Dominion Astrophysical Observatory 1.82m Plaskett","description":"galaxy subtracted; from the color B-V","source":"4"},

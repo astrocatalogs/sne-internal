@@ -6,7 +6,7 @@
 			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"49273.48","band":"Bj","magnitude":"18.45","e_magnitude":"0.21","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ086, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
+			{"u_time":"MJD","time":"49273.48","band":"Bj","magnitude":"18.44","e_magnitude":"0.32","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ086, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
 			{"u_time":"MJD","time":"49273.5","e_time":"0.5","magnitude":"18","telescope":"Palomar 1.2m Schmidt","description":"band not stated; approximate; IIIa-J plate","source":"1"}
 		]
 	}

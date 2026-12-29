@@ -37,7 +37,7 @@
 			{"u_time":"MJD","time":"51257.80","band":"V","system":"Vega","magnitude":"17.30","e_magnitude":"0.12","telescope":"Sternberg","source":"8"},
 			{"u_time":"MJD","time":"51257.80","band":"R","system":"Vega","magnitude":"16.90","e_magnitude":"0.10","telescope":"Sternberg","source":"8"},
 			{"u_time":"MJD","time":"51257.80","band":"I","system":"Vega","magnitude":"16.79","e_magnitude":"0.22","telescope":"Sternberg","source":"8"},
-			{"u_time":"MJD","time":"51258.34","band":"I","system":"Vega","magnitude":"16.34","e_magnitude":"0.33","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI129, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"7"},
+			{"u_time":"MJD","time":"51258.34","band":"I","system":"Vega","magnitude":"16.38","e_magnitude":"0.19","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI129, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"7"},
 			{"u_time":"MJD","time":"51265.93","band":"V","system":"Vega","magnitude":"17.32","e_magnitude":"0.27","telescope":"Sternberg","source":"8"},
 			{"u_time":"MJD","time":"51265.93","band":"R","system":"Vega","magnitude":"16.93","e_magnitude":"0.12","telescope":"Sternberg","source":"8"},
 			{"u_time":"MJD","time":"51265.93","band":"I","system":"Vega","magnitude":"16.66","e_magnitude":"0.35","telescope":"Sternberg","source":"8"},
