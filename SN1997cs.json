@@ -8,7 +8,8 @@
 			{"bibcode":"1997IAUC.6689....1M","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06689.html","alias":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50625.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"17","telescope":"Palomar 1.2m Schmidt","description":"approximate; IV-N plate","source":"1"}
+			{"u_time":"MJD","time":"50625.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"17","telescope":"Palomar 1.2m Schmidt","description":"approximate; IV-N plate","source":"1"},
+			{"u_time":"MJD","time":"50629.29","band":"V","system":"Vega","magnitude":"17.4","observer":"M. Gomez","telescope":"Whipple Observatory 1.2m","source":"1"}
 		]
 	}
 }

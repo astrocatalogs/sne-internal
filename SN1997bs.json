@@ -9,7 +9,8 @@
 			{"bibcode":"1997IAUC.6638....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06638.html","alias":"2"},
 			{"bibcode":"1997IAUC.6627....1T","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06627.html","alias":"3"},
 			{"bibcode":"1997IAUC.6673....3M","url":"https://www.cbat.eps.harvard.edu/iauc/06600/06673.html","alias":"4"},
-			{"bibcode":"2002PASP..114..403L","alias":"5"}
+			{"bibcode":"2002PASP..114..403L","alias":"5"},
+			{"bibcode":"2015MNRAS.452.2195A","alias":"6"}
 		],
 		"alias":[
 			{
@@ -567,7 +568,17 @@
 			{"u_time":"MJD","time":"50561.89","magnitude":"17.4","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"2"},
 			{"u_time":"MJD","time":"50570.92","magnitude":"17.5","observer":"S. Moretti","description":"band not stated","source":"4"},
 			{"u_time":"MJD","time":"50595.88","magnitude":"18.6","observer":"S. Moretti","description":"band not stated; GSC comparison stars","source":"4"},
-			{"u_time":"MJD","time":"51972.46","band":"V","system":"Vega","magnitude":"25.79","e_magnitude":"0.25","telescope":"HST","instrument":"WFPC2","description":"measured in F555W","source":"5"}
+			{"u_time":"MJD","time":"51972.46","band":"V","system":"Vega","magnitude":"25.79","e_magnitude":"0.25","telescope":"HST","instrument":"WFPC2","description":"measured in F555W","source":"5"},
+			{"u_time":"MJD","time":"53370.5","e_time":"0.5","band":"F435W","system":"Vega","magnitude":"26.78","e_magnitude":"0.17","telescope":"HST","instrument":"ACS","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
+			{"u_time":"MJD","time":"55179.5","e_time":"0.5","band":"F555W","system":"Vega","magnitude":"25.97","e_magnitude":"0.17","telescope":"HST","instrument":"ACS","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
+			{"u_time":"MJD","time":"55179.5","e_time":"0.5","band":"F814W","system":"Vega","magnitude":"24.81","e_magnitude":"0.10","telescope":"HST","instrument":"ACS","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
+			{"u_time":"MJD","time":"56624.5","e_time":"0.5","band":"F110W","system":"Vega","magnitude":"23.83","e_magnitude":"0.35","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
+			{"u_time":"MJD","time":"56625.5","e_time":"0.5","band":"F160W","system":"Vega","magnitude":"22.64","e_magnitude":"0.26","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
+			{"u_time":"MJD","time":"56659.5","e_time":"36","band":"F555W","system":"Vega","magnitude":"26.90","e_magnitude":"0.54","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
+			{"u_time":"MJD","time":"56659.5","e_time":"36","band":"F814W","system":"Vega","magnitude":"25.49","e_magnitude":"0.16","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
+			{"u_time":"MJD","time":"56696.5","e_time":"0.5","band":"F275W","system":"Vega","magnitude":"24.7","upperlimit":true,"telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
+			{"u_time":"MJD","time":"56696.5","e_time":"0.5","band":"F336W","system":"Vega","magnitude":"26.72","e_magnitude":"0.93","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"},
+			{"u_time":"MJD","time":"56696.5","e_time":"0.5","band":"F438W","system":"Vega","magnitude":"27.13","e_magnitude":"0.64","telescope":"HST","instrument":"WFC3","description":"source at the position of the supernova, perhaps unrelated","source":"6"}
 		]
 	}
 }

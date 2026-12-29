@@ -6,11 +6,13 @@
 		],
 		"sources":[
 			{"bibcode":"1998IAUC.7065....1S","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07065.html","alias":"1"},
-			{"bibcode":"1998IAUC.7078....4P","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07078.html","alias":"2"}
+			{"bibcode":"1998IAUC.7078....4P","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07078.html","alias":"2"},
+			{"bibcode":"2006ApJ...638..930S","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51152.816","magnitude":"17.0","observer":"R. Arbour","description":"band not stated; approximate; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"51173.73","band":"R","system":"Vega","magnitude":"16.8","observer":"E. Prosperi","source":"2"}
+			{"u_time":"MJD","time":"51173.73","band":"R","system":"Vega","magnitude":"16.8","observer":"E. Prosperi","source":"2"},
+			{"u_time":"MJD","time":"52929.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.096","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma","source":"3"}
 		]
 	}
 }

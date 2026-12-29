@@ -2,10 +2,12 @@
 	"SN1991D":{
 		"name":"SN1991D",
 		"sources":[
-			{"bibcode":"1991IAUC.5182....1R","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05182.html","alias":"1"}
+			{"bibcode":"1991IAUC.5182....1R","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05182.html","alias":"1"},
+			{"bibcode":"2006ApJ...638..930S","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48293.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.5","telescope":"MDM 1.3m","description":"approximate","source":"1"}
+			{"u_time":"MJD","time":"48293.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.5","telescope":"MDM 1.3m","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"48906.5","e_time":"0.5","frequency":"4.86","u_frequency":"GHz","fluxdensity":"0.147","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma","source":"2"}
 		]
 	}
 }

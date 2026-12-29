@@ -2,11 +2,13 @@
 	"SN1999bs":{
 		"name":"SN1999bs",
 		"sources":[
-			{"bibcode":"1999IAUC.7141....2Q","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07141.html","alias":"1"}
+			{"bibcode":"1999IAUC.7141....2Q","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07141.html","alias":"1"},
+			{"bibcode":"1999IAUC.7143....4M","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07143.html","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51280.8","magnitude":"16.1","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"51281.9","magnitude":"16.1","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+			{"u_time":"MJD","time":"51281.9","magnitude":"16.1","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51283.5","band":"V","system":"Vega","magnitude":"16.8","observer":"L. Macri","telescope":"Whipple Observatory 1.2m","source":"2"}
 		]
 	}
 }

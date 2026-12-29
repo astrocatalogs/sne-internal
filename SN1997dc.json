@@ -5,11 +5,13 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1997IAUC.6715....1E","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06715.html","alias":"1"}
+			{"bibcode":"1997IAUC.6715....1E","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06715.html","alias":"1"},
+			{"bibcode":"2006ApJ...638..930S","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50665.5","e_time":"0.5","magnitude":"18.3","e_magnitude":"0.3","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"50668.5","e_time":"0.5","magnitude":"17.5","e_magnitude":"0.3","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"}
+			{"u_time":"MJD","time":"50668.5","e_time":"0.5","magnitude":"17.5","e_magnitude":"0.3","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"52929.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.108","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma","source":"2"}
 		]
 	}
 }

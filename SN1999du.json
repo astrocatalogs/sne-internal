@@ -5,10 +5,30 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1999IAUC.7258....1A","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07258.html","alias":"1"}
+			{"bibcode":"1999IAUC.7258....1A","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07258.html","alias":"1"},
+			{"bibcode":"2008A&A...486..375A","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"51429.16","band":"g'","magnitude":"22.8","telescope":"INT 2.5m","source":"1"}
+			{"u_time":"MJD","time":"51429.16","band":"g'","magnitude":"22.8","telescope":"INT 2.5m","source":"1"},
+			{"u_time":"MJD","time":"51429.16","band":"g'","system":"AB","magnitude":"22.240","e_magnitude":"0.055","telescope":"Isaac Newton Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51431.09","band":"g'","system":"AB","magnitude":"21.824","e_magnitude":"0.046","telescope":"Isaac Newton Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51431.10","band":"r'","system":"AB","magnitude":"21.865","e_magnitude":"0.085","telescope":"Isaac Newton Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51437.06","band":"g'","system":"AB","magnitude":"21.245","e_magnitude":"0.066","telescope":"Jacobus Kapteyn Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51438.05","band":"r'","system":"AB","magnitude":"21.253","e_magnitude":"0.077","telescope":"Jacobus Kapteyn Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51452.92","band":"g'","system":"AB","magnitude":"21.557","e_magnitude":"0.041","telescope":"Nordic Optical Telescope","instrument":"ALFOSC","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51452.96","band":"r'","system":"AB","magnitude":"21.343","e_magnitude":"0.062","telescope":"Nordic Optical Telescope","instrument":"ALFOSC","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51454.93","band":"r'","system":"AB","magnitude":"21.364","e_magnitude":"0.062","telescope":"Nordic Optical Telescope","instrument":"ALFOSC","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51454.97","band":"g'","system":"AB","magnitude":"21.693","e_magnitude":"0.043","telescope":"Nordic Optical Telescope","instrument":"ALFOSC","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51456.06","band":"r'","system":"AB","magnitude":"21.375","e_magnitude":"0.061","telescope":"Isaac Newton Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51456.07","band":"g'","system":"AB","magnitude":"21.766","e_magnitude":"0.042","telescope":"Isaac Newton Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51456.98","band":"g'","system":"AB","magnitude":"21.743","e_magnitude":"0.064","telescope":"Jacobus Kapteyn Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51457.05","band":"r'","system":"AB","magnitude":"21.482","e_magnitude":"0.082","telescope":"Jacobus Kapteyn Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51458.06","band":"r'","system":"AB","magnitude":"21.473","e_magnitude":"0.066","telescope":"Isaac Newton Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51458.07","band":"g'","system":"AB","magnitude":"21.913","e_magnitude":"0.045","telescope":"Isaac Newton Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51459.10","band":"r'","system":"AB","magnitude":"21.632","e_magnitude":"0.174","telescope":"Jacobus Kapteyn Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51461.06","band":"r'","system":"AB","magnitude":"21.674","e_magnitude":"0.077","telescope":"Isaac Newton Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51461.07","band":"g'","system":"AB","magnitude":"22.202","e_magnitude":"0.053","telescope":"Isaac Newton Telescope","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"},
+			{"u_time":"MJD","time":"51597.99","band":"g'","system":"AB","magnitude":"21.652","e_magnitude":"0.057","telescope":"Nordic Optical Telescope","instrument":"ALFOSC","description":"natural system of the Isaac Newton Telescope, converted from the published flux","source":"2"}
 		]
 	}
 }

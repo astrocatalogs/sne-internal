@@ -8,7 +8,8 @@
 			},
 			{"bibcode":"1992IAUC.5452....1K","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05452.html","alias":"2"},
 			{"bibcode":"1992IAUC.5458....1I","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05458.html","alias":"3"},
-			{"bibcode":"1992IAUC.5470....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05470.html","alias":"4"}
+			{"bibcode":"1992IAUC.5470....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05470.html","alias":"4"},
+			{"bibcode":"2003ApJ...596..323B","alias":"5"}
 		],
 		"alias":[
 			{
@@ -923,7 +924,8 @@
 			{"u_time":"MJD","time":"48675.95","band":"visual","magnitude":"12.8","observer":"J. Ripero","source":"3"},
 			{"u_time":"MJD","time":"48677.95","band":"visual","magnitude":"13.5","observer":"A. Mizser","source":"4"},
 			{"u_time":"MJD","time":"48681.795","band":"visual","magnitude":"13.9","observer":"M. Tombelli","source":"4"},
-			{"u_time":"MJD","time":"48688.806","band":"visual","magnitude":"14.0","observer":"S. Korth","source":"4"}
+			{"u_time":"MJD","time":"48688.806","band":"visual","magnitude":"14.0","observer":"S. Korth","source":"4"},
+			{"u_time":"MJD","time":"49859.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"23.1E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"corrected for Galactic absorption","source":"5"}
 		]
 	}
 }

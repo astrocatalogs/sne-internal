@@ -4,7 +4,8 @@
 		"sources":[
 			{"bibcode":"1992IAUC.5552....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05552.html","alias":"1"},
 			{"bibcode":"1992IAUC.5570....3L","url":"https://www.cbat.eps.harvard.edu/iauc/05500/05570.html","alias":"2"},
-			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+			{"bibcode":"2021ApJ...908...75B","alias":"3"},
+			{"bibcode":"2003ApJ...596..323B","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"48802.98","band":"V","system":"Vega","magnitude":"14.0","observer":"W. Liller","description":"Tech Pan film","source":"2"},
@@ -19,6 +20,8 @@
 			{"u_time":"MJD","time":"48822.5","e_time":"0.5","band":"visual","magnitude":"13.8","observer":"R. Evans","source":"2"},
 			{"u_time":"MJD","time":"48824.5","e_time":"0.5","band":"visual","magnitude":"13.8","observer":"R. Evans","source":"2"},
 			{"u_time":"MJD","time":"48825.5","e_time":"0.5","band":"visual","magnitude":"13.8","observer":"R. Evans","source":"2"},
+			{"u_time":"MJD","time":"48979.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"15.2E-15","u_flux":"ergs/s/cm^2","telescope":"ROSAT","instrument":"PSPC","description":"corrected for Galactic absorption","source":"4"},
+			{"u_time":"MJD","time":"49165.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"17.4E-15","u_flux":"ergs/s/cm^2","telescope":"ROSAT","instrument":"PSPC","description":"corrected for Galactic absorption","source":"4"},
 			{"u_time":"MJD","time":"49286.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.4","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"},
 			{"u_time":"MJD","time":"50223.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.15","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
 		]

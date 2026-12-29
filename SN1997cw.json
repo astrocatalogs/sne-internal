@@ -17,7 +17,8 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50639.79","magnitude":"16.5","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"3"},
-			{"u_time":"MJD","time":"50640.70","magnitude":"16.4","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"3"}
+			{"u_time":"MJD","time":"50640.70","magnitude":"16.4","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50643.5","band":"V","system":"Vega","magnitude":"16.4","observer":"C. W. Hergenrother","telescope":"Whipple Observatory 1.2m","source":"1"}
 		],
 		"claimedtype":[
 			{

@@ -6,10 +6,12 @@
 		],
 		"sources":[
 			{"bibcode":"1999IAUC.7148....2S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07148.html","alias":"1"},
-			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"2"}
+			{"bibcode":"1999IAUC.7193....3S","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07193.html","alias":"2"},
+			{"bibcode":"1999IAUC.7150....3J","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07150.html","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51287.446","magnitude":"18.1","telescope":"Tenagra 0.35m","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51289.5","band":"V","system":"Vega","magnitude":"18.6","observer":"W. Brown","telescope":"Whipple Observatory 1.2m","source":"3"},
 			{"u_time":"MJD","time":"51324.036","band":"R","system":"Vega","magnitude":"18.0","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"2"}
 		]
 	}

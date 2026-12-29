@@ -5,9 +5,12 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1993IAUC.5728....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05728.html","alias":"1"}
+			{"bibcode":"1993IAUC.5728....2P","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05728.html","alias":"1"},
+			{"bibcode":"1993IAUC.5734....1T","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05734.html","alias":"2"}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"49046.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"17.95","observer":"M. Turatto","telescope":"Asiago 1.82m","source":"2"},
+			{"u_time":"MJD","time":"49046.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"17.75","observer":"M. Turatto","telescope":"Asiago 1.82m","description":"from the color B-V","source":"2"},
 			{"u_time":"MJD","time":"49063.02","magnitude":"21","telescope":"CERGA 0.9m Schmidt","description":"band not stated","source":"1"},
 			{"u_time":"MJD","time":"49069.03","magnitude":"18.0","telescope":"CERGA 0.9m Schmidt","description":"band not stated","source":"1"}
 		]

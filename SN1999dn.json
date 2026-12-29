@@ -5,7 +5,9 @@
 			{"bibcode":"1999IAUC.7241....1Q","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07241.html","alias":"1"},
 			{"bibcode":"1999IAUC.7263....4Y","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07263.html","alias":"2"},
 			{"bibcode":"2011MNRAS.411.2726B","alias":"3"},
-			{"bibcode":"2021ApJ...908...75B","alias":"4"}
+			{"bibcode":"2021ApJ...908...75B","alias":"4"},
+			{"bibcode":"2006ApJ...638..930S","alias":"5"},
+			{"bibcode":"2003PASP..115....1V","alias":"6"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51400.5","e_time":"0.5","magnitude":"18.0","upperlimit":true,"telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
@@ -90,7 +92,9 @@
 			{"u_time":"MJD","time":"51723.19","band":"V","system":"Vega","magnitude":"22.57","e_magnitude":"0.35","telescope":"TNG","instrument":"DOLORES","source":"3"},
 			{"u_time":"MJD","time":"51723.19","band":"R","system":"Vega","magnitude":"20.78","e_magnitude":"0.20","telescope":"TNG","instrument":"DOLORES","source":"3"},
 			{"u_time":"MJD","time":"51788.10","band":"V","system":"Vega","magnitude":"23.15","upperlimit":true,"telescope":"ESO 3.6m","instrument":"EFOSC2","source":"3"},
-			{"u_time":"MJD","time":"51788.10","band":"R","system":"Vega","magnitude":"21.93","e_magnitude":"0.50","telescope":"ESO 3.6m","instrument":"EFOSC2","source":"3"}
+			{"u_time":"MJD","time":"51788.10","band":"R","system":"Vega","magnitude":"21.93","e_magnitude":"0.50","telescope":"ESO 3.6m","instrument":"EFOSC2","source":"3"},
+			{"u_time":"MJD","time":"51933.5","e_time":"0.5","band":"F814W","system":"Vega","magnitude":"24.18","e_magnitude":"0.18","telescope":"HST","instrument":"WFPC2","source":"6"},
+			{"u_time":"MJD","time":"52929.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.126","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma","source":"5"}
 		]
 	}
 }

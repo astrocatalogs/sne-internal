@@ -8,7 +8,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51298.5","e_time":"0.5","magnitude":"19","upperlimit":true,"telescope":"Perth-Lowell 0.61m","description":"band not stated","source":"1"},
-			{"u_time":"MJD","time":"51501.76","band":"R","system":"Vega","magnitude":"18","telescope":"Perth-Lowell 0.61m","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"51501.76","band":"R","system":"Vega","magnitude":"18","telescope":"Perth-Lowell 0.61m","description":"approximate; wrong by almost 2 mag according to Pastorello et al. (2009)","source":"1"},
 			{"u_time":"MJD","time":"51501.79","band":"V","system":"Vega","magnitude":"16.90","e_magnitude":"0.08","telescope":"Perth Observatory 0.6m","source":"3"},
 			{"u_time":"MJD","time":"51501.79","band":"R","system":"Vega","magnitude":"16.11","e_magnitude":"0.05","telescope":"Perth Observatory 0.6m","source":"3"},
 			{"u_time":"MJD","time":"51501.79","band":"I","system":"Vega","magnitude":"15.40","e_magnitude":"0.04","telescope":"Perth Observatory 0.6m","source":"3"},

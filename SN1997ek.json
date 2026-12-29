@@ -6,7 +6,8 @@
 		],
 		"sources":[
 			{"bibcode":"2003ApJ...598..102K","alias":"1"},
-			{"bibcode":"1998IAUC.6804....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06804.html","alias":"2"}
+			{"bibcode":"1998IAUC.6804....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06804.html","alias":"2"},
+			{"bibcode":"2009ApJ...700.1415N","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50780.13","band":"R","system":"Vega","magnitude":"24.16","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 0.24 +/- 1.27 with zero point 25.678","source":"1"},
@@ -49,6 +50,7 @@
 			{"u_time":"MJD","time":"50817.24","band":"R","system":"Vega","magnitude":"23.69","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 3.1 +/- 1.04 with zero point 25.678","source":"1"},
 			{"u_time":"MJD","time":"50818.42","band":"R","system":"Vega","magnitude":"24.13","e_magnitude":"0.06","telescope":"HST","instrument":"WFPC2","description":"from the flux 4.18 +/- 0.23 with zero point 25.678","source":"1"},
 			{"u_time":"MJD","time":"50818.43","band":"I","system":"Vega","magnitude":"23.34","e_magnitude":"0.05","telescope":"HST","instrument":"WFPC2","description":"from the flux 3.83 +/- 0.16 with zero point 24.801","source":"1"},
+			{"u_time":"MJD","time":"50818.50","band":"F110W","system":"Vega","magnitude":"23.058","e_magnitude":"0.126","telescope":"HST","instrument":"NICMOS","source":"3"},
 			{"u_time":"MJD","time":"50819.24","band":"I","system":"Vega","magnitude":"22.67","upperlimit":true,"telescope":"WIYN 3.5m","description":"3 sigma limit from the flux 2.02 +/- 1.7 with zero point 24.801","source":"1"},
 			{"u_time":"MJD","time":"50819.26","band":"I","system":"Vega","magnitude":"22.54","upperlimit":true,"telescope":"WIYN 3.5m","description":"3 sigma limit from the flux 3.05 +/- 1.65 with zero point 24.801","source":"1"},
 			{"u_time":"MJD","time":"50819.28","band":"I","system":"Vega","magnitude":"22.31","upperlimit":true,"telescope":"WIYN 3.5m","description":"3 sigma limit from the flux 4.18 +/- 1.9 with zero point 24.801","source":"1"},
@@ -57,6 +59,7 @@
 			{"u_time":"MJD","time":"50819.32","band":"I","system":"Vega","magnitude":"22.29","upperlimit":true,"telescope":"WIYN 3.5m","description":"3 sigma limit from the flux 3.84 +/- 2.09 with zero point 24.801","source":"1"},
 			{"u_time":"MJD","time":"50824.27","band":"R","system":"Vega","magnitude":"24.28","e_magnitude":"0.06","telescope":"HST","instrument":"WFPC2","description":"from the flux 3.61 +/- 0.21 with zero point 25.678","source":"1"},
 			{"u_time":"MJD","time":"50824.28","band":"I","system":"Vega","magnitude":"23.33","e_magnitude":"0.04","telescope":"HST","instrument":"WFPC2","description":"from the flux 3.89 +/- 0.16 with zero point 24.801","source":"1"},
+			{"u_time":"MJD","time":"50824.34","band":"F110W","system":"Vega","magnitude":"23.003","e_magnitude":"0.055","telescope":"HST","instrument":"NICMOS","source":"3"},
 			{"u_time":"MJD","time":"50835.17","band":"R","system":"Vega","magnitude":"23.91","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 2.49 +/- 0.87 with zero point 25.678","source":"1"},
 			{"u_time":"MJD","time":"50835.18","band":"R","system":"Vega","magnitude":"24.42","e_magnitude":"0.31","telescope":"CTIO 4m","instrument":"BTC","description":"from the flux 3.2 +/- 0.9 with zero point 25.678","source":"1"},
 			{"u_time":"MJD","time":"50835.19","band":"R","system":"Vega","magnitude":"23.82","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 2.56 +/- 0.99 with zero point 25.678","source":"1"},
@@ -65,8 +68,11 @@
 			{"u_time":"MJD","time":"50835.22","band":"I","system":"Vega","magnitude":"22.46","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 2.72 +/- 1.96 with zero point 24.801","source":"1"},
 			{"u_time":"MJD","time":"50835.23","band":"I","system":"Vega","magnitude":"22.39","upperlimit":true,"telescope":"CTIO 4m","instrument":"BTC","description":"3 sigma limit from the flux 3.06 +/- 2.05 with zero point 24.801","source":"1"},
 			{"u_time":"MJD","time":"50846.24","band":"I","system":"Vega","magnitude":"24.33","e_magnitude":"0.06","telescope":"HST","instrument":"WFPC2","description":"from the flux 1.54 +/- 0.09 with zero point 24.801","source":"1"},
+			{"u_time":"MJD","time":"50846.73","band":"F110W","system":"Vega","magnitude":"23.157","e_magnitude":"0.144","telescope":"HST","instrument":"NICMOS","source":"3"},
 			{"u_time":"MJD","time":"50858.34","band":"I","system":"Vega","magnitude":"25.11","e_magnitude":"0.10","telescope":"HST","instrument":"WFPC2","description":"from the flux 0.75 +/- 0.07 with zero point 24.801","source":"1"},
+			{"u_time":"MJD","time":"50858.69","band":"F110W","system":"Vega","magnitude":"23.760","e_magnitude":"0.101","telescope":"HST","instrument":"NICMOS","source":"3"},
 			{"u_time":"MJD","time":"50871.45","band":"I","system":"Vega","magnitude":"25.64","e_magnitude":"0.14","telescope":"HST","instrument":"WFPC2","description":"from the flux 0.46 +/- 0.06 with zero point 24.801","source":"1"},
+			{"u_time":"MJD","time":"50872.10","band":"F110W","system":"Vega","magnitude":"24.186","e_magnitude":"0.232","telescope":"HST","instrument":"NICMOS","source":"3"},
 			{"u_time":"MJD","time":"51071.57","band":"I","system":"Vega","magnitude":"23.94","upperlimit":true,"telescope":"Keck 10m","instrument":"LRIS","description":"3 sigma limit from the flux 0.5 +/- 0.57 with zero point 24.801","source":"1"},
 			{"u_time":"MJD","time":"51071.57","band":"I","system":"Vega","magnitude":"24.00","upperlimit":true,"telescope":"Keck 10m","instrument":"LRIS","description":"3 sigma limit from the flux 0.35 +/- 0.58 with zero point 24.801","source":"1"},
 			{"u_time":"MJD","time":"51071.57","band":"I","system":"Vega","magnitude":"23.84","upperlimit":true,"telescope":"Keck 10m","instrument":"LRIS","description":"3 sigma limit from the flux 0.69 +/- 0.58 with zero point 24.801","source":"1"},

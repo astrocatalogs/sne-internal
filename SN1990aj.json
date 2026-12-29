@@ -6,7 +6,8 @@
 		],
 		"sources":[
 			{"bibcode":"1991IAUC.5179....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05179.html","alias":"1"},
-			{"bibcode":"1991IAUC.5178....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05178.html","alias":"2"}
+			{"bibcode":"1991IAUC.5178....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05100/05178.html","alias":"2"},
+			{"bibcode":"2003ApJ...596..323B","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47827.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"19.5","upperlimit":true,"telescope":"UK Schmidt","source":"1"},
@@ -23,7 +24,8 @@
 			{"u_time":"MJD","time":"48236.5","e_time":"0.5","band":"visual","magnitude":"15","upperlimit":true,"observer":"R. Evans","source":"1"},
 			{"u_time":"MJD","time":"48243.69","magnitude":"18","telescope":"Uppsala Southern Schmidt","description":"band not stated; approximate; unfiltered Tech Pan film","source":"2"},
 			{"u_time":"MJD","time":"48286.1","band":"V","system":"Vega","magnitude":"19.1","telescope":"ESO 2.2m","description":"preliminary","source":"2"},
-			{"u_time":"MJD","time":"48286.1","band":"R","system":"Vega","magnitude":"18.4","telescope":"ESO 2.2m","description":"preliminary","source":"2"}
+			{"u_time":"MJD","time":"48286.1","band":"R","system":"Vega","magnitude":"18.4","telescope":"ESO 2.2m","description":"preliminary","source":"2"},
+			{"u_time":"MJD","time":"49762.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"24.0E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"corrected for Galactic absorption","source":"3"}
 		]
 	}
 }

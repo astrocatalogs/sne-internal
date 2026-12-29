@@ -1,0 +1,15 @@
+{
+	"SN1996bl":{
+		"name":"SN1996bl",
+		"errors":[
+			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
+		],
+		"sources":[
+			{"bibcode":"1996IAUC.6492....1P","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06492.html","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"50367.9","band":"V","system":"Vega","magnitude":"17.4","observer":"C. Pollas","telescope":"OCA Schmidt","description":"approximate; film","source":"1"},
+			{"u_time":"MJD","time":"50372.3","band":"V","system":"Vega","magnitude":"17.0","observer":"L. Macri","telescope":"Whipple Observatory 1.2m","source":"1"}
+		]
+	}
+}

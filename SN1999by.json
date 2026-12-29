@@ -6,7 +6,8 @@
 			{"bibcode":"1999IAUC.7223....4H","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07223.html","alias":"2"},
 			{"bibcode":"1999IAUC.7275....4K","url":"https://www.cbat.eps.harvard.edu/iauc/07200/07275.html","alias":"3"},
 			{"bibcode":"1999IAUC.7158....2G","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07158.html","alias":"4"},
-			{"bibcode":"1999IAUC.7173....4M","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07173.html","alias":"5"}
+			{"bibcode":"1999IAUC.7173....4M","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07173.html","alias":"5"},
+			{"bibcode":"1999IAUC.7169....4H","url":"https://www.cbat.eps.harvard.edu/iauc/07100/07169.html","alias":"6"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51298.2","magnitude":"15.7","telescope":"KAIT","description":"band not stated; approximate; unfiltered CCD","source":"1"},
@@ -20,6 +21,7 @@
 			{"u_time":"MJD","time":"51307.92","band":"visual","magnitude":"13.2","observer":"R. J. Bouma","source":"5"},
 			{"u_time":"MJD","time":"51309.40","band":"visual","magnitude":"13.6","observer":"N. Biver","source":"5"},
 			{"u_time":"MJD","time":"51310.017","band":"visual","magnitude":"13.6","observer":"M. Suarez","source":"5"},
+			{"u_time":"MJD","time":"51312.046","band":"R","system":"Vega","magnitude":"12.86","e_magnitude":"0.13","observer":"D. Hanzl","description":"from the color V-R","source":"6"},
 			{"u_time":"MJD","time":"51313.844","band":"visual","magnitude":"13.3","observer":"K. Hornoch","source":"5"},
 			{"u_time":"MJD","time":"51314.90","band":"visual","magnitude":"13.2","observer":"J. Carvajal","source":"5"},
 			{"u_time":"MJD","time":"51316.899","band":"visual","magnitude":"13.4","observer":"M. Reszelski","source":"5"},

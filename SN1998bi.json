@@ -6,7 +6,8 @@
 		],
 		"sources":[
 			{"bibcode":"2003ApJ...598..102K","alias":"1"},
-			{"bibcode":"1998IAUC.6881....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06881.html","alias":"2"}
+			{"bibcode":"1998IAUC.6881....1G","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06881.html","alias":"2"},
+			{"bibcode":"2009ApJ...700.1415N","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50138.29","band":"R","system":"Vega","magnitude":"24.12","upperlimit":true,"telescope":"CTIO 4m","description":"3 sigma limit from the flux -1.04 +/- 0.91 with zero point 25.213","source":"1"},
@@ -40,6 +41,7 @@
 			{"u_time":"MJD","time":"50909.66","band":"I","system":"Vega","magnitude":"22.90","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","description":"from the flux 2.07 +/- 0.06 with zero point 23.685","source":"1"},
 			{"u_time":"MJD","time":"50921.68","band":"R","system":"Vega","magnitude":"23.78","e_magnitude":"0.05","telescope":"HST","instrument":"WFPC2","description":"from the flux 3.75 +/- 0.18 with zero point 25.213","source":"1"},
 			{"u_time":"MJD","time":"50921.70","band":"I","system":"Vega","magnitude":"23.03","e_magnitude":"0.04","telescope":"HST","instrument":"WFPC2","description":"from the flux 1.83 +/- 0.06 with zero point 23.685","source":"1"},
+			{"u_time":"MJD","time":"50922.51","band":"F110W","system":"Vega","magnitude":"22.810","e_magnitude":"0.037","telescope":"HST","instrument":"NICMOS","source":"3"},
 			{"u_time":"MJD","time":"50931.49","band":"I","system":"Vega","magnitude":"23.44","e_magnitude":"0.03","telescope":"HST","instrument":"WFPC2","description":"from the flux 1.25 +/- 0.04 with zero point 23.685","source":"1"},
 			{"u_time":"MJD","time":"50945.88","band":"I","system":"Vega","magnitude":"24.35","e_magnitude":"0.06","telescope":"HST","instrument":"WFPC2","description":"from the flux 0.54 +/- 0.03 with zero point 23.685","source":"1"},
 			{"u_time":"MJD","time":"50966.38","band":"I","system":"Vega","magnitude":"25.43","e_magnitude":"0.11","telescope":"HST","instrument":"WFPC2","description":"from the flux 0.2 +/- 0.02 with zero point 23.685","source":"1"},

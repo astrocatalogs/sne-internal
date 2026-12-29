@@ -16,7 +16,10 @@
 			{"bibcode":"1991IAUC.5259....3P","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05259.html","alias":"6"},
 			{"bibcode":"1991IAUC.5270....3H","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05270.html","alias":"7"},
 			{"bibcode":"1991IAUC.5287....4W","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05287.html","alias":"8"},
-			{"bibcode":"1991IAUC.5300....3H","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05300.html","alias":"9"}
+			{"bibcode":"1991IAUC.5300....3H","url":"https://www.cbat.eps.harvard.edu/iauc/05300/05300.html","alias":"9"},
+			{"bibcode":"1991IAUC.5246....2M","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05246.html","alias":"10"},
+			{"bibcode":"1991IAUC.5256....1W","url":"https://www.cbat.eps.harvard.edu/iauc/05200/05256.html","alias":"11"},
+			{"bibcode":"2003ApJ...596..323B","alias":"12"}
 		],
 		"alias":[
 			{
@@ -1129,6 +1132,13 @@
 			{"u_time":"MJD","time":"48361.6","band":"visual","magnitude":"13","observer":"R. Evans","source":"3"},
 			{"u_time":"MJD","time":"48361.9","band":"visual","magnitude":"13.0","observer":"M. Villi and G. Cortini","source":"3"},
 			{"u_time":"MJD","time":"48362.26","band":"visual","magnitude":"13.5","observer":"W. Johnson","source":"3"},
+			{"u_time":"MJD","time":"48363.01","band":"visual","magnitude":"12.5","observer":"H. Dahle","source":"10"},
+			{"u_time":"MJD","time":"48364.00","magnitude":"12.3","observer":"D. Rodriguez","description":"band not stated; CCD","source":"10"},
+			{"u_time":"MJD","time":"48364.84","band":"visual","magnitude":"12.0","observer":"J. Ripero","source":"10"},
+			{"u_time":"MJD","time":"48365.5","band":"visual","magnitude":"12.5","observer":"R. Evans","source":"10"},
+			{"u_time":"MJD","time":"48365.99","band":"visual","magnitude":"12.0","observer":"S. Korth","source":"10"},
+			{"u_time":"MJD","time":"48366.93","band":"visual","magnitude":"11.9","observer":"K. G. Andersson","source":"10"},
+			{"u_time":"MJD","time":"48367.94","band":"visual","magnitude":"12.2","observer":"M. Villi and G. Cortini","source":"10"},
 			{"u_time":"MJD","time":"48368.12","band":"visual","magnitude":"11.6","observer":"G. Lubcke","source":"4"},
 			{"u_time":"MJD","time":"48368.13","band":"visual","magnitude":"11.6","observer":"P. Steffey","source":"4"},
 			{"u_time":"MJD","time":"48369.10","band":"visual","magnitude":"11.4","observer":"P. Steffey","source":"4"},
@@ -1140,6 +1150,11 @@
 			{"u_time":"MJD","time":"48374.10","band":"visual","magnitude":"11.3","observer":"G. Lubcke","source":"5"},
 			{"u_time":"MJD","time":"48375.25","band":"visual","magnitude":"11.3","observer":"R. Royer","source":"5"},
 			{"u_time":"MJD","time":"48375.90","band":"visual","magnitude":"11.7","observer":"M. Villi and G. Cortini","source":"5"},
+			{"u_time":"MJD","time":"48376.47","band":"V","system":"Vega","magnitude":"11.49","e_magnitude":"0.02","observer":"A. Gilmore","telescope":"Mount John 0.6m","source":"11"},
+			{"u_time":"MJD","time":"48376.47","band":"B","system":"Vega","magnitude":"11.65","e_magnitude":"0.02","observer":"A. Gilmore","telescope":"Mount John 0.6m","description":"from the color B-V","source":"11"},
+			{"u_time":"MJD","time":"48376.47","band":"U","system":"Vega","magnitude":"11.21","e_magnitude":"0.04","observer":"A. Gilmore","telescope":"Mount John 0.6m","description":"from the color U-B","source":"11"},
+			{"u_time":"MJD","time":"48376.47","band":"R","system":"Vega","magnitude":"11.36","e_magnitude":"0.04","observer":"A. Gilmore","telescope":"Mount John 0.6m","description":"from the color V-R","source":"11"},
+			{"u_time":"MJD","time":"48376.47","band":"I","system":"Vega","magnitude":"11.69","e_magnitude":"0.04","observer":"A. Gilmore","telescope":"Mount John 0.6m","description":"from the color V-I","source":"11"},
 			{"u_time":"MJD","time":"48377.52","band":"visual","magnitude":"11.7","observer":"A. Pearce","source":"6"},
 			{"u_time":"MJD","time":"48377.89","band":"visual","magnitude":"11.6","observer":"P. Schmeer","source":"6"},
 			{"u_time":"MJD","time":"48378.21","band":"visual","magnitude":"11.2","observer":"A. Hale","source":"6"},
@@ -1164,7 +1179,8 @@
 			{"u_time":"MJD","time":"48416.15","band":"visual","magnitude":"13.7","observer":"W. Wren","source":"8"},
 			{"u_time":"MJD","time":"48420.18","band":"visual","magnitude":"13.6","observer":"R. J. Modic","source":"9"},
 			{"u_time":"MJD","time":"48424.27","band":"visual","magnitude":"13.7","observer":"W. Wren","source":"9"},
-			{"u_time":"MJD","time":"48443.21","band":"visual","magnitude":"14.1","observer":"W. Wren","source":"9"}
+			{"u_time":"MJD","time":"48443.21","band":"visual","magnitude":"14.1","observer":"W. Wren","source":"9"},
+			{"u_time":"MJD","time":"49894.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"25.7E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"corrected for Galactic absorption","source":"12"}
 		]
 	}
 }

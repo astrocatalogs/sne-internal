@@ -11,6 +11,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50641.33","magnitude":"15","observer":"M. Schwartz","description":"band not stated; approximate; CCD","source":"1"},
+			{"u_time":"MJD","time":"50643.2","band":"R","system":"Vega","magnitude":"15.4","observer":"C. W. Hergenrother","telescope":"Whipple Observatory 1.2m","source":"1"},
 			{"u_time":"MJD","time":"50657.96","magnitude":"15.3","observer":"S. Moretti and S. Tomaselli","description":"band not stated; unfiltered CCD","source":"2"},
 			{"u_time":"MJD","time":"50689.90","magnitude":"16.7","observer":"Moretti","description":"band not stated","source":"3"}
 		]

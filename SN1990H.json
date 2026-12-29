@@ -2,10 +2,12 @@
 	"SN1990H":{
 		"name":"SN1990H",
 		"sources":[
-			{"bibcode":"1990IAUC.4992....1P","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04992.html","alias":"1"}
+			{"bibcode":"1990IAUC.4992....1P","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04992.html","alias":"1"},
+			{"bibcode":"2003ApJ...596..323B","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"47840.5","e_time":"0.5","magnitude":"18","upperlimit":true,"description":"band not stated; 95 percent confidence limit","source":"1"}
+			{"u_time":"MJD","time":"47840.5","e_time":"0.5","magnitude":"18","upperlimit":true,"description":"band not stated; 95 percent confidence limit","source":"1"},
+			{"u_time":"MJD","time":"50283.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"23.1E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"corrected for Galactic absorption","source":"2"}
 		]
 	}
 }

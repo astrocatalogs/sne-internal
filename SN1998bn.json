@@ -23,6 +23,7 @@
 			{"u_time":"MJD","time":"50935.883","band":"B","system":"Vega","magnitude":"13.93","observer":"D. Hanzl","description":"from the color B-V","source":"2"},
 			{"u_time":"MJD","time":"50938.76","band":"visual","magnitude":"13.5","observer":"B. Monard","source":"4"},
 			{"u_time":"MJD","time":"50938.864","band":"V","system":"Vega","magnitude":"13.42","e_magnitude":"0.04","observer":"D. Hanzl","source":"2"},
+			{"u_time":"MJD","time":"50938.864","band":"B","system":"Vega","magnitude":"14.09","e_magnitude":"0.06","observer":"D. Hanzl","source":"2"},
 			{"u_time":"MJD","time":"50941.841","band":"V","system":"Vega","magnitude":"13.53","e_magnitude":"0.01","observer":"D. Hanzl","source":"2"},
 			{"u_time":"MJD","time":"50941.841","band":"B","system":"Vega","magnitude":"14.20","observer":"D. Hanzl","description":"from the color B-V","source":"2"},
 			{"u_time":"MJD","time":"50947.70","band":"visual","magnitude":"14.0","observer":"B. Monard","source":"4"},

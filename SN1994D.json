@@ -9,7 +9,9 @@
 			{"bibcode":"1994IAUC.5946....2T","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05946.html","alias":"2"},
 			{"bibcode":"1994IAUC.5950....1W","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05950.html","alias":"3"},
 			{"bibcode":"1994IAUC.5953....1C","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05953.html","alias":"4"},
-			{"bibcode":"1994IAUC.5959....3G","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05959.html","alias":"5"}
+			{"bibcode":"1994IAUC.5959....3G","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05959.html","alias":"5"},
+			{"bibcode":"1994IAUC.5976....3A","url":"https://www.cbat.eps.harvard.edu/iauc/05900/05976.html","alias":"6"},
+			{"bibcode":"2003ApJ...596..323B","alias":"7"}
 		],
 		"alias":[
 			{
@@ -414,7 +416,10 @@
 			{"u_time":"MJD","time":"49433.01","band":"visual","magnitude":"11.8","observer":"B. H. Granslo","source":"5"},
 			{"u_time":"MJD","time":"49436.657","magnitude":"11.6","observer":"S. Takahashi","description":"band not stated","source":"5"},
 			{"u_time":"MJD","time":"49438.032","band":"visual","magnitude":"11.8","observer":"B. H. Granslo","source":"5"},
-			{"u_time":"MJD","time":"49439.014","band":"visual","magnitude":"11.9","observer":"H. Dahle","source":"5"}
+			{"u_time":"MJD","time":"49439.014","band":"visual","magnitude":"11.9","observer":"H. Dahle","source":"5"},
+			{"u_time":"MJD","time":"49440.97","band":"B","system":"Vega","magnitude":"12.42","e_magnitude":"0.04","observer":"H. Mikuz","description":"from the color B-V","source":"6"},
+			{"u_time":"MJD","time":"49722.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"239E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"corrected for Galactic absorption","source":"7"},
+			{"u_time":"MJD","time":"49893.5","e_time":"0.5","energy":["0.5","2.0"],"u_energy":"keV","flux":"38.1E-15","u_flux":"ergs/s/cm^2","upperlimit":true,"telescope":"ROSAT","instrument":"HRI","description":"corrected for Galactic absorption","source":"7"}
 		]
 	}
 }

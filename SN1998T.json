@@ -4,7 +4,8 @@
 		"sources":[
 			{"bibcode":"1998IAUC.6830....1L","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06830.html","alias":"1"},
 			{"bibcode":"1998IAUC.6843....4H","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06843.html","alias":"2"},
-			{"bibcode":"1998IAUC.6844....3B","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06844.html","alias":"3"}
+			{"bibcode":"1998IAUC.6844....3B","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06844.html","alias":"3"},
+			{"bibcode":"2006ApJ...638..930S","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50875.5","e_time":"0.5","magnitude":"15.4","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
@@ -13,7 +14,8 @@
 			{"u_time":"MJD","time":"50887.803","band":"visual","magnitude":"13.9","observer":"M. Plsek","source":"2"},
 			{"u_time":"MJD","time":"50891.772","band":"visual","magnitude":"14.3","observer":"K. Hornoch","source":"3"},
 			{"u_time":"MJD","time":"50891.776","band":"visual","magnitude":"14.4","observer":"M. Plsek","source":"3"},
-			{"u_time":"MJD","time":"50892.96","band":"visual","magnitude":"13.9","observer":"K. Sarneczky","source":"3"}
+			{"u_time":"MJD","time":"50892.96","band":"visual","magnitude":"13.9","observer":"K. Sarneczky","source":"3"},
+			{"u_time":"MJD","time":"52929.5","e_time":"0.5","frequency":"8.46","u_frequency":"GHz","fluxdensity":"1.446","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma","source":"4"}
 		]
 	}
 }

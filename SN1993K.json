@@ -5,13 +5,20 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1993IAUC.5733....1W","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05733.html","alias":"1"}
+			{"bibcode":"1993IAUC.5733....1W","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05733.html","alias":"1"},
+			{"bibcode":"1993IAUC.5736....2D","url":"https://www.cbat.eps.harvard.edu/iauc/05700/05736.html","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"49074.5","magnitude":"14.5","description":"band not stated","source":"1"},
 			{"u_time":"MJD","time":"49076.09","band":"V","system":"Vega","magnitude":"15.4","telescope":"CTIO 0.9m","description":"quick-look photometry","source":"1"},
 			{"u_time":"MJD","time":"49076.09","band":"B","system":"Vega","magnitude":"15.6","telescope":"CTIO 0.9m","description":"quick-look photometry","source":"1"},
-			{"u_time":"MJD","time":"49076.09","band":"R","system":"Vega","magnitude":"15.3","telescope":"CTIO 0.9m","description":"quick-look photometry","source":"1"}
+			{"u_time":"MJD","time":"49076.09","band":"R","system":"Vega","magnitude":"15.3","telescope":"CTIO 0.9m","description":"quick-look photometry","source":"1"},
+			{"u_time":"MJD","time":"49077.1","band":"V","system":"Vega","magnitude":"15.3","observer":"G. Massone","telescope":"Dutch 0.9m","source":"2"},
+			{"u_time":"MJD","time":"49077.1","band":"B","system":"Vega","magnitude":"15.4","observer":"G. Massone","telescope":"Dutch 0.9m","description":"from the color B-V","source":"2"},
+			{"u_time":"MJD","time":"49077.1","band":"R","system":"Vega","magnitude":"15.1","observer":"G. Massone","telescope":"Dutch 0.9m","description":"from the color V-R","source":"2"},
+			{"u_time":"MJD","time":"49077.12","band":"V","system":"Vega","magnitude":"15.3","e_magnitude":"0.1","observer":"P. C. Schmidtke","telescope":"CTIO 0.9m","source":"2"},
+			{"u_time":"MJD","time":"49077.12","band":"B","system":"Vega","magnitude":"15.5","observer":"P. C. Schmidtke","telescope":"CTIO 0.9m","description":"from the color B-V","source":"2"},
+			{"u_time":"MJD","time":"49077.12","band":"R","system":"Vega","magnitude":"15.1","observer":"P. C. Schmidtke","telescope":"CTIO 0.9m","description":"from the color V-R","source":"2"}
 		]
 	}
 }

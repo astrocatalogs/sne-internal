@@ -19,7 +19,9 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51128.06","band":"B","system":"Vega","magnitude":"19.5","upperlimit":true,"telescope":"Cerro El Roble Maksutov","source":"1"},
-			{"u_time":"MJD","time":"51140.02","band":"B","system":"Vega","magnitude":"14","telescope":"Cerro El Roble Maksutov","description":"approximate","source":"1"}
+			{"u_time":"MJD","time":"51140.02","band":"B","system":"Vega","magnitude":"14","telescope":"Cerro El Roble Maksutov","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"51144.05","band":"V","system":"Vega","magnitude":"15.2","observer":"F. Patat","telescope":"Danish 1.54m","instrument":"DFOSC","description":"approximate","source":"1"},
+			{"u_time":"MJD","time":"51144.05","band":"R","system":"Vega","magnitude":"14.9","observer":"F. Patat","telescope":"Danish 1.54m","instrument":"DFOSC","description":"approximate","source":"1"}
 		]
 	}
 }

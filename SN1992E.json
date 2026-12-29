@@ -5,10 +5,14 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1992IAUC.5446....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05446.html","alias":"1"}
+			{"bibcode":"1992IAUC.5446....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05446.html","alias":"1"},
+			{"bibcode":"1992IAUC.5450....1G","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05450.html","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48648.6","band":"R","system":"Vega","magnitude":"20","telescope":"UK Schmidt","description":"approximate; estimated on a red film","source":"1"}
+			{"u_time":"MJD","time":"48648.6","band":"R","system":"Vega","magnitude":"20","telescope":"UK Schmidt","description":"approximate; estimated on a red film","source":"1"},
+			{"u_time":"MJD","time":"48654.17","band":"V","system":"Vega","magnitude":"16.72","e_magnitude":"0.06","source":"2"},
+			{"u_time":"MJD","time":"48658.17","band":"V","system":"Vega","magnitude":"16.95","e_magnitude":"0.05","source":"2"},
+			{"u_time":"MJD","time":"48658.17","band":"R","system":"Vega","magnitude":"16.18","e_magnitude":"0.07","description":"from the color V-R","source":"2"}
 		]
 	}
 }

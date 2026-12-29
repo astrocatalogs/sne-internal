@@ -10,6 +10,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51277.120","magnitude":"17","observer":"T. Boles","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"51282.5","band":"V","system":"Vega","magnitude":"18.1","observer":"L. Macri","telescope":"Whipple Observatory 1.2m","source":"1"},
 			{"u_time":"MJD","time":"51324.027","band":"R","system":"Vega","magnitude":"19.0","observer":"R. Szabo","telescope":"Piszkesteto 1m","source":"2"}
 		]
 	}

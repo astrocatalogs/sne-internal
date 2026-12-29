@@ -3,7 +3,8 @@
 		"name":"SN1998bw",
 		"sources":[
 			{"bibcode":"1998IAUC.6903....1K","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06903.html","alias":"1"},
-			{"bibcode":"2011AJ....141..163C","alias":"2"}
+			{"bibcode":"2011AJ....141..163C","alias":"2"},
+			{"bibcode":"2000ApJ...542L..89F","alias":"3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50943.14","band":"visual","magnitude":"13.5","observer":"B. Monard","source":"1"},
@@ -79,7 +80,9 @@
 			{"u_time":"MJD","time":"51088.05","band":"B","system":"Vega","magnitude":"18.19","e_magnitude":"0.02","source":"2"},
 			{"u_time":"MJD","time":"51088.05","band":"V","system":"Vega","magnitude":"17.69","e_magnitude":"0.01","source":"2"},
 			{"u_time":"MJD","time":"51088.05","band":"R","system":"Vega","magnitude":"17.33","e_magnitude":"0.01","source":"2"},
-			{"u_time":"MJD","time":"51088.05","band":"I","system":"Vega","magnitude":"17.12","e_magnitude":"0.02","source":"2"}
+			{"u_time":"MJD","time":"51088.05","band":"I","system":"Vega","magnitude":"17.12","e_magnitude":"0.02","source":"2"},
+			{"u_time":"MJD","time":"51706.5","e_time":"0.5","band":"50CCD","system":"AB","magnitude":"25.42","e_magnitude":"0.06","telescope":"HST","instrument":"STIS","description":"unfiltered (50CCD) and long-pass (F28X50LP) images","source":"3"},
+			{"u_time":"MJD","time":"51706.5","e_time":"0.5","band":"F28X50LP","system":"AB","magnitude":"25.51","e_magnitude":"0.08","telescope":"HST","instrument":"STIS","description":"unfiltered (50CCD) and long-pass (F28X50LP) images","source":"3"}
 		]
 	}
 }
