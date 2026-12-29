@@ -5,7 +5,12 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1998IAUC.7035....2M","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07035.html","alias":"1"}
+			{"bibcode":"1998IAUC.7035....2M","url":"https://www.cbat.eps.harvard.edu/iauc/07000/07035.html","alias":"1"},
+			{"bibcode":"2009MNRAS.399..683J","alias":"2"},
+			{"name":"NASA/IPAC Extragalactic Database (NED)","url":"https://ned.ipac.caltech.edu/","alias":"3"}
+		],
+		"redshift":[
+			{"value":"0.03347","e_value":"0.00015","kind":"host","source":"2,3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"51084.223","band":"B","system":"Vega","magnitude":"19.5","upperlimit":true,"telescope":"Cerro El Roble Maksutov","source":"1"},

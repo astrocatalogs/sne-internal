@@ -20,7 +20,8 @@
 			{"bibcode":"2007AJ....133.2559M","alias":"16"},
 			{"bibcode":"2015MNRAS.452...32R","alias":"17"},
 			{"bibcode":"2023ApJ...953..157V","alias":"18"},
-			{"bibcode":"1996AJ....111..327R","alias":"19"}
+			{"bibcode":"1996AJ....111..327R","alias":"19"},
+			{"bibcode":"2001MNRAS.324..325M","alias":"20"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"49395.5","e_time":"0.5","frequency":"1.4","u_frequency":"GHz","fluxdensity":"2.3","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","description":"3 sigma","source":"8"},
@@ -148,6 +149,7 @@
 			{"u_time":"MJD","time":"49458.356","frequency":"14.9","u_frequency":"GHz","fluxdensity":"15.600","u_fluxdensity":"mJy","e_fluxdensity":"1.236","telescope":"VLA","description":"configuration A","source":"12"},
 			{"u_time":"MJD","time":"49458.356","frequency":"22.5","u_frequency":"GHz","fluxdensity":"11.000","u_fluxdensity":"mJy","e_fluxdensity":"1.252","telescope":"VLA","description":"configuration A","source":"12"},
 			{"u_time":"MJD","time":"49458.40","e_time":"0.16","frequency":"99","u_frequency":"GHz","fluxdensity":"3.0","u_fluxdensity":"mJy","upperlimit":true,"telescope":"OVRO","description":"3 sigma","source":"7"},
+			{"u_time":"MJD","time":"49458.5","band":"K","system":"Vega","magnitude":"12.56","e_magnitude":"0.04","telescope":"WIRO","description":"observed in the K_H band","source":"20"},
 			{"u_time":"MJD","time":"49458.643","band":"U","system":"Vega","magnitude":"15.48","e_magnitude":"0.06","telescope":"Seoul National University 0.6m","source":"11"},
 			{"u_time":"MJD","time":"49458.643","band":"B","system":"Vega","magnitude":"14.81","e_magnitude":"0.02","telescope":"Seoul National University 0.6m","source":"11"},
 			{"u_time":"MJD","time":"49458.643","band":"V","system":"Vega","magnitude":"13.59","e_magnitude":"0.01","telescope":"Seoul National University 0.6m","source":"11"},

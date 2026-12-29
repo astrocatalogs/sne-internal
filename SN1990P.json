@@ -6,7 +6,12 @@
 		],
 		"sources":[
 			{"bibcode":"1990IAUC.5039....3M","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05039.html","alias":"1"},
-			{"bibcode":"1990IAUC.5057....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05057.html","alias":"2"}
+			{"bibcode":"1990IAUC.5057....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05000/05057.html","alias":"2"},
+			{"bibcode":"2009MNRAS.399..683J","alias":"3"},
+			{"name":"NASA/IPAC Extragalactic Database (NED)","url":"https://ned.ipac.caltech.edu/","alias":"4"}
+		],
+		"redshift":[
+			{"value":"0.05284","e_value":"0.00015","kind":"host","source":"3,4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"48064.5","band":"R","system":"Vega","magnitude":"19","telescope":"UK Schmidt","source":"1"},

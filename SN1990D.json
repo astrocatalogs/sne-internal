@@ -2,7 +2,12 @@
 	"SN1990D":{
 		"name":"SN1990D",
 		"sources":[
-			{"bibcode":"1990IAUC.4957....3P","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04957.html","alias":"1"}
+			{"bibcode":"1990IAUC.4957....3P","url":"https://www.cbat.eps.harvard.edu/iauc/04900/04957.html","alias":"1"},
+			{"bibcode":"2017ApJS..233...25A","alias":"2"},
+			{"name":"NASA/IPAC Extragalactic Database (NED)","url":"https://ned.ipac.caltech.edu/","alias":"3"}
+		],
+		"redshift":[
+			{"value":"0.10444","e_value":"0.00002","kind":"host","source":"2,3"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47894.2","band":"R","system":"Vega","magnitude":"19","upperlimit":true,"source":"1"},

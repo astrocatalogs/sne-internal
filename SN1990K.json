@@ -579,6 +579,7 @@
 				"source":"1"
 			},
 			{"u_time":"MJD","time":"48041.5","e_time":"0.5","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.149","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"},
+			{"u_time":"MJD","time":"48468.74","band":"V","system":"Vega","magnitude":"22.2","upperlimit":true,"telescope":"MPG/ESO 2.2m","source":"1"},
 			{"u_time":"MJD","time":"49023.93","frequency":"8.44","u_frequency":"GHz","fluxdensity":"0.114","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"2"}
 		]
 	}
