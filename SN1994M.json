@@ -1,12 +1,16 @@
 {
 	"SN1994M":{
 		"name":"SN1994M",
+		"errors":[
+			{"value":"2001PASP..113.1349H","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{
 				"bibcode":"2004MNRAS.349.1344A",
 				"alias":"1"
 			},
-			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"2"}
+			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"2"},
+			{"bibcode":"2001PASP..113.1349H","alias":"3"}
 		],
 		"alias":[
 			{
@@ -56,7 +60,14 @@
 				"source":"1"
 			},
 			{"u_time":"MJD","time":"49476.849","band":"visual","magnitude":"15.7","observer":"SNO (AAVSO)","source":"2"},
-			{"u_time":"MJD","time":"49479.85","band":"visual","magnitude":"15.6","observer":"VNZ (AAVSO)","source":"2"}
+			{"u_time":"MJD","time":"49479.85","band":"visual","magnitude":"15.6","observer":"VNZ (AAVSO)","source":"2"},
+			{"u_time":"MJD","time":"49486.33","band":"B","system":"Vega","magnitude":"17.23","e_magnitude":"0.01","source":"3"},
+			{"u_time":"MJD","time":"49486.33","band":"I","system":"Vega","magnitude":"17.14","e_magnitude":"0.02","source":"3"},
+			{"u_time":"MJD","time":"49486.33","band":"R","system":"Vega","magnitude":"16.7","e_magnitude":"0.01","source":"3"},
+			{"u_time":"MJD","time":"49486.33","band":"V","system":"Vega","magnitude":"16.71","e_magnitude":"0.01","source":"3"},
+			{"u_time":"MJD","time":"49514.27","band":"R","system":"Vega","magnitude":"18","e_magnitude":"0.04","source":"3"},
+			{"u_time":"MJD","time":"49514.27","band":"R","system":"Vega","magnitude":"18.06","e_magnitude":"0.04","source":"3"},
+			{"u_time":"MJD","time":"49514.27","band":"V","system":"Vega","magnitude":"18.35","e_magnitude":"0.04","source":"3"}
 		]
 	}
 }

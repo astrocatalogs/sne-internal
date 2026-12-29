@@ -5,6 +5,12 @@
 			{"bibcode":"2011PhDT.......384S","alias":"1"},
 			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
 		],
+		"dec":[
+			{"value":"+15:09:34.2","u_value":"degrees","source":"2"}
+		],
+		"ra":[
+			{"value":"02:45:02.26","u_value":"hours","source":"2"}
+		],
 		"photometry":[
 			{"u_time":"MJD","time":"48596.23","band":"Bj","magnitude":"19.31","e_magnitude":"0.32","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ615, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
 		],

@@ -1,13 +1,42 @@
 {
 	"SN1992J":{
 		"name":"SN1992J",
+		"errors":[
+			{"value":"1996AJ....112.2408H","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
 			{"bibcode":"1992IAUC.5467....1M","url":"https://www.cbat.eps.harvard.edu/iauc/05400/05467.html","alias":"1"},
-			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"}
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"2"},
+			{"bibcode":"1996AJ....112.2408H","alias":"3"}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"48686.28","band":"V","system":"Vega","magnitude":"18.440","e_magnitude":"0.033","source":"3"},
+			{"u_time":"MJD","time":"48686.28","band":"I","system":"Vega","magnitude":"18.622","e_magnitude":"0.046","source":"3"},
 			{"u_time":"MJD","time":"48686.3","band":"V","system":"Vega","magnitude":"18.35","observer":"K. Janes","telescope":"CTIO 0.9m","source":"1"},
-			{"u_time":"MJD","time":"48711.49","band":"R","system":"Vega","magnitude":"19.36","e_magnitude":"0.22","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS500, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"}
+			{"u_time":"MJD","time":"48687.27","band":"B","system":"Vega","magnitude":"19.468","e_magnitude":"0.034","source":"3"},
+			{"u_time":"MJD","time":"48687.27","band":"V","system":"Vega","magnitude":"18.500","e_magnitude":"0.031","source":"3"},
+			{"u_time":"MJD","time":"48687.27","band":"V","system":"Vega","magnitude":"18.503","e_magnitude":"0.032","source":"3"},
+			{"u_time":"MJD","time":"48689.21","band":"B","system":"Vega","magnitude":"19.769","e_magnitude":"0.037","source":"3"},
+			{"u_time":"MJD","time":"48689.21","band":"V","system":"Vega","magnitude":"18.645","e_magnitude":"0.032","source":"3"},
+			{"u_time":"MJD","time":"48691.16","band":"B","system":"Vega","magnitude":"19.954","e_magnitude":"0.037","source":"3"},
+			{"u_time":"MJD","time":"48691.16","band":"V","system":"Vega","magnitude":"18.779","e_magnitude":"0.032","source":"3"},
+			{"u_time":"MJD","time":"48691.16","band":"I","system":"Vega","magnitude":"18.434","e_magnitude":"0.037","source":"3"},
+			{"u_time":"MJD","time":"48693.17","band":"B","system":"Vega","magnitude":"20.408","e_magnitude":"0.101","source":"3"},
+			{"u_time":"MJD","time":"48693.17","band":"V","system":"Vega","magnitude":"19.015","e_magnitude":"0.039","source":"3"},
+			{"u_time":"MJD","time":"48694.17","band":"B","system":"Vega","magnitude":"20.648","e_magnitude":"0.370","source":"3"},
+			{"u_time":"MJD","time":"48694.17","band":"V","system":"Vega","magnitude":"19.082","e_magnitude":"0.081","source":"3"},
+			{"u_time":"MJD","time":"48700.13","band":"V","system":"Vega","magnitude":"19.419","e_magnitude":"0.078","source":"3"},
+			{"u_time":"MJD","time":"48711.49","band":"R","system":"Vega","magnitude":"19.36","e_magnitude":"0.22","telescope":"UK Schmidt Telescope","description":"UK Schmidt plate XS500, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"2"},
+			{"u_time":"MJD","time":"48716.09","band":"B","system":"Vega","magnitude":"21.316","e_magnitude":"0.069","source":"3"},
+			{"u_time":"MJD","time":"48716.09","band":"V","system":"Vega","magnitude":"20.218","e_magnitude":"0.043","source":"3"},
+			{"u_time":"MJD","time":"48721.03","band":"B","system":"Vega","magnitude":"21.383","e_magnitude":"0.119","source":"3"},
+			{"u_time":"MJD","time":"48721.03","band":"V","system":"Vega","magnitude":"20.335","e_magnitude":"0.060","source":"3"},
+			{"u_time":"MJD","time":"48721.03","band":"I","system":"Vega","magnitude":"19.837","e_magnitude":"0.061","source":"3"},
+			{"u_time":"MJD","time":"48728.12","band":"B","system":"Vega","magnitude":"21.176","e_magnitude":"0.475","source":"3"},
+			{"u_time":"MJD","time":"48728.12","band":"V","system":"Vega","magnitude":"20.744","e_magnitude":"0.338","source":"3"},
+			{"u_time":"MJD","time":"48731.02","band":"B","system":"Vega","magnitude":"21.620","e_magnitude":"0.353","source":"3"},
+			{"u_time":"MJD","time":"48731.02","band":"V","system":"Vega","magnitude":"20.592","e_magnitude":"0.119","source":"3"},
+			{"u_time":"MJD","time":"48731.02","band":"B","system":"Vega","magnitude":"21.759","e_magnitude":"0.422","source":"3"}
 		]
 	}
 }

@@ -11,6 +11,12 @@
 			{"bibcode":"2017ApJS..233...25A","alias":"4"},
 			{"name":"NASA/IPAC Extragalactic Database (NED)","url":"https://ned.ipac.caltech.edu/","alias":"5"}
 		],
+		"dec":[
+			{"value":"+31:02:57.5","u_value":"degrees","source":"3"}
+		],
+		"ra":[
+			{"value":"14:17:43.66","u_value":"hours","source":"3"}
+		],
 		"redshift":[
 			{"value":"0.06005","e_value":"0.00002","kind":"host","source":"4,5"}
 		],

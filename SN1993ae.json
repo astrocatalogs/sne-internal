@@ -1,12 +1,27 @@
 {
 	"SN1993ae":{
 		"name":"SN1993ae",
+		"errors":[
+			{"value":"2001PASP..113.1349H","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
-			{"bibcode":"1993IAUC.5888....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05888.html","alias":"1"}
+			{"bibcode":"1993IAUC.5888....1P","url":"https://www.cbat.eps.harvard.edu/iauc/05800/05888.html","alias":"1"},
+			{"bibcode":"2001PASP..113.1349H","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"49280.07","magnitude":"21.5","upperlimit":true,"telescope":"CERGA 0.9m Schmidt","description":"band not stated","source":"1"},
-			{"u_time":"MJD","time":"49298.92","band":"V","system":"Vega","magnitude":"16.5","telescope":"CERGA 0.9m Schmidt","source":"1"}
+			{"u_time":"MJD","time":"49298.92","band":"V","system":"Vega","magnitude":"16.5","telescope":"CERGA 0.9m Schmidt","source":"1"},
+			{"u_time":"MJD","time":"49306.34","band":"B","system":"Vega","magnitude":"17.1","e_magnitude":"0.01","source":"2"},
+			{"u_time":"MJD","time":"49306.34","band":"I","system":"Vega","magnitude":"16.17","e_magnitude":"0.01","source":"2"},
+			{"u_time":"MJD","time":"49306.34","band":"V","system":"Vega","magnitude":"16.25","e_magnitude":"0.01","source":"2"},
+			{"u_time":"MJD","time":"49338.21","band":"B","system":"Vega","magnitude":"18.92","e_magnitude":"0.09","source":"2"},
+			{"u_time":"MJD","time":"49338.21","band":"I","system":"Vega","magnitude":"17.8","e_magnitude":"0.1","source":"2"},
+			{"u_time":"MJD","time":"49338.21","band":"R","system":"Vega","magnitude":"17.75","e_magnitude":"0.08","source":"2"},
+			{"u_time":"MJD","time":"49338.21","band":"V","system":"Vega","magnitude":"17.89","e_magnitude":"0.05","source":"2"},
+			{"u_time":"MJD","time":"49363.14","band":"B","system":"Vega","magnitude":"19.34","e_magnitude":"0.08","source":"2"},
+			{"u_time":"MJD","time":"49363.14","band":"I","system":"Vega","magnitude":"18.82","e_magnitude":"0.1","source":"2"},
+			{"u_time":"MJD","time":"49363.14","band":"R","system":"Vega","magnitude":"18.54","e_magnitude":"0.05","source":"2"},
+			{"u_time":"MJD","time":"49363.14","band":"V","system":"Vega","magnitude":"18.69","e_magnitude":"0.05","source":"2"}
 		]
 	}
 }

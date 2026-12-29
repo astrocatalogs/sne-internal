@@ -1,11 +1,57 @@
 {
 	"SN1990O":{
 		"name":"SN1990O",
+		"errors":[
+			{"value":"1996AJ....112.2408H","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
-			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"}
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"1"},
+			{"bibcode":"1996AJ....112.2408H","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"48063.28","band":"Bj","magnitude":"17.52","e_magnitude":"0.32","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ659, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"48063.28","band":"Bj","magnitude":"17.52","e_magnitude":"0.32","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XJ659, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"48076.21","band":"B","system":"Vega","magnitude":"16.600","e_magnitude":"0.030","source":"2"},
+			{"u_time":"MJD","time":"48076.21","band":"V","system":"Vega","magnitude":"16.532","e_magnitude":"0.030","source":"2"},
+			{"u_time":"MJD","time":"48076.21","band":"R","system":"Vega","magnitude":"16.413","e_magnitude":"0.030","source":"2"},
+			{"u_time":"MJD","time":"48084.14","band":"B","system":"Vega","magnitude":"16.956","e_magnitude":"0.030","source":"2"},
+			{"u_time":"MJD","time":"48084.14","band":"V","system":"Vega","magnitude":"16.699","e_magnitude":"0.030","source":"2"},
+			{"u_time":"MJD","time":"48084.14","band":"R","system":"Vega","magnitude":"16.646","e_magnitude":"0.030","source":"2"},
+			{"u_time":"MJD","time":"48084.14","band":"I","system":"Vega","magnitude":"17.126","e_magnitude":"0.030","source":"2"},
+			{"u_time":"MJD","time":"48095.17","band":"B","system":"Vega","magnitude":"18.019","e_magnitude":"0.036","source":"2"},
+			{"u_time":"MJD","time":"48095.17","band":"V","system":"Vega","magnitude":"17.278","e_magnitude":"0.033","source":"2"},
+			{"u_time":"MJD","time":"48095.17","band":"R","system":"Vega","magnitude":"17.196","e_magnitude":"0.031","source":"2"},
+			{"u_time":"MJD","time":"48095.17","band":"I","system":"Vega","magnitude":"17.435","e_magnitude":"0.034","source":"2"},
+			{"u_time":"MJD","time":"48104.17","band":"B","system":"Vega","magnitude":"18.928","e_magnitude":"0.048","source":"2"},
+			{"u_time":"MJD","time":"48104.17","band":"V","system":"Vega","magnitude":"17.759","e_magnitude":"0.036","source":"2"},
+			{"u_time":"MJD","time":"48104.17","band":"R","system":"Vega","magnitude":"17.326","e_magnitude":"0.031","source":"2"},
+			{"u_time":"MJD","time":"48104.17","band":"I","system":"Vega","magnitude":"17.243","e_magnitude":"0.035","source":"2"},
+			{"u_time":"MJD","time":"48104.17","band":"B","system":"Vega","magnitude":"18.929","e_magnitude":"0.053","source":"2"},
+			{"u_time":"MJD","time":"48115.14","band":"B","system":"Vega","magnitude":"19.549","e_magnitude":"0.048","source":"2"},
+			{"u_time":"MJD","time":"48115.14","band":"V","system":"Vega","magnitude":"18.376","e_magnitude":"0.034","source":"2"},
+			{"u_time":"MJD","time":"48115.14","band":"R","system":"Vega","magnitude":"17.918","e_magnitude":"0.033","source":"2"},
+			{"u_time":"MJD","time":"48115.14","band":"I","system":"Vega","magnitude":"17.735","e_magnitude":"0.037","source":"2"},
+			{"u_time":"MJD","time":"48125.98","band":"B","system":"Vega","magnitude":"19.760","e_magnitude":"0.068","source":"2"},
+			{"u_time":"MJD","time":"48125.98","band":"V","system":"Vega","magnitude":"18.681","e_magnitude":"0.041","source":"2"},
+			{"u_time":"MJD","time":"48125.98","band":"R","system":"Vega","magnitude":"18.302","e_magnitude":"0.036","source":"2"},
+			{"u_time":"MJD","time":"48125.98","band":"I","system":"Vega","magnitude":"18.216","e_magnitude":"0.055","source":"2"},
+			{"u_time":"MJD","time":"48149.08","band":"B","system":"Vega","magnitude":"20.104","e_magnitude":"0.067","source":"2"},
+			{"u_time":"MJD","time":"48149.08","band":"V","system":"Vega","magnitude":"19.279","e_magnitude":"0.041","source":"2"},
+			{"u_time":"MJD","time":"48149.08","band":"R","system":"Vega","magnitude":"18.955","e_magnitude":"0.044","source":"2"},
+			{"u_time":"MJD","time":"48149.08","band":"I","system":"Vega","magnitude":"19.556","e_magnitude":"0.151","source":"2"},
+			{"u_time":"MJD","time":"48163.02","band":"B","system":"Vega","magnitude":"20.402","e_magnitude":"0.233","source":"2"},
+			{"u_time":"MJD","time":"48163.02","band":"V","system":"Vega","magnitude":"19.400","e_magnitude":"0.100","source":"2"},
+			{"u_time":"MJD","time":"48353.33","band":"B","system":"Vega","magnitude":"22.830","e_magnitude":"0.598","source":"2"},
+			{"u_time":"MJD","time":"48353.33","band":"V","system":"Vega","magnitude":"22.529","e_magnitude":"0.312","source":"2"},
+			{"u_time":"MJD","time":"48353.33","band":"R","system":"Vega","magnitude":"22.952","e_magnitude":"0.514","source":"2"},
+			{"u_time":"MJD","time":"48353.33","band":"I","system":"Vega","magnitude":"21.613","e_magnitude":"0.497","source":"2"},
+			{"u_time":"MJD","time":"48355.36","band":"B","system":"Vega","magnitude":"22.747","e_magnitude":"0.155","source":"2"},
+			{"u_time":"MJD","time":"48355.36","band":"V","system":"Vega","magnitude":"22.965","e_magnitude":"0.160","source":"2"},
+			{"u_time":"MJD","time":"48355.36","band":"R","system":"Vega","magnitude":"23.155","e_magnitude":"0.184","source":"2"},
+			{"u_time":"MJD","time":"48355.36","band":"I","system":"Vega","magnitude":"22.471","e_magnitude":"0.215","source":"2"},
+			{"u_time":"MJD","time":"48355.36","band":"I","system":"Vega","magnitude":"23.238","e_magnitude":"0.359","source":"2"},
+			{"u_time":"MJD","time":"48383.38","band":"V","system":"Vega","magnitude":"22.886","e_magnitude":"0.316","source":"2"},
+			{"u_time":"MJD","time":"48383.38","band":"R","system":"Vega","magnitude":"23.629","e_magnitude":"0.785","source":"2"},
+			{"u_time":"MJD","time":"48383.38","band":"I","system":"Vega","magnitude":"22.368","e_magnitude":"0.817","source":"2"}
 		]
 	}
 }

@@ -1,8 +1,12 @@
 {
 	"SN1994B":{
 		"name":"SN1994B",
+		"errors":[
+			{"value":"2001PASP..113.1349H","kind":"bibcode","extra":"photometry"}
+		],
 		"sources":[
-			{"bibcode":"1998ApJ...504..935R","alias":"1"}
+			{"bibcode":"1998ApJ...504..935R","alias":"1"},
+			{"bibcode":"2001PASP..113.1349H","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"49373.3","band":"B","system":"Vega","magnitude":"19.62","e_magnitude":"0.05","source":"1"},
@@ -12,7 +16,12 @@
 			{"u_time":"MJD","time":"49374.3","band":"B","system":"Vega","magnitude":"19.67","e_magnitude":"0.04","source":"1"},
 			{"u_time":"MJD","time":"49374.3","band":"V","system":"Vega","magnitude":"19.50","e_magnitude":"0.04","source":"1"},
 			{"u_time":"MJD","time":"49374.3","band":"R","system":"Vega","magnitude":"19.01","e_magnitude":"0.04","source":"1"},
-			{"u_time":"MJD","time":"49374.3","band":"I","system":"Vega","magnitude":"19.57","e_magnitude":"0.07","source":"1"}
+			{"u_time":"MJD","time":"49374.3","band":"I","system":"Vega","magnitude":"19.57","e_magnitude":"0.07","source":"1"},
+			{"u_time":"MJD","time":"49388.37","band":"I","system":"Vega","magnitude":"19.25","e_magnitude":"0.07","source":"2"},
+			{"u_time":"MJD","time":"49388.37","band":"V","system":"Vega","magnitude":"19.23","e_magnitude":"0.04","source":"2"},
+			{"u_time":"MJD","time":"49426.23","band":"I","system":"Vega","magnitude":"19.46","e_magnitude":"0.07","source":"2"},
+			{"u_time":"MJD","time":"49426.23","band":"R","system":"Vega","magnitude":"19.28","e_magnitude":"0.13","source":"2"},
+			{"u_time":"MJD","time":"49426.23","band":"V","system":"Vega","magnitude":"20.38","e_magnitude":"0.17","source":"2"}
 		]
 	}
 }
