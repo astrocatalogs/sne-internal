@@ -11,7 +11,7 @@
 			{"value":"-50:32:29.2","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"43009.522","band":"B_J","magnitude":"16.54","e_magnitude":"0.41","telescope":"UK Schmidt","description":"plate J 2525, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"43009.522","band":"B_J","magnitude":"16.75","e_magnitude":"0.44","telescope":"UK Schmidt","description":"plate J 2525, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }

@@ -18,7 +18,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"35187.5","e_time":"1","band":"pg","magnitude":"19.3","telescope":"Palomar 48-inch Schmidt","description":"plates of March 21 and 22","source":"2"},
-			{"u_time":"MJD","time":"35188.326","band":"R","system":"Vega","magnitude":"18.65","e_magnitude":"0.31","telescope":"Palomar Schmidt","description":"plate E1353, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"35188.326","band":"R","system":"Vega","magnitude":"18.72","e_magnitude":"0.29","telescope":"Palomar Schmidt","description":"plate E1353, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }

@@ -11,7 +11,7 @@
 			{"value":"-65:36:12.1","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"46242.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"17.36","e_magnitude":"0.15","telescope":"UK Schmidt","description":"plate I10299, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
+			{"u_time":"MJD","time":"46242.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"17.36","e_magnitude":"0.17","telescope":"UK Schmidt","description":"plate I10299, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }

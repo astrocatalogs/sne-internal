@@ -10,7 +10,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"45580.5","e_time":"0.5","band":"pg","magnitude":"15.5","observer":"L. E. Gonzalez","source":"2"},
-			{"u_time":"MJD","time":"45614.102","band":"R","system":"Vega","magnitude":"15.86","e_magnitude":"0.30","telescope":"ESO 1-m Schmidt","description":"plate R5342, SuperCOSMOS scan, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; brighter than the comparison stars, so extrapolated","source":"1"}
+			{"u_time":"MJD","time":"45614.102","band":"R","system":"Vega","magnitude":"15.63","e_magnitude":"0.24","telescope":"ESO 1-m Schmidt","description":"plate R5342, SuperCOSMOS scan, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image; brighter than the comparison stars, so extrapolated","source":"1"}
 		]
 	}
 }

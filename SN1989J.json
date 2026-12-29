@@ -17,7 +17,7 @@
 		"photometry":[
 			{"u_time":"MJD","time":"47564.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"21","upperlimit":true,"observer":"C. Pollas","source":"2"},
 			{"u_time":"MJD","time":"47566.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"19","upperlimit":true,"observer":"C. Pollas","source":"2"},
-			{"u_time":"MJD","time":"47594.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.18","e_magnitude":"0.34","telescope":"Palomar Schmidt","description":"plate SF02335, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"47594.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"18.18","e_magnitude":"0.24","telescope":"Palomar Schmidt","description":"plate SF02335, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"},
 			{"u_time":"MJD","time":"47597.5","e_time":"1","band":"B","system":"Vega","magnitude":"18.5","observer":"C. Pollas","description":"Mar. 11 and 12","source":"2"},
 			{"u_time":"MJD","time":"47650.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"21","observer":"C. Pollas","source":"2"}
 		]

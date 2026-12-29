@@ -12,7 +12,7 @@
 			{"value":"+18:57:14.9","u_value":"degrees","source":"1"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"33389.470","band":"R","system":"Vega","magnitude":"15.93","e_magnitude":"0.24","telescope":"Palomar Schmidt","description":"plate E83, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"33389.470","band":"R","system":"Vega","magnitude":"15.94","e_magnitude":"0.24","telescope":"Palomar Schmidt","description":"plate E83, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"},
 			{"u_time":"MJD","time":"33389.47","e_time":"0.1","band":"B","system":"Vega","magnitude":"16.68","e_magnitude":"0.35","telescope":"Palomar Schmidt","description":"Palomar Observatory Sky Survey blue plate, USNO-A2.0 magnitude recalibrated with Gaia DR3 stars of the same field; host galaxy light is faint and is not subtracted","source":"2"}
 		]
 	}

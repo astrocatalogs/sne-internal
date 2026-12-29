@@ -24,7 +24,7 @@
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"47621.5","e_time":"0.5","magnitude":"20","observer":"J. Mueller and C. Brewer","description":"band not stated","source":"2"},
-			{"u_time":"MJD","time":"47623.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17.57","e_magnitude":"0.16","telescope":"Palomar Schmidt","description":"plate SF02373, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"47623.5","e_time":"0.5","band":"R","system":"Vega","magnitude":"17.58","e_magnitude":"0.20","telescope":"Palomar Schmidt","description":"plate SF02373, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"1"},
 			{"u_time":"MJD","time":"47623.5","e_time":"0.5","band":"r","magnitude":"18.1","observer":"A. Picard","source":"2"}
 		]
 	}
