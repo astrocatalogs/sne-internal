@@ -2,6 +2,10 @@
 	"SN1937C":{
 		"name":"SN1937C",
 		"errors":[
+			{"value":"2008yCat.2283....0B","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
+			{"value":"1989A&AS...81..421B","kind":"bibcode","extra":"dec"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"dec"},
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"},
 			{"value":"1991BAAS...23.1465C","kind":"bibcode","extra":"host"}
 		],
@@ -13,6 +17,12 @@
 			{"bibcode":"1995AJ....110.2885P","alias":"5"},
 			{"bibcode":"2002ApJ...573..306E","alias":"6"},
 			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"7"}
+		],
+		"ra":[
+			{"value":"13:05:53.03","u_value":"hours","source":"7"}
+		],
+		"dec":[
+			{"value":"+37:37:06.3","u_value":"degrees","source":"7"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"28654.2","e_time":"0.3","band":"pg","magnitude":"15.2","upperlimit":true,"telescope":"3-inch Ross-Lundin","source":"4"},

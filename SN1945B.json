@@ -2,6 +2,12 @@
 	"SN1945B":{
 		"name":"SN1945B",
 		"errors":[
+			{"value":"Transient Name Server","kind":"name","extra":"ra"},
+			{"value":"Latest Supernovae","kind":"name","extra":"ra"},
+			{"value":"1990IAUC.5091....4S","kind":"bibcode","extra":"ra"},
+			{"value":"2012A&A...538A.120L","kind":"bibcode","extra":"ra"},
+			{"value":"2006AJ....131..889S","kind":"bibcode","extra":"dec"},
+			{"value":"2000A&AS..143....9W","kind":"bibcode","extra":"dec"},
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
@@ -10,6 +16,12 @@
 			{"bibcode":"2002ApJ...573..306E","alias":"3"},
 			{"bibcode":"2006AJ....131..889S","alias":"4"},
 			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"5"}
+		],
+		"ra":[
+			{"value":"13:36:51.73","u_value":"hours","source":"5"}
+		],
+		"dec":[
+			{"value":"-29:54:56.1","u_value":"degrees","source":"5"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"31619.0","band":"B","system":"Vega","magnitude":"15","upperlimit":true,"observer":"W. Liller","telescope":"Bloemfontein 3-inch Ross-Fecker","description":"estimated on a Harvard plate","source":"2"},

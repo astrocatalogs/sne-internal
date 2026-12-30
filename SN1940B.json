@@ -15,6 +15,12 @@
 				"value":"SN1940B"
 			}
 		],
+		"ra":[
+			{"value":"12:50:33.62","u_value":"hours","source":"5"}
+		],
+		"dec":[
+			{"value":"+25:32:02.3","u_value":"degrees","source":"5"}
+		],
 		"photometry":[
 			{"time":"29751.36042", "magnitude":"12.96836", "band":"pg", "u_time":"MJD"},
 			{"time":"29753.00418", "magnitude":"12.95148", "band":"pg", "u_time":"MJD"},

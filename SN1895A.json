@@ -13,6 +13,12 @@
 				"value":"SN1895A"
 			}
 		],
+		"ra":[
+			{"value":"12:27:16.71","u_value":"hours","source":"3"}
+		],
+		"dec":[
+			{"value":"+09:25:03.8","u_value":"degrees","source":"3"}
+		],
 		"photometry":[
 			{
 				"time":"13270",

@@ -13,6 +13,12 @@
 			{"bibcode":"1939BHarO.910....1H","alias":"5"},
 			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"6"}
 		],
+		"ra":[
+			{"value":"12:42:47.97","u_value":"hours","source":"6"}
+		],
+		"dec":[
+			{"value":"+02:41:37.6","u_value":"degrees","source":"6"}
+		],
 		"photometry":[
 			{"u_time":"MJD","time":"29278.2","e_time":"0.3","band":"pg","magnitude":"14.0","upperlimit":true,"telescope":"3-inch Ross-Lundin","source":"5"},
 			{"u_time":"MJD","time":"29279.2","e_time":"0.3","band":"pg","magnitude":"13.0","upperlimit":true,"telescope":"1.25-inch Ross-Xpres","source":"5"},

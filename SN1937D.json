@@ -15,6 +15,12 @@
 			{"bibcode":"1973A&A....26..105D","alias":"8"},
 			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"9"}
 		],
+		"ra":[
+			{"value":"02:39:20.84","u_value":"hours","source":"9"}
+		],
+		"dec":[
+			{"value":"+40:52:18.7","u_value":"degrees","source":"9"}
+		],
 		"photometry":[
 			{"u_time":"MJD","time":"28188.2","e_time":"0.3","band":"pg","magnitude":"16.6","upperlimit":true,"telescope":"12-inch Metcalf","source":"4"},
 			{"u_time":"MJD","time":"28218.2","e_time":"0.3","band":"pg","magnitude":"15.5","upperlimit":true,"telescope":"12-inch Metcalf","source":"4"},
