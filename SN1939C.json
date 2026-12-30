@@ -19,6 +19,12 @@
 				"value":"SN1939C"
 			}
 		],
+		"ra":[
+			{"value":"20:34:24.40","u_value":"hours","source":"5"}
+		],
+		"dec":[
+			{"value":"+60:09:37.5","u_value":"degrees","source":"5"}
+		],
 		"photometry":[
 			{
 				"time":"1939-06-11",

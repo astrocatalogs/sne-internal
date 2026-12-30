@@ -8,6 +8,12 @@
 			{"bibcode":"1978ApJ...220..467B","alias":"4"},
 			{"name":"DASCH Data Release 7, Harvard College Observatory plates","url":"https://dasch.cfa.harvard.edu/dr7/","alias":"5"}
 		],
+		"ra":[
+			{"value":"20:35:22.25","u_value":"hours","source":"5"}
+		],
+		"dec":[
+			{"value":"+60:10:14.6","u_value":"degrees","source":"5"}
+		],
 		"photometry":[
 			{"u_time":"MJD","time":"32659.2","e_time":"0.3","band":"pg","magnitude":"14.4","upperlimit":true,"telescope":"1.5-inch Cooke","description":"Harvard plate AC 40687","source":"2"},
 			{"u_time":"MJD","time":"32708.2","e_time":"0.3","band":"pg","magnitude":"14.0","telescope":"1.5-inch Cooke","description":"Harvard plate AC 40718","source":"2"},

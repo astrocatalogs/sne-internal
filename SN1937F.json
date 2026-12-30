@@ -22,6 +22,12 @@
 				"value":"SN1937F"
 			}
 		],
+		"ra":[
+			{"value":"10:18:17.12","u_value":"hours","source":"3"}
+		],
+		"dec":[
+			{"value":"+41:22:59.7","u_value":"degrees","source":"3"}
+		],
 		"photometry":[
 			{"time":"28876.88513", "magnitude":"16.09480", "band":"pg", "u_time":"MJD"},
 			{"time":"28877.16823", "magnitude":"14.04529", "band":"pg", "u_time":"MJD"},
@@ -36,8 +42,8 @@
 			{"u_time":"MJD","time":"28902.36","band":"B","system":"Vega","magnitude":"14.95","e_magnitude":"0.30","description":"Harvard plate ac34027, aperture photometry calibrated with APASS B; host galaxy light in the aperture (B 17.8) subtracted with a modern template image","source":"3"},
 			{"u_time":"MJD","time":"41220.5","e_time":"452.5","frequency":"1.415","u_frequency":"GHz","fluxdensity":"2","u_fluxdensity":"mJy","upperlimit":true,"telescope":"Westerbork","description":"observing date not published","source":"2"},
 			{"u_time":"MJD","time":"45685.5","e_time":"0.5","frequency":"1.452","u_frequency":"GHz","fluxdensity":"0.51","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"4"},
-			{"u_time":"MJD","time":"28877.43","band":"B","system":"Vega","magnitude":"16.56","e_magnitude":"0.20","description":"Harvard plate md29265, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 19.2) subtracted with a modern template image scaled to plates without the supernova","source":"3"},
-			{"u_time":"MJD","time":"28877.43","band":"B","system":"Vega","magnitude":"16.81","e_magnitude":"0.22","description":"Harvard plate mc29265, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 19.1) subtracted with a modern template image scaled to plates without the supernova","source":"3"}
+			{"u_time":"MJD","time":"28877.43","band":"B","system":"Vega","magnitude":"16.56","e_magnitude":"0.20","description":"Harvard plate md29265, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 19.2) subtracted with a modern template image scaled to plates without the supernova; about 2 mag fainter than on plates of the next night, probably caught during the rise","source":"3"},
+			{"u_time":"MJD","time":"28877.43","band":"B","system":"Vega","magnitude":"16.81","e_magnitude":"0.22","description":"Harvard plate mc29265, aperture photometry calibrated with Gaia synthetic B; host galaxy light in the aperture (B 19.1) subtracted with a modern template image scaled to plates without the supernova; about 2 mag fainter than on plates of the next night, probably caught during the rise","source":"3"}
 		]
 	}
 }
