@@ -1,6 +1,9 @@
 {
 	"SN2005ki":{
 		"name":"SN2005ki",
+		"sources":[
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"1"}
+		],
 		"errors":[
 			{
 				"value":"2003yCat.2246....0C",
@@ -22,6 +25,9 @@
 				"kind":"bibcode",
 				"extra":"ra"
 			}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"53791.321","magnitude":"19.30","e_magnitude":"0.20","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"1"}
 		]
 	}
 }
