@@ -1,0 +1,23 @@
+{
+	"SN2002da":{
+		"name":"SN2002da",
+		"sources":[
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"52408.281","magnitude":"19.01","e_magnitude":"0.09","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52410.308","magnitude":"18.87","e_magnitude":"0.13","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52424.190","magnitude":"18.52","e_magnitude":"0.11","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52434.191","magnitude":"18.54","e_magnitude":"0.13","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52437.193","magnitude":"18.61","e_magnitude":"0.08","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52441.184","magnitude":"18.62","e_magnitude":"0.09","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52448.197","magnitude":"18.80","e_magnitude":"0.13","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52451.202","magnitude":"18.77","e_magnitude":"0.08","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52457.187","magnitude":"18.80","e_magnitude":"0.08","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52463.184","magnitude":"18.87","e_magnitude":"0.08","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52475.178","magnitude":"18.97","e_magnitude":"0.12","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52481.177","magnitude":"19.08","e_magnitude":"0.10","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52492.168","magnitude":"19.23","e_magnitude":"0.11","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

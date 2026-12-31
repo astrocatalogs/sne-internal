@@ -1,0 +1,17 @@
+{
+	"SN2006rh":{
+		"name":"SN2006rh",
+		"sources":[
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"54044.421","magnitude":"18.73","e_magnitude":"0.19","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"54077.369","magnitude":"18.89","e_magnitude":"0.26","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"54078.279","magnitude":"18.86","e_magnitude":"0.18","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"54103.232","magnitude":"18.77","e_magnitude":"0.30","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"54104.233","magnitude":"18.94","e_magnitude":"0.22","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"54114.167","magnitude":"19.23","e_magnitude":"0.19","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"54118.206","magnitude":"19.24","e_magnitude":"0.22","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

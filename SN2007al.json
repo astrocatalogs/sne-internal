@@ -1,0 +1,13 @@
+{
+	"SN2007al":{
+		"name":"SN2007al",
+		"sources":[
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"54165.325","magnitude":"17.38","e_magnitude":"0.12","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"54167.218","magnitude":"17.06","e_magnitude":"0.17","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"54188.181","magnitude":"17.32","e_magnitude":"0.12","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

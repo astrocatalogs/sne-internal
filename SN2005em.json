@@ -10,7 +10,8 @@
 				"name":"IAUC 8611",
 				"url":"http://www.cbat.eps.harvard.edu/iauc/08600/08611.html",
 				"alias":"2"
-			}
+			},
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"3"}
 		],
 		"alias":[
 			{
@@ -1000,7 +1001,8 @@
 				"telescope":"Swope",
 				"u_time":"MJD",
 				"source":"1"
-			}
+			},
+			{"u_time":"MJD","time":"53667.351","magnitude":"18.18","e_magnitude":"0.20","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"QUEST camera, RG610 long-pass filter, calibrated to Gaia DR3 RP of field stars; host galaxy light subtracted with a modern template image","source":"3"}
 		]
 	}
 }

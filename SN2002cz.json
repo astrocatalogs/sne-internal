@@ -1,0 +1,18 @@
+{
+	"SN2002cz":{
+		"name":"SN2002cz",
+		"sources":[
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"52403.210","magnitude":"18.97","e_magnitude":"0.08","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52411.301","magnitude":"18.57","e_magnitude":"0.07","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52424.182","magnitude":"19.03","e_magnitude":"0.09","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52434.190","magnitude":"19.41","e_magnitude":"0.11","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52437.189","magnitude":"19.45","e_magnitude":"0.10","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52440.189","magnitude":"19.51","e_magnitude":"0.12","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52448.191","magnitude":"19.83","e_magnitude":"0.19","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"},
+			{"u_time":"MJD","time":"52452.189","magnitude":"20.11","e_magnitude":"0.22","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"SN2002eo":{
+		"name":"SN2002eo",
+		"sources":[
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"1"}
+		],
+		"photometry":[
+			{"u_time":"MJD","time":"52558.462","magnitude":"18.87","e_magnitude":"0.11","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"1"}
+		]
+	}
+}

@@ -5,7 +5,8 @@
 			{
 				"bibcode":"2004AJ....128.3034K",
 				"alias":"1"
-			}
+			},
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"2"}
 		],
 		"alias":[
 			{
@@ -14,6 +15,7 @@
 			}
 		],
 		"photometry":[
+			{"u_time":"MJD","time":"52344.281","magnitude":"15.51","e_magnitude":"0.06","telescope":"Palomar 48-inch Schmidt","instrument":"NEAT","description":"Tri-camera, unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"2"},
 			{
 				"time":"52345.17",
 				"band":"B",
