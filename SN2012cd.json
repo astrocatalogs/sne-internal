@@ -21,7 +21,7 @@
 		],
 		"photometry":[
 			{
-				"time":"5609",
+				"time":"56090",
 				"band":"I1",
 				"e_magnitude":"0.10",
 				"instrument":"IRAC",
@@ -31,7 +31,7 @@
 				"source":"1"
 			},
 			{
-				"time":"5609",
+				"time":"56090",
 				"band":"I2",
 				"e_magnitude":"0.10",
 				"instrument":"IRAC",
