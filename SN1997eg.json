@@ -7,11 +7,13 @@
 		"sources":[
 			{"bibcode":"1997IAUC.6790....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06790.html","alias":"1"},
 			{"bibcode":"1998IAUC.6917....4M","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06917.html","alias":"2"},
-			{"bibcode":"1998IAUC.6823....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06823.html","alias":"3"}
+			{"bibcode":"1998IAUC.6823....2M","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06823.html","alias":"3"},
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50786.85","magnitude":"15.6","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"1"},
 			{"u_time":"MJD","time":"50851.15","magnitude":"15.1","observer":"L. Boschini","description":"band not stated; unfiltered CCD","source":"3"},
+			{"u_time":"MJD","time":"50928.389","magnitude":"15.39","e_magnitude":"0.20","telescope":"GEODSS 1.0m","instrument":"NEAT","description":"unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"4"},
 			{"u_time":"MJD","time":"50949.5","e_time":"0.5","band":"I","system":"Vega","magnitude":"16","telescope":"Palomar 1.2m Schmidt","description":"IV-N plate","source":"2"}
 		]
 	}

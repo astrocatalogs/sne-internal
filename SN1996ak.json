@@ -5,10 +5,12 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1996IAUC.6434....1C","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06434.html","alias":"1"}
+			{"bibcode":"1996IAUC.6434....1C","url":"https://www.cbat.eps.harvard.edu/iauc/06400/06434.html","alias":"1"},
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"2"}
 		],
 		"photometry":[
-			{"u_time":"MJD","time":"50277.93","magnitude":"18","telescope":"Pic du Midi 2m","description":"band not stated; CCD","source":"1"}
+			{"u_time":"MJD","time":"50277.93","magnitude":"18","telescope":"Pic du Midi 2m","description":"band not stated; CCD","source":"1"},
+			{"u_time":"MJD","time":"50304.280","magnitude":"18.23","e_magnitude":"0.15","telescope":"GEODSS 1.0m","instrument":"NEAT","description":"unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"2"}
 		]
 	}
 }

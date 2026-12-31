@@ -7,7 +7,8 @@
 		"sources":[
 			{"name":"AAVSO International Database","url":"https://www.aavso.org","alias":"1"},
 			{"bibcode":"1997IAUC.6552....1N","url":"https://www.cbat.eps.harvard.edu/iauc/06500/06552.html","alias":"2"},
-			{"bibcode":"2021ApJ...908...75B","alias":"3"}
+			{"bibcode":"2021ApJ...908...75B","alias":"3"},
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50480.76","magnitude":"13.6","observer":"M. Aoki","description":"band not stated; unfiltered CCD","source":"2"},
@@ -18,6 +19,7 @@
 			{"u_time":"MJD","time":"50489.2604","band":"visual","magnitude":"14.6","observer":"GRI (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"50495.2292","band":"visual","magnitude":"14.6","observer":"PUJ (AAVSO)","source":"1"},
 			{"u_time":"MJD","time":"50497.359","band":"visual","magnitude":"13.8","upperlimit":true,"observer":"HAV (AAVSO)","source":"1"},
+			{"u_time":"MJD","time":"50544.595","magnitude":"15.73","e_magnitude":"0.13","telescope":"GEODSS 1.0m","instrument":"NEAT","description":"unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"4"},
 			{"u_time":"MJD","time":"52929.76","frequency":"8.46","u_frequency":"GHz","fluxdensity":"0.123","u_fluxdensity":"mJy","upperlimit":true,"telescope":"VLA","source":"3"}
 		]
 	}
