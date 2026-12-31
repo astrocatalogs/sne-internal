@@ -5,10 +5,12 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1998IAUC.6900....1K","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06900.html","alias":"1"}
+			{"bibcode":"1998IAUC.6900....1K","url":"https://www.cbat.eps.harvard.edu/iauc/06900/06900.html","alias":"1"},
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50909.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"17.1","description":"approximate; from the calibrated spectrum","source":"1"},
+			{"u_time":"MJD","time":"50926.261","magnitude":"16.37","e_magnitude":"0.09","telescope":"GEODSS 1.0m","instrument":"NEAT","description":"unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"2"},
 			{"u_time":"MJD","time":"50927.5","e_time":"0.5","band":"B","system":"Vega","magnitude":"17.4","source":"1"},
 			{"u_time":"MJD","time":"50927.5","e_time":"0.5","band":"V","system":"Vega","magnitude":"16.55","source":"1"}
 		]

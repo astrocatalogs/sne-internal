@@ -7,14 +7,16 @@
 		"sources":[
 			{"bibcode":"1998IAUC.6858....1W","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06858.html","alias":"1"},
 			{"bibcode":"1998IAUC.6891....3S","url":"https://www.cbat.eps.harvard.edu/iauc/06800/06891.html","alias":"2"},
-			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"3"}
+			{"name":"Digitized Sky Survey (STScI)","url":"https://archive.stsci.edu/dss/","alias":"3"},
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"4"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50904.67","magnitude":"16.1","telescope":"BAO 0.60m","description":"band not stated; unfiltered CCD","source":"1"},
 			{"u_time":"MJD","time":"50907.4","band":"B","system":"Vega","magnitude":"16.6","telescope":"Whipple Observatory 1.2m","source":"1"},
 			{"u_time":"MJD","time":"50907.4","band":"V","system":"Vega","magnitude":"16.4","telescope":"Whipple Observatory 1.2m","source":"1"},
 			{"u_time":"MJD","time":"50908.11","magnitude":"15.9","observer":"K. Sarneczky and L. Kiss","description":"band not stated; unfiltered CCD, R comparison stars","source":"2"},
-			{"u_time":"MJD","time":"50918.35","band":"I","system":"Vega","magnitude":"16.44","e_magnitude":"0.15","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI322, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"}
+			{"u_time":"MJD","time":"50918.35","band":"I","system":"Vega","magnitude":"16.44","e_magnitude":"0.15","telescope":"Palomar 48-inch Schmidt","description":"POSS-II plate XI322, calibrated with Gaia DR3 stars; host galaxy light subtracted with a modern template image","source":"3"},
+			{"u_time":"MJD","time":"50926.342","magnitude":"16.71","e_magnitude":"0.07","telescope":"GEODSS 1.0m","instrument":"NEAT","description":"unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"4"}
 		]
 	}
 }

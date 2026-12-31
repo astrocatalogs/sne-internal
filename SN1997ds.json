@@ -5,11 +5,13 @@
 			{"value":"Latest Supernovae","kind":"name","extra":"photometry"}
 		],
 		"sources":[
-			{"bibcode":"1997IAUC.6773....2Q","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06773.html","alias":"1"}
+			{"bibcode":"1997IAUC.6773....2Q","url":"https://www.cbat.eps.harvard.edu/iauc/06700/06773.html","alias":"1"},
+			{"name":"Near-Earth Asteroid Tracking Bundle V2.0, NASA Planetary Data System (Bauer & Lawrence 2026)","url":"https://doi.org/10.26033/gjfz-3v42","alias":"2"}
 		],
 		"photometry":[
 			{"u_time":"MJD","time":"50769.47","magnitude":"16.2","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"},
-			{"u_time":"MJD","time":"50771.49","magnitude":"16.3","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"}
+			{"u_time":"MJD","time":"50771.49","magnitude":"16.3","telescope":"BAO 0.60m","description":"band not stated; approximate; unfiltered CCD","source":"1"},
+			{"u_time":"MJD","time":"50781.207","magnitude":"16.45","e_magnitude":"0.06","telescope":"GEODSS 1.0m","instrument":"NEAT","description":"unfiltered CCD, calibrated to Gaia DR3 G of field stars; host galaxy light subtracted with a modern template image","source":"2"}
 		]
 	}
 }
